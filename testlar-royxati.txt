@@ -3121,3 +3121,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz sh-j11-5  —  11-sinf Jahon tarixi · Shaxsni aniqlang 5 (121–150) (30 ta)
 /quiz sh-j11-6  —  11-sinf Jahon tarixi · Shaxsni aniqlang 6 (151–180) (30 ta)
 /quiz sh-j11-7  —  11-sinf Jahon tarixi · Shaxsni aniqlang 7 (181–200) (20 ta)
+/quiz sh-ww2-1  —  Ikkinchi jahon urushi qatnashchilari 1-variant (1–25) (25 ta)
+/quiz sh-ww2-2  —  Ikkinchi jahon urushi qatnashchilari 2-variant (26–50) (25 ta)
+/quiz sh-ww2-3  —  Ikkinchi jahon urushi qatnashchilari 3-variant (51–75) (25 ta)
+/quiz sh-ww2-4  —  Ikkinchi jahon urushi qatnashchilari 4-variant (76–100) (25 ta)
