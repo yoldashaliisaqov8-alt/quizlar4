@@ -3257,3 +3257,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz sh-us2-2  —  AQSH prezidentlari 2 · 2-variant (26–50) (25 ta)
 /quiz sh-us2-3  —  AQSH prezidentlari 2 · 3-variant (51–75) (25 ta)
 /quiz sh-us2-4  —  AQSH prezidentlari 2 · 4-variant (76–98) (23 ta)
+/quiz sh-ita-1  —  Italiya hukmdorlari 1-variant (1–25) (25 ta)
+/quiz sh-ita-2  —  Italiya hukmdorlari 2-variant (26–50) (25 ta)
+/quiz sh-ita-3  —  Italiya hukmdorlari 3-variant (51–75) (25 ta)
+/quiz sh-ita-4  —  Italiya hukmdorlari 4-variant (76–97) (22 ta)
