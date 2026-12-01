@@ -348,7 +348,7 @@ async function btn(env, chat_id, text, cb, start) {
 const MAIN_TEXT = "📚 <b>ISAKOV SCHOOL — testlar</b>\n\nFanni tanlang, so'ng mavzuni bosing — test shu yerda boshlanadi 👇\n\n🔍 <i>Qidirish uchun mavzu nomini yozing, masalan: Amir Temur</i>";
 
 // Fanlar: bosh menyuda faqat fan nomlari; fan → guruhlar → bo'limlar → testlar
-const SUBJ_DEFAULT = [{"id": "tarix", "icon": "🏛", "title": "Tarix", "groups": ["ms", "att", "olimp", "tarix", "atama", "yangi"]}, {"id": "huquq", "icon": "⚖️", "title": "Huquq", "groups": ["huquq"]}, {"id": "istoriya", "icon": "🇷🇺", "title": "Istoriya (rus tilida)", "groups": ["istj", "istu", "istatt"]}, {"id": "ingliz", "icon": "🇬🇧", "title": "Ingliz tili", "groups": ["enm", "eng", "env"]}, {"id": "onatili", "icon": "📖", "title": "Ona tili va adabiyot", "groups": ["ottil", "otadab", "otmix"]}, {"id": "chqbt", "icon": "🎖", "title": "CHQBT", "groups": ["chqbt"]}, {"id": "tarbiya", "icon": "🤝", "title": "Tarbiya", "groups": ["tarbiya"]}, {"id": "biologiya", "icon": "🧬", "title": "Biologiya", "groups": ["bio"]}, {"id": "kimyo", "icon": "🧪", "title": "Kimyo", "groups": ["kimyo"]}, {"id": "rus", "icon": "🔤", "title": "Rus tili", "groups": ["rus"]}, {"id": "pedagogika", "icon": "🎓", "title": "Pedagogika", "groups": ["pedag"]}];
+const SUBJ_DEFAULT = [{"id": "tarix", "icon": "🏛", "title": "Tarix", "groups": ["ms", "att", "olimp", "shaxs", "tarix", "atama", "yangi"]}, {"id": "huquq", "icon": "⚖️", "title": "Huquq", "groups": ["huquq"]}, {"id": "istoriya", "icon": "🇷🇺", "title": "Istoriya (rus tilida)", "groups": ["istj", "istu", "istatt"]}, {"id": "ingliz", "icon": "🇬🇧", "title": "Ingliz tili", "groups": ["enm", "eng", "env"]}, {"id": "onatili", "icon": "📖", "title": "Ona tili va adabiyot", "groups": ["ottil", "otadab", "otmix"]}, {"id": "chqbt", "icon": "🎖", "title": "CHQBT", "groups": ["chqbt"]}, {"id": "tarbiya", "icon": "🤝", "title": "Tarbiya", "groups": ["tarbiya"]}, {"id": "biologiya", "icon": "🧬", "title": "Biologiya", "groups": ["bio"]}, {"id": "kimyo", "icon": "🧪", "title": "Kimyo", "groups": ["kimyo"]}, {"id": "rus", "icon": "🔤", "title": "Rus tili", "groups": ["rus"]}, {"id": "pedagogika", "icon": "🎓", "title": "Pedagogika", "groups": ["pedag"]}];
 function subjects(cat) {
   const S = (cat.subjects || SUBJ_DEFAULT).map((x) => ({ ...x, groups: x.groups.filter((id) => (cat.groups || []).some((g) => g.id === id)) })).filter((x) => x.groups.length);
   const used = new Set(S.flatMap((x) => x.groups));
@@ -424,7 +424,7 @@ async function showSection(env, chat_id, message_id, id, page, user, pdf = false
     if (page < pages - 1) nav.push(await btn(env, chat_id, "Keyingi ▶️", `${P}:${id}:${page + 1}`, `${P}_${id}_${page + 1}`));
     kb.push(nav);
   }
-  if (chat_id > 0 && !sec.nopdf) kb.push([pdf
+  if (chat_id > 0 && !sec.nopdf && sec.tests.length) kb.push([pdf
     ? await btn(env, chat_id, "📝 Test ishlash rejimi", `s:${id}:${page}`, `s_${id}_${page}`)
     : await btn(env, chat_id, "📄 PDF yuklab olish", `sp:${id}:${page}`, `sp_${id}_${page}`)]);
   const grp = (cat.groups || []).find((x) => x.secs.includes(id));
@@ -433,7 +433,7 @@ async function showSection(env, chat_id, message_id, id, page, user, pdf = false
   kb.push([await btn(env, chat_id, "⬅️ Orqaga", back ? `g:${grp.id}` : up ? `f:${sjs.id}` : "m", back ? `g_${grp.id}` : up ? `f_${sjs.id}` : "menu")]);
   const body = {
     chat_id, parse_mode: "HTML", reply_markup: { inline_keyboard: kb },
-    text: `${sec.icon} <b>${esc(sec.title)}</b>\n${sec.tests.length} ta test · ` + (pdf ? "📄 PDF olish uchun mavzuni tanlang 👇\n<i>" + (PDF_SPLIT(id) && !sec.ansend ? "(javoblar alohida, parolli PDF)" : "(PDF oxirida javoblar va izohlar bor)") + "</i>" : "mavzuni tanlang 👇"),
+    text: !sec.tests.length ? `${sec.icon} <b>${esc(sec.title)}</b>\n\n⏳ Bu bo'lim testlari tez orada qo'shiladi.` : `${sec.icon} <b>${esc(sec.title)}</b>\n${sec.tests.length} ta test · ` + (pdf ? "📄 PDF olish uchun mavzuni tanlang 👇\n<i>" + (PDF_SPLIT(id) && !sec.ansend ? "(javoblar alohida, parolli PDF)" : "(PDF oxirida javoblar va izohlar bor)") + "</i>" : "mavzuni tanlang 👇"),
   };
   if (message_id) return tg(env, "editMessageText", { ...body, message_id });
   return tg(env, "sendMessage", body);

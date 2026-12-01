@@ -435,7 +435,7 @@ function recentCard() {
 }
 // ---------- fanlar ----------
 const SUBJECTS = [
-  { id: "tarix", icon: "🏛", title: "Tarix", groups: ["tarix", "ms", "olimp", "att", "atama", "yangi"] },
+  { id: "tarix", icon: "🏛", title: "Tarix", groups: ["tarix", "ms", "olimp", "shaxs", "att", "atama", "yangi"] },
   { id: "huquq", icon: "⚖️", title: "Huquq", groups: ["huquq"] },
   { id: "istoriya", icon: "🇷🇺", title: "Istoriya", groups: ["istj", "istu", "istatt"] },
   { id: "ingliz", icon: "🇬🇧", title: "Ingliz tili", groups: ["enm", "eng", "env"] },
@@ -495,6 +495,7 @@ function Group(i) {
 function Section(id) {
   const s = CAT.sections.find((x) => x.id === id);
   let h = `<div class="title">${s.icon} ${esc(s.title)}</div>` + progBox(secProg(s.tests)) + `<div class="list">`;
+  if (!s.tests.length) h += `<div class="empty">⏳ Bu bo'lim testlari tez orada qo'shiladi</div>`;
   s.tests.forEach((t) => { h += `<button class="item" onclick="go(Intro,'${t.n}')">${stBadge(t.n)}<span class="tx"><b>${esc(t.t)}</b><small>${t.c} savol${t.w ? " + ✍️ " + t.w + " yozma" : ""}</small></span><span class="ar">›</span></button>`; });
   render(h + "</div>");
 }
