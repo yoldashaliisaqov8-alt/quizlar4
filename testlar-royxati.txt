@@ -3237,3 +3237,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz sh-eng-2  —  Angliya hukmdorlari 2-variant (26–50) (25 ta)
 /quiz sh-eng-3  —  Angliya hukmdorlari 3-variant (51–75) (25 ta)
 /quiz sh-eng-4  —  Angliya hukmdorlari 4-variant (76–100) (25 ta)
+/quiz sh-fra-1  —  Fransiya hukmdorlari 1-variant (1–25) (25 ta)
+/quiz sh-fra-2  —  Fransiya hukmdorlari 2-variant (26–50) (25 ta)
+/quiz sh-fra-3  —  Fransiya hukmdorlari 3-variant (51–75) (25 ta)
+/quiz sh-fra-4  —  Fransiya hukmdorlari 4-variant (76–100) (25 ta)
