@@ -3042,3 +3042,12 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ped-mav-5  —  5-mavzu. O‘qitish metodlarining nazariy asoslari va tasnifi (28 ta)
 /quiz ped-mav-6  —  6-mavzu. O‘qitish metodlarining mohiyati va mazmuni (30 ta)
 /quiz ped-mav-7  —  7-mavzu. O‘qitishning induktiv va deduktiv metodlari. Mashqlar va o‘yinlar (26 ta)
+
+=== Shaxslar haqida testlar · Darsliklar bo‘yicha shaxslar ===
+/quiz sh-qd-1  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 1 (1–30) (30 ta)
+/quiz sh-qd-2  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 2 (31–60) (30 ta)
+/quiz sh-qd-3  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 3 (61–90) (30 ta)
+/quiz sh-qd-4  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 4 (91–120) (30 ta)
+/quiz sh-qd-5  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 5 (121–150) (30 ta)
+/quiz sh-qd-6  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 6 (151–180) (30 ta)
+/quiz sh-qd-7  —  6-sinf Qadimgi dunyo tarixi · Shaxsni aniqlang 7 (181–200) (20 ta)
