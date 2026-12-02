@@ -365,7 +365,7 @@ async function showMain(env, chat_id, message_id, user) {
   const kb = [];
   for (const sj of subjects(cat)) kb.push([await btn(env, chat_id, `${sj.icon} ${sj.title} (${subjCount(cat, sj)})`, `f:${sj.id}`, `f_${sj.id}`)]);
   if (chat_id > 0) kb.push([await btn(env, chat_id, "📈 Natijalarim", "r", "natija"), await btn(env, chat_id, "🧩 Xatolarim", "x", "xato")]);
-  if (chat_id > 0) kb.push([await btn(env, chat_id, "🎁 Do'stni taklif qilish", "ref", "taklif"), await btn(env, chat_id, "👩‍🏫 O'qituvchilar uchun", "tch", "oqituvchi")]);
+  if (chat_id > 0) kb.push([await btn(env, chat_id, "👥 Do'st taklif qilish 🎁", "ref", "taklif"), await btn(env, chat_id, "👩‍🏫 O'qituvchilar uchun", "tch", "oqituvchi")]);
   const body = { chat_id, text: MAIN_TEXT, parse_mode: "HTML", reply_markup: { inline_keyboard: kb } };
   if (message_id) return tg(env, "editMessageText", { ...body, message_id });
   return tg(env, "sendMessage", body);
@@ -513,10 +513,11 @@ async function sendPdf(env, chat_id, name, user, ans = false) {
   if (split && !ans) kb.push([await btn(env, chat_id, "🔑 Javoblar (parolli PDF)", `pj:${name}`, `pj_${name}`)]);
   if (!I.whole) kb.push([await btn(env, chat_id, "📝 Shu testni ishlash", `q:${name}`, name)]);
   const head = `📄 <b>${esc(I.title)}</b>${I.c ? ` · ${I.c} ta savol` : ""}`;
+  const upw = ans && user && (await pdfUnlocked(env, user.id)) ? await pdfPw(env) : "";
   const caption = ans
     ? `🔑 <b>Javoblar:</b> ${esc(I.title)}
 
-🔒 Fayl parolli. Parolni ustozingizdan oling: @ustoztarix1
+${upw ? `🔓 Parol: <code>${esc(upw)}</code>` : `🔒 Fayl parolli. Parolni olish: kanalga ${CHREF_PDF} ta do'st taklif qiling (/taklif) yoki ustozdan oling: @ustoztarix1`}
 
 🤖 Test ishlash: @${u}`
     : `${head}
@@ -595,7 +596,8 @@ async function onCallback(env, cq) {
   if (d.startsWith("rm:") && chat.type === "private") return setRemind(env, chat.id, cq.from, d.slice(3));
   if (d.startsWith("sq:") && chat.type === "private") return startSearchQuiz(env, chat.id, cq.from, d.slice(3));
   if (d === "tch" && chat.type === "private") return teacherGuide(env, chat.id);
-  if (d === "ref" && chat.type === "private") return showReferral(env, chat.id, cq.from);
+  if (d === "ref" && chat.type === "private") return showChRef(env, chat.id, cq.from);
+  if (d === "chtop" && chat.type === "private") return showChTop(env, chat.id, cq.from);
   if (d === "x" && chat.type === "private") return startMistakes(env, chat.id, cq.from);
   if (d.startsWith("f:")) return showSubject(env, chat.id, mid, d.slice(2), user);
   if (d.startsWith("g:")) return showGroup(env, chat.id, mid, d.slice(2), user);
@@ -653,6 +655,7 @@ async function sectionOf(env, name) {
 // true qaytarsa — davom etish mumkin; false — parol so'raldi
 async function gate(env, user, chat_id, secId, target) {
   if (String(user.id) === OWNER(env)) return true;
+  if (await vipUntil(env, user.id)) return true;
   if (!(await refGate(env, user, chat_id, secId))) return false;
   const L = await getLock(env);
   if (!L || !L.pw) return true;
@@ -1537,6 +1540,182 @@ async function referalCmd(env, msg, text) {
 }
 
 
+// ---------- Kanalga do'st taklif qilish (kanal referali) ----------
+// Har foydalanuvchiga @yoldashaliisakov kanaliga shaxsiy taklif havolasi; havola orqali kirganlar sanaladi.
+// 5 kishi — PDF javoblar paroli, 10 kishi — 1 oylik VIP.
+const CHREF_CH = "@yoldashaliisakov", CHREF_PDF = 5, CHREF_VIP = 10, VIP_DAYS = 30;
+let CHREF_OK = false, CHREF_WARN = 0;
+async function ensureChRef(env) {
+  if (CHREF_OK) return;
+  CHREF_OK = true;
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS chlinks (user_id INTEGER PRIMARY KEY, link TEXT, at INTEGER)").run();
+  await env.DB.prepare("CREATE UNIQUE INDEX IF NOT EXISTS chlinks_link ON chlinks(link)").run();
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS chref (invitee INTEGER PRIMARY KEY, inviter INTEGER, at INTEGER, gone INTEGER DEFAULT 0)").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS chref_inviter ON chref(inviter)").run();
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS chrew (user_id INTEGER PRIMARY KEY, pdf_at INTEGER, vip_at INTEGER)").run();
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS vip (user_id INTEGER PRIMARY KEY, until INTEGER, src TEXT, at INTEGER)").run();
+}
+const VIPC = new Map();
+async function vipUntil(env, uid) {
+  const c = VIPC.get(uid);
+  if (c && Date.now() - c.t < 300000) return c.u;
+  await ensureChRef(env);
+  const r = await env.DB.prepare("SELECT until FROM vip WHERE user_id=?").bind(uid).first();
+  const u = r && r.until > Date.now() ? r.until : 0;
+  VIPC.set(uid, { u, t: Date.now() });
+  return u;
+}
+async function grantVip(env, uid, days, src) {
+  await ensureChRef(env);
+  const r = await env.DB.prepare("SELECT until FROM vip WHERE user_id=?").bind(uid).first();
+  const until = Math.max(Date.now(), (r && r.until) || 0) + days * 86400000;
+  await env.DB.prepare("INSERT INTO vip (user_id, until, src, at) VALUES (?,?,?,?) ON CONFLICT(user_id) DO UPDATE SET until=excluded.until, src=excluded.src, at=excluded.at")
+    .bind(uid, until, src, Date.now()).run();
+  VIPC.delete(uid);
+  return until;
+}
+async function pdfPw(env) {
+  await ensureLock(env);
+  const r = await env.DB.prepare("SELECT v FROM settings WHERE k='pdfpw'").first();
+  return r ? r.v : "";
+}
+// Javoblar paroli ochiqmi: 5+ do'st yoki VIP
+async function pdfUnlocked(env, uid) {
+  if (await vipUntil(env, uid)) return true;
+  await ensureChRef(env);
+  const r = await env.DB.prepare("SELECT pdf_at FROM chrew WHERE user_id=?").bind(uid).first();
+  return !!(r && r.pdf_at);
+}
+async function chCount(env, uid) {
+  await ensureChRef(env);
+  const r = await env.DB.prepare("SELECT COUNT(*) n FROM chref WHERE inviter=? AND gone=0").bind(uid).first();
+  return r ? r.n : 0;
+}
+async function chLink(env, uid) {
+  await ensureChRef(env);
+  const r = await env.DB.prepare("SELECT link FROM chlinks WHERE user_id=?").bind(uid).first();
+  if (r) return { link: r.link };
+  const x = await tg(env, "createChatInviteLink", { chat_id: CHREF_CH, name: ("taklif " + uid).slice(0, 32) });
+  if (!x.ok) {
+    if (Date.now() - CHREF_WARN > 6 * 3600000) {
+      CHREF_WARN = Date.now();
+      await send(env, OWNER(env), `⚠️ <b>Kanalga taklif havolasi yaratilmadi.</b>\n${esc(x.description || "")}\n\nBotni ${CHREF_CH} kanaliga admin qiling va «Foydalanuvchilarni taklif qilish» (Invite users via link) huquqini yoqing.`).catch(() => {});
+    }
+    return { err: true };
+  }
+  const link = x.result.invite_link;
+  await env.DB.prepare("INSERT OR REPLACE INTO chlinks (user_id, link, at) VALUES (?,?,?)").bind(uid, link, Date.now()).run();
+  return { link };
+}
+const isInStatus = (m) => m && (["member", "administrator", "creator"].includes(m.status) || (m.status === "restricted" && m.is_member));
+async function onChatMember(env, cm) {
+  const ch = cm.chat || {};
+  if ("@" + String(ch.username || "").toLowerCase() !== CHREF_CH.toLowerCase()) return;
+  const u = (cm.new_chat_member || {}).user;
+  if (!u || u.is_bot) return;
+  const was = isInStatus(cm.old_chat_member), now = isInStatus(cm.new_chat_member);
+  await ensureChRef(env);
+  if (was && !now) { await env.DB.prepare("UPDATE chref SET gone=1 WHERE invitee=?").bind(u.id).run(); return; }
+  if (was || !now) return;
+  const link = cm.invite_link && cm.invite_link.invite_link;
+  const old = await env.DB.prepare("SELECT inviter, gone FROM chref WHERE invitee=?").bind(u.id).first();
+  if (old) { if (old.gone) await env.DB.prepare("UPDATE chref SET gone=0 WHERE invitee=?").bind(u.id).run(); return; } // qayta kirgan — yangi hisob yo'q
+  if (!link) return;
+  const own = await env.DB.prepare("SELECT user_id FROM chlinks WHERE link=?").bind(link).first();
+  if (!own || own.user_id === u.id) return;
+  const ins = await env.DB.prepare("INSERT OR IGNORE INTO chref (invitee, inviter, at, gone) VALUES (?,?,?,0)").bind(u.id, own.user_id, Date.now()).run();
+  if (!ins.meta || ins.meta.changes !== 1) return;
+  const n = await chCount(env, own.user_id);
+  const nm = ((u.first_name || "") + (u.last_name ? " " + u.last_name : "")).trim() || "Yangi a'zo";
+  let t = `🎉 <b>${esc(nm)}</b> sizning havolangiz orqali ${CHREF_CH} kanaliga qo'shildi!\n\n👥 Siz orqali qo'shilganlar: <b>${n}</b>`;
+  t += await chReward(env, own.user_id, n);
+  if (n < CHREF_PDF) t += `\n🎁 PDF javoblar paroliga yana <b>${CHREF_PDF - n}</b> kishi qoldi.`;
+  else if (n < CHREF_VIP) t += `\n💎 1 oylik VIP'ga yana <b>${CHREF_VIP - n}</b> kishi qoldi.`;
+  await send(env, own.user_id, t).catch(() => {});
+}
+// Sovg'alar: chegaraga yetganda bir marta beriladi
+async function chReward(env, uid, n) {
+  const r = (await env.DB.prepare("SELECT pdf_at, vip_at FROM chrew WHERE user_id=?").bind(uid).first()) || {};
+  let t = "";
+  if (n >= CHREF_PDF && !r.pdf_at) {
+    await env.DB.prepare("INSERT INTO chrew (user_id, pdf_at) VALUES (?,?) ON CONFLICT(user_id) DO UPDATE SET pdf_at=excluded.pdf_at").bind(uid, Date.now()).run();
+    const pw = await pdfPw(env);
+    t += `\n\n🔓 <b>Tabriklaymiz! PDF javoblar paroli siz uchun ochildi:</b> ${pw ? `<code>${esc(pw)}</code>` : "parolni ustoz tez orada yuboradi"}\nEndi «🔑 Javoblar (parolli PDF)» fayllarini ocha olasiz.`;
+    if (!pw) await send(env, OWNER(env), `🔑 <code>${uid}</code> 5 kishi taklif qildi, lekin PDF paroli botga kiritilmagan. Kiriting: <code>/pdfparol PAROL</code>`).catch(() => {});
+  }
+  if (n >= CHREF_VIP && !r.vip_at) {
+    await env.DB.prepare("INSERT INTO chrew (user_id, vip_at) VALUES (?,?) ON CONFLICT(user_id) DO UPDATE SET vip_at=excluded.vip_at").bind(uid, Date.now()).run();
+    const until = await grantVip(env, uid, VIP_DAYS, "taklif10");
+    t += `\n\n💎 <b>Siz 1 oylik VIP a'zo bo'ldingiz!</b> (${fmtT(until).slice(0, 10).split("-").reverse().join(".")} gacha)\nBarcha yopiq bo'limlar va PDF javoblar siz uchun ochiq.`;
+    const u = await env.DB.prepare("SELECT name, username FROM users WHERE user_id=?").bind(uid).first().catch(() => null);
+    await send(env, OWNER(env), `💎 <b>Yangi VIP (10 ta taklif):</b> ${esc((u && u.name) || "")}${u && u.username ? " @" + esc(u.username) : ""} · <code>${uid}</code>\n${fmtT(until).slice(0, 10)} gacha.`).catch(() => {});
+  }
+  return t;
+}
+async function chTop(env, limit = 10) {
+  await ensureChRef(env); await ensureUsers(env);
+  const { results } = await env.DB.prepare("SELECT r.inviter, COUNT(*) n, MAX(u.name) name, MAX(u.username) un FROM chref r LEFT JOIN users u ON u.user_id=r.inviter WHERE r.gone=0 GROUP BY r.inviter ORDER BY n DESC LIMIT ?").bind(limit).all();
+  return results;
+}
+async function chInfo(env, uid) {
+  const L = await chLink(env, uid), n = await chCount(env, uid), vu = await vipUntil(env, uid), pu = await pdfUnlocked(env, uid);
+  return { link: L.link || "", err: !!L.err, n, vip: vu, pdf: pu, pw: pu ? await pdfPw(env) : "", need: [CHREF_PDF, CHREF_VIP] };
+}
+async function showChRef(env, chat_id, user, message_id) {
+  const I = await chInfo(env, user.id);
+  if (I.err) return send(env, chat_id, "⏳ Taklif tizimi hozir sozlanmoqda. Birozdan keyin qayta urinib ko'ring 🙏");
+  const bar = (k) => "🟩".repeat(Math.min(I.n, k)) + "⬜".repeat(Math.max(0, k - I.n));
+  let t = `👥 <b>${CHREF_CH} kanaliga do'stlaringizni taklif qiling!</b>\n\nSizning shaxsiy havolangiz:\n${I.link}\n\n✅ Siz orqali qo'shilganlar: <b>${I.n}</b>\n\n🎁 <b>Sovg'alar:</b>\n`;
+  t += `${I.n >= CHREF_PDF || I.pdf ? "✅" : "🔒"} <b>${CHREF_PDF} kishi</b> — PDF javoblar paroli\n${I.n < CHREF_PDF ? bar(CHREF_PDF) + "\n" : ""}`;
+  t += `${I.n >= CHREF_VIP || I.vip ? "✅" : "🔒"} <b>${CHREF_VIP} kishi</b> — 1 oylik VIP (barcha yopiq bo'limlar + PDF javoblar)\n${I.n >= CHREF_PDF && I.n < CHREF_VIP ? bar(CHREF_VIP) + "\n" : ""}`;
+  if (I.pdf && I.pw) t += `\n🔑 PDF javoblar paroli: <code>${esc(I.pw)}</code>`;
+  if (I.vip) t += `\n💎 VIP: <b>${fmtT(I.vip).slice(0, 10).split("-").reverse().join(".")}</b> gacha`;
+  t += `\n\n<i>Havolangiz orqali kanalga yangi a'zo bo'lganlar hisoblanadi. Kanaldan chiqib ketganlar hisobdan ayriladi.</i>`;
+  const share = `https://t.me/share/url?url=${encodeURIComponent(I.link)}&text=${encodeURIComponent("📚 Tarix, attestatsiya va Milliy sertifikat testlari — Ustoz Yo'ldashali Isaqov kanali. Qo'shiling 👇")}`;
+  const kb = [[{ text: "📤 Do'stlarga yuborish", url: share }], [await btn(env, chat_id, "🏆 Eng ko'p taklif qilganlar", "chtop", "chtop")], [await btn(env, chat_id, "📚 Testlar menyusi", "m", "menu")]];
+  const body = { chat_id, text: t, parse_mode: "HTML", disable_web_page_preview: true, protect_content: false, reply_markup: { inline_keyboard: kb } };
+  if (message_id) return tg(env, "editMessageText", { ...body, message_id });
+  return tg(env, "sendMessage", body);
+}
+async function showChTop(env, chat_id, user) {
+  const top = await chTop(env, 15), md = ["🥇", "🥈", "🥉"];
+  const me = await chCount(env, user.id);
+  const list = top.map((r, i) => `${md[i] || i + 1 + "."} ${esc(r.name || "—")} — <b>${r.n}</b>`).join("\n") || "Hali hech kim yo'q — birinchi bo'ling!";
+  return send(env, chat_id, `🏆 <b>Kanalga eng ko'p do'st taklif qilganlar</b>\n\n${list}\n\nSiz: <b>${me}</b> kishi`,
+    { reply_markup: { inline_keyboard: [[await btn(env, chat_id, "👥 Mening havolam", "ref", "taklif")]] } });
+}
+// Egasi uchun: /vip — ro'yxat; /vip ID 30 — qo'lda VIP berish; /vip ID 0 — olib tashlash
+async function vipCmd(env, msg, text) {
+  if (String(msg.from.id) !== OWNER(env)) return;
+  await ensureChRef(env);
+  const p = text.trim().split(/\s+/).slice(1);
+  if (p.length >= 2 && /^\d+$/.test(p[0]) && /^\d+$/.test(p[1])) {
+    const uid = +p[0], d = +p[1];
+    if (!d) { await env.DB.prepare("DELETE FROM vip WHERE user_id=?").bind(uid).run(); VIPC.delete(uid); return send(env, msg.chat.id, `🗑 <code>${uid}</code> VIP'dan olib tashlandi.`); }
+    const until = await grantVip(env, uid, d, "ustoz");
+    await send(env, uid, `💎 <b>Sizga ${d} kunlik VIP berildi!</b> (${fmtT(until).slice(0, 10).split("-").reverse().join(".")} gacha)`).catch(() => {});
+    return send(env, msg.chat.id, `💎 <code>${uid}</code> — VIP ${fmtT(until).slice(0, 10)} gacha.`);
+  }
+  await ensureUsers(env);
+  const { results } = await env.DB.prepare("SELECT v.user_id, v.until, v.src, u.name, u.username FROM vip v LEFT JOIN users u ON u.user_id=v.user_id WHERE v.until>? ORDER BY v.until").bind(Date.now()).all();
+  const tot = await env.DB.prepare("SELECT COUNT(*) n FROM chref WHERE gone=0").first();
+  const wk = await env.DB.prepare("SELECT COUNT(*) n FROM chref WHERE gone=0 AND at>=?").bind(Date.now() - 7 * 86400000).first();
+  const top = await chTop(env, 10);
+  return send(env, msg.chat.id,
+    `👥 <b>Kanalga taklif</b>\nJami qo'shilganlar: <b>${tot.n}</b> (7 kunda: ${wk.n})\n\n🏆 <b>Top:</b>\n${top.map((r, i) => `${i + 1}. ${esc(r.name || String(r.inviter))}${r.un ? " @" + esc(r.un) : ""} — <b>${r.n}</b>`).join("\n") || "Hali yo'q."}\n\n` +
+    `💎 <b>Faol VIP'lar (${results.length}):</b>\n${results.map((r) => `• ${esc(r.name || "")}${r.username ? " @" + esc(r.username) : ""} <code>${r.user_id}</code> — ${fmtT(r.until).slice(0, 10)} (${esc(r.src || "")})`).join("\n") || "Yo'q."}\n\n` +
+    `<code>/vip ID 30</code> — qo'lda VIP berish\n<code>/vip ID 0</code> — VIP'ni olib tashlash\n<code>/pdfparol PAROL</code> — 5 kishi taklif qilganlarga beriladigan PDF javoblar paroli`);
+}
+async function pdfParolCmd(env, msg, text) {
+  if (String(msg.from.id) !== OWNER(env)) return;
+  const pw = text.trim().split(/\s+/)[1] || "";
+  await ensureLock(env);
+  if (pw) await env.DB.prepare("INSERT OR REPLACE INTO settings (k, v) VALUES ('pdfpw', ?)").bind(pw).run();
+  const cur = await pdfPw(env);
+  return send(env, msg.chat.id, cur ? `🔑 PDF javoblar paroli: <code>${esc(cur)}</code>\n5 ta do'st taklif qilganlar va VIP'larga shu parol ko'rsatiladi.` : "🔑 PDF paroli kiritilmagan. Kiriting: <code>/pdfparol PAROL</code>");
+}
+
+
 // ---------- Qidiruv ----------
 const STOPW = new Set("qaysi bilan uchun yilda aniqlang toping topin javob berilgan quyidagi ularning ushbu davrida hamda yillarda qanday nima kimning kim nechta asrda asrning bo'lgan bolgan edi etdi qilgan yil yili tomonidan haqida".split(" "));
 const normTok = (s) => (String(s).toLowerCase().replace(/[‘’ʻʼ`´'"]/g, "").match(/[\p{L}\p{N}]+/gu) || []).filter((t) => t.length >= 3 && !STOPW.has(t));
@@ -1809,7 +1988,8 @@ async function onMessage(env, msg) {
   }
   if (cmd === "/start" && msg.chat.type === "private") {
     if (arg && arg.startsWith("ref_")) return showMain(env, chat_id, null, msg.from);
-    if (arg === "taklif") return showReferral(env, chat_id, msg.from);
+    if (arg === "taklif") return showChRef(env, chat_id, msg.from);
+    if (arg === "chtop") return showChTop(env, chat_id, msg.from);
     if (arg && arg.startsWith("app_")) return appOpen(env, chat_id, arg.slice(4));
     if (arg && arg.startsWith("mx_")) return mxCard(env, chat_id, arg);
     if (arg && arg.startsWith("sinf_")) return joinClass(env, chat_id, msg.from, arg.slice(5));
@@ -1913,7 +2093,9 @@ async function onMessage(env, msg) {
     if (/off|o'chir/i.test(text)) return setRemind(env, chat_id, msg.from, "off");
     return remindMenu(env, chat_id, msg.from);
   }
-  if ((cmd === "/taklif" || cmd === "/dost") && msg.chat.type === "private") return showReferral(env, chat_id, msg.from);
+  if ((cmd === "/taklif" || cmd === "/dost") && msg.chat.type === "private") return showChRef(env, chat_id, msg.from);
+  if (cmd === "/vip" && msg.chat.type === "private") return vipCmd(env, msg, text);
+  if (cmd === "/pdfparol" && msg.chat.type === "private") return pdfParolCmd(env, msg, text);
   if (cmd === "/natijalar" && msg.chat.type !== "private") {
     if (!(await isAdmin(env, msg))) return;
     await ensureTeach(env);
@@ -2039,7 +2221,7 @@ async function appAccess(env, user) {
   }
   let locked = [];
   const L = await getLock(env);
-  if (L && L.pw) {
+  if (L && L.pw && !(await vipUntil(env, user.id))) {
     const a = await env.DB.prepare("SELECT ver FROM access WHERE user_id=?").bind(user.id).first();
     if (!(a && a.ver === L.ver)) locked = L.secs && L.secs.length ? L.secs : ["*"];
   }
@@ -2072,8 +2254,10 @@ async function handleApi(env, req, url) {
       mistakes: await mistakeCount(env, uid), results, topics: (await getTopics(env, uid)).map((r) => [r.quiz_id, r.ok, r.n]),
       top: top.map((r) => ({ name: r.name || "—", c: r.c, n: r.n, me: r.user_id === uid })),
       fx: await getFixes(env).catch(() => ({})),
+      vip: await vipUntil(env, uid).catch(() => 0),
     });
   }
+  if (url.pathname === "/api/chref") return jres(await chInfo(env, uid));
   if (url.pathname === "/api/report" && req.method === "POST") {
     const b = await req.json().catch(() => ({}));
     if (!b.q || !/^[\w-]+$/.test(String(b.q))) return jres({ error: "bad" }, 400);
@@ -2475,7 +2659,7 @@ export default {
       const w = await tg(env, "setWebhook", {
         url: `${url.origin}/webhook`,
         secret_token: env.WEBHOOK_SECRET,
-        allowed_updates: ["message", "poll", "poll_answer", "callback_query"],
+        allowed_updates: ["message", "poll", "poll_answer", "callback_query", "chat_member"],
         drop_pending_updates: true,
       });
       await tg(env, "setMyCommands", {
@@ -2484,7 +2668,7 @@ export default {
           { command: "ilova", description: "📱 Isakov school ilovasi" },
           { command: "natijalarim", description: "📈 Mening natijalarim" },
           { command: "xatolarim", description: "🧩 Xatolar ustida ishlash" },
-          { command: "taklif", description: "🎁 Do'stni taklif qilish" },
+          { command: "taklif", description: "👥 Kanalga do'st taklif qilish (sovg'alar)" },
           { command: "qidir", description: "🔍 Savol qidirish: /qidir Amir Temur" },
           { command: "eslatma", description: "⏰ Kunlik eslatma va 🔥 ketma-ketlik" },
           { command: "kun10", description: "▶️ Bugungi 10 ta savol" },
@@ -2561,6 +2745,7 @@ export default {
           else if (upd.poll_answer) await onPollAnswer(env, upd.poll_answer);
           else if (upd.poll) await onPoll(env, upd.poll);
           else if (upd.callback_query) await onCallback(env, upd.callback_query);
+          else if (upd.chat_member) await onChatMember(env, upd.chat_member);
         } catch (e) {
           await alertOwner(env, "xabarni qayta ishlash", e);
           const c = (upd.message && upd.message.chat) || (upd.callback_query && upd.callback_query.message && upd.callback_query.message.chat);

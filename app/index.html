@@ -322,6 +322,27 @@ function repQ(n, i) {
     d.remove(); toast(res && res.dup ? "Bu savol haqida avval xabar bergansiz. Rahmat!" : res && res.ok ? "✅ Rahmat! Ustoz tekshiradi." : "Xabar yuborilmadi, keyinroq urinib ko'ring.");
   };
 }
+// ---------- kanalga do'st taklif qilish ----------
+async function invSheet() {
+  const d = document.createElement("div"); d.className = "sheet-bg"; d.onclick = (e) => { if (e.target === d) d.remove(); };
+  d.innerHTML = `<div class="sheet"><div class="grab"></div><b>👥 Do'stlaringizni taklif qiling</b><div style="color:var(--hint);margin:8px 0">Yuklanmoqda…</div></div>`;
+  document.body.appendChild(d);
+  const r = await api("chref");
+  const sh = d.querySelector(".sheet");
+  if (!r || r.err || !r.link) { sh.innerHTML = `<div class="grab"></div><b>👥 Do'st taklif qilish</b><div style="color:var(--hint);margin:8px 0 12px">Hozircha ochilmadi. Botda urinib ko'ring.</div><button class="btn" onclick="toBot('taklif')">Botda ochish</button>`; return; }
+  const [p5, p10] = r.need, row = (k, ok, t) => `<div class="srow"><span>${ok ? "✅" : "🔒"}</span><span><b>${k} kishi</b> — ${t}</span></div>`;
+  const pb = (k) => `<div style="height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:2px 0 8px"><div style="height:100%;width:${Math.min(100, Math.round(r.n / k * 100))}%;background:var(--acc,#2a7)"></div></div>`;
+  sh.innerHTML = `<div class="grab"></div><b>👥 @yoldashaliisakov kanaliga do'st taklif qiling</b>
+  <div style="color:var(--hint);font-size:13.5px;margin:6px 0 10px">Havolangiz orqali kanalga yangi a'zo bo'lganlar hisoblanadi. Kanaldan chiqqanlar hisobdan ayriladi.</div>
+  <div class="card" style="text-align:center"><div style="font-size:34px;font-weight:800">${r.n}</div><div style="color:var(--hint);font-size:13px">siz orqali qo'shilganlar</div></div>
+  <div style="margin:10px 0">${row(p5, r.pdf, "PDF javoblar paroli")}${r.n < p5 ? pb(p5) : ""}${row(p10, !!r.vip, "1 oylik VIP")}${r.n >= p5 && r.n < p10 ? pb(p10) : ""}</div>
+  ${r.pdf && r.pw ? `<div class="card">🔑 PDF javoblar paroli: <b>${esc(r.pw)}</b></div>` : ""}
+  ${r.vip ? `<div class="card" style="margin-top:8px">💎 VIP: <b>${new Date(r.vip).toLocaleDateString("uz-UZ")}</b> gacha</div>` : ""}
+  <div style="font-size:13px;color:var(--hint);margin-top:10px">Shaxsiy havolangiz:</div><div style="font-weight:600;word-break:break-all;margin:4px 0 12px">${esc(r.link)}</div>
+  <button class="btn" id="invsh">📤 Do'stlarga yuborish</button><button class="btn" style="margin-top:8px;background:var(--card);color:var(--txt);border:1px solid var(--line)" id="invcp">📋 Havolani nusxalash</button>`;
+  sh.querySelector("#invsh").onclick = () => { const u = `https://t.me/share/url?url=${encodeURIComponent(r.link)}&text=${encodeURIComponent("📚 Tarix, attestatsiya va Milliy sertifikat testlari — Ustoz Yo'ldashali Isaqov kanali. Qo'shiling 👇")}`; if (TG && TG.openTelegramLink) TG.openTelegramLink(u); else open(u); };
+  sh.querySelector("#invcp").onclick = async () => { try { await navigator.clipboard.writeText(r.link); toast("✅ Nusxalandi"); } catch (e) { toast(r.link); } };
+}
 // ---------- yozma javoblarni tekshirish ----------
 const nrm = (s) => String(s || "").toLowerCase().replace(/[‘’ʻʼ`´'"«»“”]/g, "").replace(/ё/g, "е").replace(/[-–—.,;:!?()/]/g, " ").replace(/\s+/g, " ").trim();
 function lev(a, b) { const m = a.length, n = b.length; if (Math.abs(m - n) > 2) return 9; let p = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; }
@@ -479,7 +500,7 @@ function Profile() {
   <button class="item" onclick="go(Classes)"><span class="ic">👩‍🏫</span><span class="tx"><b>Sinflarim</b><small>O'qituvchilar uchun: sinf va natijalar jadvali</small></span><span class="ar">›</span></button>
   <button class="item" onclick="toBot('eslatma')"><span class="ic">⏰</span><span class="tx"><b>Kunlik eslatma</b><small>${ME && ME.remind ? "Har kuni " + ME.remind + " da" : "O'chiq — yoqish uchun bosing"}</small></span><span class="ar">›</span></button>
   <button class="item" onclick="go(Settings)"><span class="ic">⚙️</span><span class="tx"><b>Sozlamalar</b><small>Ekran rangi, yozuv o'lchami, vaqt, savollar tartibi</small></span><span class="ar">›</span></button>
-  <button class="item" onclick="toBot('taklif')"><span class="ic">🎁</span><span class="tx"><b>Do'stni taklif qilish</b><small>Havolangizni ulashing</small></span><span class="ar">›</span></button></div>
+  <button class="item" onclick="invSheet()"><span class="ic">👥</span><span class="tx"><b>Do'st taklif qilish 🎁</b><small>${ME && ME.vip ? "💎 VIP · " : ""}5 kishi — PDF javoblar paroli, 10 kishi — 1 oylik VIP</small></span><span class="ar">›</span></button></div>
   <div style="text-align:center;color:var(--hint);font-size:12.5px;margin-top:18px">Isakov school · Ustoz Yo'ldashali Isaqov<br>t.me/yoldashaliisakov</div>`;
   render(h);
 }
