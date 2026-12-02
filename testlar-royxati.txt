@@ -3328,3 +3328,8 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 
 🏆 Olimpiada · 2026–2027 · III (hududiy) bosqich
 /quiz olim9v26  —  9-sinf · Tarix olimpiadasi (hududiy bosqich, 2026) (40 ta)
+
+🏛 Shaxslar · Davlatlar bo‘yicha shaxslar
+/quiz sh-3x-1  —  Uch xonlik · 1. Buxoro xonligi va amirligi hukmdorlari (1–30) (30 ta)
+/quiz sh-3x-2  —  Uch xonlik · 2. Xiva xonligi hukmdorlari (31–60) (30 ta)
+/quiz sh-3x-3  —  Uch xonlik · 3. Qo‘qon xonligi hukmdorlari (61–90) (30 ta)
