@@ -3333,3 +3333,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz sh-3x-1  —  Uch xonlik · 1. Buxoro xonligi va amirligi hukmdorlari (1–30) (30 ta)
 /quiz sh-3x-2  —  Uch xonlik · 2. Xiva xonligi hukmdorlari (31–60) (30 ta)
 /quiz sh-3x-3  —  Uch xonlik · 3. Qo‘qon xonligi hukmdorlari (61–90) (30 ta)
+
+🏅 Huquq · Olimpiada
+/quiz hq-olim9-26  —  9-sinf · Davlat va huquq asoslari olimpiadasi (2026) (40 ta)
