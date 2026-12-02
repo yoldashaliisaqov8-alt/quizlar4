@@ -3325,3 +3325,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz att10-8  —  8-variant (10 savol) (10 ta)
 /quiz att10-9  —  9-variant (10 savol) (10 ta)
 /quiz att10-10  —  10-variant (10 savol) (10 ta)
+
+🏆 Olimpiada · 2026–2027 · III (hududiy) bosqich
+/quiz olim9v26  —  9-sinf · Tarix olimpiadasi (hududiy bosqich, 2026) (40 ta)
