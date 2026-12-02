@@ -323,6 +323,11 @@ function repQ(n, i) {
   };
 }
 // ---------- kanalga do'st taklif qilish ----------
+function invBanner(small) {
+  if (!INIT || !ME || ME.owner || ME.vip || (ME.chn || 0) >= 10) return "";
+  const n = ME.chn || 0, k = n < 5 ? 5 : 10;
+  return `<button class="simc" style="margin-top:12px;${small ? "" : "background:linear-gradient(135deg,#f6d365,#fda085);color:#3a2300;border:0"}" onclick="invSheet()"><b>🎁 Do'stlaringizni taklif qiling!</b><small style="${small ? "" : "color:#4a3000"}">${n < 5 ? "5 do'st — PDF javoblar paroli, 10 do'st — 1 oylik VIP" : "Yana " + (10 - n) + " ta do'st — 1 oylik VIP 💎"} · Siz: <b>${n}/${k}</b></small></button>`;
+}
 async function invSheet() {
   const d = document.createElement("div"); d.className = "sheet-bg"; d.onclick = (e) => { if (e.target === d) d.remove(); };
   d.innerHTML = `<div class="sheet"><div class="grab"></div><b>👥 Do'stlaringizni taklif qiling</b><div style="color:var(--hint);margin:8px 0">Yuklanmoqda…</div></div>`;
@@ -405,7 +410,7 @@ function Home() {
     ME.tasks.forEach((t) => { const ok = t.p !== null && t.p !== undefined; h += `<button class="item" onclick="Q=null;go(Intro,'${esc(t.quiz_id)}')"><span class="ic">${ok ? "✅" : "📌"}</span><span class="tx"><b>${esc(t.title)}</b><small>${esc(t.cls)} · ${ok ? "bajarildi: " + Math.round(t.p) + "%" : "hali bajarilmagan"}</small></span><span class="ar">›</span></button>`; });
     h += `</div>`;
   }
-  h += planCard() + miniClimb();
+  h += invBanner() + planCard() + miniClimb();
   h += `<button class="mcard" onclick="startMistakes()"><div class="mi">🔁</div><b style="font-size:16px">Xatolar ustida ishlash</b><div style="color:var(--hint);font-size:13.5px;margin-top:3px">Test shaklida, variantlar bilan</div><div style="color:var(--hint);font-size:13px;margin-top:6px">${ME && ME.mistakes ? `${ME.mistakes} ta savol, ${ME.mtopics || 1} ta mavzu` : "Hozircha xato yo'q 🎉"}</div></button>`;
   h += recentCard();
   render(h);
@@ -690,7 +695,7 @@ function Result(first) {
     else if (saved.cert) h += `<div class="note">🎖 <b>Sertifikatingiz botga yuborildi!</b> Chatni oching.</div>`;
   } else if (!INIT) h += `<div class="warn">Natija saqlanmadi: ilovani bot orqali oching.</div>`;
   else if (first) h += `<div class="res-n" style="margin-top:10px;font-size:13px">Natija saqlanmoqda…</div>`;
-  h += `<button class="btn" onclick="${Q.sim ? `go(SimIntro,'${Q.sim}')` : "begin()"}">${Q.sim ? "🔁 Yangi variant" : "🔁 Qayta ishlash"}</button><button class="btn ghost" onclick="home()">📚 Bosh sahifa</button></div>`;
+  h += `<button class="btn" onclick="${Q.sim ? `go(SimIntro,'${Q.sim}')` : "begin()"}">${Q.sim ? "🔁 Yangi variant" : "🔁 Qayta ishlash"}</button><button class="btn ghost" onclick="home()">📚 Bosh sahifa</button></div>` + invBanner(true);
   const tab = Q.tab || "bad";
   h += `<div class="tabs"><button class="${tab === "bad" ? "on" : ""}" onclick="Q.tab='bad';Result()">Xatolar (${bad})</button><button class="${tab === "all" ? "on" : ""}" onclick="Q.tab='all';Result()">Hammasi (${nq})</button></div>`;
   let cnt = 0;
