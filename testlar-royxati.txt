@@ -3341,6 +3341,9 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz sh-aqsh-5  —  AQSH prezidentlari (1789–2025) · 5-variant (121–150) (30 ta)
 /quiz sh-aqsh-6  —  AQSH prezidentlari (1789–2025) · 6-variant (151–180) (30 ta)
 /quiz sh-aqsh-7  —  AQSH prezidentlari (1789–2025) · 7-variant (181–200) (20 ta)
+/quiz sh-xsh-1  —  Xorazmshohlar hukmdorlari (~1077–1231) · 1-variant (1–30) (30 ta)
+/quiz sh-xsh-2  —  Xorazmshohlar hukmdorlari (~1077–1231) · 2-variant (31–60) (30 ta)
+/quiz sh-xsh-3  —  Xorazmshohlar hukmdorlari (~1077–1231) · 3-variant (61–90) (30 ta)
 
 🏅 Huquq · Olimpiada
 /quiz hq-olim9-26  —  9-sinf · Davlat va huquq asoslari olimpiadasi (2026) (40 ta)

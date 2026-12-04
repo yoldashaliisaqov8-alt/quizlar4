@@ -1,0 +1,306 @@
+{
+ "title": "Xorazmshohlar hukmdorlari (~1077–1231) · 2-variant (31–60)",
+ "time": 30,
+ "questions": [
+  {
+   "q": "«Mo‘g‘ul bosqinchilariga qarshi mardonavor kurash olib borgan» — ushbu tarixiy ma’lumot qaysi Xorazmshohlar hukmdoriga tegishli?",
+   "options": [
+    "El Arslon",
+    "Jaloliddin Manguberdi",
+    "Alovuddin Muhammad",
+    "Takash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«1221-yilda Parvon jangida mo‘g‘ullar ustidan g‘alaba qozongan» — ushbu tarixiy ma’lumot qaysi Xorazmshohlar hukmdoriga tegishli?",
+   "options": [
+    "Anushtegin G‘archai",
+    "Qutbiddin Muhammad",
+    "Otsiz",
+    "Jaloliddin Manguberdi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«1221-yilda Sind daryosi bo‘yida mag‘lub bo‘lib, otda daryodan kechib o‘tgan» — ushbu tarixiy ma’lumot qaysi Xorazmshohlar hukmdoriga tegishli?",
+   "options": [
+    "Alovuddin Muhammad",
+    "Otsiz",
+    "Jaloliddin Manguberdi",
+    "Anushtegin G‘archai"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«1231-yilda Kurdiston tog‘larida halok bo‘lgan» — ushbu tarixiy ma’lumot qaysi Xorazmshohlar hukmdoriga tegishli?",
+   "options": [
+    "Otsiz",
+    "Alovuddin Muhammad",
+    "Jaloliddin Manguberdi",
+    "Takash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Anushtegin G‘archai nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "1220–1231-yillar",
+    "~1077-yildan",
+    "1172–1200-yillar",
+    "1156–1172-yillar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qutbiddin Muhammad nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "~1077-yildan",
+    "1172–1200-yillar",
+    "1097-yildan",
+    "1156–1172-yillar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Otsiz nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "1172–1200-yillar",
+    "1200–1220-yillar",
+    "1127–1156-yillar",
+    "~1077-yildan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "El Arslon nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "1156–1172-yillar",
+    "1200–1220-yillar",
+    "1097-yildan",
+    "~1077-yildan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Takash nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "1097-yildan",
+    "1127–1156-yillar",
+    "1220–1231-yillar",
+    "1172–1200-yillar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alovuddin Muhammad nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "~1077-yildan",
+    "1200–1220-yillar",
+    "1127–1156-yillar",
+    "1220–1231-yillar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jaloliddin Manguberdi nechanchi yillarda Xorazmshohlar davlatini boshqargan?",
+   "options": [
+    "1220–1231-yillar",
+    "1156–1172-yillar",
+    "1172–1200-yillar",
+    "~1077-yildan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Anushtegin G‘archai Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "1-hukmdor",
+    "4-hukmdor",
+    "7-hukmdor",
+    "2-hukmdor"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qutbiddin Muhammad Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "7-hukmdor",
+    "3-hukmdor",
+    "2-hukmdor",
+    "4-hukmdor"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Otsiz Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "5-hukmdor",
+    "6-hukmdor",
+    "4-hukmdor",
+    "3-hukmdor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "El Arslon Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "2-hukmdor",
+    "3-hukmdor",
+    "4-hukmdor",
+    "1-hukmdor"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Takash Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "1-hukmdor",
+    "7-hukmdor",
+    "2-hukmdor",
+    "5-hukmdor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alovuddin Muhammad Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "4-hukmdor",
+    "5-hukmdor",
+    "6-hukmdor",
+    "7-hukmdor"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jaloliddin Manguberdi Anushteginiylar (Xorazmshohlar) sulolasining nechanchi hukmdori hisoblanadi?",
+   "options": [
+    "2-hukmdor",
+    "7-hukmdor",
+    "1-hukmdor",
+    "5-hukmdor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Anushtegin G‘archai (~1077-yildan) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Hukmronligi davrida Ozarbayjon, Eron, Xuroson va Hindistongacha bo‘lgan yerlar tasarrufga o‘tgan",
+    "Sultonshoh Mahmud vafotidan so‘ng Xorazmda yakka hukmdorga aylangan",
+    "Sulton Sanjar hukmi bilan Xorazm hokimi bo‘lgan",
+    "Taxminan 1077-yilda Xorazm hokimi etib tayinlangan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Anushtegin G‘archai (~1077-yildan) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Saljuqiy Malikshohning ishonchli mansabdori bo‘lgan",
+    "Suriya, Kichik Osiyo va Misrni ham bo‘ysundirishni maqsad qilgan",
+    "Xalifalik poytaxti Bag‘dodni egallashga shaylangan va yurish chog‘ida vafot etgan",
+    "Saljuqiylar dargohiga qaram bo‘lgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Qutbiddin Muhammad (1097-yildan) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Suriya, Kichik Osiyo va Misrni ham bo‘ysundirishni maqsad qilgan",
+    "Kirmonni va G‘arbiy Eronning ayrim qismlarini bo‘ysundirgan",
+    "Saljuqiylar dargohiga qaram bo‘lgan",
+    "«Ikkinchi Iskandar» laqabi bilan mashhur bo‘lgan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Qutbiddin Muhammad (1097-yildan) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Sulton Sanjar hukmi bilan Xorazm hokimi bo‘lgan",
+    "Har yili soliqni saljuqiylar poytaxti Marvga yuborib turgan",
+    "Otasi Alovuddin Muhammad vafotidan so‘ng davlat boshiga kelgan",
+    "Nishopurni egallab, Ozarbayjonga harbiy yurish uyushtirgan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Otsiz (1127–1156-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Avval Sulton Sanjarga xizmat qilgan, kuchaygach qaramlikdan bosh torta boshlagan",
+    "1097-yilda otasi o‘rniga Xorazm hokimi bo‘lgan",
+    "Sultonshoh Mahmud vafotidan so‘ng Xorazmda yakka hukmdorga aylangan",
+    "«Xorazm mutasarrufi» va «Xorazm shixnasi» unvonlarini olgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Otsiz (1127–1156-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Sulton Sanjar bir necha marta qo‘shin yuborib, uni yenggan va Otsiz qochishga majbur bo‘lgan",
+    "Suriya, Kichik Osiyo va Misrni ham bo‘ysundirishni maqsad qilgan",
+    "Hukmronligi davrida Ozarbayjon, Eron, Xuroson va Hindistongacha bo‘lgan yerlar tasarrufga o‘tgan",
+    "«Xorazm mutasarrufi» va «Xorazm shixnasi» unvonlarini olgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmshohlar hukmdori El Arslon (1156–1172-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "«Xorazm mutasarrufi» va «Xorazm shixnasi» unvonlarini olgan",
+    "Sulton Sanjar Xorazmni egallagach, hukmdorlik hokimiyatini qayta tiklagan",
+    "Suriya, Kichik Osiyo va Misrni ham bo‘ysundirishni maqsad qilgan",
+    "Nishopurni egallab, Ozarbayjonga harbiy yurish uyushtirgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazmshohlar hukmdori El Arslon (1156–1172-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Qoraxitoylar bilan bo‘lgan jangda qo‘li baland kelgan",
+    "1221-yilda Parvon jangida mo‘g‘ullar ustidan g‘alaba qozongan",
+    "Qo‘shini sonini 400 ming otliqqa yetkazgan (Takash davrida 170 ming bo‘lgan)",
+    "Sulhdan so‘ng ham tobelik urfini bajarmagan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Takash (1172–1200-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "O‘z ismi yozilgan oltin tangalar zarb qildirgan",
+    "1221-yilda Sind daryosi bo‘yida mag‘lub bo‘lib, otda daryodan kechib o‘tgan",
+    "Qoraxitoylar bilan bo‘lgan jangda qo‘li baland kelgan",
+    "Sultonshoh Mahmud vafotidan so‘ng Xorazmda yakka hukmdorga aylangan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Takash (1172–1200-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Avval Sulton Sanjarga xizmat qilgan, kuchaygach qaramlikdan bosh torta boshlagan",
+    "Saljuqiy Malikshohning ishonchli mansabdori bo‘lgan",
+    "Qo‘shini sonini 400 ming otliqqa yetkazgan (Takash davrida 170 ming bo‘lgan)",
+    "Sultonshoh Mahmud bilan taxt uchun o‘zaro kurash olib borgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Alovuddin Muhammad (1200–1220-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Sultonshoh Mahmud vafotidan so‘ng Xorazmda yakka hukmdorga aylangan",
+    "Movarounnahrdan qoraxitoylarni quvib chiqargan",
+    "Buxoro, Marv va Nishopur shaharlarini egallagan",
+    "Qudratli siyosiy uyushma asosini solishga ulgurmagan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazmshohlar hukmdori Alovuddin Muhammad (1200–1220-yillar) faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Kirmonni va G‘arbiy Eronning ayrim qismlarini bo‘ysundirgan",
+    "Suriya, Kichik Osiyo va Misrni ham bo‘ysundirishni maqsad qilgan",
+    "1221-yilda Parvon jangida mo‘g‘ullar ustidan g‘alaba qozongan",
+    "1097-yilda otasi o‘rniga Xorazm hokimi bo‘lgan"
+   ],
+   "answer": 1
+  }
+ ]
+}
