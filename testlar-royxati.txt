@@ -3337,3 +3337,12 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 
 🏅 Huquq · Olimpiada
 /quiz hq-olim9-26  —  9-sinf · Davlat va huquq asoslari olimpiadasi (2026) (40 ta)
+
+📖 Tarix atamalari · Jahon tarixi (7–11-sinf yangi darsliklar)
+/quiz atama-16  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 1 (1–30) (30 ta)
+/quiz atama-17  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 2 (31–60) (30 ta)
+/quiz atama-18  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 3 (61–90) (30 ta)
+/quiz atama-19  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 4 (91–120) (30 ta)
+/quiz atama-20  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 5 (121–150) (30 ta)
+/quiz atama-21  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 6 (151–180) (30 ta)
+/quiz atama-22  —  Jahon tarixi atamalari (7–11-sinf yangi darsliklar) 7 (181–200) (20 ta)
