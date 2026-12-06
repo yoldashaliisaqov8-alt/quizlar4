@@ -3375,3 +3375,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz bob8j-8-2  —  8-sinf Jahon tarixi 8–16-mavzular · 2-variant (25 ta)
 /quiz bob8j-8-3  —  8-sinf Jahon tarixi 8–16-mavzular · 3-variant (25 ta)
 /quiz bob8j-8-4  —  8-sinf Jahon tarixi 8–16-mavzular · 4-variant (25 ta)
+
+📚 Boblashgan tarix (7-sinf O‘zbekiston tarixi)
+/quiz bob7u-1-5  —  7-sinf O‘zbekiston tarixi · 1–5-mavzular (MS namunasi) (35 ta)
