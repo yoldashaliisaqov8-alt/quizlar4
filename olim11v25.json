@@ -1,0 +1,407 @@
+{
+ "title": "Tarix olimpiadasi · 11-sinf · III (viloyat) bosqich 2025",
+ "time": 60,
+ "questions": [
+  {
+   "q": "Ushbu tarixiy inshoot hukmdor Mavsol xotirasi sharafiga bunyod etilgan bo‘lib, ibodatxona vazifasini ham bajargan. Inshootning kengligi 66 metr, uzunligi 77 metr, balandligi esa 46 metrni tashkil etgan. Ushbu ma’lumot qaysi inshoot haqida aytilgan?",
+   "options": [
+    "Artemida maqbarasi",
+    "Aleksandriya mayog‘i",
+    "Zevs ibodatxonasi",
+    "Galikarnas maqbarasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi dostonda Amir Temur va To‘xtamish faoliyati bilan bog‘liq voqealar bayon etilgan?",
+   "options": [
+    "«Bo‘zatov»",
+    "«Edigey»",
+    "«Oshiqlar do‘sti»",
+    "«Qirq qiz»"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Milodning ikkinchi asrida yunon olimi Ptolemey Yer olam markazidir, degan qoidani fanga kiritdi. Bu qoidaga ko‘ra, Quyosh, Oy va yulduzlar Yer atrofida aylanadi. Yerning o‘zi harakatsiz. Ushbu qoidani xato ekanligini birinchi bo‘lib kim isbotlab bergan?",
+   "options": [
+    "Galileo Galiley",
+    "Jordano Bruno",
+    "Nikolay Kopernik",
+    "Robert Fulton"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixda Iordaniya nomli davlat qachon paydo bo‘ldi?",
+   "options": [
+    "1957-yil",
+    "1950-yil",
+    "1991-yil",
+    "1946-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mo‘g‘ullar hukmronligi davrida favqulodda hollarda aholidan shoshilinch yig‘ib olingan soliq turini aniqlang.",
+   "options": [
+    "shulen",
+    "bosqoq",
+    "talab",
+    "ayl"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kimning 1893-yilda Toshkent, Samarqand va Buxoroga tashrifi jadidchilik g‘oyalarini keyingi taraqqiyotida muhim turtki bo‘lgan?",
+   "options": [
+    "Ismoil G‘aspirali",
+    "Mahmudxo‘ja Behbudiy",
+    "Sadriddin Ayniy",
+    "Solomon Gersfeld"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Movarounnahrda kimning hokimligi davrida Hirot hokimi Abulqosim Bobur Movarounnahrga bostirib kirib, Samarqandni qamal qilgach, din ulamolaridan Xoja Ubaydulloh Ahror mojaroga qat’iy aralashib, raqiblarni yarashtirgan?",
+   "options": [
+    "Ulug‘bek",
+    "Sulton Ahmad",
+    "Abu Said",
+    "Abdulatif"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Yilnomalar to‘plami» asari muallifini aniqlang.",
+   "options": [
+    "Mirzo Shams Buxoriy",
+    "Muhammad Hakimxon",
+    "Mir Olim Buxoriy",
+    "Muhammad Ya’qub ibn Doniyolbiy Buxoriy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq talabi bilan qachon Fransiyaning qonun chiqaruvchi Korpusi imperator ag‘darilganligini e’lon qilishga majbur bo‘lgan?",
+   "options": [
+    "1871-yil 18-yanvarda",
+    "1869-yil 3-sentabrda",
+    "1870-yil 4-sentabrda",
+    "1872-yil 17-iyulda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1897–1898-yillarda Germaniya tomonidan egallangan bandargohni aniqlang.",
+   "options": [
+    "Sindao",
+    "Futsziyan",
+    "Gonkong",
+    "Lyuyshun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kamoliddin Behzod nomidagi Davlat mukofoti qachon ta’sis etildi?",
+   "options": [
+    "1995-yil 17-noyabr",
+    "2001-yil 25-iyun",
+    "1992-yil 2-may",
+    "1997-yil 23-yanvar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fransiyada Uchinchi Respublika davrida monarxiyachilar ikki marta o‘z nomzodlarini prezidentlikka saylashgan. Ammo monarxiyani tiklay olmagan. Bunga sabab nimada bo‘lgan?",
+   "options": [
+    "Fransiya aholisining katta qismi monarxiyaga qarshi bo‘lganligi",
+    "Armiya respublikachilar tarafida ekanligi",
+    "Monarxiyachilar orasida birlik yo‘qligi",
+    "Respublika parlamentida respublikachilar ko‘pchilikni tashkil etganligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Indira Gandi tomonidan Hindistonda nima deb atalgan yangi agrar siyosat amalga oshirilgan?",
+   "options": [
+    "«agrar inqilob»",
+    "«yashil inqilob»",
+    "«hind inqilobi»",
+    "«moviy inqilob»"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xiva xonligida XIX asrning ikkinchi yarmida butun qoraqalpoq urug‘larini boshqarish, soliqlarni undirish, harbiy xizmatni o‘tash majburiyatlariga doir ishlarni tartibga solish maqsadida qaysi lavozim joriy etilgan?",
+   "options": [
+    "beklarbegi",
+    "biy",
+    "ovulbegi",
+    "yasovulboshi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekistonlik jangchilar ikkinchi jahon urushida qarshilik ko‘rsatish harakatida faol ishtirok etishgan. Ushbu jangchilardan kimlar Fransiyadagi qarshilik harakati qatnashchilari hisoblanadi?",
+   "options": [
+    "G‘anitoy Toshniyozov, Luqmon O‘roqov",
+    "Abdusattor Eshonqulov, Is’hoq Komilov",
+    "Hoshim Ismoilov, Tojiboy Ziyoyev",
+    "Tojiali Boboyev, G‘ulom Sultonov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Parij kommunasi tomonidan o‘tkazilgan islohotlar xato berilgan javobni belgilang.",
+   "options": [
+    "Mehnatkashlarning uy-joy haqini to‘lashi kechiktirildi.",
+    "Xususiy mulk bo‘lgan temiryo‘l idoralarini kommuna o‘z ixtiyoriga oldi.",
+    "Ishsizlarni ish bilan ta’minlash idorasi tuzildi.",
+    "Kommunaning o‘ziga xos konstitutsiyasi ishlab chiqildi."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuk Britaniyaning yangi-yangi mustamlakalarni bosib olishni kuchaytirishga undagan omilni aniqlang.",
+   "options": [
+    "Iqtisodiy jihatdan eng ilg‘or mamlakat sifatidagi mavqeyining pasaya borishi",
+    "Germaniyaning mustamlakalarni teng taqsimlanishini davo qila boshlashi",
+    "Rossiyaning Britaniya mustamlakalari tomon siljiy boshlashi",
+    "«Dengiz hukmdori» mavqeyining yo‘qqa chiqa boshlashi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarixiy-mantiqiylik noto‘g‘ri berilgan javobni aniqlang.",
+   "options": [
+    "Sa’dulla Qosimov – aksilinqilobiy millatchi tashkilotlar – o‘n yil qamoq jazosi",
+    "Shamsutdin Badriddinov – 1932-yil 5-may–15-iyun – uzoq muddatli qamoq jazosi",
+    "Munavvarqori Abdurashidxonov – «Milliy Ittihod» – «o‘n sakkizlar guruhi»",
+    "Qo‘qon – «botir gapchilar» – Ashurali Zohiriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Toshkentda yuz bergan «Vabo isyoni»dan so‘ng «Favqulodda muhofazada» deb e’lon qilingan joylarda hokimiyat kimning qo‘liga o‘tdi?",
+   "options": [
+    "Rossiya imperiyasi ichki ishlar vaziri va Duma",
+    "general-gubernator yoki u tayinlagan bosh noib",
+    "shu hududdagi politsiya mahkamasi boshlig‘i yoki uyezd qo‘mondoni",
+    "viloyat harbiy gubernatori va volostnoy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XIX asr o‘rtalarida quyidagi keltirilgan qaysi mamlakatda tabaqaviy imtiyozlar tugatilib, birinchi o‘ringa insonning qaysi tabaqaga mansubligi emas, shaxsning erkinligi, qobiliyati, mustaqilligi, individualligi qo‘yilgan?",
+   "options": [
+    "Yaponiyada",
+    "Fransiyada",
+    "Rossiyada",
+    "Buyuk Britaniyada"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«27-noyabr Qo‘qonda Turkiston muxtoriyati umumiy musulmon syezdida e’lon qilindi. Muborak va xayrli bo‘lsin! Kamina ham majlisda bo‘lushdan iftixor etaman. Yashasin Turkiston muxtoriyati!» degan jumla muallifini toping.",
+   "options": [
+    "Munavvarqori Abdurashidxonov",
+    "Abdurauf Fitrat",
+    "Fayzulla Xo‘jayev",
+    "Mahmudxo‘ja Behbudiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi qaysi shahar xarobalarida kovlab ochilgan turar joy qoldiqlaridan X–XI asrlarda ham paxsa va xom g‘ishtdan qurilgan imoratlar shahar me’morchiligida asosiy o‘rinni egallaganligi ma’lum bo‘lgan?",
+   "options": [
+    "Afrosiyob, Varaxsha, Buxoro va Poykand",
+    "Samarqand, Buxoro, Termiz, O‘zgan",
+    "Xiva, Samarqand va Shosh",
+    "Marv, Samarqand, Buxoro va Shosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1944-yili Eshon Boboxon ibn Abdulmajidxon boshchiligida vakillar birinchi bor Saudiya Arabistoniga haj safariga yo‘l oladilar. Safar davomida ular qaysi davlatlarda ham bo‘lib, ilk bor xorijdagi dindorlar bilan muloqotda bo‘lish, shaxsiy aloqalar o‘rnatish imkoniga ega bo‘ldilar?",
+   "options": [
+    "Marokash, Tunis, Livan",
+    "Tunis, Misr, Jazoir",
+    "Iroq, Livan, Misr",
+    "Iroq, Suriya, Pokiston"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi Qo‘qon xoni davrida xonlikning siyosiy mavqeyi yanada kuchayib, Ohangaron vohasi, Toshkent, Chimkent va Sayram bosib olinib, Rossiya bilan savdo aloqalari yo‘lga qo‘yildi?",
+   "options": [
+    "Olimxon",
+    "Erdona",
+    "Umarxon",
+    "Norbo‘tabiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qo‘qon xonligi va Buxoro amirligi o‘rtasidagi nizoli vaziyatga sabab bo‘lgan hududlarni aniqlang.",
+   "options": [
+    "Ko‘lob, Vaxsh, Qo‘badiyon",
+    "Sherobod, Hisor, Kofirnihon",
+    "Xo‘jand, O‘ratepa, Hisor, Pishpak",
+    "Qorategin, Ko‘lob, Darvoz, Sho‘g‘non"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XVI–XVIII asrlarda Xitoy madaniyatiga oid to‘g‘ri ma’lumotlar ko‘rsatilgan javobni toping.\n1) tasviriy san’at akademiyasi qayta tiklandi;\n2) an’anaviy teatr — kabuki paydo bo‘ldi;\n3) qadimgi xalq afsonalari asosida «G‘arbga sayohat» romani yaratildi;\n4) teatr san’atining eng mashhur turi – Kunsyuy umummilliy teatrga aylandi;\n5) Budda ibodatxonasi hisoblangan Pulguksa qurildi.",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixiy voqea va uning natijasi o‘zaro mos berilgan qatorlarni aniqlang.\n1) 1882-yilda «Uchlar ittifoqi» tashkil etiladi. → Angliya bilan Rossiyani yaqinlashishga majbur etgan holda keyinchalik 1891-yil ikki davlat o‘rtasida ittifoq bitimi tuzilishiga olib keladi.\n2) 1982-yil ingliz qo‘shinlari Folklend orollariga hujum qiladi. → Oroldagi Argentina qo‘shinlari taslim bo‘ladi.\n3) Misr sultoni Salohiddin Ayubiy 1187-yilda salibchilardan Quddusni tortib oladi. → Bu voqea Yevropada to‘rtinchi salib yurishlarini boshlanishiga olib keladi.\n4) Angliyada qirolning eng yirik mulkdor bo‘lishi, baronlarga esa yer-mulklarning turli viloyatlardan taqdim etishi → Mustaqil grafliklarning tashkil topishiga to‘sqinlik qiladi.\n5) 1821-yilda Miyonqolda qo‘zg‘olon ko‘tariladi. → Amir Haydar qo‘zg‘olonchilarga mulk va shaxsiy daxlsizligi haqida yorliq berishga majbur bo‘ladi.\n6) 1864-yil 1-oktabrida M. Chernyayev o‘zini podshoga yaxshi ko‘rsatish uchun tezlik bilan Toshkentni qo‘lga kiritmoqchi bo‘lib, hujum qiladi. → Lekin M. Chernyayev 700 nafardan ziyod askarlaridan ajralib, Chirchiqqa chekinishga majbur bo‘ldi.",
+   "options": [
+    "1, 2, 3, 4, 5, 6",
+    "2, 4, 5",
+    "4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1941-yil dekabrida Toshkentdan Moskvaga oziq-ovqat mahsulotlari ortilgan eshelon yuboriladi. Yo‘lda bombardimon qilinishiga qaramay eshelon G‘arbiy frontga yetib boradi. Aynan ushbu voqea haqida qaysi mashhur film ishlangan?",
+   "options": [
+    "«Qirq birinchi yil olmasi»",
+    "«Sen yetim emassan»",
+    "«Tongda esgan shamollar»",
+    "«Toshkent non shahri»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qaysi holat franklar imperiyasining zaiflashuvi va parchalanishiga yo‘l ochib bergan?",
+   "options": [
+    "Vizantiya imperiyasining Franklar imperiyasiga bosqini",
+    "Arab xalifaligining Franklar yerlarini bosib olishi",
+    "Graflarning bor kuchi bilan graflikka o‘rnashishga, uni o‘z avlodlariga meros qoldirishga intilishi",
+    "Saroy xizmatchilari boshqa davlat vakillaridan tayinlanishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Atlantika okeanining ikki qirg‘og‘i – G‘arbiy Yevropa va Shimoliy Amerikada shakllangan sivilizatsiya XX asrda qanday nom olgan?",
+   "options": [
+    "«Yevrosentrizm»",
+    "«G‘arb sivilizatsiyasi»",
+    "«Yevroamerika sivilizatsiyasi»",
+    "«Yevroatlantik sivilizatsiya»"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XX asr 60–70-yillarda kimga nisbatan «nemis iqtisodiy mo‘jizasining tan olingan otasi» degan nom ishlatilgan?",
+   "options": [
+    "Andreas Braun",
+    "Lyudvig Erhard",
+    "Paul fon Giddenburg",
+    "Konrad Adenauer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi grafikda qaysi raqam ostida tarixiy asar va uning muallifi bir-biriga muvofiq keladi?\n(Grafik rasmda 👆)",
+   "options": [
+    "1, 3, 5, 7",
+    "2, 4, 6",
+    "1, 4, 5",
+    "2, 5, 7"
+   ],
+   "answer": 3,
+   "image": "img/olim11v25-32.jpg"
+  },
+  {
+   "q": "Rossiya imperiyasining mustamlakachilik siyosati davrida qabul qilingan Nizomlar asosida amalga oshirilgan ishlari mos ravishda berilgan javobni aniqlang.\n1) 1867-yilgi «Nizom» loyihasi bo‘yicha;\n2) yangi 1886-yilgi «Turkiston o‘lkasini idora qilish to‘g‘risidagi Nizom» bo‘yicha.\na) muvaqqat harbiy-sudlov komissiyalari tuzildi; b) uyezd sudlari bekor qilindi; c) general-gubernatorlik Devonining sudlov bo‘limi tashkil etildi; d) sud tergovchilari, viloyat prokurori va ularning yordamchisi lavozimlari joriy etildi; e) Turkiston viloyatini boshqarish bo‘yicha harbiy mahkama joriy etildi.",
+   "options": [
+    "1-a, c, 2-d, e",
+    "1-a, b, 2-c, d",
+    "1-a, d, 2-b, e",
+    "1-a, c, 2-b, d"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dukchi eshon qo‘zg‘olonini batamom yo‘q qilishga qaratilgan jazo ekspeditsiyasiga kim rahbarlik qilgan?",
+   "options": [
+    "general-gubernator S. M. Duxovskoy",
+    "general-gubernator N. Korolkov",
+    "harbiy vazir A. N. Kuropatkin",
+    "general-leytenant A. Vrevskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur qanday takliflar bilan Misr sultoni Barquq huzuriga elchilar jo‘natgan?\n1) Boyazidga qarshi ittifoq tuzish; 2) do‘stona munosabatlar o‘rnatish; 3) savdogar va tijorat ahllari bordi-keldilarini amalga oshirishlari; 4) turkman qabila boshliqlarini unga topshirishlari zarurligi; 5) To‘xtamishxon bilan o‘zaro aloqalarini uzish; 6) o‘rtada hech qanday ixtilof va adovat harakati bo‘lmasligi.",
+   "options": [
+    "2, 5, 6",
+    "2, 3, 6",
+    "1, 4, 5",
+    "1, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nima uchun somoniylar mamlakatda dehqonchilik xo‘jaligini rivojlantirishga katta e’tibor berganlar?",
+   "options": [
+    "Somoniylar aslzoda dehqonlardan bo‘lganligi uchun",
+    "Mamlakat aholisining ko‘pchiligi o‘troq aholi bo‘lganligi uchun",
+    "Chetga ko‘proq dehqonchilik mahsulotlari chiqarilganligi uchun",
+    "Dehqonchilik solig‘idan davlat xazinasiga katta daromad olib tushganligi uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buxoro amirligida aminning asosiy vazifalariga quyidagilardan qaysilari kirganligini aniqlang.\n1) soliq va boshqa tushumlarni yig‘ish; 2) bekliklardan askar to‘plash; 3) ta’lim muassasalari faoliyatini nazorat qilish; 4) ariqlardagi suvni ekin maydonlariga taqsimlash; 5) aholi ustidan nazorat olib borish.",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XIX asr oxiri – XX asr boshlarida Rossiya tarixiga oid ma’lumotlardan to‘g‘rilarini toping.\n1. Rossiya imperiyasi tarkibida 100 ga yaqin millat va elat vakillari yashardi.\n2. Rossiya iqtisodiy taraqqiyotiga xos xususiyat, bu – Rossiyaga chetdan kapital kiritishdan ko‘ra, chetga kapital chiqarishning ustunligi edi.\n3. Rossiya sanoatiga qo‘yilgan chet el kapitalining asosiy qismi Buyuk Britaniya hissasiga to‘g‘ri kelardi.\n4. Rossiyada qishloq xo‘jaligi mahsulotlarini eksport qilish ham o‘sgan bo‘lib, asosiy eksport mahsuloti g‘alla edi.\n5. Rossiya neft qazib chiqarish bo‘yicha dunyoda birinchi o‘ringa chiqib oldi.",
+   "options": [
+    "3, 4",
+    "4, 5",
+    "2, 3",
+    "1, 2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1875-yilda Nasriddinbek va fon Kaufman o‘rtasida imzolangan shartnomada quyidagi qaysi shartlar belgilab qo‘yilgan edi?\n1) Nasriddinbek o‘zini imperatorning «sodiq quli» deb tan olishi; 2) rus imperatori Nasriddinbekni sodiq hamkori deb tan olishi; 3) Nasriddinbek tashqi siyosatda hech qanday bitimlar tuza olmasligi; 4) Rossiyaga uch million rubl tovon to‘lashi; 5) Sirdaryoning o‘ng sohilidagi yerlar – Namangan va Chust Rossiya ixtiyoriga o‘tganligi; 6) Sirdaryo sohillaridagi barcha yerlar Rossiya ixtiyoriga o‘tganligi; 7) Rossiyaga ikki million rubl tovon to‘lashi.",
+   "options": [
+    "2, 3, 5, 7",
+    "1, 3, 5, 7",
+    "1, 3, 4, 6",
+    "2, 3, 4, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston SSRda 289 ta yangi sanoat korxonasi qurilib va ishga tushirilgan yillar oralig‘ida sodir bo‘lgan voqeani toping.",
+   "options": [
+    "«Agrar inqilob»ning strategiya va taktikasi tasdiqlandi",
+    "O‘zbekistonda yakka dehqon xo‘jaliklariga butunlay barham berildi",
+    "Samarqand shahrida bo‘lib o‘tgan O‘zbekiston kommunistik partiyasining II syezdida «Partiya, sovet, xo‘jalik, kasaba uyushmalari va koperativ tashkilotlariga mahalliy aholini jalb qilish» masalasi ko‘rib chiqildi",
+    "Samarqandda bo‘lib o‘tgan O‘zbekiston adiblari, imlochilari va yetakchi ziyolilari konferensiyasida o‘zbek yozuvini arab grafikasidan lotin grafikasiga o‘tkazish haqida qaror qilindi"
+   ],
+   "answer": 3
+  }
+ ]
+}
