@@ -1,0 +1,406 @@
+{
+ "title": "Tarix olimpiadasi · 10-sinf · III (viloyat) bosqich 2025",
+ "time": 60,
+ "questions": [
+  {
+   "q": "Quyida berilgan davlatlarning qaysi birida 1768-yili o‘lat tarqalgan edi?",
+   "options": [
+    "Rossiya imperiyasi",
+    "Usmoniylar imperiyasi",
+    "Xiva xonligi",
+    "Hindiston"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Turonda o‘z siyosiy va iqtisodiy manfaatlarini o‘rnatish, ushbu mintaqa orqali Hindistonga yuzlanishni bosh maqsad qilib qo‘ygan Pyotr I harbiy kuchlarini birinchilardan bo‘lib qarshi olgan hukmdorni aniqlang.",
+   "options": [
+    "Muhammad Rahimbiy",
+    "Sherg‘ozixon",
+    "Muhammad Amin inoq",
+    "Arab Muhammadxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi tarixiy jarayon sababli Turk xoqonligi zaiflashadi?",
+   "options": [
+    "Amudaryoning janubiy qirg‘oqlarigacha bo‘lgan viloyatlar Eronning tasarrufiga o‘tishi",
+    "Amudaryoning o‘ng va sohillari bo‘ylab Kaspiy dengizigacha cho‘zilgan yerlar Turk xoqonligi tasarrufidan ketishi",
+    "Bo‘ysundirilgan hududlarni mahalliy hokimlar orqali boshqarilishi",
+    "Janubiy o‘lkalar bo‘lgan Toxariston va Chag‘oniyonni Sosoniylar tomonidan tortib olinishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1787-yilida bir guruh inglizlar Afrikaning g‘arbiy sohilidagi qaysi davlat hududidan yer sotib olib tajriba sifatida u yerda qora tanlilar davlatini tuzishdi?",
+   "options": [
+    "Senegal",
+    "Sahroyi Kabir",
+    "Sokoto",
+    "Syerra Leone"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yaponiyada nechanchi asrdan qabilalar ittifoqi shakllanib, bo‘lajak davlat asosi vazifasini o‘tadi?",
+   "options": [
+    "IV asrdan",
+    "XII asrdan",
+    "VIII asrdan",
+    "II asrdan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Shonli inqilob» natijasida Angliya taxtidan mahrum bo‘lgan hukmdorni aniqlang.",
+   "options": [
+    "Villem van Oranye",
+    "Yakov II",
+    "Yakov I",
+    "Karl II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan XVII asrda mavjud bo‘lgan Palma Respublikasi haqida berilgan ma’lumotlarning noto‘g‘risini toping.",
+   "options": [
+    "Palma Respublikasining 10 ming aholisi bor edi.",
+    "Aholi qishloq xo‘jaligi va hunarmandchilik bilan shug‘ullanishgan.",
+    "Metalga qayta ishlov berishni o‘zlashtirib olishgan.",
+    "Davlatni Oqsoqollar kengashi boshqargan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarixiy-mantiqiy to‘g‘ri berilgan javobni aniqlang.",
+   "options": [
+    "P. N. Tikachyov – tashviqotchilik yo‘nalishi – ziyolilarga tayangan",
+    "M. A. Bakunin – isyonchilik yo‘nalishi – har qanday hokimiyatga qarshi",
+    "P. L. Lavrov – fitnachilik yo‘nalishi – dehqonlarning o‘zini o‘zi boshqaradigan, erkin federatsiyani tuzish",
+    "V. G. Belinskiy – «narodniklik» harakati – samoderjaviyani jamiyatda tayanchi yo‘q"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XIX asrda Buxoro amirligining mamlakat ichida va undan tashqarida mashhur bo‘lgan mahsulotlarining hududiy mosligini aniqlang.\n1. Shahrisabz; 2. Samarqand.\na. bedona navli anorlar; b. kaklik va baliq go‘shti; c. shaftoli.",
+   "options": [
+    "1-a; 2-c",
+    "1-c; 2-b",
+    "1-b; 2-a",
+    "1-a; 2-b"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XIX asr boshida Rossiya tomonidan Moldaviyaning sharqiy qismi qaysi shartnoma asosida qo‘shib olindi?",
+   "options": [
+    "Guliston shartnomasi",
+    "Buxarest shartnomasi",
+    "Turkmanchoy shartnomasi",
+    "Dastlabki kelishuv shartnomasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ibn Arabshohning yozishicha Amir Temur boshqaruv davrida birinchi raqamli shaxmatchisi deya ulug‘langan olim berilgan javobni toping.",
+   "options": [
+    "Ahmad Fasih Havofiy",
+    "Muiniddin Natanziy",
+    "Umarshayx Bahodir",
+    "Alouddin Tabriziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi tarixiy jarayon ortidan Amir Temur mo‘g‘ul xonlarining Sirdaryo bo‘ylari va Farg‘ona vodiysiga solayotgan xavf-xatarlarga chek qo‘yadi?",
+   "options": [
+    "Balx, Shibirg‘on va Bodhiz Amir Temur farmoni bilan bu hududlarni Mironshoh Mirzoga berilishi",
+    "Xalqaro savdo yo‘llarini yana janub, an’anaviy o‘zanlariga qaytishi",
+    "To‘xtamishxon o‘z hayoti xavfsizligini o‘ylab Samarqandga, Amir Temur huzuriga qochib ketishi",
+    "Amir Temur Mo‘g‘uliston xonlarining bosh qarorgohini egallab, u yerga Xizirxo‘jani xon qilib tayinlashi va garov sifatida uning o‘g‘li Sham’i Jahonni o‘zi bilan olib ketishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Silla qirolligida qaysi tarixiy jarayon sababli ishlab chiqarish rivojiga yo‘l ochiladi?",
+   "options": [
+    "Poytaxt Kunneson qal’asini Pxenyanga ko‘chirilishi",
+    "O‘zaro urushlarga chek qo‘yilishi va qo‘shni davlatlar bilan tinchlik o‘rnatilishi",
+    "Shimoliy-sharqiy Xitoyda yo‘qotgan hududlarni qaytarib olish vazifasining qo‘yilishi",
+    "Yer egaligi munosabatlarini shakllanishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu asar 1309-yilda yozilgan bo‘lib, 72 qismdan iborat. U xalq og‘zaki ijodi, tarixiy asarlar asosida bayon etilgan bo‘lib, diniy-falsafiy, tarixiy, axloqiy asar hisoblanadi. Yuqoridagi fikrlardan kelib chiqib, asar nomini toping.",
+   "options": [
+    "«Masnaviyi ma’naviy»",
+    "«G‘oliblik kaliti»",
+    "«Qisasi Rabg‘uziy»",
+    "«Haqiqatlar xazinasi»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dekabristlar qo‘zg‘oloni bostirilgach, … (a) kishi o‘lim jazosiga hukm qilindi, … (b) Sibirga surgun qilindi. Nuqtalar o‘rniga mos javobni toping.\n1. 5 kishi; 2. 100 kishi; 3. 10 kishi; 4. 120 kishi.",
+   "options": [
+    "a-1; b-4",
+    "a-1; b-2",
+    "a-4; b-2",
+    "a-3; b-4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarixiy-mantiqiylik noto‘g‘ri berilgan javobni aniqlang.",
+   "options": [
+    "Choch – Tegin Tyanchji – Xitoy bilan diplomatik aloqa",
+    "To‘n Yabg‘u – Mingbuloq mavzesi – yabg‘u-xoqon puli",
+    "Sharqiy turk xoqonligi – Tardu xoqon – eltabar (el (davlat) boshqaruvchilari)",
+    "X asr – Ibn Xavqal, Istaxriy – Binkatning 22 darvozasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushbu shahar IV asrdan boshlab Turonning yirik madaniy va iqtisodiy markazlaridan biri bo‘lgan. Shuningdek, bu davrda shaharning 7 ta darvozasi bo‘lib, mazkur holat uning muhim savdo-tranzit yo‘li ustida joylashganligidan dalolat beradi. Mazkur jumla qaysi shahar haqida ma’lumot bermoqda?",
+   "options": [
+    "Termiz",
+    "Samarqand",
+    "Naxshab",
+    "Buxoro"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazm xalq me’morchiligining ajoyib obidalari: madrasa, masjid, saroy va minoralarning katta qismi Ichan qal’ada joylashgan. Undagi me’moriy yodgorliklarning yaratilish tarixi, asosan to‘rt davrga bo‘linadi. Quyidagilardan uchinchi davrga oid ma’lumotni toping.",
+   "options": [
+    "Ota darvozadan Polvon darvozagacha yo‘l o‘tkazilib, Juma masjidi qayta quriladi va uning yonida baland minora qad ko‘taradi.",
+    "Ichan qal’ada Ko‘hna ark istehkomlari mustahkamlanadi. Ko‘rishishxona (xonning qabulxonasi) quriladi.",
+    "Sayid Alovuddin maqbarasi qurilgan",
+    "Xorazmning qadimiy davrlardan to mo‘g‘ullar istilosigacha bo‘lgan davrni o‘z ichiga oladi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turon hududi milodiy V asrdan ... (a) tarkibiga kirgan. Ular mamlakatda … (b) siyosatini davom ettirib, O‘rta Osiyo, Sharqiy Eron, Shimoliy Hindiston va Sharqiy Turkiston xalqlarini yagona davlatga birlashtirgan. Nuqtalar o‘rniga mos javobni aniqlang.",
+   "options": [
+    "a – Kushonlar; b – Eftaliylar",
+    "a – Kidariylar; b – Qang‘lar",
+    "a – Eftaliylar; b – Kushonlar",
+    "a – Eftaliylar; b – Sosoniylar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixiy-mantiqiylik to‘g‘ri berilgan javobni aniqlang.",
+   "options": [
+    "Amr ibn Lays boshqaruvi – 873–879-yillar – Safforiylar davlati",
+    "Tohir ibn Husayn – 913-yili – Xuroson va Movarounnahr noibi",
+    "Somonxudot nabiralari – Nuh, Ahmad, Ma’mun – Movarounnahr boshqaruvi",
+    "Tohir ibn Husayn – 811-yili – Ali Moxonni mag‘lub etishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Qazag‘on va Amir Temur davrida Movarounnahrni «qo‘g‘irchoq xon» sifatida boshqargan shaxslarni aniqlang.\n1. Suyurg‘atmish; 2. Baurchak; 3. Sig‘noqtegin; 4. Sulton Mahmudxon; 5. Donishmandchaxon; 6. Bayonqulixon.",
+   "options": [
+    "1, 3, 5, 6",
+    "1, 4, 5, 6",
+    "2, 3, 4, 5",
+    "2, 4, 5, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Asarlar va ularning mualliflarini moslashtiring.\n1. Rashiduddin Fazlulloh; 2. Alouddin Juvayniy; 3. Abu Usmon Minhojiddin ibn Sirojiddin; 4. Ibn Battuta.\na) «Sayohatnoma»; b) «Jome at-tavorix»; c) «Tarixi jahongusho»; d) «Tabaqoti nosiriy».",
+   "options": [
+    "1-b; 2-c; 3-d; 4-a",
+    "1-a; 2-d; 3-c; 4-b",
+    "1-a; 2-b; 3-d; 4-c",
+    "1-b; 2-c; 3-a; 4-d"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi jarayon franklarga Rim madaniyatining turli sohalarini, turmush tarzini o‘zlashtirish imkonini beradi?",
+   "options": [
+    "Xlodvigni Suasson jangida g‘alaba qozonishi",
+    "Shimoliy Galliyada Franklar davlatining barpo etilishi",
+    "Franklarda viloyatlarni boshqarish graflarga topshirilishi",
+    "Franklarning xristian dini bilan tanishuvi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yevropadagi har bir mamlakatning o‘z milliy tilida o‘qitiladigan maktablar ochila boshlagan asrda Osiyoda sodir bo‘lgan voqeani toping.",
+   "options": [
+    "Saljuqiylar davlati bir necha beyliklarga bo‘linib ketdi",
+    "El Arslon vafot etgach uning o‘g‘illari Takash va Sultonshoh Mahmud o‘rtasida o‘zaro kurash kechadi.",
+    "Mo‘g‘ullar tomonidan Koryo qirolligi bosib olindi",
+    "Anushtegin saljuqiy sulton Malikshoh tomonidan Xorazm hokimi vazifasiga tayinlanadi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Akbarshox podsholik qilgan davrda misli ko‘rilmagan madaniy yuksalish davri bo‘ldi. Shoir va tarixchi (a) … ning Hindiston tarixiga bag‘ishlangan asarlari, (b) … ning «Nal va Daman» poemasi Hindiston adabiyotining yuksak namunalaridan hisoblanadi. Nuqtalar o‘rniga mos javobni toping.\n1. Mirzo Abdulqodir Bedil; 2. Nilakanta; 3. Surdas; 4. Abu Fazl; 5. Abul Fayziy.",
+   "options": [
+    "1-a, 3-b",
+    "2-a, 4-b",
+    "1-a; 2-b",
+    "4-a, 5-b"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XIX asr o‘rtalarida Xiva xonligida faoliyat yuritgan masjid, maktab va madrasalarni hududi va soni bilan moslashtiring.\n1. Hazorasp; 2. Yangi Urganch; 3. Gurlan; 4. Shovot; 5. Shohobod.\na) 4 ta masjid, 1 ta madrasa; b) 10 ta masjid, Qutlug‘ Inoq madrasasi; c) 2 ta maktab, 2 ta masjid; d) 15 ta masjid, 2 ta madrasa; e) 6 ta masjid, 2 ta maktab.",
+   "options": [
+    "1-b; 2-d; 3-a; 4-e; 5-c",
+    "1-a; 2-b; 3-d; 4-c; 5-e",
+    "1-b; 2-d; 3-e; 4-a; 5-c",
+    "1-a; 2-c; 3-d; 4-e; 5-b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xiva xonligida XX asr boshlarida vujudga kelgan yangi shaharlarni aniqlang.\n1. Hazorasp; 2. Taxta; 3. Xonqa; 4. Mo‘ynoq; 5. Pitnak; 6. Bog‘ot.",
+   "options": [
+    "1, 3, 5",
+    "2, 4, 6",
+    "1, 2, 5",
+    "2, 3, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XIX asrda O‘rta Osiyoda bo‘lib o‘tgan noroziliklarni hududi va davri bilan muvofiqlashtiring.\n1. Mingtepa; 2. Farg‘ona; 3. Toshkent; 4. Namangan; 5. Xo‘jand va O‘ratepa.\na) 1892-yil 24-iyun; b) 1879-yil kuzida; c) 1878-yil; d) 1882-yil boshlarida; e) 1880-yil noyabrda; f) 1892-yil mart oyida.",
+   "options": [
+    "1-f; 2-e; 3-a; 4-b; 5-c",
+    "1-f; 2-e; 3-d; 4-b; 5-a",
+    "1-c; 2-b; 3-a; 4-d; 5-e",
+    "1-c; 2-b; 3-a; 4-f; 5-e"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixiy shaxslar va ularga tegishli ma’lumotlarni moslashtiring.\n1. Syuy Guansi; 2. Li Shi Chjen; 3. Su Insin; 4. Van Yanmin.\na) Konfutsiylikni yangicha sharhlay boshladi;\nb) «Qishloq xo‘jaligi ensiklopediyasi»ni yaratdi;\nc) «Osmon yaratgan va mehnat bilan olinadigan oziq-ovqat mahsulotlari haqida» kitobni yozdi;\nd) Dorilarni tayyorlash va saqlashdagi talablar bo‘yicha yirik asar yaratdi.",
+   "options": [
+    "1-b; 2-a; 3-c; 4-d",
+    "1-b; 2-d; 3-c; 4-a",
+    "1-a; 2-d; 3-c; 4-b",
+    "1-a; 2-b; 3-c; 4-d"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hindistondagi Toj Mahal tarixiy inshooti haqida berilgan to‘g‘ri ma’lumotlarni toping.\n1. Agra shahrida qurilgan; 2. 118 gektar hududda joylashgan; 3. Dehli shahrida qurilgan; 4. 17 gektar hududda joylashgan; 5. Qurilishda 20 yil davomida 20 ming odam ishlagan; 6. Balandligi 70 metr; 7. Oq marmardan qurilgan.",
+   "options": [
+    "1, 2, 3, 6",
+    "2, 3, 4, 6",
+    "1, 4, 5, 7",
+    "2, 4, 6, 7"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XX asrning birinchi yarmida Turkiya tarixida sodir bo‘lgan voqealarni davri bilan moslashtiring.\n1. Buyuk millat majlisi monarxiyani bekor qildi;\n2. Buyuk millat majlisi xalifalikni tugatish to‘g‘risida qaror qabul qildi;\n3. Turkiya Millatlar ligasiga a’zo bo‘ldi;\n4. M. Kamol qo‘shinlari butun Turkiyani ozod qildi;\n5. Turkiya Germaniya bilan do‘stlik shartnomasini imzoladi;\n6. Turkiya Respublika deb e’lon qilindi.\na) 1924-yil; b) 1932-yil; c) 1923-yil 29-oktabr; d) 1922-yil oktabr; e) 1922-yil 1-noyabr; f) 1941-yil.",
+   "options": [
+    "1-c; 2-f; 3-d; 4-b; 5-a; 6-e",
+    "1-c; 2-a; 3-b; 4-d; 5-e; 6-f",
+    "1-e; 2-b; 3-a; 4-d; 5-f; 6-c",
+    "1-e; 2-a; 3-b; 4-d; 5-f; 6-c"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyida berilgan davlatlar va ularda faoliyat olib borgan shaxslarni muvofiqlashtiring.\n1. Jazoir; 2. Liviya; 3. Tunis; 4. Misr; 5. Marokash.\na) Ahmad Karamanli; b) Sidi Muhammad ibn Abdulloh; c) Husayn ibn Ali; d) Aruj; e) Xurshid.",
+   "options": [
+    "1-d; 2-a; 3-c; 4-e; 5-b",
+    "1-d; 2-a; 3-b; 4-c; 5-e",
+    "1-a; 2-e; 3-b; 4-c; 5-d",
+    "1-a; 2-d; 3-c; 4-b; 5-e"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fransiya Respublikasining besh kishi (direktorlar)dan iborat hukumat boshqaruvi davrida jahon tarixida sodir bo‘lgan voqeani toping.",
+   "options": [
+    "Lin Szesyuyni (hozirgi Guandun provinsiyasini, markazi – Guanchjou shahri) Kanton hokimi etib tayinlandi.",
+    "Qo‘zg‘olon natijasida Misr podshosi Xurshid hokimiyatdan ag‘darilgandan so‘ng Qohira shayxlari Muhammad Alini Misr podshosi etib sayladilar.",
+    "Usmoniylar imperiyasida turk tilida birinchi gazeta – «Voqealar kundaligi» nashr qilina boshlandi.",
+    "Buyuk Britaniyada ishchilarning turli xil ittifoqlarga birlashishlarini qat’iyan taqiqlovchi qonun joriy etilgan."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rossiya Ashtarxon xonligini bosib olgach, No‘g‘ay qabila sardorlari o‘rtasida o‘zaro nifoq va janjallar boshlanadi. Buning ustiga xonlikda ikki yil davomida ekin bitmay qoladi, oqibatda ocharchilik boshlanadi. Ushbu ofatlar tufayli sodir bo‘lgan voqealarni toping.\n1. Qoraqalpoqlarning Amudaryo quyi etagida turkiy bijanak qabilasi negizida xalq sifatida shakllanish jarayoni o‘z nihoyasiga yetadi;\n2. Qoraqalpoqlar No‘g‘ay xonligi hududini tark etadilar;\n3. Qoraqalpoqlar Xorazmga ko‘chib o‘tgan o‘zbeklar bilan birga Xiva xonligining shimolida Orol (Aran) davlatini barpo etadilar;\n4. Amudaryo bo‘ylaridagi avvalgi yerlarga qaytish imkoniyati bo‘lmaganidan Sirdaryo sohillariga kelib joylashadilar.",
+   "options": [
+    "1, 2",
+    "2, 3",
+    "1, 3",
+    "2, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy voqealar (ma’lumotlar) to‘g‘ri xronologik ketma-ketlikda berilgan javobni toping.\n1. Portugallar Hormuz orolini va undagi yirik savdo portini egallab olishdi;\n2. Qohirani egallagan Sulton Salim I armiyasi Misr poytaxtini taladi va vayron qildi;\n3. Kubaning birinchi milliy qahramoni Atuey vafot etdi;\n4. Kortes o‘zining 600 nafar askari bilan atsteklar poytaxtini egallab oldi;\n5. Plimut manzilgohi paydo bo‘ldi;\n6. Karlovis tinchlik sulhi imzolandi.",
+   "options": [
+    "1, 2, 4, 3, 5, 6",
+    "1, 3, 2, 4, 5, 6",
+    "2, 1, 3, 4, 5, 6",
+    "2, 3, 1, 5, 4, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hukmdor o‘z davlatida ma’muriy islohot o‘tkazib, mamlakatning markaziy va janubiy qismlardagi quyi ma’muriy bo‘linishning ilgarigi kent shakli o‘rniga masjid birliklari (masjid qavmi yoki masjid jamoasi) joriy etadi?",
+   "options": [
+    "Abdullaxon II",
+    "Muhammad Rahimbiy",
+    "Muhammad Rahimxon I",
+    "Abdulazizxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qo‘qon xonligi boshqaruv davrida Toshkentda faoliyat olib borgan madrasalarni toping.\n1. Jome; 2. Modarixon; 3. Yunusxon; 4. Kamol qozi; 5. Eshonqul dodxoh; 6. Miyon Hazrat.",
+   "options": [
+    "3, 5",
+    "1, 2",
+    "4, 6",
+    "2, 6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shayboniylar davri boshqaruv tizimidagi lavozimlarni ularni bajaradigan vazifalari bilan muvofiqlashtiring.\n1. Naqib; 2. Otaliq; 3. Parvonachi; 4. Devonbegi; 5. To‘qsoba.\na) ovqat suzuvchi va ichimlik quyuvchi; b) mol-mulk, moliya, soliq, yer-suv masalalari, mansablarga tayinlash va bularning barchasi haqida oliy hukmdorga har kuni hisobot berib turish; c) harbiy masalalarda xonning asosiy maslahatchisi; d) elchilarni qabul qilish, kutib olish va kuzatish ishlari; e) shahzodalar tarbiyasiga mutasaddi bo‘lgan; f) harbiy harakatlar davrida qo‘shinga qo‘mondonlik qilgan.",
+   "options": [
+    "1-f; 2-b; 3-c; 4-d; 5-e",
+    "1-b; 2-a; 3-f; 4-d; 5-c",
+    "1-a; 2-e; 3-d; 4-c; 5-b",
+    "1-c; 2-e; 3-f; 4-b; 5-a"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mang‘itlar hukmdorlari va ularga tegishli ma’lumotlarni moslashtiring.\n1. Amir Nasrulla; 2. Muhammad Rahimbiy; 3. Doniyolbiy; 4. Amir Shohmurod.\na) O‘zini diniy ishlarga bag‘ishlab, ilohiyotga oid risolalar yozadi;\nb) Yirik yer egalarining davlatni boshqarish ishlarida shu vaqtgacha davom etib kelgan aralashuvini keskin kamaytirishga erisha oldi;\nc) U o‘z sharafiga turli dabdabali tadbirlar uyushtirishga yo‘l qo‘ymas edi;\nd) Qo‘shinni qayta tuzib, unda tartib intizom joriy qiladi;\ne) Zarafshon vohasida egallanmagan ko‘plab yerlarni tekinga tarqatib beradi.",
+   "options": [
+    "1-d; 2-b; 3-a; 4-e",
+    "1-e; 2-a; 3-d; 4-c",
+    "1-b; 2-a; 3-e; 4-c",
+    "1-b; 2-e; 3-c; 4-d"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qoraqalpoqlarning aniq nomi ilk bor shayboniylar sulolasidan bo‘lgan Abdullaxon II ning qaysi maqbaraga bergan yorliqnomasida uchraydi?",
+   "options": [
+    "Sayid Alovuddin maqbarasiga",
+    "Ahmad Yassaviy maqbarasiga",
+    "Ziyovuddin maqbarasiga",
+    "Ismoil Somoniy maqbarasiga"
+   ],
+   "answer": 2
+  }
+ ]
+}

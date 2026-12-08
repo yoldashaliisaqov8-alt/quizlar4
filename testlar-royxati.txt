@@ -3333,6 +3333,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz olim9t25  —  9-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 /quiz olim10t25  —  10-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 /quiz olim11t25  —  11-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
+/quiz olim10v25  —  10-sinf · Tarix olimpiadasi (viloyat bosqichi, 2025) (40 ta)
 /quiz olim11v25  —  11-sinf · Tarix olimpiadasi (viloyat bosqichi, 2025) (40 ta)
 /quiz olim9m24  —  9-sinf · Tarix olimpiadasi (maktab bosqichi) (30 ta)
 /quiz olim10m24  —  10-sinf · Tarix olimpiadasi (maktab bosqichi) (30 ta)
