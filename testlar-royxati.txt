@@ -3332,6 +3332,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz olim11v26  —  11-sinf · Tarix olimpiadasi (hududiy bosqich, 2026) (40 ta)
 /quiz olim9t25  —  9-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 /quiz olim10t25  —  10-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
+/quiz olim11t25  —  11-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 
 🏛 Shaxslar · Davlatlar bo‘yicha shaxslar
 /quiz sh-3x-1  —  Uch xonlik · 1. Buxoro xonligi va amirligi hukmdorlari (1–30) (30 ta)
