@@ -1,0 +1,406 @@
+{
+ "title": "Tarix olimpiadasi · 9-sinf · III (viloyat) bosqich 2025",
+ "time": 60,
+ "questions": [
+  {
+   "q": "Dekan, Gujorat va Rajastonni egallagan Dehli sultonini toping.",
+   "options": [
+    "Alouddin Xiljiy",
+    "Feruzshoh Xiljiy",
+    "Shamsiddin Eltutmish",
+    "Qutbiddin Oyboq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi saljuqiy hukmdor Buxoro va Samarqandni egallagan edi?",
+   "options": [
+    "Sulton Sanjar",
+    "Sulton Malikshoh",
+    "Alp Arslon",
+    "To‘g‘rulbek"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi Fransiya qiroli davrida qo‘shin ta’minoti uchun aholidan yig‘ib olinadigan yillik soliq joriy qilingan?",
+   "options": [
+    "Filipp II",
+    "Lyudovik IX",
+    "Lyudovik XI",
+    "Filipp IV"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Ko‘hna qit’a»ning katta qismini birlashtirgan dastlabki Yevropa ittifoqini aniqlang.",
+   "options": [
+    "Shvabiya ittifoqi",
+    "Reyn savdo va jamoat ittifoqi",
+    "Ganza ittifoqi",
+    "Toledo ittifoqi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dehli sultonligini boshqargan sulolalarni to‘g‘ri tartibini toping.",
+   "options": [
+    "Sayyidlar, G‘ulomlar, Xiljiylar",
+    "G‘ulomlar, Xiljiylar, To‘g‘luqlar",
+    "Sayyidlar, Lo‘diylar, Xiljiylar",
+    "Xiljiylar, To‘g‘luqlar, Gujaratlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mil. avv. VII asrda Midiya qudratli davlatga aylanadi. Midiya qaysi davlat bilan ittifoq bo‘lib, Ossuriyani bosib oladi?",
+   "options": [
+    "Bobil",
+    "Elam",
+    "Finikiya",
+    "Xett"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mo‘g‘ullar imperiyasida ulug‘ xon ruxsatisiz saroyda hokimiyat tepasiga kelgan Jo‘ji ulusining birinchi hukmdorini belgilang.",
+   "options": [
+    "Mangu Temur",
+    "Berkaxon",
+    "Xubilay",
+    "Xuloku"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Smitfild» dasturiga taalluqli bandni belgilang.",
+   "options": [
+    "Savdo-sotiq ishlariga erkinlik berish",
+    "Buyuk kengash roziligisiz qirol mamlakatda soliq yig‘a olmasligi",
+    "Toifaviy tabaqalarni yo‘q qilish",
+    "Hokimiyatni xalqqa xizmat qilishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixda qaysi hukmdor o‘z qobiliyatlari sabab zamonasining tarixchilari tomonidan «Jahon hayrati» deb e’tirof etilgan?",
+   "options": [
+    "Otton I",
+    "Otton II",
+    "Oliver Kromvel",
+    "Fridrix II"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qirol Ioannning papa bilan munosabatlarining buzilishiga sabab nima edi?",
+   "options": [
+    "Kentberri grafligi arxiyepiskopini saylash masalasi",
+    "Qirol tomonidan yillik soliq to‘lanmaganligi",
+    "Papaga otliq qo‘shin jo‘natmaganligi",
+    "Papa elchisini o‘ldirganligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozarbayjon, Eron, Xurosondan Hindistongacha bo‘lgan yerlar Xorazmshohlar tasarrufiga olinadi. Sulton Muhammadning asosiy maqsadi qaysi hududlarni bo‘ysundirish edi?",
+   "options": [
+    "Suriya, Kichik Osiyo, Misr",
+    "Suriya, Osiyo, Makedoniya",
+    "Bolgariya, Kichik Osiyo, Kiyev Rusi",
+    "Xitoy, Bolgariya, Dashti Qipchoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2007-yilda Ahmad Farg‘oniyga atab qaysi shaharda haykal o‘rnatiladi?",
+   "options": [
+    "Qohira",
+    "Samarqand",
+    "Ostona",
+    "Moskva"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tildagi solnomalarda Qutayba ibn Muslim g‘ayratli va uddaburon lashkarboshi, adolatli hukmdor, xiyonatni yoqtirmaydigan o‘jar tabiatli, ilmli va she’riyatni qadrlovchi inson sifatida gavdalanadi?",
+   "options": [
+    "fors va arab",
+    "xitoy va arab",
+    "turk va fors",
+    "xitoy va turk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ilk budda tasvirlari Yaponiyaga aynan qaysi qirollik davrida yetib borgan?",
+   "options": [
+    "Koryo",
+    "Pekche qirolligi",
+    "Choson",
+    "Koguryo"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tuluning o‘g‘li Xuloku arab xalifaligiga hujum uyushtirib, Bag‘dodni egallaydi. Ushbu tarixiy jarayon bilan bog‘liq to‘g‘ri javobni aniqlang.",
+   "options": [
+    "Mo‘g‘ullar tomonidan Bag‘dod shahri aholisi ko‘chirib yuboradilar.",
+    "Bag‘dod shahridagi barcha suv inshootlari vayron qilinadi.",
+    "Shahardagi katta kutubxona yondirilib, kitoblarni Dajla daryosiga tashlab yuboradilar.",
+    "Shahardagi me’moriy inshootlar qayta tiklanadi."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekistonda 2000-yilda Moturidiy tavalludining necha yilligi keng nishonlangan?",
+   "options": [
+    "1225 yilligi",
+    "1130 yilligi",
+    "1000 yilligi",
+    "930 yilligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tarixiy-mantiqiylik to‘g‘ri berilgan javobni aniqlang.",
+   "options": [
+    "Xlodvig – Suasson jangi – arablar",
+    "Karl Martel – otliq qo‘shin – benefetsiy",
+    "Pipin Pakana – karolinglar sulolasi – donolar kengashi",
+    "Buyuk Karl – karolus – inkvizitsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi sarkarda dushmanlarga qarshi kurashda somoniylarga yordam bergan va «Nosiriddin ad-davla» (Davlat va din himoyachisi) degan sharafli nomga sazovor bo‘lgan?",
+   "options": [
+    "Sabuktegin",
+    "Alptegin",
+    "Mahmud G‘aznaviy",
+    "Nosiriddin Fotix"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Ilmdan boshqa najot yo‘q va bo‘lmagay!». Ushbu jumla muallifini toping.",
+   "options": [
+    "Mirzo Ulug‘bek",
+    "Muhammad al-Xorazmiy",
+    "Abu Ali ibn Sino",
+    "Imom Buxoriy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abulxayrxon 1430-yilda Xorazmni ishg‘ol qilgach, qanday unvonni qabul qiladi?",
+   "options": [
+    "«Xorazm faxri»",
+    "«Ulug‘ xon»",
+    "«Yengilmas sarkarda»",
+    "«Iskandariy soniy»"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi berilgan javoblardan to‘g‘ri bog‘liqlikni toping.",
+   "options": [
+    "Florensiya – Tommazo Mazachcho – «Statir mo‘jizasi»",
+    "Florensiya – Flippo Brunelleski – «Qo‘mondon Bartolomeo Kolleoni»",
+    "Venetsiya – Jovanni Belli – «Iso Masih va Avliyo Foma»",
+    "Urbino – Jovanni Santi – «Santa Mariya soborining ulkan gumbazi»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Buyuk alloma Muhammad al-Xorazmiy qayerda ma’lum bo‘lgan birinchi va ikkinchi darajali tenglamalarni yechish usullarini bayon qilgan?",
+   "options": [
+    "Qadimgi Misr",
+    "Qadimgi Yunoniston",
+    "Qadimgi Hindiston",
+    "Qadimgi Bobil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimning hukmronligi davrida ingliz parlamenti tomonidan Angliya tarixida birinchi marotaba jon solig‘ini joriy qiladi?",
+   "options": [
+    "Richard II",
+    "Genrix II",
+    "Richard I sheryurak",
+    "Qirol Alfred"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ko‘nya sultonligi qaysi tarixiy voqea sababli tashkil topadi?",
+   "options": [
+    "o‘g‘uzlar tomonidan Antioxiyani bosib olinishi",
+    "xalifa al-Qoim hokimiyatni To‘g‘rulbekka topshirishi",
+    "saljuqiylar davlatining 1308-yili bir necha beyliklarga bo‘linib ketishi",
+    "1243-yili sharqdan mo‘g‘ullarning bostirib kelishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tarixiy jarayon sababli Xarsha imperiyasi zaiflashadi?",
+   "options": [
+    "Xarshaning budda dinini qabul qilishi",
+    "Markaziy Hindiston rojalarining bo‘ysundirilishi",
+    "Vassal rojalarning ayirmachilik harakatlari",
+    "Rojalarning o‘z xonadonlariga mansub bo‘lmagan amaldorlarga yerni ma’lum xizmat muddatga berishlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mo‘g‘ullar davrida Xorazm ikkiga bo‘lingan bo‘lib, markazi … (a) bo‘lgan Shimoliy Xorazm Oltin O‘rda tarkibiga, markazi … (b) bo‘lgan Janubiy Xorazm Chig‘atoy ulusiga kirar edi. Nuqtalar o‘rniga mos keladigan tegishli javobni belgilang.\n1. Hazorasp; 2. Kat qal’asi; 3. Qo‘ng‘irot; 4. Urganch.",
+   "options": [
+    "a-1; b-2",
+    "a-2; b-3",
+    "a-4; b-2",
+    "a-4; b-1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sayfiddin Qutuz yengilish nima ekanligini bilmay kelayotgan mo‘g‘ullarni Ayn-Jalutdagi jangda tor-mor etish orqali tarixda qanday sharafli nomga sazovor bo‘ladi?",
+   "options": [
+    "«Yengilmas Qutuz»",
+    "«Iskandariy soniy»",
+    "«Mo‘g‘ullar g‘olibi»",
+    "«Ayn-Jalut yetakchisi»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushbu me’moriy inshoot qadimgi Eron va Turon me’morchiligida ma’lum bo‘lgan «chortoq» kompozitsiya tipini tashkil qilgan. Binoning qurilishida turli o‘lchamdagi pishgan g‘ishtdan foydalanilgan. Mazkur keltirilgan ma’lumotda qaysi tarixiy yodgorlik haqida aytilgan?",
+   "options": [
+    "Faqihlar madrasasi",
+    "Farjak madrasasi",
+    "Beruniy rasadxonasi",
+    "Somoniy maqbarasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi tarixiy jarayon Arab xalifaligida Abbosiylarning hokimiyat tepasiga kelishlariga imkon beradi?",
+   "options": [
+    "Xalifa lavozimi nasliy merosga aylantirilishi",
+    "Davlat xazinasi va davlat arxivini tashkil etilishi",
+    "Arablarning shimolga siljishlari orqali Puatye jangida mag‘lub bo‘lishlari",
+    "Umaviylarga qarshi bir necha bor xalq qo‘zg‘olonlari bo‘lib o‘tishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alisher Navoiyning qaysi asarida tabiblar va tibbiyot haqidagi fikrlari maxsus bobda berilgan?",
+   "options": [
+    "«Xazoyin ul-maoniy»",
+    "«G‘aroyib us-sig‘ar»",
+    "«Mahbub ul-qulub»",
+    "«Nasoyim ul-muhabbat»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kim o‘z asarida Oqsaroy yodgorligi haqida «Uning toq va ravoqlari ayiq yulduziga yetadi, binobarin, dunyoda unga teng keladigan narsani hech kim hech qachon ko‘rmagan va eshitmagan», deya ta’rif bergan?",
+   "options": [
+    "Nizomiddin Shomiy",
+    "Nizomiy Ganjaviy",
+    "Amir Temur",
+    "Sharafiddin Ali Yazdiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Katolik cherkovida bir vaqtni o‘zida uchta papa hukmronlik qilgan yillar oralig‘ida sodir bo‘lgan voqeani toping.",
+   "options": [
+    "Bursa shahrida birinchi marta kumush tanga zarb etildi",
+    "Chexiya Germaniya imperiyasidan butunlay ajralib, mustaqil davlatga aylandi.",
+    "Ispanlar tomonidan Mayyalar davlati to‘liq bosib olindi.",
+    "Sulton Boyazidning o‘g‘li Mehmed I taxtga chiqdi."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shohrux Mirzo davri bilan bog‘liq tarixiy voqealarni sodir bo‘lgan vaqti bilan moslashtiring.\n1. Abdurazzoq Samarqandiy Hindistonga elchi qilib yuborildi;\n2. Shayx Nuriddin Murshidiy boshchiligida Makkaga Ka’ba ustiga yopinchiq – ka’bapo‘sh jo‘natildi;\n3. Xitoy bilan jami 5 marotaba elchilik almashinuvlari amalga oshirildi.\na. 1444–1445-yillar; b. 1441–1444-yillar; c. 1412–1430-yillar.",
+   "options": [
+    "1-b; 2-a; 3-c",
+    "1-a; 2-b; 3-c",
+    "1-a; 2-c; 3-b",
+    "1-c; 2-b; 3-a"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi bandlar mazmuniga oid yakuniy hukmni aniqlang.\nI. Misrliklar nafaqat oddiy arifmetik hisoblashni, qolaversa, kasrlar, maxrajlar va murakkab hisob-kitoblarni ham bilishgan;\nII. Mesopotamiyada yog‘och va metal kabi xo‘jalik uchun zarur materiallar ko‘p bo‘lgan, ammo don yetishtirilmagan, chorva mollari kam bo‘lgan;\nIII. Bolqon yarimoroli va O‘rta Yer dengizi orollarini o‘z ichiga olgan qadimgi yunon davlatlarining umumiy nomi Qadimgi Yunoniston deb atalgan.",
+   "options": [
+    "I – noto‘g‘ri / II – noto‘g‘ri / III – to‘g‘ri",
+    "I – to‘g‘ri / II – noto‘g‘ri / III – noto‘g‘ri",
+    "I – to‘g‘ri / II – noto‘g‘ri / III – to‘g‘ri",
+    "I – to‘g‘ri / II – to‘g‘ri / III – to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Florensiya Respublikasi oliy organida katta korxonalardan yettita, kichik korxonalardan ikkita vakil saylangan hukumat boshlig‘i adolat bayroqdori bo‘lib hisoblanib, qo‘shinning ham bosh qo‘mondoni edi. Ushbu oliy organ nomini toping.",
+   "options": [
+    "Sinyoriya",
+    "Doj",
+    "Dukat",
+    "Xios"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi sulola davrida Movarounnahr va Xorazmda siyosiy hokimiyat turkiy sulolalarga o‘tishi munosabati bilan sodir bo‘lgan etnik jarayon o‘zbek xalqining shakllanishida yakuniy bosqich bo‘ldi?",
+   "options": [
+    "Somoniylar",
+    "G‘aznaviylar",
+    "Qoraxoniylar",
+    "Safforiylar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "German qabilalarining Qadimgi Rim davlatiga yetkazib bergan mahsulotlarini toping.\n1. oltin va kumush; 2. kahrabo; 3. sopol idishlar; 4. qullar; 5. shisha idishlar; 6. chorva mollari.",
+   "options": [
+    "2, 4, 6",
+    "1, 3, 5",
+    "2, 5, 6",
+    "1, 4, 6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur qurdirgan bog‘lar va ularga tegishli ma’lumotlarni moslashtiring.\n1. Bog‘i Shamol; 2. Bog‘i Chinor; 3. Bog‘i Davlatobod; 4. Bog‘i Baland; 5. Bog‘i Behisht; 6. Bog‘i Dilkusho; 7. Bog‘i Jahonnamo; 8. Bog‘i Maydon.\na) Bu bog‘ Samarqanddan 5 km sharqda, Panjikent yo‘lining o‘ng tomonida (qadimiy Hinduvon qishlog‘i o‘rnida) joylashgan;\nb) Bog‘ devorlariga marmar qoplanib, saxni qora yog‘och va fil suyagidan ishlangan;\nc) Bog‘ Amir Temurning nabirasi Mirzo Ulug‘bek tomonidan yanada obod qilingan;\nd) Bu bog‘ Sohibqironning nabirasi (Mironshohning qizi)ga atab qurilgan;\ne) Amir Temur bu bog‘da zafarli yurishlardan qaytgach, dam olgan, xorijiy elchilarni qabul qilgan;\nf) Bu bog‘ni Sohibqiron Samarqandning g‘arbida suyukli xotini Xayrunnisoga atab qurdirgan;\ng) Bog‘ning hududi juda ham katta bo‘lib, yo‘qolib qolgan ot 6 oydan so‘ng topilgan;\nh) Bu bog‘ni Amir Temur Samarqandning sharqida (Konigilning janubi-g‘arb tarafida hozirgi Qo‘shtamg‘alik tepaligi o‘rnida) barpo qildirgan.",
+   "options": [
+    "1-a; 2-e; 3-d; 4-c; 5-f; 6-h; 7-b; 8-g",
+    "1-e; 2-d; 3-c; 4-a; 5-h; 6-f; 7-g; 8-b",
+    "1-c; 2-g; 3-a; 4-d; 5-f; 6-b; 7-h; 8-e",
+    "1-b; 2-h; 3-e; 4-d; 5-f; 6-a; 7-g; 8-c"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuk shoir Alisher Navoiy «Sab’ai sayyor» dostonining ustozi Abdurahmon Jomiy ta’rifiga bag‘ishlangan bobida qaysi faqih olimni eslab o‘tgan?",
+   "options": [
+    "Husayn Mirzo",
+    "Abu Mansur Moturidiy",
+    "Mahmud Zamaxshariy",
+    "Burhoniddin Marg‘inoniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muhammad al-Xorazmiyning qalamiga mansub asarlarini toping.\n1. «Fazilatli xulqlar»; 2. «Usturlob yasash haqida kitob»; 3. «Yulduzlar jadvali»; 4. «Musiqa haqida kitob»; 5. «Kitob at-Tarix».",
+   "options": [
+    "1, 5",
+    "2, 5",
+    "3, 4",
+    "1, 4"
+   ],
+   "answer": 1
+  }
+ ]
+}
