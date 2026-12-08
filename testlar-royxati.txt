@@ -3334,6 +3334,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz olim10t25  —  10-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 /quiz olim11t25  —  11-sinf · Tarix olimpiadasi (tuman bosqichi, 2025) (30 ta)
 /quiz olim9t26  —  9-sinf · Tarix olimpiadasi (tuman bosqichi, 2026) (30 ta)
+/quiz olim10t26  —  10-sinf · Tarix olimpiadasi (tuman bosqichi, 2026) (30 ta)
 /quiz olim11t26  —  11-sinf · Tarix olimpiadasi (tuman bosqichi, 2026) (30 ta)
 
 🏛 Shaxslar · Davlatlar bo‘yicha shaxslar
