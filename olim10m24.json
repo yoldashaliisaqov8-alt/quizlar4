@@ -225,10 +225,10 @@
   {
    "q": "Avstriya-Vengriya imperiyasining Vengriya qirolligi tarkibiga kiruvchi hududlarini toping\n1. Chexiya; 2. Xorvatiya; 3. Galitsiya; 4. Bukovina; 5. Transilvaniya; 6. Slovakiya; 7. Moraviya.",
    "options": [
-    "1, 2,7",
-    "3, 4,5",
-    "4, 6,7",
-    "2, 5,6"
+    "1, 2, 7",
+    "3, 4, 5",
+    "4, 6, 7",
+    "2, 5, 6"
    ],
    "answer": 3
   },

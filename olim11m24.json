@@ -205,10 +205,10 @@
   {
    "q": "Quyidagi shaxslardan faqat Yunonistonga tegishli bo‘lganini toping\n1. Arrian; 2. Suqrot; 3. Perikl; 4. Plutarx; 5. Menes; 6. Kvint Kursiy Ruf.",
    "options": [
-    "1, 5,6",
-    "1, 2,3",
-    "3, 4,6",
-    "2, 4,5"
+    "1, 5, 6",
+    "1, 2, 3",
+    "3, 4, 6",
+    "2, 4, 5"
    ],
    "answer": 1
   },
