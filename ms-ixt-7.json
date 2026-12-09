@@ -1,0 +1,206 @@
+{
+ "title": "Ixtirolar va san’at asarlari · 7-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Mashhur qoraqalpoq baxshisi (jirov) va hajviy shoir kim?",
+   "options": [
+    "Berdaq",
+    "Kunxo'ja",
+    "Jiyen Jirov",
+    "Ajiniyoz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Go'laxdan issiq havo yer ostidagi kanallar orqali aylantirilgan Bozori kord, Kunjak, Sarrofon hammomlari qayerda joylashgan?",
+   "options": [
+    "Buxoro",
+    "O'ratepa",
+    "Samarqand",
+    "Xiva"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Peshtoqidagi marmar lavhalarga qurilish tarixi she'r bilan bitilgan Xiva madrasasi qaysi?",
+   "options": [
+    "Olloqulixon madrasasi",
+    "Sherg'ozixon madrasasi (Xiva)",
+    "Muhammad Aminxon madrasasi",
+    "Arab Muhammadxon madrasasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi Xitoyda ixtiro qilingan yozuv materiali qaysi?",
+   "options": [
+    "Loy taxtacha",
+    "Mum surkalgan taxtacha",
+    "Papirus",
+    "Qog'oz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sug'd hukmdori Varxuman huzuriga kelgan elchilar va sovg'alar qaysi yodgorlik devoriy rasmlarida tasvirlangan?",
+   "options": [
+    "Tuproqqal'a saroyi",
+    "Afrosiyob devoriy rasmlari (VII asr)",
+    "Varaxsha qasri",
+    "Bolaliktepa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mayyalar birinchilardan bo'lib o'stirgan, urug'i pul vazifasini ham bajargan o'simlik qaysi?",
+   "options": [
+    "Paxta",
+    "Shakarqamish",
+    "Choy",
+    "Kakao"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Avtomobillar, keyinroq samolyotlar paydo bo'lishiga yo'l ochgan ixtiro qaysi?",
+   "options": [
+    "Elektrdvigatel",
+    "Bug' mashinasi",
+    "Benzinda ishlaydigan ichki yonuv dvigateli",
+    "Telegraf"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odamlar va tovarlarni 40 kun ushlab turish — karantin dastlab qaysi mamlakatda joriy etilgan?",
+   "options": [
+    "Italiya",
+    "Angliya",
+    "Xitoy",
+    "Fransiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muhammad al-Xorazmiy yer meridiani darajasini qayerda o'lchagan?",
+   "options": [
+    "Suriyadagi Sinjor tekisligida",
+    "Qohira yaqinidagi orolda",
+    "G'aznada",
+    "Xorazmda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pensilvaniya universitetida yaratilgan katta hajmli elektron hisoblash mashinasi qanday nomlangan?",
+   "options": [
+    "ARPANET",
+    "Vostok",
+    "ENIAC",
+    "Obninsk AES"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kapova g'ori rasmlari qayerda joylashgan?",
+   "options": [
+    "Boshqirdiston (Rossiya)",
+    "Ispaniya",
+    "Eron",
+    "Fransiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sankore madrasasi qaysi mamlakatda joylashgan?",
+   "options": [
+    "Marokash",
+    "Mali",
+    "Misr",
+    "Hindiston"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Jaloliddin Manguberdi» dramasi (1944) muallifi kim?",
+   "options": [
+    "Mahmudxo'ja Behbudiy",
+    "Abdulla Avloniy",
+    "Maqsud Shayxzoda",
+    "Hamza Hakimzoda Niyoziy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Rayhon Beruniy moddalarning solishtirma og'irligini aniqlash usulini ilk bor qayerda kashf etgan?",
+   "options": [
+    "Xorazm (Ma'mun akademiyasi)",
+    "G'azna",
+    "Bag'dod",
+    "Damashq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nyu-Yorkdagi Ozodlik haykalini qaysi haykaltarosh yaratgan?",
+   "options": [
+    "Mikelanjelo Buonarroti",
+    "Ogyust Roden",
+    "Ogyust Bartoldi",
+    "Antonio Kanova"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Poytaxt axboroti» nomli ilk gazeta qaysi mamlakatda paydo bo'lgan?",
+   "options": [
+    "Xitoy",
+    "Vizantiya",
+    "Hindiston",
+    "Yaponiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nurota tizmasidagi Oqchob darasida (1582) band qurdirgan hukmdor kim?",
+   "options": [
+    "Muhammad Shayboniyxon",
+    "Imomqulixon",
+    "Abdullaxon II",
+    "Subhonqulixon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gen muhandisligi asoschilari kimlar?",
+   "options": [
+    "Stenli Kohen, Herbert Boyer",
+    "D. Kilbi, R. Noys",
+    "Lui Paster, Dmitriy Mendeleyev",
+    "N. G. Basov, Ch. Tauns"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi «Podsho tirsagi» nomli yagona uzunlik o'lchovi necha santimetrga teng bo'lgan?",
+   "options": [
+    "60,5 sm",
+    "38,2 sm",
+    "45,0 sm",
+    "52,5 sm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kunsyuy teatri qaysi mamlakatda vujudga kelgan?",
+   "options": [
+    "Turkiya",
+    "Yaponiya",
+    "Xitoy",
+    "Koreya"
+   ],
+   "answer": 2
+  }
+ ]
+}

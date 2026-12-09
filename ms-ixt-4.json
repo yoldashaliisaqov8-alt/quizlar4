@@ -1,0 +1,306 @@
+{
+ "title": "Ixtirolar va san’at asarlari · 4-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qal'a devorlariga yaqinlashtiriladigan harakatlanuvchi (odimlovchi) minora nima deb atalgan?",
+   "options": [
+    "Ra'd",
+    "Barbakan",
+    "Manjaniq",
+    "Mataris"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sulton Husayn Mirzo qurdirgan Moviy masjid qaysi shaharda joylashgan?",
+   "options": [
+    "Buxoro",
+    "Hirot",
+    "Samarqand",
+    "Balx (Afg'oniston)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qizining nomi bilan atalgan «Jenni» mexanik urchug'ini kim ixtiro qilgan?",
+   "options": [
+    "Jon Key",
+    "Jeyms Uatt",
+    "Jeyms Xargrivs",
+    "Edmund Kartrayt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kavkazning Baylakon mavzeidagi Barlos kanalini kim qazdirgan?",
+   "options": [
+    "Amir Temur",
+    "Mirzo Ulug'bek",
+    "Alisher Navoiy",
+    "Shohrux Mirzo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir daraja va daqiqa uchun o'ta aniq sinuslar jadvalini tuzgan olim kim?",
+   "options": [
+    "Al-Xorazmiy",
+    "G'iyosiddin Jamshid Koshiy",
+    "Mirzo Ulug'bek",
+    "Ali Qushchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nil suv sathi va yerning daryodan uzoq-yaqinligiga qarab hosildorlik jadvalini tuzib, Misrda adolatli soliq tizimini yaratgan olim kim?",
+   "options": [
+    "Umar Xayyom",
+    "Ahmad al-Farg'oniy",
+    "Muhammad ibn Muso al-Xorazmiy",
+    "Abu Rayhon Beruniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Po'lat eritishning bessemer usuli qaysi mamlakatda yaratilgan?",
+   "options": [
+    "AQSH",
+    "Angliya",
+    "Italiya",
+    "Fransiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Florensiyadagi Santa Mariya soborining gumbazini qurgan me'mor kim?",
+   "options": [
+    "Yan van Eyk",
+    "Filippo Brunelleski",
+    "Tommazo Mazachcho",
+    "Andrea del Verrokkio"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yagona oltin tanga — darikni muomalaga kiritgan hukmdor kim?",
+   "options": [
+    "Sargon I",
+    "Navuxodonosor II",
+    "Kir II",
+    "Doro I"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qohirada 2007-yilda qaysi buyuk allomaga haykal o'rnatilgan?",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Abu Rayhon Beruniy",
+    "Ibn Sino",
+    "Ahmad Farg'oniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qo'qonda Madrasayi Chalpak va Mohlaroyim madrasasini bino ettirgan shaxs kim?",
+   "options": [
+    "Uvaysiy",
+    "Gavharshodbegim",
+    "Guli",
+    "Nodira"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Radio signallarni uzoq masofaga uzatuvchi qurilma patentini olgan ixtirochi kim?",
+   "options": [
+    "Nikola Tesla",
+    "Aleksandr Popov",
+    "Guglielmo Markoni",
+    "Tomas Edison"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Unumdorlikni 40 martaga oshirgan mexanik to'quv dastgohini kim ixtiro qilgan?",
+   "options": [
+    "Edmund Kartrayt",
+    "Jeyms Xargrivs",
+    "Jeyms Uatt",
+    "Jon Key"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimyoviy elementlarning davriy jadvalini yaratgan olim kim?",
+   "options": [
+    "Dmitriy Mendeleyev",
+    "Antuan Lavuaze",
+    "Lui Paster",
+    "Maks Plank"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "G'ildirak va dastlabki aravalar qaysi davrda paydo bo'lgan?",
+   "options": [
+    "Ilk paleolit",
+    "Mezolit",
+    "Bronza davri",
+    "Neolit"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shakarqamishdan shakar olish dastlab qaysi mamlakatda kashf etilgan?",
+   "options": [
+    "Peru",
+    "Yaponiya",
+    "Xitoy",
+    "Hindiston"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuk Karl saroyida qo'shiqchilar xorini tuzish uchun qayerdan taniqli qo'shiqchilarni taklif etgan?",
+   "options": [
+    "Irlandiyadan",
+    "Italiyadan",
+    "Vizantiyadan",
+    "Ispaniyadan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi Rimda ko'p qavatli ko'prikka o'xshash, tog' buloqlaridan suv olib keluvchi inshoot nima deb atalgan?",
+   "options": [
+    "Chig'ir",
+    "Akveduk",
+    "Termalar",
+    "Mozaika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mis to'plari haqida M. Bekchurin hayrat bilan yozgan qurol ustaxonasi qayerda bo'lgan?",
+   "options": [
+    "O'ratepa",
+    "Xiva",
+    "Buxoro",
+    "Samarqand"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rassom va me'morlar uchun qo'llanma bo'lgan «Ilohiy nisbat to'g'risida» asari muallifi kim?",
+   "options": [
+    "Luka Pacholi",
+    "Rojer Bekon",
+    "Leonardo da Vinchi",
+    "Iogann Gutenberg"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XIX asr oxiridagi Amerika (AQSH) tasviriy san'atining buyuk ijodkorlaridan biri kim?",
+   "options": [
+    "Diyego Rivera",
+    "Xose Orosko",
+    "David Sikeyros",
+    "Jeyms Uistler"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "To'qish jarayonini 2 marta tezlashtirgan to'quv dastgohi (uchar moki) ixtirochisi kim?",
+   "options": [
+    "Jeyms Uatt",
+    "Jeyms Xargrivs",
+    "Jon Key",
+    "Edmund Kartrayt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1397-yili Kiotoda uch qavatli yog'och saroy — Oltin pavilyonni kim qurdirgan?",
+   "options": [
+    "Syogun Asikaga Yoshimitsu",
+    "Syogun Minamoto Yoritomo",
+    "Tokugava Iyeyasu",
+    "Oda Nobunaga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Rimda villalar devoriga xom suvoqqa ishlangan rasmlar qanday atalgan?",
+   "options": [
+    "Miniatyura",
+    "Mozaika",
+    "Freska",
+    "Ikona"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xristofor Kolumb 1492-yilda 70 kunlik suzishdan so'ng birinchi bo'lib qaysi orolga yetib keldi?",
+   "options": [
+    "Gaiti",
+    "San Salvador",
+    "Yamayka",
+    "Kuba"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Dorilar retseptini tuzish va tayyorlash usullari haqidagi «Dori tayyorlash san'ati» asari muallifi kim?",
+   "options": [
+    "G'iyosiddin Jamshid Koshiy",
+    "Burhoniddin Nafis Kirmoniy",
+    "Tojiddin Hakim",
+    "Ibn Sino"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1882-yilgi farmoni bilan Xorazm maqomlarini xalqning daxlsiz mulki deb e'lon qilgan Xiva xoni kim?",
+   "options": [
+    "Muhammad Rahimxon II (Feruz)",
+    "Sayid Abdulahadxon",
+    "Xudoyorxon",
+    "Asfandiyorxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kabuki teatri qaysi mamlakatda vujudga kelgan?",
+   "options": [
+    "Angliya",
+    "Yaponiya",
+    "Koreya",
+    "Xitoy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ostiga «Yevropa xaloskoriga» deb yozilgan Amir Temurning oltin haykalchasi qaysi mamlakatda yaratilgan?",
+   "options": [
+    "Fransiya",
+    "Germaniya",
+    "Ispaniya",
+    "Angliya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Buyuk Temur» sahna asari qaysi mamlakatda yaratilgan?",
+   "options": [
+    "Fransiya",
+    "Angliya",
+    "Ispaniya",
+    "Germaniya"
+   ],
+   "answer": 1
+  }
+ ]
+}

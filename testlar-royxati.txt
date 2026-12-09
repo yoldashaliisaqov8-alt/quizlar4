@@ -3419,3 +3419,12 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-ins-5  —  Inshootlar va sug‘orish tarmoqlari · 5-variant (30 ta)
 /quiz ms-ins-6  —  Inshootlar va sug‘orish tarmoqlari · 6-variant (30 ta)
 /quiz ms-ins-7  —  Inshootlar va sug‘orish tarmoqlari · 7-variant (20 ta)
+
+💡 Ixtirolar va san’at asarlari (6–11-sinf)
+/quiz ms-ixt-1  —  Ixtirolar va san’at asarlari · 1-variant (30 ta)
+/quiz ms-ixt-2  —  Ixtirolar va san’at asarlari · 2-variant (30 ta)
+/quiz ms-ixt-3  —  Ixtirolar va san’at asarlari · 3-variant (30 ta)
+/quiz ms-ixt-4  —  Ixtirolar va san’at asarlari · 4-variant (30 ta)
+/quiz ms-ixt-5  —  Ixtirolar va san’at asarlari · 5-variant (30 ta)
+/quiz ms-ixt-6  —  Ixtirolar va san’at asarlari · 6-variant (30 ta)
+/quiz ms-ixt-7  —  Ixtirolar va san’at asarlari · 7-variant (20 ta)
