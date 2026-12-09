@@ -1,0 +1,256 @@
+{
+ "title": "Tarixiy davlatlar · 7-sinf: Jahon tarixi",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Qadimgi german qabilalari Rim imperiyasi hududiga kirib, o'z davlatlarini tuzdilar. Alarix boshchiligida 410-yilda Rimni egalladilar. Ispaniya va Janubiy Galliyada qirollik tuzishdi. Keyinchalik arablar tomonidan siqib chiqarildi.»",
+   "options": [
+    "Vestgotlar qirolligi",
+    "Kiyev Rusi",
+    "Vizantiya imperiyasi",
+    "Angliya qirolligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Italiyada Teodorix boshchiligida tashkil topgan german qirolligi. Poytaxti Ravenna edi. Rim huquqi va madaniyatini saqlashga harakat qilgan. VI asrda Vizantiya tomonidan tugatilgan.»",
+   "options": [
+    "Vandallar davlati",
+    "Qurdoba amirligi (al-Andalus)",
+    "Franklar davlati",
+    "Ostgotlar qirolligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Shimoliy Afrikada Karfagen o'rnida tashkil topgan german davlati. 455-yilda Rimni talagan. Dengiz qaroqchiligi bilan shug'ullangan. 534-yilda Vizantiya tomonidan tugatilgan.»",
+   "options": [
+    "Dehli sultonligi",
+    "Vandallar davlati",
+    "Chexiya davlati",
+    "Mo'g'ullar imperiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«568-yildan Shimoliy Italiyada hukmronlik qilgan german qabilalari davlati. Poytaxti Pavia bo'lgan. Italiya hududi siyosiy jihatdan bo'lingan. 774-yilda Buyuk Karl tomonidan bo'ysundirilgan.»",
+   "options": [
+    "Dehli sultonligi",
+    "Vestgotlar qirolligi",
+    "Xarsha imperiyasi",
+    "Langobardlar qirolligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Shimoliy Galliyada Meroveylar urug'idan Xlodvig asos solgan (486-yilda Suasson yaqinida Rim qo'shinini yengdi). Xlodvig 496-yil atrofida xristianlikni qabul qildi. Karl Martell 732-yilda arablarni Puate yaqinida to'xtatdi. 800-yilda Buyuk Karl imperator deb e'lon qilindi, 843-yilda Verden shartnomasi bilan imperiya uch qismga bo'lindi.»",
+   "options": [
+    "Ostgotlar qirolligi",
+    "Qurdoba amirligi (al-Andalus)",
+    "Chexiya davlati",
+    "Franklar davlati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Britaniya hududida anglo-saksonlar yetti qirollik tuzgan. Keyinchalik daniyaliklar hujumi va Alfred Buyuk qarshiligi bo'lgan. 1066-yilda Normandiya gersogi Vilgelm Gastings jangida g'alaba qozonib Angliyani egalladi. \"Anglosakson solnomasi\" shu davrda tuzilgan.»",
+   "options": [
+    "Buyuk Moraviya davlati",
+    "Polsha davlati",
+    "Chexiya davlati",
+    "Angliya qirolligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«962-yilda Otton I imperator deb e'lon qilingan, Germaniya va Italiyaning bir qismini qamragan. Papa bilan hokimiyat uchun uzoq kurash olib borgan. Katolik cherkovi homiyligida bo'lgani uchun \"muqaddas\" deb atalgan. 1806-yilgacha mavjud bo'lib, Napoleon tomonidan tugatilgan.»",
+   "options": [
+    "Lotin imperiyasi",
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Muqaddas Rim imperiyasi",
+    "Sung imperiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Rim imperiyasining sharqiy davomi, poytaxti Konstantinopol. Yustinian I (527–565) davrida eng qudratli bo'lib, Rim huquqi to'planib, Ayasofya qurilgan. Pravoslav xristianlik rasmiy din bo'lgan. 1453-yilda Usmoniylar Konstantinopolni egallagach, tugagan.»",
+   "options": [
+    "Vizantiya imperiyasi",
+    "Lotin imperiyasi",
+    "Buyuk Moraviya davlati",
+    "Muqaddas Rim imperiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«IX asr boshida hozirgi Chexiya hududida vujudga kelgan. Knyaz xristianlikni nemis yepiskopidan qabul qilgan. 863-yilda Kirill va Mefodiy kelib, slavyan alifbosini yaratdi. Injil slavyan tiliga tarjima qilindi.»",
+   "options": [
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Buyuk Moraviya davlati",
+    "Bolgariya podsholigi",
+    "Kiyev Rusi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Buyuk Moraviya o'rnida shakllangan. Qirol hokimiyati kuchayib, XIII asrda Yevropadagi eng kuchli davlatlardan biriga aylandi. Praga yirik markaz bo'lgan. Muqaddas Rim imperiyasi bilan yaqin aloqada bo'lgan.»",
+   "options": [
+    "Qurdoba amirligi (al-Andalus)",
+    "Vestgotlar qirolligi",
+    "Bolgariya podsholigi",
+    "Chexiya davlati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«X asr o'rtalarida vujudga kelgan. Knyaz Meshko I 966-yilda xristianlikni nemis yepiskoplaridan qabul qildi. 1000-yilda Polsha cherkovi arxiyepiskoplik rutbasini olib, nemis cherkovidan mustaqil bo'ldi. Keyinchalik Litva bilan yaqinlashgan.»",
+   "options": [
+    "Guptalar imperiyasi",
+    "Vizantiya imperiyasi",
+    "Polsha davlati",
+    "Buyuk Moraviya davlati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Bulg'orlar slavyanlar bilan aralashib ketgan, Vizantiya ta'sirida xristianlikni qabul qilgan. Podsho Simeon (893–927) davrida Vizantiya bilan muvaffaqiyatli urushlar olib borgan. XI asr boshida zaiflashib, 1018-yilda Vizantiyaga qaram bo'lib qoldi. 1187-yilda Ikkinchi Bolgariya podsholigi tuzildi.»",
+   "options": [
+    "Mo'g'ullar imperiyasi",
+    "Buyuk Moraviya davlati",
+    "Bolgariya podsholigi",
+    "Vizantiya imperiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«882-yilda knyaz Oleg Kiyevni egallab, Ryurikning davomchisi sifatida asos soldi. 988-yilda Vladimir xristianlikni qabul qildi. Yaroslav Dono davrida eng gullagan, \"Russkaya Pravda\" qonunlari tuzilgan. XII asrdan mayda knyazliklarga bo'linib, 1240-yilda mo'g'ullar Kiyevni egalladi.»",
+   "options": [
+    "Dehli sultonligi",
+    "Vestgotlar qirolligi",
+    "Muqaddas Rim imperiyasi",
+    "Kiyev Rusi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«756-yilda Abbosiylar xalifaligidan ajralib chiqqan Pireney yarimorolidagi musulmon davlati. Poytaxti Qurdoba (Kordova) bo'lgan. Qurdoba jome masjidi va kutubxonasi mashhur. Keyinchalik kichik amirliklarga bo'linib ketgan.»",
+   "options": [
+    "Qurdoba amirligi (al-Andalus)",
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Tan imperiyasi (Xitoy)",
+    "Ko'niya (Rum) sultonligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Kichik Osiyoda saljuqiylar tashkil etgan. Ko'niya, Qaysari va Sivas hunarmandchilik hamda savdo markazlari bo'lgan. 1071-yilda Mansikert jangida Vizantiyani mag'lub etgan. Mo'g'ullar tomonidan zaiflashtirilgan.»",
+   "options": [
+    "Ko'niya (Rum) sultonligi",
+    "Chexiya davlati",
+    "Polsha davlati",
+    "Ostgotlar qirolligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«1099-yilda I salib yurishi natijasida Falastinda tashkil etilgan. Salibchilar Quddusni egallab, davlat va ritsarlik ordenlarini barpo qilgan. Musulmonlar bilan uzluksiz urushlar olib borilgan. 1187-yilda Salohiddin Quddusni qaytarib oldi.»",
+   "options": [
+    "Qurdoba amirligi (al-Andalus)",
+    "Quddus qirolligi",
+    "Vestgotlar qirolligi",
+    "Ostgotlar qirolligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«1204-yilda IV salib yurishi ishtirokchilari Konstantinopolni bosib olib tashkil etgan. Lotinlar Vizantiya yerlarini to'liq bo'ysundira olmagan. Imperiya mayda knyazliklarga bo'linib ketgan. 1261-yilda Vizantiya imperiyasi qayta tiklangan.»",
+   "options": [
+    "Langobardlar qirolligi",
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Lotin imperiyasi",
+    "Franklar davlati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Chingizxon 1206-yilda qurultoyda Temuchin Chingizxon deb e'lon qilindi. \"Yasa\" qonunlari tuzilib, qo'shin o'nlik tizimda tashkil etildi. 1219–1221-yillarda Xorazmshohlar davlatini bosib oldi. Imperiya ulus va xonliklarga bo'linib ketdi.»",
+   "options": [
+    "Mo'g'ullar imperiyasi",
+    "Vestgotlar qirolligi",
+    "Sung imperiyasi",
+    "Chexiya davlati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«IV–VI asrlarda Hindistonda hukmronlik qilgan. Chandragupta va Samudragupta yirik hukmdorlar edi. Fan, san'at va adabiyot rivojlangan; nol tushunchasi shu davrda keng tarqalgan. Hunn qabilalari hujumi bilan inqirozga yuz tutgan.»",
+   "options": [
+    "Quddus qirolligi",
+    "Guptalar imperiyasi",
+    "Ostgotlar qirolligi",
+    "Lotin imperiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«VII asr boshida Kanudja rojasi Xarsha (606–647) asos solgan. Hudud Gang vodiysi bo'ylab sharqiy Panjobdan Bengaliya qo'ltig'igacha cho'zilgan. Xarsha fan va adabiyotni qo'llab-quvvatlagan. Uning o'limidan keyin imperiya parchalanib ketgan.»",
+   "options": [
+    "Angliya qirolligi",
+    "Vizantiya imperiyasi",
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Xarsha imperiyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«1206-yilda Qutbiddin Aybak asos solgan, Shimoliy Hindistonda. Qutb Minor shu davr yodgorligi. Xiljiylar va Tug'luqiylar sulolalari hukmronlik qilgan. 1398-yilda Amir Temur Dehlini egalladi, 1526-yilda Bobur tomonidan tugatilgan.»",
+   "options": [
+    "Kiyev Rusi",
+    "Dehli sultonligi",
+    "Vandallar davlati",
+    "Bolgariya podsholigi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«VII–X asrlarda hukmronlik qilgan sulola. Poytaxti Chanan bo'lgan, davlat \"Osmonosti imperiyasi\" deb atalgan. Ipak, chinni va qog'oz ishlab chiqarilgan. Tan davrida she'riyat (Li Bo, Du Fu) gullagan.»",
+   "options": [
+    "Mo'g'ullar imperiyasi",
+    "Muqaddas Rim imperiyasi",
+    "Tan imperiyasi (Xitoy)",
+    "Qurdoba amirligi (al-Andalus)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«960-yilda tashkil topgan, shimolda ko'chmanchilar bosimi ostida bo'lgan. Barut, kompas va bosma kitob ixtiro qilindi. Shaharlar va savdo rivojlandi. XIII asrda mo'g'ullar bosib olgan.»",
+   "options": [
+    "Bolgariya podsholigi",
+    "Franklar davlati",
+    "Sung imperiyasi",
+    "Yaponiya (Yamato davlati va syogunlik)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Afsonaviy Tangun poytaxti Pxenyan bo'lgan Choson qirolligini barpo etgan. Keyinchalik Koguryo, Pekche va Silla qirolliklariga bo'lingan. 668-yilda Tan sulolasi Koguryoni bosib oldi, Silla yarimorolni birlashtirdi. Keyin Koryo davlati tuzildi.»",
+   "options": [
+    "Mo'g'ullar imperiyasi",
+    "Langobardlar qirolligi",
+    "Koreya qirolliklari (Choson, Koguryo, Pekche, Silla)",
+    "Kiyev Rusi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi tarixiy ma'lumotlar qaysi davlatga (sulola / tuzilmaga) tegishli?\n«Yamato davlati asosida shakllangan imperator hokimiyati. Xeyan davrida madaniyat gullagan. 1192-yildan hokimiyat syogunlar qo'liga o'tgan. Samuraylar tabaqasi shakllandi.»",
+   "options": [
+    "Langobardlar qirolligi",
+    "Vandallar davlati",
+    "Yaponiya (Yamato davlati va syogunlik)",
+    "Dehli sultonligi"
+   ],
+   "answer": 2
+  }
+ ]
+}
