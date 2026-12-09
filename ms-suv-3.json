@@ -1,0 +1,256 @@
+{
+ "title": "Suv inshootlari (darsliklar bo‘yicha) · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Farg'ona vodiysidagi Namangan yangi arig'i, Chinobod arig'i, Andijonsoy, Marg'ilonsoy va Ulug'nor qaysi davlat davrida barpo etilgan?",
+   "options": [
+    "Buxoro amirligi",
+    "Xiva xonligi",
+    "Qo'qon xonligi",
+    "Temuriylar davlati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur qurdirgan Barlos kanalining uzunligi necha farsax (60–70 km) bo'lgan?",
+   "options": [
+    "20 farsax",
+    "10 farsax",
+    "3 farsax",
+    "5 farsax"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XV asr oxirida Alisher Navoiy tashabbusi bilan Tus viloyatidan Mashhadga suv keltirgan suv ombori va kanal qanday nomlangan?",
+   "options": [
+    "Turuqband",
+    "Bandi amir",
+    "Hovuzixon",
+    "Sultonband"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi inshoot turi bo'yicha gidroelektr stansiyasi (GES) hisoblanadi?",
+   "options": [
+    "Ulug'nahr",
+    "Turuqband",
+    "Farhod GESi",
+    "Sultonband"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XI asrda Samarqand suv ayirg'ichini mehmonxona, karvonsaroy, hammom va uzumzor bilan birga vaqf qilgan hukmdor kim?",
+   "options": [
+    "Ibrohim Tamg'achxon",
+    "Mahmud G'aznaviy",
+    "Mirzo Ulug'bek",
+    "Muhammad Shayboniyxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur qurdirgan qaysi kanalda kemalar ham qatnay olgan?",
+   "options": [
+    "Barlos kanali",
+    "Angor kanali",
+    "Eski Anhor kanali",
+    "Qorabog' kanali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XI asr boshida Hindistondan olib kelingan o'ljalar hisobiga G'azna shahrida ulkan suv to'g'onini kim qurdirgan?",
+   "options": [
+    "Ibrohim Tamg'achxon",
+    "Mahmud G'aznaviy",
+    "Amir Temur",
+    "Abdullaxon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Toshkent vohasidagi Zog'ariq (Zovariq) kanali qaysi davrda bunyod etilgan?",
+   "options": [
+    "IX–X asrlar — Somoniylar davri",
+    "V asr — Eftaliylar davri",
+    "XVI asr — Shayboniylar davri",
+    "XIV asr — Amir Temur davri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qo'qon xonligida barpo etilgan Shahrixonsoy arig'i qaysi daryolardan suv olgan?",
+   "options": [
+    "Amudaryo va Zarafshondan",
+    "So'x va Isfara daryolaridan",
+    "Norin va Qoradaryodan",
+    "Chirchiq va Ohangaron daryolaridan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qashqadaryo viloyatidagi Eski Anhor kanali Amir Temurning qaysi g'alabasi sharafiga qurdirilgan?",
+   "options": [
+    "Sulton Boyazid ustidan qozonilgan g'alaba (1402)",
+    "To'xtamishxon ustidan qozonilgan g'alaba (1395)",
+    "Ilyosxo'ja ustidan qozonilgan g'alaba (1365)",
+    "Sulton Mahmud ustidan qozonilgan g'alaba (1398)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi inshoot turi bo'yicha to'g'on hisoblanadi?",
+   "options": [
+    "Eri kanali",
+    "Eski Anhor",
+    "Zog'ariq",
+    "Bandi amir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur davrida Xurosondagi tanazzulga uchragan dehqonchilikni tiklash uchun Murg'ob vodiysida nechta kanal qazdirilgan?",
+   "options": [
+    "20 ta kanal",
+    "5 ta kanal",
+    "10 ta kanal",
+    "50 ta kanal"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tarixiy shahar ichida IX–X asrlarda bog', kanallar va bir qancha hovuzlar mavjud bo'lgan?",
+   "options": [
+    "Buxoro",
+    "Axsikent (Farg'ona)",
+    "G'azna",
+    "Marv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mil. avv. I ming yillikda Amudaryodan chiqarilgan qadimgi Xorazm kanallarining uzunligi necha kilometrga yetgan?",
+   "options": [
+    "40–50 km",
+    "10–15 km",
+    "120–150 km",
+    "80–100 km"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Abdullaxon II davrida Amudaryodan qayergacha ariq chiqarilgan?",
+   "options": [
+    "Chorjo'ygacha",
+    "Orol dengizigacha",
+    "Xivagacha",
+    "Termizgacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi davlatda XVII–XVIII asrlarda ichki savdoni kengaytirish uchun davlat tomonidan yo'l, ko'prik va kanallar qurilgan?",
+   "options": [
+    "Yaponiya",
+    "Misr",
+    "Koreya",
+    "Fransiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi inshoot turi bo'yicha anhor hisoblanadi?",
+   "options": [
+    "Sultonband",
+    "Obirahmat",
+    "Hovuzixon",
+    "Abdullaxon bandi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Murg'ob daryosidagi Sultonband bosh to'g'oni qaysi shahar va vodiyni suv bilan ta'minlagan?",
+   "options": [
+    "Tus",
+    "Balx",
+    "Marv",
+    "Hirot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur davrida Sirdaryo va Ohangaron kanallaridan tashqari qaysi hududlarda sug'orish ishlari olib borilgan?",
+   "options": [
+    "Xiva, Urganch, Qo'ng'irotda",
+    "Marv, Nishopur, Tusda",
+    "Toshkent, Chimkent, Sayramda",
+    "Buxoro, Samarqand, Shahrisabz, Farg'onada"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Misrda sug'orish kanallari qaysi yillarda keng miqyosda qurilgan?",
+   "options": [
+    "1800–1810-yillar",
+    "1920–1930-yillar",
+    "1860–1870-yillar",
+    "1750–1760-yillar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1868–1871-yillarda qazilgan, Farg'ona vodiysidagi eng katta sug'orish arig'i qaysi?",
+   "options": [
+    "Marg'ilonsoy",
+    "Shahrixonsoy arig'i",
+    "Andijonsoy",
+    "Ulug'nahr arig'i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi ariq Zarafshon daryosini Sangzor daryosi bilan tutashtirgan?",
+   "options": [
+    "Zog'ariq",
+    "Afshona arig'i",
+    "Yangiariq",
+    "Tuyatortar arig'i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi inshoot 6-sinf tarix darsligida tilga olingan?",
+   "options": [
+    "Farhod GESi",
+    "Ulug'nahr arig'i",
+    "Qadimgi Xorazm kanallari",
+    "Eri kanali"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XVII–XVIII asrlarda Angliyada kemalar qatnaydigan kanallar nima maqsadda qazilgan?",
+   "options": [
+    "Savdo manfaatlari uchun",
+    "GESlar qurish uchun",
+    "Mudofaa inshooti sifatida",
+    "Ichimlik suvi zahirasi uchun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "V asrda Chirchiq daryosidan chiqarilgan, Toshkent vohasidagi eng yirik sug'orish tarmoqlaridan biri qaysi?",
+   "options": [
+    "Shahrixonsoy",
+    "Bo'zsuv",
+    "Tuyatortar",
+    "Darg'om"
+   ],
+   "answer": 1
+  }
+ ]
+}

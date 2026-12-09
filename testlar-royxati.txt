@@ -3419,6 +3419,10 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-ins-5  —  Inshootlar va sug‘orish tarmoqlari · 5-variant (30 ta)
 /quiz ms-ins-6  —  Inshootlar va sug‘orish tarmoqlari · 6-variant (30 ta)
 /quiz ms-ins-7  —  Inshootlar va sug‘orish tarmoqlari · 7-variant (20 ta)
+/quiz ms-suv-1  —  Suv inshootlari (darsliklar bo‘yicha) · 1-variant (25 ta)
+/quiz ms-suv-2  —  Suv inshootlari (darsliklar bo‘yicha) · 2-variant (25 ta)
+/quiz ms-suv-3  —  Suv inshootlari (darsliklar bo‘yicha) · 3-variant (25 ta)
+/quiz ms-suv-4  —  Suv inshootlari (darsliklar bo‘yicha) · 4-variant (25 ta)
 
 💡 Ixtirolar va san’at asarlari (6–11-sinf)
 /quiz ms-ixt-1  —  Ixtirolar va san’at asarlari · 1-variant (30 ta)

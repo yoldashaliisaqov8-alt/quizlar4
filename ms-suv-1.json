@@ -1,0 +1,256 @@
+{
+ "title": "Suv inshootlari (darsliklar bo‘yicha) · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jo'yi arziz buzib tashlangach, Samarqand shahri qanday ahvolga tushib qolgan?",
+   "options": [
+    "Shahar aholisi ko'paygan",
+    "Qal'a devorlari mustahkamlangan",
+    "Suv toshqini va suvsizlikdan taslim bo'lgan",
+    "Dushman hujumi qaytarilgan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi kanal AQSHda Buyuk ko'llar va Gudzon daryosini bog'laydi?",
+   "options": [
+    "Buyuk kanal",
+    "Suvaysh kanali",
+    "Eri kanali",
+    "Barlos kanali"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XIII asr boshida Chingizxon buzdirgan Sultonband to'g'oni qaysi hukmdor davrida qayta tiklangan?",
+   "options": [
+    "Husayn Boyqaro",
+    "Shohrux",
+    "Abdullaxon II",
+    "Amir Temur"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1875-yilda Misr hukumati Suvaysh kanali aksiyalarining 45 foizini qaysi davlatga sotgan?",
+   "options": [
+    "Angliyaga",
+    "Fransiyaga",
+    "Rossiyaga",
+    "Germaniyaga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XVII–XVIII asrlarda Fransiyada davlat tomonidan yo'l, ko'prik va kanallar qurilishi nimaga olib kelgan?",
+   "options": [
+    "Ichki savdoning kengayishiga",
+    "Aholining shaharlardan ko'chib ketishiga",
+    "Dehqonchilikning qisqarishiga",
+    "Dengiz floti inqiroziga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi anhor bo'yida Ulug'bek rasadxonasi qurilgan?",
+   "options": [
+    "Eski Anhor",
+    "Misr anhorlari",
+    "Baqtriya anhorlari",
+    "Obirahmat anhori"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1582-yilda Nurotadagi Oqchob darasida (Beklarsoy) Abdullaxon II qurdirgan mashhur to'g'on qanday ataladi?",
+   "options": [
+    "Abdullaxon bandi",
+    "Bandi amir",
+    "Turuqband",
+    "Sultonband"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suvaysh kanali ochilgach, Yevropadan Osiyoga boradigan dengiz yo'li necha ming kilometrga qisqargan?",
+   "options": [
+    "15 ming km ga",
+    "2 ming km ga",
+    "8 ming km ga",
+    "20 ming km ga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XVI asrda Abdullaxon II tomonidan Murg'ob vohasida bunyod etilgan suv ombori qanday nomlangan?",
+   "options": [
+    "Bandi amir",
+    "Turuqband",
+    "Hovuzixon",
+    "Sultonband"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1428–1429-yillarda Ulug'bek rasadxonasi Samarqandning Ko'hak tepaligida qaysi anhor bo'yida qurilgan?",
+   "options": [
+    "Darg'om kanali",
+    "Obirahmat anhori",
+    "Jo'yi arziz",
+    "Angor kanali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi kanal O'rta Yer dengizi va Qizil dengizni bog'laydi?",
+   "options": [
+    "Suvaysh kanali",
+    "Eri kanali",
+    "Buyuk kanal",
+    "Qorabog' kanali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi mamlakatda Qirol Yeongjo (1725–1776) to'g'onlar, suv omborlari va don omborlarini tashkil etgan?",
+   "options": [
+    "Vyetnam",
+    "Yaponiya",
+    "Koreya",
+    "Xitoy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi inshoot turi bo'yicha suv ombori hisoblanadi?",
+   "options": [
+    "Bo'zsuv",
+    "Darg'om",
+    "Akveduk",
+    "Hovuzixon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi inshoot Meksikadagi Tenochtitlan shahrida barpo etilgan?",
+   "options": [
+    "Eri kanali",
+    "Rim akveduklari",
+    "Asteklar to'g'onlari va kanallari",
+    "Buyuk kanal"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi suv inshooti 10-sinf O'zbekiston tarixi darsligida tilga olingan?",
+   "options": [
+    "Qorabog' kanali",
+    "Farhod GESi",
+    "Hovuzixon",
+    "Darg'om kanali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hukmdor Xiva xonligida XVII asrda Tuk qal'asi arig'ini qazdirgan?",
+   "options": [
+    "Arab Muhammadxon",
+    "Olloqulixon",
+    "Abulg'oziy Bahodirxon",
+    "Muhammad Rahimxon II"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "AQSHda G'arbni o'zlashtirish bilan birga temiryo'l, yo'l, port va kanallar qaysi voqeadan keyin jadal qurilgan?",
+   "options": [
+    "Ispaniya–Amerika urushidan keyin",
+    "Fuqarolar urushidan (1861–1865) keyin",
+    "Birinchi jahon urushidan keyin",
+    "Mustaqillik urushidan (1775–1783) keyin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi to'g'on Nurota tizmasidagi Beklarsoy (Oqchob darasi)da qurilgan?",
+   "options": [
+    "Sultonband",
+    "Abdullaxon bandi",
+    "Bandi amir",
+    "G'azna suv to'g'oni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XVI asr boshida Zarafshonning Oqdaryo va Qoradaryoga ayrilish joyida suvtaqsimlagich qurdirgan hukmdor kim?",
+   "options": [
+    "Ubaydullaxon",
+    "Abdullaxon II",
+    "Muhammad Shayboniyxon",
+    "Subhonqulixon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abdullaxon II davrida Zarafshon suvini Jizzax vohasiga (Sangzor bilan tutashtirib) olib borgan ariq qaysi?",
+   "options": [
+    "Ulug'nahr arig'i",
+    "Tuyatortar arig'i",
+    "Zog'ariq",
+    "Angor kanali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yaponiyada 1716–1745-yillarda sug'orish inshootlari tizimini takomillashtirgan hukmdor kim?",
+   "options": [
+    "Syogun Yosimune",
+    "Tokugava Iyeyasu",
+    "Oda Nobunaga",
+    "Asikaga Yoshimitsu"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Baqtriya shaharlari va qo'rg'onlari atrofidagi anhor va ariqlar qaysi davrga oid?",
+   "options": [
+    "Mil. avv. I ming yillik",
+    "Mil. avv. III ming yillik",
+    "Milodiy V asr",
+    "Milodiy IX–X asrlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Zog'ariq, Bo'zsuv va Darg'om kanallari qaysi asrda barpo etilgan?",
+   "options": [
+    "XIII asrda",
+    "V asrda",
+    "I asrda",
+    "X asrda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xiva xonligida Ichan qal'a atrofidagi kanal qaysi daryodan chiqarilgan va qanday vazifani bajargan?",
+   "options": [
+    "Zarafshondan; tegirmonlarni aylantirishni",
+    "Sirdaryodan; savdo kemalari qatnovini",
+    "Amudaryodan; mudofaa vazifasini",
+    "Chirchiqdan; ichimlik suvi yetkazishni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chirchiq–Bo'zsuv GESlar kaskadi qachon barpo etilgan?",
+   "options": [
+    "XX asr 30-yillari",
+    "XX asr 60-yillari",
+    "XIX asr oxiri",
+    "XXI asr boshlari"
+   ],
+   "answer": 0
+  }
+ ]
+}

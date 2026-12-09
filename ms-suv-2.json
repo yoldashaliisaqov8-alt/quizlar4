@@ -1,0 +1,256 @@
+{
+ "title": "Suv inshootlari (darsliklar bo‘yicha) · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "XII–XVI asrlarda Tenochtitlan (Meksika) shahrida ko'l suvi iste'molga yaroqsiz bo'lgani uchun toshdan suvo'tkazgich va kanallar qurgan xalq qaysi?",
+   "options": [
+    "Inklar",
+    "Mayyalar",
+    "Olmeklar",
+    "Asteklar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sultonband to'g'oni qaysi daryoda qurilgan edi?",
+   "options": [
+    "Araks daryosi",
+    "Balxob daryosi",
+    "Murg'ob daryosi",
+    "Amudaryo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1220-yillarda Chingizxon buzdirgan Bandi amir to'g'oni qaysi daryoda joylashgan edi?",
+   "options": [
+    "Araks daryosi",
+    "Murg'ob daryosi",
+    "Zarafshon daryosi",
+    "Balxob daryosi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi suv inshooti 8-sinf O'zbekiston tarixi darsligida tilga olingan?",
+   "options": [
+    "Jo'yi arziz",
+    "Farhod GESi",
+    "Bo'zsuv kanali",
+    "Tuyatortar arig'i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Buxoro amirligi davrida Darg'om suvayirg'ich-to'g'oni qachon qayta tiklangan?",
+   "options": [
+    "XVII asr 20-yillari",
+    "XIX asr 70-yillari",
+    "XVIII asr 50-yillari",
+    "XVI asr oxiri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1865-yilda Toshkentni egallash chog'ida Chirchiq daryosidagi to'g'onni buzdirgan rus generali kim?",
+   "options": [
+    "Skobelev",
+    "Perovskiy",
+    "Chernyayev",
+    "Kaufman"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XVIII–XIX asrlarda qoraqalpoqlar yaratgan qaysi inshootlar «Qoraqalpoq ajdodlari qahramonona mehnatining xotirasi» deb e'tirof etilgan?",
+   "options": [
+    "Darg'om va Angor kanallari",
+    "Bo'zsuv va Zog'ariq kanallari",
+    "Yangidaryo va Quvondaryo inshootlari",
+    "Eski Anhor va Barlos kanallari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi suv inshooti 9-sinf O'zbekiston tarixi darsligida keltirilgan?",
+   "options": [
+    "Turuqband",
+    "Abdullaxon bandi",
+    "Sultonband",
+    "Farhod GESi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Toshkent vohasidagi Zog'ariq kanali hozirgi kunda O'zbekistondan tashqari qaysi hudud yerlarining bir qismini suv bilan ta'minlaydi?",
+   "options": [
+    "Janubiy Qozog'iston",
+    "Janubiy Qirg'iziston",
+    "Shimoliy Tojikiston",
+    "Sharqiy Turkmaniston"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1800–1803-yillarda Norin daryosidan Namanganga chiqarilgan va 1819-yilda Umarxon tomonidan 120 chaqirimga uzaytirilgan ariq qaysi?",
+   "options": [
+    "Zog'ariq",
+    "Yangiariq",
+    "Tuyatortar arig'i",
+    "Afshona arig'i"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abdullaxon II davrida Buxoro atrofida qazilgan mashhur ariq qaysi?",
+   "options": [
+    "Bo'zsuv",
+    "Yangiariq",
+    "Shahrixonsoy",
+    "Afshona arig'i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1825-yilda AQSHda Buyuk ko'llar, Gudzon daryosi va Nyu-Yorkni bog'lagan Eri kanalining uzunligi necha kilometr bo'lgan?",
+   "options": [
+    "240 km",
+    "1200 km",
+    "580 km",
+    "160 km"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qo'qon xoni 1819-yilda Yangiariqni 120 chaqirimga uzaytirgan?",
+   "options": [
+    "Umarxon",
+    "Xudoyorxon",
+    "Muhammad Alixon",
+    "Olimxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shayboniylar davridagi eng murakkab suv inshootlaridan biri bo'lgan Abdullaxon bandining qancha qismi bizgacha saqlangan?",
+   "options": [
+    "1/2 qismi",
+    "2/3 qismi",
+    "1/4 qismi",
+    "To'liq saqlangan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Samarqand viloyati janubiy tumanlarining asosiy suv manbayi bo'lgan Darg'om kanali qaysi daryodan chiqarilgan?",
+   "options": [
+    "Amudaryo",
+    "Qashqadaryo",
+    "Zarafshon daryosi",
+    "Sirdaryo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qo'qon hukmdori davrida So'x daryosidan 6 ta ariq chiqarilgan?",
+   "options": [
+    "Norbo'tabiy",
+    "Olimxon",
+    "Xudoyorxon",
+    "Umarxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shohrux va Ulug'bek davrida qayta tiklangan Angor kanali Zarafshon suvining bir qismini qayerga burgan?",
+   "options": [
+    "Farg'ona vodiysiga",
+    "Qashqadaryo vohasiga",
+    "Buxoro vohasiga",
+    "Jizzax vohasiga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi Misrda Nil vodiysida anhorlar qazishda maydon o'lchash zarurati qaysi fanning yuzaga kelishiga sabab bo'lgan?",
+   "options": [
+    "Kimyo",
+    "Biologiya",
+    "Geometriya",
+    "Astronomiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bo'zsuv kanali qaysi daryodan suv oladi?",
+   "options": [
+    "Sirdaryo",
+    "Zarafshon daryosi",
+    "Ohangaron daryosi",
+    "Chirchiq daryosi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Toshkentning Yunusobod tumanida Bo'zsuv kanali bo'yida «Shahidlar xotirasi» yodgorlik majmuasi qachon ochilgan?",
+   "options": [
+    "2007-yil 1-sentyabr",
+    "1996-yil 18-oktyabr",
+    "2000-yil 12-may",
+    "1991-yil 31-avgust"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur davrida Kavkazda qazdirilgan Qorabog' kanalining uzunligi necha kilometr bo'lgan?",
+   "options": [
+    "85 km",
+    "15 km",
+    "42 km",
+    "120 km"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abdullaxon II davrida Murg'ob daryosidan qaysi shahar atrofiga ariqlar chiqarilgan?",
+   "options": [
+    "Marv atrofiga",
+    "Balx atrofiga",
+    "Mashhad atrofiga",
+    "Hirot atrofiga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qo'qon hukmdori Olimxon davrida Farg'ona janubidagi hududlar suv ta'minotini yaxshilash uchun qaysi daryodan 6 ta ariq chiqarilgan?",
+   "options": [
+    "So'x daryosi",
+    "Sirdaryo",
+    "Norin daryosi",
+    "Qoradaryo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi suv inshooti 9-sinf Jahon tarixi darsligida keltirilgan?",
+   "options": [
+    "Suvaysh kanali",
+    "Rim akveduklari",
+    "Asteklar kanallari",
+    "Buyuk Xitoy kanali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qo'qon xonligida Farg'ona vodiysining suv chiqishi qiyin bo'lgan joylariga suv nima yordamida chiqarilgan?",
+   "options": [
+    "Bug' nasoslari yordamida",
+    "Shamol tegirmonlari yordamida",
+    "Chig'irlar yordamida",
+    "Akveduklar yordamida"
+   ],
+   "answer": 2
+  }
+ ]
+}
