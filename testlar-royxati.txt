@@ -44,6 +44,10 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-buxoro  —  Buxoro xonligi va amirligi mansablari (20 ta)
 /quiz ms-xiva  —  Xiva xonligi mansablari (15 ta)
 /quiz ms-qoqon  —  Qo'qon xonligi mansablari (15 ta)
+/quiz ms-bog-1  —  Amir Temur bog‘lari (8-sinf) · 1-variant (25 ta)
+/quiz ms-bog-2  —  Amir Temur bog‘lari (8-sinf) · 2-variant (25 ta)
+/quiz ms-bog-3  —  Amir Temur bog‘lari (8-sinf) · 3-variant (25 ta)
+/quiz ms-bog-4  —  Amir Temur bog‘lari (8-sinf) · 4-variant (25 ta)
 
 === 6-sinf ===
 /quiz 6-0  —  Kirish. Qadimgi dunyo tarixini o'rganish (10 ta)
