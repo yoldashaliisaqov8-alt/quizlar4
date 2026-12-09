@@ -1,0 +1,306 @@
+{
+ "title": "Inshootlar va sug‘orish tarmoqlari · 6-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Shahrisabzdagi Oqsaroyning asl balandligi necha metrdan ortiq bo'lgan?",
+   "options": [
+    "33 m",
+    "70 m dan ortiq",
+    "31 m",
+    "44 m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1847-yilda Sirdaryoning Orolga quyilish joyida Rossiya imperiyasi qurgan harbiy istehkom qaysi?",
+   "options": [
+    "Raim qal'asi",
+    "Kusi qal'asi",
+    "Shohruxiya",
+    "Verniy qal'asi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "'Madina at-tujjor' (savdogarlar shahri) nomini olgan Eftaliylar davri shahri qaysi?",
+   "options": [
+    "Buxoro",
+    "Termiz",
+    "Xiva",
+    "Poykand"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xitoydagi Buyuk kanal qaysi ikki yirik daryo oralig'ida qazilgan?",
+   "options": [
+    "Xuanxe va Yanszi",
+    "Hind va Gang",
+    "Amudaryo va Sirdaryo",
+    "Dajla va Frot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Abdullaxon II onasi uchun Buxoroda qaysi madrasani qurdirgan?",
+   "options": [
+    "Mir Arab madrasasi",
+    "Ko'kaldosh madrasasi",
+    "Abdulazizxon madrasasi",
+    "Modarixon madrasasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qo'qon xoni Olimxon davrida Farg'ona vodiysi janubidagi qaysi daryodan 6 ta ariq chiqarilgan?",
+   "options": [
+    "So'x daryosidan",
+    "Norin daryosidan",
+    "Chirchiq daryosidan",
+    "Qoradaryodan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XIX asrda Toshkent mudofaa devori atrofidagi xandaq qaysi ariq suvi bilan to'ldirilgan?",
+   "options": [
+    "Darg'om kanali",
+    "Bo'zsuv kanali",
+    "Zog'ariq kanali",
+    "Kaykovus arig'i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alisher Navoiy tashabbusi bilan Tus viloyatida qurilgan suv ombori va kanal orqali qaysi shaharga suv keltirilgan?",
+   "options": [
+    "Mashhadga",
+    "Nishopurga",
+    "Marvga",
+    "Hirotga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "V asrda qishloq o'rnida bunyod etilgan 18 gektarli shahar qaysi?",
+   "options": [
+    "Poykand",
+    "Axsikent",
+    "Yangi Panjikent",
+    "Zartepa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kaltaminor minorasi qurilishi necha metr balandlikda to'xtagan?",
+   "options": [
+    "29 m",
+    "33 m",
+    "70 m",
+    "44 m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Zarafshon suvining bir qismini Qashqadaryo vohasiga burgan qaysi kanal Shohrux va Ulug'bek davrida tiklangan?",
+   "options": [
+    "Afshona arig'i",
+    "Darg'om kanali",
+    "Angor kanali",
+    "Tuyatortar arig'i"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ili vodiysi bilan bog'lovchi ulkan yo'l va Qutlug' qishlog'ini qaysi mo'g'ul hukmdori qurdirgan?",
+   "options": [
+    "Chig'atoyxon",
+    "Kebekxon",
+    "Batu",
+    "Munkaxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Samarqandda olti qirrali Chorsu binosini qaysi hukmdor qurdirgan?",
+   "options": [
+    "Amir Haydar",
+    "Abdullaxon II",
+    "Yalangto'sh Bahodir",
+    "Amir Shohmurod"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Afinadagi Parfenon ibodatxonasi qanday toshdan qurilgan?",
+   "options": [
+    "Pishgan g'ishtdan",
+    "Marmar toshdan",
+    "Xom g'ishtdan",
+    "Granitdan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur 1397-yilda Samarqand g'arbida qurdirgan, devorlari marmar bilan qoplangan to'rtburchak saroyli bog' qaysi?",
+   "options": [
+    "Bog'i Shamol",
+    "Bog'i Nav",
+    "Bog'i Behisht",
+    "Bog'i Dilkusho"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XIII asrda Buxoroda Munkaxonning onasi qurdirgan madrasa qaysi?",
+   "options": [
+    "Farjak madrasasi",
+    "'Mas'udiya' madrasasi",
+    "'Xoniya' madrasasi",
+    "Mir Arab madrasasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xitoydagi Buyuk Xitoy devorining 600 km qismini 200 ming askar bilan qaysi imperator tiklagan?",
+   "options": [
+    "Imperator Yongle",
+    "Kublayxon",
+    "Sin Shixuandi",
+    "Imperator Cheng Xua"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xivadagi Kaltaminor minorasi qaysi xon davrida qurilgan?",
+   "options": [
+    "Eltuzarxon",
+    "Muhammad Aminxon",
+    "Sherg'ozixon",
+    "Olloqulixon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XII asrda Buxoroning Darvozai Mansur mahallasida qonunshunoslar uchun qurilgan ixtisoslashgan madrasa qaysi?",
+   "options": [
+    "Mir Arab madrasasi",
+    "Farjak madrasasi",
+    "Faqihlar madrasasi",
+    "Modarixon madrasasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Toshkentdagi Baroqxon madrasasi (hozirgi Hazrati Imom) nechanchi yillarda qurilgan?",
+   "options": [
+    "1807-yil",
+    "1530–1536-yillar",
+    "1531–1532-yillar",
+    "1652-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kiotodagi Oltin pavilyon nechanchi yilda qurilgan?",
+   "options": [
+    "1420-yil",
+    "1519-yil",
+    "1263-yil",
+    "1397-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur 1378-yilda xotini Xayrunnisoga atab Samarqand g'arbida qaysi bog'ni barpo ettirdi?",
+   "options": [
+    "Bog'i Dilkusho",
+    "Bog'i Shamol",
+    "Bog'i Nav",
+    "Bog'i Behisht"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Koreyada 1725–1776-yillardagi islohotlar doirasida to'g'onlar va suv omborlarini qaysi qirol qurdirgan?",
+   "options": [
+    "Qirol Sejong",
+    "Qirol Taejong",
+    "Qirol Yeongjo",
+    "Qirol Alfonso X"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1868–1871-yillarda Farg'ona vodiysida qazilgan eng katta sug'orish arig'i qaysi?",
+   "options": [
+    "Ulug'nahr arig'i",
+    "Andijonsoy",
+    "Marg'ilonsoy",
+    "Shahrixonsoy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1519-yilda yevropaliklar tomonidan Amerikada qurilgan birinchi shahar qaysi?",
+   "options": [
+    "Tenochtitlan",
+    "Kusko",
+    "Panama shahri",
+    "Nyu-York"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1786-yilda (Shohmurod davrida) Buxoroda qurilgan 39 ta hujrali kompleks qaysi?",
+   "options": [
+    "Xalifa Xudoydod kompleksi",
+    "Bolohovuz masjidi",
+    "Havzi Nav ansambli",
+    "Chor Minor"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Imom Moturidiy maqbarasi qaysi shaharda joylashgan?",
+   "options": [
+    "Sherobodda",
+    "Buxoroda",
+    "Termizda",
+    "Samarqandda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alisher Navoiy Xurosonda qurdirgan masjid va hovuzlar soni nechta bo'lgan?",
+   "options": [
+    "20 masjid, 17 hovuz",
+    "17 masjid, 20 hovuz",
+    "9 masjid, 9 hovuz",
+    "40 masjid, 10 hovuz"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Salavkiylar davrida savdo jonlanishiga sabab bo'lgan yo'l qaysi hududlarni bog'lagan?",
+   "options": [
+    "Dajladagi Salavkiya va Baqtriyani",
+    "Suza va Misrni",
+    "Samarqand va Buxoroni",
+    "Rim va Vizantiyani"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1682-yilda Buxoroda Ark devori tagida bir qavatli, sakkiz burchakli 'Dor ush-shifo' kasalxonasini kim qurdirgan?",
+   "options": [
+    "Amir Haydar",
+    "Abdulazizxon",
+    "Subhonqulixon",
+    "Abdullaxon II"
+   ],
+   "answer": 2
+  }
+ ]
+}

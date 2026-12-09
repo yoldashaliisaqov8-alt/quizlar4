@@ -1,0 +1,206 @@
+{
+ "title": "Inshootlar va sug‘orish tarmoqlari · 7-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Abdullaxon II Zarafshondan Jizzax vohasigacha qazdirgan va Sangzor bilan tutashtirgan ariq qaysi?",
+   "options": [
+    "Tuyatortar arig'i",
+    "Afshona arig'i",
+    "Kaykovus arig'i",
+    "Ulug'nahr arig'i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Afina shahri qaysi qal'a atrofida vujudga kelgan?",
+   "options": [
+    "Kapitoliy",
+    "Panteon",
+    "Ark",
+    "Akropol"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Termiz yaqinidagi Qirqqiz qal'asi qaysi hukmdor davrida qurilgan deb hisoblanadi?",
+   "options": [
+    "Amir Temur",
+    "Ismoil Somoniy",
+    "Mahmud G'aznaviy",
+    "Abdullaxon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ichan qal'adagi Polvon darvoza (Gul darvoza) 1806-yilda kim tomonidan qayta qurilgan?",
+   "options": [
+    "Arab Muhammadxon",
+    "Muhammad Aminxon",
+    "Olloqulixon",
+    "Eltuzarxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nasaf yaqinida Qarshi shahri va saroyini qaysi hukmdor bunyod ettirgan?",
+   "options": [
+    "Abdullaxon II",
+    "Kebekxon",
+    "Amir Temur",
+    "Chig'atoyxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Afinadagi ma'buda Afina ibodatxonasi — Parfenon kimning tashabbusi bilan qurilgan?",
+   "options": [
+    "Perikl",
+    "Solon",
+    "Aleksandr",
+    "Miltiad"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur 1401-yilda Kavkazdagi Araks daryosidan (Baylakonda) qaysi kanalni chiqargan?",
+   "options": [
+    "Barlos kanali",
+    "Bo'zsuv kanali",
+    "Eski Anhor kanali",
+    "Ulug'nahr arig'i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "G'azna shahrida jome masjidi, ilk davlat madrasasi va ulkan suv to'g'onini kim qurdirgan?",
+   "options": [
+    "Sulton Sanjar",
+    "Mahmud G'aznaviy",
+    "Mas'ud G'aznaviy",
+    "Sabuktegin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buxorodagi qaysi dashtga Mirzo Ulug'bek davrida suv chiqarilib, yangi yerlar o'zlashtirilgan?",
+   "options": [
+    "Mirzacho'l dashtiga",
+    "Yozyovon dashtiga",
+    "Qarshi dashtiga",
+    "Somonjuq dashtiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'rtayer va Qizil dengizlarni bog'lovchi Suvaysh kanali nechanchi yillarda qurilgan?",
+   "options": [
+    "1888–1898-yillarda",
+    "1859–1869-yillarda",
+    "1825–1835-yillarda",
+    "1904–1914-yillarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Farg'ona vodiysini Toshkent bilan bog'lovchi Pop–Angren temiryo'li va Qamchiq tunneli qaysi davlat hamkorligida qurilgan?",
+   "options": [
+    "Rossiya",
+    "Xitoy",
+    "Janubiy Koreya",
+    "Yaponiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sin Shixuandi maqbarasi necha yil davomida qurilgan?",
+   "options": [
+    "15 yil",
+    "20 yil",
+    "50 yil",
+    "37 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "BAAda qurilishi rejalangan 'Pentominium' osmono'par binosining balandligi necha metr bo'lishi belgilangan?",
+   "options": [
+    "828 m",
+    "516 m",
+    "330 m",
+    "220 m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "V asrda Samarqand viloyati janubini suv bilan ta'minlash uchun qazilgan asosiy kanal qaysi?",
+   "options": [
+    "Tuyatortar arig'i",
+    "Bo'zsuv kanali",
+    "Eski Anhor kanali",
+    "Darg'om kanali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xorazmda kengligi 'o'q o'tmasday' bo'lgan Tuk qal'asi yuqorisidagi ariqni qaysi xon qazdirgan?",
+   "options": [
+    "Olloqulixon",
+    "Anushaxon",
+    "Arab Muhammadxon",
+    "Eltuzarxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Devoriy suratlari va 30 ta qahramon portreti topilgan Xorazmdagi qadimiy inshoot qaysi?",
+   "options": [
+    "Tuproqqal'a",
+    "Fir qal'asi",
+    "Qo'yqirilganqal'a",
+    "Oqchaxonqal'a"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "6-sinf darsligiga ko'ra Buyuk Xitoy devorining uzunligi qariyb necha kilometrni tashkil etadi?",
+   "options": [
+    "6000 km",
+    "1500 km",
+    "2500 km",
+    "4000 km"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Urganch shahri markazida Jaloliddin Manguberdi yodgorlik majmuasi nechanchi yilda ochilgan?",
+   "options": [
+    "1996-yil",
+    "2020-yil",
+    "2022-yil",
+    "2025-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mesopotamiyadagi xom g'ishtdan terilgan, yuqorisida rasadxonasi bo'lgan zinapoyali ibodatxona nima deb atalgan?",
+   "options": [
+    "Panteon",
+    "Sardoba",
+    "Akropol",
+    "Zikkurat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "La-Mansh bo'g'ozi ostidan Fransiya va Angliyani bog'lovchi Yevrotunnel qachon ochilgan?",
+   "options": [
+    "1994-yil may",
+    "2000-yil yanvar",
+    "1989-yil noyabr",
+    "1999-yil may"
+   ],
+   "answer": 0
+  }
+ ]
+}

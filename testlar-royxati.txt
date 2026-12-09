@@ -3410,3 +3410,12 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-dav-12  —  Tarixiy davlatlar · 10-sinf: Jahon tarixi (1-qism) (25 ta)
 /quiz ms-dav-13  —  Tarixiy davlatlar · 10-sinf: Jahon tarixi (2-qism) (24 ta)
 /quiz ms-dav-14  —  Tarixiy davlatlar · 11-sinf: Jahon tarixi (20 ta)
+
+🏗 Qurilgan inshootlar va sug‘orish tarmoqlari (6–11-sinf)
+/quiz ms-ins-1  —  Inshootlar va sug‘orish tarmoqlari · 1-variant (30 ta)
+/quiz ms-ins-2  —  Inshootlar va sug‘orish tarmoqlari · 2-variant (30 ta)
+/quiz ms-ins-3  —  Inshootlar va sug‘orish tarmoqlari · 3-variant (30 ta)
+/quiz ms-ins-4  —  Inshootlar va sug‘orish tarmoqlari · 4-variant (30 ta)
+/quiz ms-ins-5  —  Inshootlar va sug‘orish tarmoqlari · 5-variant (30 ta)
+/quiz ms-ins-6  —  Inshootlar va sug‘orish tarmoqlari · 6-variant (30 ta)
+/quiz ms-ins-7  —  Inshootlar va sug‘orish tarmoqlari · 7-variant (20 ta)

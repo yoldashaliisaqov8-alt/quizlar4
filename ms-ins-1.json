@@ -1,0 +1,306 @@
+{
+ "title": "Inshootlar va sug‘orish tarmoqlari · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Buxorodagi Registon maydonida Amir saroyi va devonlar saroyini qaysi Somoniy hukmdor qurdirgan?",
+   "options": [
+    "Ismoil Somoniy",
+    "Nasr ibn Ahmad (Nasr II)",
+    "Nuh ibn Nasr",
+    "Ahmad ibn Ismoil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xufu piramidasi nechta tosh bo'lagidan bunyod etilgan?",
+   "options": [
+    "1,5 mln",
+    "500 ming",
+    "3,2 mln",
+    "2,5 mln"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qarshida qaysi ayol mablag'iga ham madrasa qurilgan?",
+   "options": [
+    "Gavharshodbegim",
+    "Bibixonim",
+    "Nodira",
+    "Guli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hindistonning Agra shahridagi Toj Mahal maqbarasi necha yil davomida qurilgan?",
+   "options": [
+    "10 yil",
+    "15 yil",
+    "20 yil",
+    "37 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Navuxodonosor II Bobil shahrida nechta darvoza qurdirgan?",
+   "options": [
+    "12 ta",
+    "4 ta",
+    "8 ta",
+    "6 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Saljuqiylar vaziri Nizomulmulk qurdirgan madrasalar qanday nomlangan?",
+   "options": [
+    "Xoniya madrasalari",
+    "Faqihlar madrasalari",
+    "Ulug'bek madrasalari",
+    "Nizomiya madrasalari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rossiyadagi birinchi temiryo'l (Sankt-Peterburg – Sarskoye Selo) nechanchi yilda qurilgan?",
+   "options": [
+    "1837-yil",
+    "1825-yil",
+    "1888-yil",
+    "1854-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fors shohlarining qoyadagi maqbaralari Erondagi qaysi manzilda joylashgan?",
+   "options": [
+    "Ekbatana",
+    "Pasargada",
+    "Persepol",
+    "Naqshi Rustam"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Toshkentdagi Islom sivilizatsiyasi markazi o'rtasidagi gumbazning balandligi necha metr?",
+   "options": [
+    "74 m",
+    "65 m",
+    "44 m",
+    "31 m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ulug'bek rasadxonasi nechanchi yillarda bunyod etilgan?",
+   "options": [
+    "1417–1420-yillarda",
+    "1399–1404-yillarda",
+    "1433–1435-yillarda",
+    "1428–1429-yillarda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har qavatida favvorasi bo'lgan uch qavatli saroy qaysi bog'da (1404-yil) qurilgan?",
+   "options": [
+    "Bog'i Baland",
+    "Bog'i Nav",
+    "Bog'i Davlatobod",
+    "Bog'i Shamol"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Parfenon ibodatxonasi qurilishiga qaysi mashhur haykaltarosh boshchilik qilgan?",
+   "options": [
+    "Poliklet",
+    "Fidiy",
+    "Praksitel",
+    "Miron"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Makedoniyalik Aleksandr saklarga qarshi kurashish uchun Yaksart (Sirdaryo) bo'yida qaysi shahar yaqinida qal'a qurdirgan?",
+   "options": [
+    "Xo'jand",
+    "Termiz",
+    "Maroqanda",
+    "Buxoro"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Toshkentdagi Islom sivilizatsiyasi markazi poydevori qachon qo'yilgan?",
+   "options": [
+    "2025-yil Navro'z kuni",
+    "2018-yil Ramazon hayiti kuni",
+    "2017-yil Mustaqillik kuni",
+    "2020-yil 9-may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "IV–V asrlarda Buxoro shahrining mudofaa devorlarida nechta darvoza bo'lgan?",
+   "options": [
+    "7 ta",
+    "6 ta",
+    "12 ta",
+    "8 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Termiz atrofidagi 17 gektarli yirik shahar — Zartepa qaysi asrlarga oid?",
+   "options": [
+    "II–III asrlar",
+    "X–XI asrlar",
+    "IV–V asrlar",
+    "VII–VIII asrlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mirzo Ulug'bek qurdirgan Buxoro madrasasi peshtoqida qanday bitik yozilgan?",
+   "options": [
+    "'Kuch — adolatdadir'",
+    "'Tarixni bilish — kelajakni anglashdir'",
+    "'Adolat mulkining toji'",
+    "'Ilm olmakka intilmoq...'"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Samarqanddagi Ko'ksaroy va Bo'stonsaroy kimning qarorgohi bo'lgan?",
+   "options": [
+    "Amir Temurning",
+    "Abdullaxon II ning",
+    "Mirzo Ulug'bekning",
+    "Shayboniyxonning"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Erondagi Suza saroyi qaysi hukmdor davrida qurilgan?",
+   "options": [
+    "Kir II",
+    "Artakserks",
+    "Doro I",
+    "Kserks"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Umumiy uzunligi 15 minglab km bo'lgan Kusko tosh yo'llarini kimlar qurgan?",
+   "options": [
+    "Asteklar",
+    "Ispanlar",
+    "Mayyalar",
+    "Inklar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Samarqandda mehmonxonalar, karvonsaroy, hammom va suv ayirgich vaqf qilingan madrasa majmuasini kim qurdirgan?",
+   "options": [
+    "Nasr II",
+    "Ibrohim Nasr",
+    "Yalangto'sh Bahodir",
+    "Arslonxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazmda chegarani mustahkamlash uchun Yangi Kot va Shohobod qal'alarini qaysi xon qurdirgan?",
+   "options": [
+    "Arab Muhammadxon",
+    "Olloqulixon",
+    "Eltuzarxon",
+    "Anushaxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Samarqanddagi Go'ri Amir maqbarasi qurilishini Amir Temur boshlab, kim oxiriga yetkazgan?",
+   "options": [
+    "Shohrux Mirzo",
+    "Sulton Husayn Mirzo",
+    "Alisher Navoiy",
+    "Mirzo Ulug'bek"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Samarqand Registonidagi Sherdor va Tillakori madrasalarini kim qurdirgan?",
+   "options": [
+    "Amir Shohmurod",
+    "Mirzo Ulug'bek",
+    "Abdullaxon II",
+    "Yalangto'sh Bahodir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pishiq g'ishtdan 'chortoq' kompozitsiyasi asosida qurilgan mashhur Buxoro yodgorligi qaysi?",
+   "options": [
+    "Ismoil Somoniy maqbarasi",
+    "Go'ri Amir maqbarasi",
+    "Sulton Sanjar maqbarasi",
+    "Pahlavon Mahmud maqbarasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Murg'ob daryosidagi mo'g'ullar buzgan qaysi to'g'on Shohrux va Ulug'bek davrida qayta tiklangan?",
+   "options": [
+    "Abdullaxon bandi",
+    "Bandi amir (Sultonband)",
+    "Turuqband",
+    "Hovuzixon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "6-sinf darsligiga ko'ra Buyuk Xitoy devorining balandligi necha metrni tashkil etgan?",
+   "options": [
+    "25–30 m",
+    "2–3 m",
+    "6–10 m",
+    "40–50 m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstantinopoldagi Ayo Sofiya ibodatxonasi qaysi imperator davrida qurilgan?",
+   "options": [
+    "Konstantin",
+    "Otton III",
+    "Buyuk Karl",
+    "Yustinian I"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuk Karl farmoni bilan Axenda toshdan qurilgan inshootlardan faqat nima saqlanib qolgan?",
+   "options": [
+    "Saroy kopellasi (kichik ibodatxona)",
+    "Katta minora",
+    "Ratusha binosi",
+    "Mudofaa devori"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur Hindiston yurishidan qaytgach, 1399-yil mayidan Samarqandda qaysi inshoot qurilishini boshladi?",
+   "options": [
+    "Go'ri Amir maqbarasi",
+    "Oqsaroy",
+    "Ulug'bek rasadxonasi",
+    "Bibixonim jome masjidi"
+   ],
+   "answer": 3
+  }
+ ]
+}

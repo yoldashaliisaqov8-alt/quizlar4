@@ -1,0 +1,306 @@
+{
+ "title": "Inshootlar va sug‘orish tarmoqlari · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sankt-Peterburgdagi Buxoro masjidi poydevori qachon qo'yilgan?",
+   "options": [
+    "1917-yil 25-oktyabr",
+    "1888-yil 15-may",
+    "1910-yil 3-fevral",
+    "1907-yil 1-yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mayyapan shahriga mayyalar tomonidan nechanchi yilda asos solingan?",
+   "options": [
+    "1519-yil",
+    "1397-yil",
+    "1120-yil",
+    "1263-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buxorodagi Minorai Kalon, Vobkent minorasi va Jarqo'rg'on minorasi qaysi davrda qurilgan?",
+   "options": [
+    "Temuriylar davrida",
+    "Qoraxoniylar davrida",
+    "Shayboniylar davrida",
+    "Somoniylar davrida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muhammad (s.a.v.) hijratdan so'ng 622-yildan keyin qaysi shaharda ilk masjidni qurdirdilar?",
+   "options": [
+    "Damashq",
+    "Madina (Yasrib)",
+    "Toif",
+    "Makka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buyuk Kanal Min imperiyasining qaysi imperatori davrida deyarli qayta qurilgan?",
+   "options": [
+    "Taejong",
+    "Imperator Cheng Xua",
+    "Imperator Yongle",
+    "Sin Shixuandi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dehlidagi balandligi 70 metrli Qutb Minor minorali masjidi qaysi asrda qurilgan?",
+   "options": [
+    "XI asr",
+    "XV asr",
+    "X asr",
+    "XIII asr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Toshkentdagi doira shaklidagi quyosh ramzi bo'lgan Shoshtepa olov ibodatxonasi qachon qurilgan?",
+   "options": [
+    "Mil. avv. V asrda",
+    "Milodiy I asrda",
+    "Mil. avv. IV asrda",
+    "Mil. avv. II asrda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Imperator Konstantin milodiy 330-yilda qaysi qadimiy shahar o'rnida Konstantinopolni qurdirdi?",
+   "options": [
+    "Troya",
+    "Vizantiy",
+    "Efes",
+    "Ravenna"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Navoiy shahridagi kon-metallurgiya kombinatiga qachon poydevor qo'yilgan?",
+   "options": [
+    "1977-yil noyabr",
+    "1996-yil 18-oktyabr",
+    "1966-yil 26-aprel",
+    "1958-yil 3-sentyabr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sin Shixuandi maqbarasini qurishda necha ming kishi ishtirok etgan?",
+   "options": [
+    "500 ming kishi",
+    "1 million kishi",
+    "720 ming kishi",
+    "200 ming kishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur Hirotni zabt etishidan bir-ikki yil oldin kim shahar devorini yangidan baland qilib qurdirgan?",
+   "options": [
+    "Alisher Navoiy",
+    "Shohrux Mirzo",
+    "Sulton Husayn Mirzo",
+    "Malik G'iyosiddin Pir Ali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abdullaxon II 1582-yil 3-mayda Ulug'tog' safaridan yodgorlik sifatida qaysi inshoot qarshisida masjid qurdirgan?",
+   "options": [
+    "Minorai Kalon qarshisida",
+    "Amir Temur minorasi qarshisida",
+    "Ahmad Yassaviy maqbarasi qarshisida",
+    "Oqsaroy qarshisida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "7-sinf O'zbekiston tarixi darsligiga ko'ra Tuproqqal'a burchagidagi ko'p minorali qasrning balandligi necha metr bo'lgan?",
+   "options": [
+    "25 m",
+    "70 m",
+    "31 m",
+    "44 m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nosiriddin at-Tusiy maktabi XIII–XV asrlarda qaysi rasadxonada faoliyat yuritgan?",
+   "options": [
+    "Marog'a rasadxonasida",
+    "Salamanka rasadxonasida",
+    "Istanbul rasadxonasida",
+    "Samarqand rasadxonasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Misrda yagona davlat uchun barpo etilgan yangi poytaxt qaysi shahar edi?",
+   "options": [
+    "Fiva",
+    "Memfis",
+    "Bobil",
+    "Suza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pyotr I Neva bo'yida Sankt-Peterburg shahriga nechanchi yilda asos soldi?",
+   "options": [
+    "1825-yil",
+    "1725-yil",
+    "1703-yil",
+    "1837-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shahrisabzdagi Oqsaroy qurilishi qachon boshlangan?",
+   "options": [
+    "1399-yil mayida",
+    "1404-yil avgustida",
+    "1380-yil bahorida",
+    "1371-yil kuzida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hindistonda qoyalarni o'yib, to'qqiz asr davomida yaratilgan ibodatxona qaysi?",
+   "options": [
+    "Parfenon",
+    "Qutb Minor",
+    "Ajanta buddaviylik ibodatxonasi",
+    "Toj Mahal"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2025-yilda Toshkentda bunyod etilgan Olimpiya shaharchasidagi stadion necha o'rinli?",
+   "options": [
+    "12 ming o'rinli",
+    "20 ming o'rinli",
+    "35 ming o'rinli",
+    "5 ming o'rinli"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kiyevdagi Avliyo Sofiya ibodatxonasini qaysi knyaz qurdirgan?",
+   "options": [
+    "Yaroslav Donishmand",
+    "Svyatoslav",
+    "Oleg",
+    "Vladimir Monomax"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Alisher Navoiy 1480–1500-yillarda o'z mablag'i hisobidan Hirot va Xurosonda nechta rabot qurdirgan?",
+   "options": [
+    "20 ta",
+    "40 ta",
+    "9 ta",
+    "17 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xivadagi Anushaxon hammomi taxminan qaysi yillarda qurilgan?",
+   "options": [
+    "1719–1726-yillar",
+    "1531–1532-yillar",
+    "1657–1664-yillar",
+    "1835-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1841-yilda Qoraqalpog'istonda Tosh madrasani qaysi mang'it hokimi qurdirgan?",
+   "options": [
+    "Amir Haydar",
+    "Xo'janiyoz",
+    "Amir Shohmurod",
+    "Sayid Abdulahadxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yaponiyaning Kioto shahridagi uch qavatli yog'och konstruksiyali Oltin pavilyonni kim qurdirgan?",
+   "options": [
+    "Qirol Yeongjo",
+    "Syogun Asikaga Yoshimitsu",
+    "Imperator Yongle",
+    "Yosimune"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Eski Termiz, Dalvarzintepa va Ayritomdagi mudofaa devorlari hamda buddaviylik ibodatxonalari qaysi davrga oid?",
+   "options": [
+    "Ahamoniylar davriga",
+    "Salavkiylar davriga",
+    "Kushonlar davriga",
+    "Somoniylar davriga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xufu piramidasining qurilishi qachonga to'g'ri keladi?",
+   "options": [
+    "Mil. avv. 2100-yil",
+    "Mil. avv. 1800-yil",
+    "Mil. avv. 2600-yil",
+    "Mil. avv. 3000-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Turkiston shahrida Amir Temur qurdirgan Ahmad Yassaviy maqbarasi gumbazining balandligi necha metr?",
+   "options": [
+    "33 m",
+    "65 m",
+    "22 m",
+    "44 m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chichen-Itsadagi rasadxona va zinapoyali ehromlarni qaysi xalq qurgan?",
+   "options": [
+    "Mayyalar",
+    "Asteklar",
+    "Inklar",
+    "Tolteklar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Usmonli Turkiyada jami 300 dan ortiq obida bunyod etgan mashhur me'mor kim?",
+   "options": [
+    "Me'mor Sinon",
+    "Arxitektor Manferran",
+    "Me'mor Mimxoqon",
+    "Fidiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Xorazmda Amudaryodan chiqarilgan sug'orish kanallarining uzunligi necha kilometrgacha yetgan?",
+   "options": [
+    "10–15 km",
+    "40–50 km",
+    "100–120 km",
+    "5–8 km"
+   ],
+   "answer": 1
+  }
+ ]
+}
