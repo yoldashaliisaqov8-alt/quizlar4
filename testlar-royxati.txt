@@ -3445,3 +3445,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 🏊 Suzish
 /quiz jt-suz-1  —  Suzish · 1-variant (25 ta)
 /quiz jt-suz-2  —  Suzish · 2-variant (25 ta)
+🏐 Voleybol
+/quiz jt-vol-1  —  Voleybol · 1-variant (25 ta)
+/quiz jt-vol-2  —  Voleybol · 2-variant (25 ta)

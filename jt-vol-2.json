@@ -1,0 +1,256 @@
+{
+ "title": "Voleybol · 2-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Voleybolda \"Hujum zarbasi\" (atack) qachon xato hisoblanadi?\n1. Orqa chiziq o‘yinchisi 3 metrlik chiziqni bosib turib, to‘r sathidan yuqoridagi to‘pni urib tushirsa.\n2. To‘p raqib bloki orqali autga chiqib ketsa.\n3. Libero o‘zining oldingi zonasida (3 metrlik ichida) barmoqlari bilan to‘pni yuqoridan uzatsa va undan keyin hujum zarbasi berilsa.\n4. To‘p to‘rning antennasiga tegsa.\n5. To‘p raqib maydonidagi chiziq ustiga tushsa.",
+   "options": [
+    "3, 5",
+    "1, 2, 3",
+    "1, 3, 4",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘yin davomida bitta jamoa uchun ketma-ket \"podacha\" berish huquqi qachon saqlanib qoladi?",
+   "options": [
+    "Faqat setning birinchi 5 ochkosida",
+    "Podacha bergan jamoa har gal ochko yutganida",
+    "Har bir taym-outdan keyin podacha almashadi",
+    "Raqib jamoa to‘pni autga chiqarib yuborganida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘p \"Aut\" (maydon tashqarisi) hisoblanadi, agar:",
+   "options": [
+    "U havodaligida antennaning ichki qismidan o‘tsa",
+    "U raqib blokiga tegib keyin maydon ichiga tushsa",
+    "U butunlay chiziq tashqarisidagi polga tegsa yoki antenna/ustunga urilsa",
+    "U chiziqning chekka qismiga tegsa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Antenna\"ning voleyboldagi ahamiyati nimada?\n1. To‘rning chetlarini (maydon kengligini) vertikal holda belgilaydi.\n2. To‘p antenna ichidan (antennalar orasidan) o‘tishi shart.\n3. To‘p antennaga tegsa, \"aut\" (o‘yin to‘xtatiladi) deb hisoblanadi.\n4. Antenna to‘rning pastki qismiga o‘rnatiladi.\n5. Antenna balandligi to‘rdan 80 sm yuqoriga chiqib turadi.",
+   "options": [
+    "2, 3, 4",
+    "1, 2, 3, 5",
+    "1, 3, 4",
+    "1, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Passiv blok\" va \"Aktiv blok\"ning farqi nimada?",
+   "options": [
+    "Passiv blok faqat ayollar voleybolida qo‘llaniladi",
+    "Aktiv blokda qo‘llar raqib maydoniga o‘tib to‘p yo‘lini to‘sadi, passiv blokda esa qo‘llar vertikal yuqoriga ko‘tarilib to‘p tezligini pasaytirishga xizmat qiladi",
+    "Passiv blokda sakralmaydi, aktivda sakraladi",
+    "Aktiv blokni faqat libero bajara oladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Sakrab podacha berish\" (jump serve)ning asosiy afzalligi nimada?",
+   "options": [
+    "O‘yinchining charchamasligi",
+    "Bu podacha har doim ochko keltirishi",
+    "To‘pning uchish tezligini oshirish va raqib qabulini qiyinlashtirish",
+    "To‘pni aniqroq yo‘naltirish mumkinligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybolda \"Screening\" (to‘sish) xatosi nima?",
+   "options": [
+    "Raqib o‘yinchisini itarib yuborish",
+    "To‘pni oyoq bilan qaytarish",
+    "Podacha berayotgan jamoadoshining raqibga ko‘rinmasligi uchun o‘yinchilarning qo‘llarini ko‘tarib yoki guruh bo‘lib turib olishi",
+    "To‘r oldida raqib hujumini to‘sish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybolda \"O‘tish\" (transition) xatosi qachon beriladi?\n1. Podacha berilayotgan vaqtda o‘yinchilar o‘z zonalarida (tartib bo‘yicha) turmasa.\n2. O‘yinchi o‘rta chiziqni butunlay bosib, raqib maydoniga o‘tib ketsa (agar raqibga xalaqit bersa).\n3. O‘yinchi to‘r ostidan raqib o‘yinchisiga tegib ketsa.\n4. O‘yinchi o‘z zonasidan chiqib, to‘pni autdan qaytarsa.\n5. To‘p o‘yindan tashqari holatda maydon almashilsa.",
+   "options": [
+    "2, 3, 4",
+    "1, 4, 5",
+    "1, 2, 3",
+    "3, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybol maydonidagi \"Hujum zonasi\" (oldingi chiziq) chegaralarini ko‘rsating:",
+   "options": [
+    "Maydonning barcha chekka qismlari",
+    "Maydon markazidan orqa chiziqqacha bo‘lgan 9 metr",
+    "Faqat 3-zona atrofidagi 1 metrli hudud",
+    "O‘rta chiziq va undan 3 metr masofada parallel o‘tkazilgan hujum chizig‘i orasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybolda \"Libero\" o‘yinchisining huquq va cheklovlarini tahlil qiling:\n1. Libero faqat orqa chiziq o‘yinchisi o‘rniga tushishi mumkin.\n2. Libero to‘pni raqib maydoniga sakrab urishi (hujum zarbasi) taqiqlanadi.\n3. Libero jamoa sardori (kapitan) bo‘lishi mumkin emas.\n4. Libero podacha bera olmaydi va blokda qatnashmaydi.\n5. Libero formasining rangi jamoadoshlaridan farq qilishi shart emas.",
+   "options": [
+    "1, 4, 5",
+    "1, 2, 3, 4",
+    "Barchasi to‘g‘ri",
+    "2, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoa tarkibidagi \"Kapitan\" o‘yindan chetlatilsa nima bo‘ladi?",
+   "options": [
+    "Faqat libero kapitan bo‘la oladi",
+    "Murabbiy yoki kapitan boshqa bir o‘yinchi (liberodan tashqari)ni o‘yin kapitani etib tayinlashi kerak",
+    "Jamoa kapitansiz o‘yinni davom ettiraveradi",
+    "O‘yin to‘xtatiladi va jamoaga mag‘lubiyat yoziladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Penetratsiya\" (bog‘lovchining orqa chiziqdan oldinga chiqishi) vaqtida qaysi harakat qat’iyan man etiladi?",
+   "options": [
+    "Orqa chiziq bog‘lovchisi (pasyors) to‘pni sakrab uzatishi",
+    "Orqa chiziq bog‘lovchisi to‘r sathidan yuqori turgan to‘pni raqib maydoniga hujum zarbasi sifatida urib o‘tkazishi",
+    "Bog‘lovchining 3-zona o‘yinchisi bilan joy almashishi",
+    "Bog‘lovchining himoyada to‘pni pastdan qabul qilishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Partiya\" (set) va g‘olibni aniqlash tartibi qanday?\n1. Dastlabki 4 ta set 25 ochkogacha o‘ynaladi.\n2. Setni yutish uchun kamida 2 ochko farq bo‘lishi kerak (masalan, 26:24).\n3. Hal qiluvchi 5-set 15 ochkogacha davom etadi.\n4. Har bir setdan keyin jamoalar maydon almashadilar.\n5. 5-setda bir jamoa 8 ochko to‘plaganida maydon almashiladi.",
+   "options": [
+    "3, 5",
+    "1, 3, 5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"O‘rta chiziq\" (setka osti) qoidasiga ko‘ra:",
+   "options": [
+    "Oyoqning bir qismi chiziqda tursa va raqibga xalaqit bermasa, bu xato hisoblanmaydi",
+    "Oyoq bilan chiziqni bosish qat’iyan man etiladi",
+    "Tananing biron bir qismi raqib maydoniga tegishi mumkin emas",
+    "Chiziq ustidan sakrab o‘tish mumkin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"Jismoniy tayyorgarlik\" metodikasida \"Plyometrik mashqlar\" nima uchun eng muhim hisoblanadi?",
+   "options": [
+    "Faqat qo‘l mushaklarini baquvvat qilish uchun",
+    "Maksimal kuchni qisqa vaqtda ishlatish, ya’ni \"portlovchi sakrash\" qobiliyatini rivojlantirish uchun",
+    "O‘yinchining egiluvchanligini oshirish uchun",
+    "O‘yin davomida nafas olishni tartibga solish uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Orqa chiziq o‘yinchisining xatosi\" qachon qayd etiladi?",
+   "options": [
+    "U 6-zonada to‘pni pastdan qabul qilsa",
+    "U 1-zonadan podacha bersa",
+    "U autdan to‘pni o‘yinga qaytarsa",
+    "U hujum zonasida (3 metr ichida) turib, to‘r sathidan baland bo‘lgan to‘pni raqib maydoniga urib o‘tkazsa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘yinda \"Pozitsion xato\" (positional fault) qachon qayd etiladi?",
+   "options": [
+    "Podacha beruvchi to‘pni urgan paytda, boshqa o‘yinchilar o‘z tartib raqamiga mos zonada turmagan bo‘lsa",
+    "Libero 4-zonada blokda tursa",
+    "O‘yinchi o‘z zonasidan chiqib autdagi to‘pni qaytarsa",
+    "Hujumchi 3 metrlik chiziqni bosib hujum qilsa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybol maydonining standart o‘lchamlari va zonalarga bo‘linishi haqidagi to‘g‘ri ma’lumotlarni aniqlang:\n1. Maydon o‘lchami 18x9 metrni tashkil etadi.\n2. O‘rta chiziqdan 3 metr masofada hujum chizig‘i chiziladi.\n3. Maydon har bir jamoa uchun 6 ta zonaga bo‘linadi.\n4. Zonalar raqami soat yo‘nalishi bo‘yicha 1 dan 6 gacha belgilanadi.\n5. Erkin zona (aut) barcha tomondan kamida 3 metr bo‘lishi shart.",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 2, 3, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "5-set (tay-breyk) vaqtida maydon almashish jarayonining o‘ziga xos xususiyatini aniqlang:",
+   "options": [
+    "Faqat bitta jamoa 14 ochko to‘plaganida maydon almashiladi",
+    "Har 5 ochkodan keyin maydon almashiladi",
+    "5-setda maydon almashilmaydi",
+    "Yetakchi jamoa 8 ochko to‘plagan zahoti tanaffussiz va rotatsiyani o‘zgartirmasdan maydon almashiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol koptogiga qo‘yiladigan texnik talablar:\n1. Aylanasi 65-67 sm bo‘lishi kerak.\n2. Og‘irligi 260-280 gramm bo‘lishi lozim.\n3. Ichki havo bosimi 0.30 - 0.325 kg/sm² bo‘lishi kerak.\n4. Koptok faqat oq rangda bo‘lishi shart.\n5. Koptok yuzasi yumshoq charmdan yoki sun’iy charmdan tayyorlanadi.",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 4",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol hakamlari va ularning vazifalarini to‘g‘ri moslashtiring:\n1. Birinchi hakam — o‘yinni boshqaradi, minorada o‘tiradi.\n2. Ikkinchi hakam — to‘r ostidagi xatolar va taym-outlarni nazorat qiladi.\n3. Kotib — protokol yuritadi va hisobni yozib boradi.\n4. Chiziq hakamlari (lineykalar) — to‘pning maydonga tushgani yoki autga chiqqanini aniqlaydi.\n5. Murabbiy — hakamlarga yordamchi hisoblanadi.",
+   "options": [
+    "1, 5",
+    "3, 4, 5",
+    "1, 2, 4",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘yinda \"Sariq\" va \"Qizil\" kartochkalar qachon qo‘llaniladi?\n1. Sariq kartochka — ogohlantirish (ochko berilmaydi).\n2. Qizil kartochka — jazo (raqibga ochko va podacha beriladi).\n3. Sariq va qizil kartochka bir qo‘lda — o‘yinchi set oxirigacha chetlatiladi.\n4. Sariq va qizil kartochka alohida qo‘llarda — o‘yinchi butun o‘yinga chetlatiladi.\n5. Sariq kartochka olgan jamoa 1 ochko yo‘qotadi.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4",
+    "1, 5",
+    "2, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘pni \"Yuqoridan qabul qilish\"da barmoqlar holati qanday bo‘ladi?",
+   "options": [
+    "Barmoqlar keng ochilgan va to‘pni qabul qilishda \"kovsh\" (savat) shaklini hosil qilgan holda",
+    "Musht qilingan holda qabul qilinadi",
+    "Faqat ko‘rsatkich va o‘rta barmoq bilan tegiladi",
+    "Barmoqlar jips va kaft bilan uriladi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"Eys\" (Ace) ochkosi qay holatda beriladi?",
+   "options": [
+    "Hujum zarbasi chiziq ustiga tushsa",
+    "Blok orqali ochko olinganda",
+    "Raqib o‘yinchisi setkaga tegib ketsa",
+    "Podacha berilganda raqib to‘pni qabul qila olmay, to‘p to‘g‘ridan-to‘g‘ri maydonga tushsa yoki bitta tegishdan keyin autga ketsa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol o‘yinida \"Texnik taym-out\"lar qachon beriladi? (Xalqaro standartlarda):",
+   "options": [
+    "1 va 2-setlarda yetakchi jamoa 8 va 16 ochko to‘plaganida (60 soniya)",
+    "Faqat 5-setda hisob 8 ga yetganda",
+    "Murabbiy istalgan vaqtda so‘raganida",
+    "Har 10 daqiqada bir marta"
+   ],
+   "answer": 0
+  }
+ ]
+}

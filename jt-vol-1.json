@@ -1,0 +1,256 @@
+{
+ "title": "Voleybol · 1-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "\"Birinchi temp\" (vzlyot) hujumining asosiy taktik maqsadi nima?",
+   "options": [
+    "To‘pni maydonning eng chekka nuqtasiga yetkazish",
+    "O‘yin vaqtini cho‘zish va raqibni toliqtirish",
+    "Faqat 3 ochkolik natijaga erishish",
+    "Raqib blokchilarini o‘ziga jalb qilib, boshqa hujumchilar uchun \"blok bo‘shlig‘i\" yaratish yoki to‘satdan tezkor hujum uyushtirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybolda \"Guruhli blok\"da necha kishi qatnashishi mumkin?",
+   "options": [
+    "Faqat 5 kishi",
+    "Faqat 1 kishi",
+    "Barcha 6 kishi",
+    "Ikki yoki uchta o‘yinchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybolda \"Uzatma\" (set/pas) vaqtida \"To‘pni ushlab qolish\" (catch) xatosi nima?",
+   "options": [
+    "To‘pni orqaga qarab (golova orqali) uzatish",
+    "To‘pni barmoqlar bilan juda tez qaytarish",
+    "To‘p barmoqlarda bir lahzaga to‘xtab qolsa yoki kaftga tegib pachaqlansa",
+    "To‘pni bir qo‘l bilan uzatish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybolda \"Guruhli blok\" nima?\n1. Ikki yoki uchta o‘yinchining bir vaqtda sakrab blok qo‘yishi.\n2. Barcha 6 o‘yinchining to‘r oldiga kelishi.\n3. Blokda faqat 3-zona o‘yinchisining qatnashishi.\n4. Blokdan keyin to‘p o‘z maydoniga tushsa, yana 3 ta tegish huquqi saqlanishi.\n5. Guruhli blokda qo‘llar orasida masofa qolmasligi shart.",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Libero\" o‘yinchisi tomonidan amalga oshirilgan qaysi texnik harakat natijasida hujumchi \"Hujum zarbasi xatosi\"ni sodir etgan hisoblanadi?",
+   "options": [
+    "Libero raqib podachasini pastdan qabul qilganida",
+    "Libero orqa chiziqda (3 metrlik chiziq ortida) to‘pni yuqoridan barmoqlari bilan uzatganida",
+    "Libero oldingi chiziqda (hujum zonasida) turib to‘pni yuqoridan barmoqlari bilan uzatsa va hujumchi to‘r sathidan yuqori bo‘lgan ushbu to‘pni urib tushirsa",
+    "Libero to‘pni oyoq bilan yuqoriga ko‘targanida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Libero\" o‘yinchisiga tegishli bo‘lmagan harakatni toping:",
+   "options": [
+    "Jamoadoshlaridan ajralib turuvchi rangli forma kiyishi",
+    "Orqa chiziqda to‘pni qabul qilish",
+    "Oldingi chiziqqa o‘tib blok qo‘yish yoki raqib maydoniga hujum zarbasi berish",
+    "Jamoa sardori bo‘lishi mumkin emasligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybolda \"To‘pni o‘yindan tashqari\" (ball out) deb topish shartlari:\n1. To‘p butunlay maydon chizig‘idan tashqariga tushsa.\n2. To‘p shipga (potolok) tegsa.\n3. To‘p antennaga yoki hakamlar minorasiga tegsa.\n4. To‘p to‘rning ostidagi bo‘shliqdan o‘tib ketsa.\n5. To‘p maydon chizig‘ining chetiga tegsa.",
+   "options": [
+    "1, 4, 5",
+    "5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybolda \"To‘siq qo‘yish\" (blok) vaqtida qaysi holat qoidabuzarlik hisoblanadi?",
+   "options": [
+    "Raqib jamoa podacha (to‘p kiritish)ni amalga oshirayotganda uni blok bilan to‘sish",
+    "Raqib hujum qilganidan keyin to‘rning narigi tomonida to‘pga tegish",
+    "Ikki kishi bo‘lib guruhli blok qo‘yish",
+    "Blokdan qaytgan to‘pga o‘sha o‘yinchining o‘zi yana tegishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"Antenna\" orasidagi masofa necha metr?",
+   "options": [
+    "7,5 metr",
+    "10 metr",
+    "8 metr",
+    "9 metr (maydon kengligiga mos ravishda)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybolda \"Ikkinchi temp\" hujumchisi kim?",
+   "options": [
+    "Faqat orqa chiziqda himoyalanuvchi o‘yinchi",
+    "To‘p bog‘lovchi o‘yinchi tomonidan baland yoki o‘rtacha balandlikda uzatilgandan so‘ng hujumga o‘tuvchi o‘yinchi",
+    "Zaxiradan tushgan birinchi o‘yinchi",
+    "Bog‘lovchi qo‘liga to‘p tegmasdan oldin sakrab bo‘lgan o‘yinchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Uzatma yo‘nalishini o‘zgartirish\" (obman) qanday usulda bajariladi?",
+   "options": [
+    "Faqat tirsak bilan tegish orqali",
+    "To‘pni ushlab olib savatga tashlash orqali",
+    "Faqat musht bilan urish orqali",
+    "Hujum zarbasi berishga shaylanib, oxirgi lahzada to‘pni barmoq uchlari bilan bo‘sh zonaga yo‘naltirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"To‘pni o‘yinga kiritishda\" (podachada) xato deb topiladigan holatlar:\n1. O‘yinchi podacha vaqtida orqa chiziqni (limit chizig‘ini) bosib olsa.\n2. To‘p antennadan tashqari orqali raqib maydoniga o‘tsa.\n3. Podacha berilgan to‘p autga tushsa.\n4. O‘yinchi to‘pni havoga tashlab, urmasdan ushlab olsa.\n5. To‘p to‘rga tegib, raqib maydoniga tushsa.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 5",
+    "1, 3, 4",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"To‘pga to‘rtinchi marta tegish\" (four hits) xatosi hisoblanmaydigan yagona holat qaysi?",
+   "options": [
+    "To‘p bir vaqtning o‘zida ikki o‘yinchining qo‘liga tegsa",
+    "To‘p blokda ishtirok etayotgan o‘yinchining qo‘liga tegsa (blokdagi tegish umumiy 3 ta tegishga kirmaydi)",
+    "To‘p to‘rga tegib o‘z maydoniga qaytsa",
+    "To‘p jamoa o‘yinchisining yelkasiga tegib, keyin qo‘liga tegsa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hakam \"Double Fault\" (Ikki tomonlama xato) ishorasini ko‘rsatganida o‘yinda qanday jarayon sodir bo‘ladi?",
+   "options": [
+    "Har ikki jamoaga bir ochkodan beriladi",
+    "Har ikki jamoa sardori maydondan chetlatiladi",
+    "Ochko hech kimga berilmaydi va o‘sha oxirgi o‘ynalgan to‘p (rally) qaytadan o‘ynaladi",
+    "Set yakunlanadi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘yin davomida jamoaning \"Rotatsiya\" (o‘rin almashish) tartibi buzilgani aniqlansa, hakam qanday qaror qabul qilishi kerak?",
+   "options": [
+    "Xato aniqlangan paytdagi holat saqlanadi, lekin jamoa sardori jazolanadi",
+    "Xatoga yo‘l qo‘ygan jamoa ochko yo‘qotadi, podacha raqibga beriladi va o‘yinchilar darhol to‘g‘ri pozitsiyaga qaytariladi",
+    "Set boshidan qayta o‘ynaladi",
+    "Faqat og‘zaki ogohlantirish beriladi va o‘yin davom ettiriladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Taym-out\" va almashtirishlar haqida nimalar ma’lum?\n1. Har bir setda jamoaga 2 tadan 30 soniyalik taym-out beriladi.\n2. Bir setda ko‘pi bilan 6 marta o‘yinchi almashtirish mumkin.\n3. Jarohatlangan o‘yinchini \"istisno tariqasida\" almashtirish mumkin.\n4. Taym-outni faqat jamoa murabbiyi so‘rashi mumkin.\n5. Almashtirilgan o‘yinchi o‘sha setda yana maydonga qayta olmaydi.",
+   "options": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "2, 3, 4",
+    "1, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘pni \"Pastdan qabul qilish\" texnikasida qo‘llar holati qanday bo‘lishi kerak?\n1. Qo‘llar tirsakdan bukilmagan holda, mushtlar birlashtiriladi.\n2. To‘p bilaklarning ichki qismiga (bilak sohasiga) tegishi kerak.\n3. To‘pni urish vaqtida oyoqlar yozilib, tana yuqoriga harakatlanadi.\n4. To‘pni barmoq uchlari bilan qabul qilish kerak.\n5. Qo‘llar o‘zaro parallel va qattiq turishi lozim.",
+   "options": [
+    "1, 2, 3, 5",
+    "1, 4, 5",
+    "2, 3, 4",
+    "1, 2, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Harakatlanuvchi to‘siq\" (moving screen) qoidasiga ko‘ra, podacha beruvchi jamoa qachon jazolanadi?",
+   "options": [
+    "Jamoa o‘yinchilari podacha vaqtida o‘zaro zich turib yoki harakatlanib, raqibga to‘pning uchish yo‘lini va podacha beruvchini ko‘rishga to‘sqinlik qilsa",
+    "O‘yinchi o‘z zonasini tezda o‘zgartirsa",
+    "Podacha beruvchi chiziqni bosib olsa",
+    "Blok qo‘yuvchi o‘yinchi o‘ngga va chapga harakatlansa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"To‘r\" o‘lchamlari erkaklar va ayollar uchun qanday?\n1. Erkaklar uchun — 2,43 metr.\n2. Ayollar uchun — 2,24 metr.\n3. Bolalar (12-14 yosh) uchun — 2,10 metr.\n4. To‘rning kengligi har doim 1 metr bo‘ladi.\n5. To‘rning balandligi maydon chetida va o‘rtasida turlicha bo‘lishi mumkin.",
+   "options": [
+    "1, 2, 4",
+    "2, 4, 5",
+    "1, 5",
+    "1, 2, 3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Almashtirish zonasi\" qayerda joylashgan?",
+   "options": [
+    "Ikki hakam stoli va hujum chizig‘ining xayoliy davomi orasidagi hududda",
+    "Faqat 3-zona ro‘parasida",
+    "Orqa chiziqning ortida",
+    "Maydonning burchaklarida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"Bog‘lovchi\" (Setter/Pasyors) o‘yinchisining asosiy vazifasi:\n1. Hujumchini qulay to‘p bilan ta’minlash.\n2. Ikkinchi tegishda to‘pni saviyali uzatish.\n3. Faqat raqib podachasini qabul qilish.\n4. O‘yin taktikasi va kombinatsiyalarini boshqarish.\n5. Blokda doimiy qatnashish.",
+   "options": [
+    "1, 3, 4",
+    "3, 5",
+    "1, 2, 4",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybolda \"Taktik sxemalar\" (masalan, 5-1 yoki 4-2) nimani anglatadi?\n1. Maydondagi hujumchilar va bog‘lovchi (pasyors) o‘yinchilarning sonini.\n2. O‘yinchilarning bo‘yi balandligini.\n3. Necha marta almashtirish qilish kerakligini.\n4. \"5-1\" sxemasida faqat bitta asosiy bog‘lovchi o‘yinchi bo‘lishini.\n5. \"4-2\" sxemasida ikkita bog‘lovchi o‘yinchi qarama-qarshi zonalarda turishini.",
+   "options": [
+    "3, 5",
+    "1, 4, 5",
+    "1, 2, 3",
+    "2, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybolda \"Blok qo‘yish\" texnikasi va qoidalarini aniqlang:\n1. Blokda faqat oldingi chiziq (2, 3, 4-zonalar) o‘yinchilari qatnashishi mumkin.\n2. Blok qilayotgan o‘yinchi qo‘llari to‘r ustidan raqib maydoniga o‘tishi mumkin (agar bu raqib hujumiga xalaqit bermasa).\n3. Raqibning podachasini blok bilan qaytarish mumkin.\n4. Blokdan qaytgan to‘pga o‘sha o‘yinchi yana bir marta tegishi mumkin.\n5. Orqa chiziq o‘yinchisi (masalan, 6-zona) jamoaviy blokda qatnashsa, bu xato hisoblanadi.",
+   "options": [
+    "1, 2, 4, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘yin davomida \"To‘pga tegish\" qoidalariga oid qaysi mulohazalar xato?\n1. Bir jamoa to‘pni raqibga qaytarishdan oldin ko‘pi bilan 3 marta tegishi mumkin (blokdan tashqari).\n2. Bitta o‘yinchi ketma-ket ikki marta to‘pga tegishi mumkin.\n3. To‘p tananing istalgan qismiga (hatto oyoqqa ham) tegishi mumkin.\n4. Blokda to‘pga tegish jamoaning umumiy 3 ta tegish hisobiga kirmaydi.\n5. To‘pni ushlab qolish yoki tashlash (brosok) mumkin.",
+   "options": [
+    "2, 5",
+    "1, 3",
+    "2, 4",
+    "1, 4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybolda \"To‘pni o‘yinga kiritish\" (uzatish/podacha) qoidalari qaysilar?\n1. Hakam hushtagidan keyin o‘yinchi 8 soniya ichida to‘pni kiritishi shart.\n2. To‘pni havoga tashlamasdan turib urish qoidabuzarlik hisoblanadi.\n3. To‘p to‘rga tegib raqib maydoniga o‘tsa, o‘yin to‘xtatiladi.\n4. Podacha vaqtida orqa chiziq o‘yinchilari hujum zonasiga o‘tishi mumkin emas.\n5. Podacha faqat maydonning o‘ng burchagidan (1-zona orqasidan) bajariladi.",
+   "options": [
+    "1, 2, 4",
+    "2, 4, 5",
+    "1, 3, 4",
+    "1, 2, 5"
+   ],
+   "answer": 3
+  }
+ ]
+}
