@@ -3448,3 +3448,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 🏐 Voleybol
 /quiz jt-vol-1  —  Voleybol · 1-variant (25 ta)
 /quiz jt-vol-2  —  Voleybol · 2-variant (25 ta)
+⚽ Futbol
+/quiz jt-fut-1  —  Futbol · 1-variant (20 ta)
+/quiz jt-fut-2  —  Futbol · 2-variant (20 ta)

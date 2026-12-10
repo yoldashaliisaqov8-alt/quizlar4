@@ -1,0 +1,206 @@
+{
+ "title": "Futbol · 1-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Futbolchi tomonidan \"To‘pni bosh bilan urish\" texnikasining elementlarini ko‘rsating:\n1. Sakramay turib bosh bilan zarba berish.\n2. Sakragan holda bosh bilan zarba berish.\n3. To‘pni peshonaning o‘rta qismi bilan urish.\n4. To‘pni peshonaning yon qismi bilan urish.\n5. To‘pni tepa (tobe) qismi bilan urish.",
+   "options": [
+    "1, 3, 5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolda \"Hujum zarbalari\"ni ijro etishda yo‘l qo‘yiladigan texnik xatolarni aniqlang:\n1. To‘pga zarba berish paytida tayanch oyoqni to‘pdan juda uzoqqa qo‘yish.\n2. Zarba beruvchi oyoq barmoqlarini qattiq taranglashtirmaslik.\n3. Gavda holatini to‘p ustiga egmasdan, haddan tashqari orqaga tashlash.\n4. To‘pning markaziy nuqtasiga emas, chetiga zarba berish (agar aylantirish maqsadi bo‘lmasa).\n5. Tayanch oyoq uchini to‘p uchishi kerak bo‘lgan yo‘nalishga qaratish.",
+   "options": [
+    "1, 5",
+    "2, 4, 5",
+    "1, 2, 3, 4",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Jamoaviy taktika\"ning himoyadagi turlarini belgilang:\n1. Shaxsiy himoya (o‘yinchi-o‘yinga).\n2. Zonali himoya.\n3. Aralash himoya (shaxsiy + zonali).\n4. \"Sun’iy ofsayd\" tuzish.\n5. Faqat bitta darvozabon bilan himoyalanish.",
+   "options": [
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbol o‘yinida \"Psixofiziologik\" tayyorgarlik elementlari:\n1. Diqqatni bir joyga jamlash va taqsimlash.\n2. Ko‘rish maydonining kengligi (periferik ko‘rish).\n3. Murakkab vaziyatlarda tezkor qaror qabul qilish.\n4. Raqibning keyingi harakatini oldindan sezish (antitsipatsiya).\n5. Mushaklarning mutloq kuchi.",
+   "options": [
+    "4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbolda \"To‘pni uzoqqa otish\" (aut) taktikasidan qanday foydalaniladi?\n1. To‘pni bevosita raqib jarima maydonchasi ichiga yetkazib berish uchun.\n2. Bo‘ydor jamoadoshlariga to‘pni bosh bilan darvozaga urish imkonini yaratish uchun.\n3. Raqib himoyasini kutilmagan bosim ostida qoldirish uchun.\n4. Ofsayd qoidasi yo‘qligidan foydalanib, hujumchini qulay vaziyatga chiqarish uchun.\n5. To‘pni faqat orqa chiziqdagi himoyachilarga qaytarish uchun.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 5",
+    "1, 4, 5",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Penalti\" (11 metrlik zarba) tepish vaqtidagi taqiqlar:\n1. Hujumchi to‘pga yetmasdan to‘xtab (finta qilib) tepishi (harakat davomida mumkin, zarba berishda emas).\n2. Darvozabon to‘p tepilguncha ikkala oyog‘i bilan chiziqdan oldinga chiqishi.\n3. Boshqa o‘yinchilarning jarima maydonchasi ichiga kirib turishi.\n4. Darvozabonning ustunlarni silkitishi.\n5. To‘pning nuqtadan siljib turishi.",
+   "options": [
+    "1, 2, 3, 4, 5",
+    "1, 5",
+    "2, 3, 4",
+    "1, 3, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbolda \"O‘yinchi almashtirish\" qoidalariga ko‘ra:\n1. Rasmiy o‘yinlarda (FIFA) 5 tagacha o‘yinchi almashtirish mumkin.\n2. Almashtirish uchun o‘yin to‘xtagan bo‘lishi kerak.\n3. Chiqib ketayotgan o‘yinchi maydonni eng yaqin nuqtadan tark etishi lozim.\n4. Kirayotgan o‘yinchi markaziy chiziqdan kirishi shart.\n5. Zaxira o‘yinchisi hakam ruxsatisiz kirishi mumkin.",
+   "options": [
+    "2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbolda \"Zonali himoya\"ning kamchiliklari sifatida nimalarni ko‘rsatish mumkin?\n1. Zonalarning tutashgan joyida (chegarasida) tushunmovchiliklar bo‘lishi.\n2. Kuchli raqib hujumchisi bir zonada son jihatdan ustunlik yaratishi.\n3. Himoyachilar o‘rtasidagi masofa haddan tashqari kengayib ketishi.\n4. Har bir himoyachi faqat o‘z maydoniga javob bergani uchun mas’uliyatning pasayishi.\n5. Bu usulda raqibga pressing qilish imkoniyati mutlaqo bo‘lmasligi.",
+   "options": [
+    "2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 5",
+    "1, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘yin boshlanishi va qayta boshlanish holatlarini aniqlang:\n1. Har bir taym boshida markazdan.\n2. Gol urilgandan keyin markazdan.\n3. To‘p autga chiqqanda qo‘l bilan tashlash orqali.\n4. To‘p burchakka chiqqanda burchakdan tepish orqali.\n5. Hakam xatosi bo‘lganda hakamning to‘p tashlab berishi bilan.",
+   "options": [
+    "1, 3, 5",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5",
+    "1, 2, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbolda \"Taktik tayyorgarlik\" necha turga bo‘linadi?\n1. Individual taktika (yakka tartibdagi).\n2. Guruhli taktika (bir nechta o‘yinchi hamkorligi).\n3. Jamoaviy taktika (butun jamoaning harakati).\n4. Faqat hujum taktikasi.\n5. Faqat himoya taktikasi.",
+   "options": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Jarima zarbasi\" (shtrafnoy) va \"Erkin zarba\" (svobodniy) o‘rtasidagi farqlar:\n1. Jarima zarbasidan to‘g‘ridan-to‘g‘ri gol urish mumkin.\n2. Erkin zarbadan gol hisoblanishi uchun to‘p kamida ikki kishiga tegishi kerak.\n3. Jarima zarbasi qo‘pol fol uchun beriladi.\n4. Erkin zarba texnik xatolar (masalan, ofsayd) uchun beriladi.\n5. Har ikkala zarba ham penalti bilan teng hisoblanadi.",
+   "options": [
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Individual taktika\"da himoyachining vazifalarini ko‘rsating:\n1. Raqib va o‘z darvozasi o‘rtasida to‘g‘ri pozitsiya tanlash.\n2. Hujumchiga to‘pni qabul qilishiga yo‘l qo‘ymaslik.\n3. Raqibni doimo noqulay tomonga (qanotga) siqib chiqarish.\n4. O‘z vaqtida podkat (toshlanish) usulidan foydalanish.\n5. Faqat to‘pni autga tepib yuborish.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 4, 5",
+    "1, 2, 5",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbolda \"Tezkor qarshi hujum\" (kontrataka) muvaffaqiyatli chiqishi uchun zarur bo‘lgan omillarni aniqlang:\n1. To‘pni olib qo‘ygandan so‘ng birinchi uzatmaning aniq va oldinga yo‘naltirilgan bo‘lishi.\n2. Hujumchilarning bo‘sh zonalarga juda tezkorlik bilan ochilishi.\n3. Raqib himoyachilari o‘z o‘rinlariga qaytishga ulgurmasidan zarba berish.\n4. To‘pni uzoq vaqt markazda olib yurish (dribling qilish).\n5. Kam sonli o‘yinchilar bilan (2 yoki 3 kishi) maksimal tezlikda harakat qilish.",
+   "options": [
+    "1, 2, 3, 5",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbolda \"Hakamning ishoralari\" va ularning ma’nosi haqida:\n1. Qo‘lni yuqoriga vertikal ko‘tarish — erkin zarba (svobodniy).\n2. Qo‘lni burchak tomon qaratish — burchak to‘pi (uglovoy).\n3. Qo‘lni markazga qaratish — gol hisoblandi.\n4. Sariq kartochkani baland ko‘tarish — rasmiy ogohlantirish.\n5. Ikki qo‘lni oldinga silkitish — o‘yinni davom ettirish (ustunlik qoidasi).",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 4",
+    "1, 3, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbolda \"To‘pni uzatish\" (pas) texnikasida yo‘l qo‘yiladigan xatolarni ko‘rsating:\n1. To‘pga zarba berish vaqtida gavdaning o‘ta orqaga egilishi (to‘p balandlab ketadi).\n2. Uzatma beriladigan jamoadoshining harakat tezligini hisobga olmaslik.\n3. To‘pni juda kuchli yoki juda sust (bo‘sh) uzatish.\n4. Tayanch oyoqni to‘pdan juda uzoqqa qo‘yish.\n5. To‘pni oyoqning ichki qismi bilan uzatish.",
+   "options": [
+    "2, 4, 5",
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Aralash himoya\" (kombinirovannaya oborona) usuli qanday xususiyatga ega?\n1. Ba’zi o‘yinchilar zonani himoya qiladi, ba’zilari esa raqib hujumchisini shaxsan ta’qib qiladi.\n2. Faqat darvozabon maydonida qo‘llaniladi.\n3. Jamoaning eng kuchli himoyachisi raqibning eng xavfli o‘yinchisiga biriktiriladi.\n4. Qolgan o‘yinchilar o‘z zonalarini nazorat qiladilar.\n5. Barcha o‘yinchilar faqat o‘z zonasida turadi.",
+   "options": [
+    "1, 2, 5",
+    "3, 4, 5",
+    "2, 5",
+    "1, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbolda \"Fintlar\" (aldamchi harakatlar) qanday maqsadlarda ishlatiladi?\n1. Raqibni noto‘g‘ri harakat qilishga majburlash uchun.\n2. To‘pni olib o‘tish uchun bo‘sh joy yaratish maqsadida.\n3. Raqib himoyachisining muvozanatini buzish uchun.\n4. O‘yin vaqtini qasddan cho‘zish va hakamni chalg‘itish uchun.\n5. To‘pni jamoadoshiga uzatish yo‘nalishini yashirish uchun.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "2, 3, 5",
+    "1, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbolda \"Darvozabon o‘yini\"ga xos bo‘lgan harakatlarni belgilang:\n1. To‘pni ilib olish (lovlya).\n2. To‘pni urib yuborish (otboy).\n3. To‘pni o‘yinga kiritish (tashlash yoki tepish).\n4. Jarima maydonchasi ichida to‘pni qo‘l bilan ushlash.\n5. Raqib hujumchisini jarima maydoni ichida ataylab yiqitish.",
+   "options": [
+    "2, 3, 5",
+    "1, 4, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Pozitsion hujum\" (sekin hujum)ning asosiy xususiyatlarini aniqlang:\n1. Ko‘p sonli qisqa va o‘rta uzatmalardan foydalanish.\n2. Raqib himoya chizig‘idagi bo‘shliqni sabr bilan izlash.\n3. Butun jamoa bilan raqib maydoniga o‘tib, bosim o‘tkazish.\n4. To‘pni nazorat qilish orqali raqibni charchatish.\n5. Faqat bir marta uzun uzatma bilan hujumni yakunlash.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbolchining \"Maxsus chidamlilik\" sifatini rivojlantirish uchun qaysi mashqlar tavsiya etiladi?\n1. To‘p bilan va to‘psiz qisqa masofalarga takroriy yugurishlar (shatll).\n2. O‘yin sur’atida 10-15 daqiqalik intensiv mashqlar.\n3. Faqat bir joyda turib turnikka tortilish.\n4. Turli xil sakrash va to‘xtashlar bilan uyg‘unlashgan yugurishlar.\n5. To‘xtovsiz 2 soat davomida sekin yugurish (kross).",
+   "options": [
+    "1, 2, 4",
+    "1, 4, 5",
+    "3, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 0
+  }
+ ]
+}

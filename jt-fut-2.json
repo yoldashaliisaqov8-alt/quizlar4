@@ -1,0 +1,206 @@
+{
+ "title": "Futbol · 2-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Futbol mashg‘ulotlarida \"Kichik guruhlarda o‘yin\" (3x3, 4x4) metodikasining foydasi nimada?\n1. Har bir o‘yinchining to‘p bilan uchrashish soni ko‘payadi.\n2. O‘yinchilarning jismoniy chidamliligi yuqori sur’atda rivojlanadi.\n3. Tor maydonda tezkor qaror qabul qilish ko‘nikmasi shakllanadi.\n4. Individual texnik mahoratni namoyish etish imkoniyati ortadi.\n5. Faqat darvozabonlarning mahoratini oshirish uchun xizmat qiladi.",
+   "options": [
+    "2, 4, 5",
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Sariq kartochka\" olishga sabab bo‘ladigan nosportiv harakatlar:\n1. Simulyatsiya (yiqilmagan bo‘lsa-da, penalti so‘rash).\n2. Hakam bilan tortishish.\n3. Vaqtni ataylab cho‘zish.\n4. Gol nishonlaganda futbolkani yechish.\n5. Raqib bilan qo‘l berib so‘rashish.",
+   "options": [
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Guruhli taktika\" doirasida hujumda qo‘llaniladigan \"O‘tkazib yuborish\" (propusk myacha) usuli haqidagi to‘g‘ri fikrni toping:\n1. O‘yinchi o‘ziga kelayotgan to‘pni ataylab qabul qilmaydi.\n2. To‘p uning ortida qulayroq pozitsiyada turgan jamoadoshiga borishi ko‘zlanadi.\n3. Bu usul ko‘pincha raqib himoyachilarini chalg‘itish uchun ishlatiladi.\n4. To‘pni o‘tkazib yuborgan o‘yinchi darhol o‘yindan chiqib ketishi shart.\n5. Bu usul faqat jarima maydonchasi ichida qo‘llaniladi.",
+   "options": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Jamoaviy taktika\" doirasida himoyada qo‘llaniladigan \"Sun’iy ofsayd\" (offside trap) usulining xavfli tomonlari nimalardan iborat?\n1. Himoyachilardan birining o‘z vaqtida oldinga chiqmay, chiziqda qolib ketishi.\n2. Yordamchi hakamning vaziyatni ko‘rmay qolishi (inson omili).\n3. Raqib hujumchisi to‘psiz holda juda tez bo‘sh zonaga kirib borishi.\n4. Bu usulning faqat burchak to‘plari vaqtida ishlatilishi.\n5. Darvozabonning jarima maydonidan chiqib o‘ynashga tayyor emasligi.",
+   "options": [
+    "1, 4, 5",
+    "1, 3, 4",
+    "1, 2, 3, 5",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolda \"To‘pni egallash\" (stopping) usullari qaysilar?\n1. Oyoq tagi bilan.\n2. Oyoq ichki va tashqi qismi bilan.\n3. Son (oyoqning tizzadan yuqori qismi) bilan.\n4. Ko‘krak va bosh bilan.\n5. Faqat qo‘l bilan.",
+   "options": [
+    "2, 3, 5",
+    "1, 4, 5",
+    "1, 2, 3, 4",
+    "1, 2, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolda \"To‘pni olib qo‘yish\" (otbor) usullari haqidagi to‘g‘ri ma’lumotlarni aniqlang:\n1. To‘pga zarba berish orqali olib qo‘yish.\n2. To‘pni to‘xtatib qolish orqali olib qo‘yish.\n3. Podkat (toshlanish) usulida to‘pni olib qo‘yish.\n4. Raqibni yelka bilan turtib (folsiz) to‘pdan uzoqlashtirish.\n5. Raqibning kiyimini ushlab to‘xtatish.",
+   "options": [
+    "1, 2, 5",
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4",
+    "2, 3, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolda \"Aldamchi harakatlar\" (fintlar) turlarini aniqlang:\n1. Oyoq bilan to‘p ustidan o‘tkazish (makol).\n2. Gavda bilan o‘ngga og‘ib, chapga harakatlanish.\n3. To‘pni tepishga shaylanib, oxirgi lahzada pas berish.\n4. To‘pni to‘xtatmasdan o‘tkazib yuborish (sherigiga).\n5. Hakamni aldash uchun ataylab yiqilish.",
+   "options": [
+    "2, 3, 5",
+    "1, 2, 5",
+    "1, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Darvozabonning taktik harakatlari\"ga nimalar kiradi?\n1. Himoyachilarning joylashishini ovoz orqali boshqarish.\n2. Darvozadan o‘z vaqtida chiqib, hujumchining zarba berish burchagini qisqartirish.\n3. Jarima to‘plari tepilayotganda \"devor\"ni to‘g‘ri o‘rnatish.\n4. To‘pni egallagach, uni tezkorlik bilan hujumga o‘tgan jamoadoshiga yetkazish.\n5. Faqat darvoza chizig‘i ustida turib zarbani kutish.",
+   "options": [
+    "1, 5",
+    "1, 2, 3, 4",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbolda \"Darvozaga zarba berish\"ning qaysi turlari mavjud?\n1. Oyoqning ichki qismi (shchyochka) bilan.\n2. Oyoq yuzi (podyom) bilan.\n3. Oyoqning tashqi qismi bilan.\n4. Oyoq uchi (burun) bilan.\n5. Tirsak bilan zarba berish.",
+   "options": [
+    "1, 2, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5",
+    "1, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Shaxsiy himoya\" (personalniy) usuli qachon samarali hisoblanadi?\n1. Raqib jamoada bitta juda xavfli va yetakchi hujumchi bo‘lganida.\n2. Jismoniy jihatdan juda baquvvat himoyachilar mavjud bo‘lganida.\n3. Raqibning o‘yin uslubini butunlay buzish kerak bo‘lganida.\n4. Faqat burchak to‘plari tepilayotgan vaqtda.\n5. Maydon markazida to‘pni nazorat qilish kerak bo‘lganda.",
+   "options": [
+    "2, 5",
+    "3, 4, 5",
+    "1, 2, 3",
+    "1, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolchining \"Psixologik tayyorgarligi\"ga nimalar kiradi?\n1. Irodaviy sifatlarni shakllantirish.\n2. O‘yin vaqtidagi hayajonni boshqarish.\n3. Jamoaviy intizomga rioya qilish.\n4. Raqibga nisbatan hurmat (Fair Play).\n5. Faqat jismoniy mashqlar bajarish.",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 3, 4",
+    "3, 4, 5",
+    "1, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbol o‘yinida \"Hujumni tashkil qilish\" usullari qaysilar?\n1. Tezkor qarshi hujum (kontr-ataka).\n2. Pozitsion hujum (sekin, paslar orqali).\n3. Qanotlar orqali hujum uyushtirish.\n4. Markaz orqali yorib kirish.\n5. Faqat uzoqdan to‘p tepish.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "1, 2, 5",
+    "2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbolchining \"Harakatlanish texnikasi\"ga nimalar kiradi?\n1. Oddiy yugurish va yo‘nalishni o‘zgartirib yugurish.\n2. Orqa bilan yugurish.\n3. Sakrashlar va to‘xtashlar.\n4. Aldamchi harakatlar (fintlar).\n5. Faqat bir joyda turib sakrash.",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 3, 4",
+    "4, 5",
+    "1, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbolda \"Burchak to‘pi\" (corner) ijro etilayotganda taktika qanday bo‘ladi?\n1. To‘pni jarima maydonchasi markaziga balandlatib uzatish.\n2. To‘pni yaqinroqdagi jamoadoshiga qisqa pas bilan berish (rozigrish).\n3. To‘pni to‘g‘ridan-to‘g‘ri darvozaga (aylantirib) yo‘naltirish.\n4. Darvozabonni raqib o‘yinchilari bilan qurshab olish (blok).\n5. Faqat orqadagi himoyachiga qaytarish.",
+   "options": [
+    "1, 2, 3, 4",
+    "2, 4, 5",
+    "1, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Jarima maydonchasi\" ichidagi qoidabuzarliklar uchun penalti belgilanishi uchun qanday shartlar bo‘lishi kerak?\n1. To‘p o‘yinda bo‘lishi shart.\n2. Qoidabuzarlik himoyalanuvchi jamoa tomonidan sodir etilishi kerak.\n3. Fol bevosita jarima maydoni chizig‘i ustida yoki ichida bo‘lishi lozim.\n4. Qoidabuzarlik bevosita hakamning ko‘z o‘ngida bo‘lishi kerak (yoki VAR orqali).\n5. O‘yinchi albatta jarohat olishi shart.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Ofsayd\" (o‘yindan tashqari holat) hisoblanmaydigan vaziyatlarni toping:\n1. To‘p burchakdan tepilganda.\n2. To‘p autdan tashlanganda.\n3. To‘p darvoza oldidan (vratarskiy) tepilganda.\n4. O‘yinchi o‘z maydonida (markaziy chiziqdan ortda) bo‘lsa.\n5. To‘p raqib o‘yinchisidan qasddan uzatilsa.",
+   "options": [
+    "2, 3, 4",
+    "1, 5",
+    "1, 2, 4",
+    "1, 2, 3, 4, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbol o‘yinida \"Hakamlar brigadasi\"ga kimlar kiradi?\n1. Bosh hakam (maydonda).\n2. Ikkita yordamchi hakam (laynsmenlar).\n3. To‘rtinchi hakam (zaxira hakami).\n4. VAR hakamlari (video tahlil).\n5. Faqat darvozabon ortidagi hakamlar.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbol maydonining \"Markirovka\" (chiziqlar) elementlarini aniqlang:\n1. Yon chiziqlar va darvoza chiziqlari.\n2. Markaziy chiziq va markaziy doira.\n3. Jarima maydonchasi va darvozabon maydonchasi.\n4. Burchak sektorlari.\n5. Penalti nuqtasi (darvozadan 11 metr uzoqlikda).",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbol maydonidagi \"Burchak sektori\" o‘lchami qanday?\n1. Radiusi 1 metrli yoy.\n2. Burchakda bayroqcha o‘rnatilgan bo‘lishi shart.\n3. To‘pni shu yoy ichiga qo‘yib tepish kerak.\n4. Bayroqchaning balandligi kamida 1,5 metr bo‘lishi lozim.\n5. Bayroqchani olib tashlab to‘p tepish mumkin.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "1, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbolda \"Texnik xato\"lar natijasida erkin zarba beriladigan holatlar:\n1. Darvozabon to‘pni 6 soniyadan ko‘p ushlab tursa.\n2. O‘yinchi raqibga xavfli harakat qilsa (lekin tegmasa).\n3. Darvozabon jamoadoshidan kelgan to‘pni qo‘l bilan ushlasa.\n4. Raqib o‘yinchisining yo‘lini to‘sib (to‘psiz) xalaqit bersa.\n5. To‘p maydon tashqarisiga chiqsa.",
+   "options": [
+    "1, 5",
+    "2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4"
+   ],
+   "answer": 2
+  }
+ ]
+}
