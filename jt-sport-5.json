@@ -1,0 +1,306 @@
+{
+ "title": "Sport inshootlari · 5-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Juftlik o‘yinlari uchun badminton maydonida yuza chiziqdan o‘yinga kiritish chizig‘i orasidagi masofa?",
+   "options": [
+    "0,78",
+    "0,76",
+    "0,65",
+    "0,89"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maktab sport zalida ... havo haroratini saqlab turish tavsiya qilinadi",
+   "options": [
+    "15-17º",
+    "10-15º",
+    "16-20º",
+    "20-25º"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sport yadrosida aylanma Yugurish yo‘lkasi to‘g‘ri qismini uzunligi",
+   "options": [
+    "98m",
+    "36m",
+    "86m",
+    "100m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kurashda gilam markazi va “passiv zona” ning rangi",
+   "options": [
+    "oq",
+    "qora",
+    "qizil",
+    "sariq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol maydonining yorug‘ligi qancha bo‘lishi kerak",
+   "options": [
+    "1500lyuks",
+    "1200lyuks",
+    "1000lyuks",
+    "2500lyuks"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maktab sport zallarining qaysi devorlarida oynalar joylashtirish tavsiya etilgan",
+   "options": [
+    "xoxlagan devorlarda",
+    "oynalar bo‘lishi ko‘zda tutilmagan",
+    "ko‘ndalang devorlarda",
+    "bo‘ylama devorlarda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Juftlik o‘yinlari uchun badminton maydoni o‘lchami",
+   "options": [
+    "13.4x5.18m",
+    "25.8x9m",
+    "24.55x9.25m",
+    "13.4x6.1m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol maydonini teng ikkiga bo‘lib turgan chiziq nomi",
+   "options": [
+    "xujum chizig‘i",
+    "to‘p uzatish chizig‘i",
+    "yuza chiziq",
+    "o‘rta chiziq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tennis korti atrofidagi chegaralovchi devor balandligi",
+   "options": [
+    "1m",
+    "3m",
+    "5m",
+    "4,5m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tennis korti orqa chig‘ig‘ining o‘rtasida joylashgan kesimning hajmi",
+   "options": [
+    "10x5sm",
+    "12x8sm",
+    "4x9sm",
+    "10x9sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybol maydoni o‘lchami",
+   "options": [
+    "18x9",
+    "26x15m",
+    "16x8m",
+    "20x10m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybol to‘rida antena uzunligi",
+   "options": [
+    "1,5m",
+    "1,8m",
+    "2m",
+    "1,9m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Boks zalining jihozlari",
+   "options": [
+    "ring va  osma qop, pnevmatik grusha, cho‘ziluvchi grusha, devor yostiqchasi va boshqa osma snaryadlar",
+    "to‘r",
+    "maxsus jihozlar talab etilmaydi",
+    "to‘siq va savat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbol maydoni qoplamasi",
+   "options": [
+    "rezina",
+    "maysa",
+    "bitum",
+    "tuprok"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Badminton maydonining yorug‘ligi qancha bo‘lishi kerak",
+   "options": [
+    "1500-1900lyuks",
+    "400-450lyuks",
+    "100-150lyuks",
+    "300-400lyuks"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muz ustida xokkey maydoni darvozasining himoyalanuvchi qismi kanday nomlanadi?",
+   "options": [
+    "oldingi zona",
+    "himoya zonasi",
+    "xujum zonasi",
+    "orqa zona"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbol maydoni jihozlari",
+   "options": [
+    "darvoza",
+    "to‘r",
+    "maxsus jihozlar talab etilmaydi",
+    "to‘siq va savat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Basketbol maydoni markaziy chizig‘i yon chiziqlardan qancha masofaga ajralib chiqgan",
+   "options": [
+    "18sm",
+    "20sm",
+    "ajralib chiqishi mumkin emas",
+    "15sm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol to‘rining balandligi (erakaklar uchun)",
+   "options": [
+    "2.45m",
+    "2.43m",
+    "2.50m",
+    "2.24m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muz ustida xokkey maydoni markaziy aylananing radiusi",
+   "options": [
+    "4.75m",
+    "5m",
+    "4.5m",
+    "4m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Badminton maydonida maydon o‘rtasida o‘tgan va yuza chiziq xama o‘yingi kiritishning yaqindagi chizig‘ini kesib o‘tgan chiziq?",
+   "options": [
+    "markaziy chiziq",
+    "hujum chizig‘i",
+    "tayanch chiziq",
+    "o‘yinga kiritish chizig‘i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aravalarda poyga o‘tkazishga mo‘ljallangan qadimiy inshootlar qanday nomlangan?",
+   "options": [
+    "ippodrom",
+    "gippodrom",
+    "gimnasiya",
+    "stadion"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tennis to‘ri osiladigan ustunning diametri",
+   "options": [
+    "5sm",
+    "16sm",
+    "25sm",
+    "15sm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gandbol maydanining ko‘ndalang chiziqlarining nomi",
+   "options": [
+    "hujum chizig‘i",
+    "old chiziq",
+    "yuza chiziq",
+    "darvoza chiziqlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Badminton uchun o‘yin maydoni yuzasining rangi",
+   "options": [
+    "to‘q sariq",
+    "oq",
+    "to‘q ko‘k",
+    "to‘q yashil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi gippodromlar qancha tomoshabinni o‘ziga sig‘dira olgan",
+   "options": [
+    "200000 kishi",
+    "350000 kishi",
+    "250000 kishi",
+    "300000 kishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ring atrofidagi havfsizlik zonasi",
+   "options": [
+    "2-4m",
+    "2.5-5m",
+    "1-2m",
+    "1.5-3m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbol maydonining kundalang chiziqlari",
+   "options": [
+    "darvoza chizig‘i",
+    "xujum chizig‘i",
+    "oldingi chizig‘i",
+    "yuza chizig‘i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yakka o‘yinlari uchun badminton maydoni Yuza chizig‘i bilan uzoqdagi o‘yinga kiritish chizig‘i orasidagi masofa?",
+   "options": [
+    "0.55m",
+    "0.76m",
+    "1.43m",
+    "yuza chizig‘i bilan mos keladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chim ustida xokkey maydonida jarima zarbasi chizig‘i darvozadan qancha masofada chiziladi",
+   "options": [
+    "7m",
+    "10m",
+    "5m",
+    "11m"
+   ],
+   "answer": 0
+  }
+ ]
+}

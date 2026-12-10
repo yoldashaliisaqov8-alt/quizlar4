@@ -3432,3 +3432,13 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-ixt-5  —  Ixtirolar va san’at asarlari · 5-variant (30 ta)
 /quiz ms-ixt-6  —  Ixtirolar va san’at asarlari · 6-variant (30 ta)
 /quiz ms-ixt-7  —  Ixtirolar va san’at asarlari · 7-variant (20 ta)
+
+🏃 JISMONIY TARBIYA
+🏟 Sport inshootlari
+/quiz jt-sport-1  —  Sport inshootlari · 1-variant (30 ta)
+/quiz jt-sport-2  —  Sport inshootlari · 2-variant (30 ta)
+/quiz jt-sport-3  —  Sport inshootlari · 3-variant (30 ta)
+/quiz jt-sport-4  —  Sport inshootlari · 4-variant (30 ta)
+/quiz jt-sport-5  —  Sport inshootlari · 5-variant (30 ta)
+/quiz jt-sport-6  —  Sport inshootlari · 6-variant (30 ta)
+/quiz jt-sport-7  —  Sport inshootlari · 7-variant (20 ta)

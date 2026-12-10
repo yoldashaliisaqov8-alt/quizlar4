@@ -1,0 +1,306 @@
+{
+ "title": "Sport inshootlari · 4-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sport o‘yinlari, engil atletika turlari maydonlari va Yugurish yo‘laklarini o‘z ichiga olgan kompleks inshootning nomi?",
+   "options": [
+    "maydonlar majmuasi",
+    "engil atletika maneji",
+    "sport yadrosi",
+    "mini-stadion"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suvga sakrash xavzasining chuqurligi",
+   "options": [
+    "4.85m.dan 7m.gacha",
+    "4.85m.dan 6m.gacha",
+    "3.50m.dan 4.5m.gacha",
+    "4.85m.dan 8m.gacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbol maydonining kengligi",
+   "options": [
+    "45-90m",
+    "40-80m",
+    "50-100m",
+    "60-120m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Boks ringi o‘rnitilgan pomostni balandligi",
+   "options": [
+    "0.5-1m",
+    "0.3-0.7m",
+    "1.5-2m",
+    "1-1.5m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tennis to‘ri osiladigan tros diametri",
+   "options": [
+    "0,8sm",
+    "1sm",
+    "1.5sm",
+    "0.5sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokkey maydonining markaziy chizig‘i qalinligi",
+   "options": [
+    "12sm",
+    "30sm",
+    "40sm",
+    "35sm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ringning yorug‘lik darajasi ... bo‘lshi kerak.",
+   "options": [
+    "1300 lyuks",
+    "1400 lyuks",
+    "1200 lyuks",
+    "1000 lyuks"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gandbol maydoni darvoza chizig‘i bilan darvoza maydoni chizig‘i orasidagi masofa?",
+   "options": [
+    "3m",
+    "12m",
+    "9m",
+    "6m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Maydonlarni chegaralovchi bo‘ylama chiziqlar qanday nomlanadi",
+   "options": [
+    "en chiziqlar",
+    "oldi chiziqlar",
+    "yuza chiziqlari",
+    "ko‘dalang chiziqlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Badminton maydoni jihozlari",
+   "options": [
+    "maxsus jihozlar talab etilmaydi",
+    "to‘r",
+    "to‘siq va savat",
+    "darvoza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kurash gilamida himoya zonasi o‘lchami",
+   "options": [
+    "0.7-1m",
+    "1.5-2m",
+    "1.4-1.5m",
+    "1.2-1.5m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boks ringining o‘lchami",
+   "options": [
+    "5x5m dan 8x8 m.gacha",
+    "5x5dan 6x6m.gacha",
+    "5x5m dan 10x10m.gacha",
+    "4x4 dan 6x6m.gacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbol maydonida jarima zarbasini kiritish belgisi qancha masofada belgilangan?",
+   "options": [
+    "12m",
+    "13m",
+    "11m",
+    "5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voleybol maydonida o‘rta chiziq bilan xujum chizig‘ining masofasi",
+   "options": [
+    "7m",
+    "1m",
+    "3m",
+    "5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport yadrosida kancha engil atletika sektori bor?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol maydoni yuza chizig‘idan to‘siqgacha bo‘lgan masofa",
+   "options": [
+    "2.5m",
+    "2m",
+    "chiziqning o‘zida joylashgan",
+    "2.2m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kurash gilami markazini bildiruvchi aylananing diametri",
+   "options": [
+    "2m",
+    "0.5m",
+    "1m",
+    "2.5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suv Yuzasining yoritilishi",
+   "options": [
+    "40 lyuks",
+    "25 lyuks",
+    "50 lyuks",
+    "45 lyuks"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbol maydonini belgilovchi chiziqlar kengligi",
+   "options": [
+    "15sm",
+    "14sm",
+    "12sm",
+    "5sm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tennis korti markazida to‘rning balandligi",
+   "options": [
+    "1.04sm",
+    "1.2sm",
+    "0.786sm",
+    "0,914m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suvga sakrash suv xavzasida sakrash tramplinining balandligi",
+   "options": [
+    "1.5 va 3m",
+    "1 va 3m",
+    "3 va 5m",
+    "1 va 2m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘siqdan halqaning ichki qirrasigacha bo‘lgan masofa",
+   "options": [
+    "15sm",
+    "20sm",
+    "10sm",
+    "25sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Baskebol savati halqa chivig‘ining diametri",
+   "options": [
+    "8-10mm",
+    "20-25mm",
+    "18-20mm",
+    "16-20mm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voleybol maydonining tavsiya etilgan ranglari",
+   "options": [
+    "o‘yin zonasi – yashil, erkin zona – qizil",
+    "o‘yin zonasi – yashil, erkin zona – sariq",
+    "o‘yin zonasi – to‘qsariq, erkin zona – yashil",
+    "o‘yin zonasi – oq, erkin zona – qora"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Basketbol savatining nechta chivig‘i bor",
+   "options": [
+    "8",
+    "14",
+    "15",
+    "12"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol maydoni Yuza chizig‘i bilan jarima kiritish aylanasi orasidagi masofa",
+   "options": [
+    "6.5m",
+    "6m",
+    "1.8m",
+    "5.8m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gandbol maydoni darvoza chizig‘idan keyingi xavfsizlik zonasi",
+   "options": [
+    "2m",
+    "2.5m",
+    "1m",
+    "3m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Futbol darbozasining kengligi",
+   "options": [
+    "6,58m",
+    "7,32m",
+    "8m",
+    "9m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol maydoni atrofidagi xavfsizlik zonasi",
+   "options": [
+    "3m",
+    "1m",
+    "2m",
+    "5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport inshootlari elementlari ko‘rsating",
+   "options": [
+    "tibbiy punkt, asosiy inshoot, ma’muriy bino",
+    "asosiy inshoot, tomoshabinlari uchun inshoot, tibbiy punkt",
+    "asosoiy inshoot, erdamchi inshoot, tomoshabinlar uchun inshoot",
+    "tomoshabinlar uchun inshoot, sport arenasi, oshxona"
+   ],
+   "answer": 2
+  }
+ ]
+}

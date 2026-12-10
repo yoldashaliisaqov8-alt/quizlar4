@@ -1,0 +1,206 @@
+{
+ "title": "Sport inshootlari · 7-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Muzning o‘yin Yuzasi ... rangda bo‘lishi kerak",
+   "options": [
+    "qora",
+    "sariq",
+    "qizil",
+    "oq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boks mashg‘ulotlari uchun sport zal o‘lchami",
+   "options": [
+    "18x12m",
+    "25x25m",
+    "24x18m",
+    "20-23m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol to‘sig‘i o‘lchamlari",
+   "options": [
+    "1.08x1.5m",
+    "1.8x1.05m",
+    "1.8x1.5m",
+    "1.08x1.05m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol to‘sig‘i shaffov rangda bo‘lsa belgilarning ranggi qanday chiziladi",
+   "options": [
+    "to‘qsariq",
+    "qizil",
+    "qora",
+    "oq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gandbol maydonini chegaralab turuvchi chiziklar",
+   "options": [
+    "xujum chizig‘i",
+    "darvoza maydoni chizig‘i",
+    "darvoza chizig‘i",
+    "jarima chizig‘i"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chim ustida xokkey maydoni atrofidagi xavfsizlik zonasi",
+   "options": [
+    "2m",
+    "5m",
+    "4m",
+    "3m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol to‘sig‘i belgilarining kengligi",
+   "options": [
+    "8sm",
+    "5sm",
+    "3sm",
+    "10sm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XX asrning so‘nggi Olimpiyada o‘yinlari qaerda va qachon o‘tkazilgan",
+   "options": [
+    "2000 yil, sidney",
+    "1996 sidney",
+    "1998 yil barsilona",
+    "2000 yil atlanta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kurashda gilam yotqiziladigan maydon gilam atrofidagi xavfsizlik zonasi",
+   "options": [
+    "0.5m",
+    "3.5m",
+    "2.5m",
+    "4m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maktab zalida bo‘lishi shart bo‘lgan yordamchi honalar",
+   "options": [
+    "anjomlar uchun xona, majlislar xonasi, sauna",
+    "massaj xonasi, xojatxona, majlislar xonasi",
+    "echinish va kiyinish xonasi, xojatxona, anjomlar uchun xona",
+    "echinish va kiyinish xonasi, sauna, massaj xonasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chim ustida xokkey darvozasini Yuqori kengligi",
+   "options": [
+    "1.44m",
+    "1.2m",
+    "0.91m",
+    "0.5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport yadrosi tarkibidagi aylanma Yugurish yo‘lagining radiusi",
+   "options": [
+    "60m",
+    "35m",
+    "36m",
+    "52m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tennis kortining orqa chiziq eni",
+   "options": [
+    "12sm",
+    "6,5sm",
+    "15sm",
+    "10sm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tennis korti jihozlari",
+   "options": [
+    "to‘r",
+    "darvoza",
+    "to‘siq va savat",
+    "maxsus jihozlar talab etilmaydi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kurash gilamidagi aylana diametri",
+   "options": [
+    "9m",
+    "11m",
+    "7m",
+    "10m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Engil atletika manejining shakli va o‘lchamlari",
+   "options": [
+    "to‘g‘ri to‘rtburchak, uzunligi 50-150m, eni 20-40m, balandligi 9-12m.",
+    "to‘g‘ri to‘rtburchak, uzunligi 60-120m, eni 20-40m, balandligi 9-12m",
+    "aval, uzunligi 50-150m, eni 30-50m, balandligi 5-8m",
+    "uchburchak uzunligi 40-100m, eni 30-50m, balandligi 6-8m."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sport inshootini kanday elementi zarur xisoblanmaydi?",
+   "options": [
+    "erdamchi inshoot",
+    "xamma elementlar zarur",
+    "tomoshabinlar uchun inshoot",
+    "asosiy inshoot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chim ustida xokkey maydonidagi jarima zarbasi belgisining diametri",
+   "options": [
+    "5sm",
+    "8sm",
+    "12sm",
+    "10sm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Boks ringini o‘rnatishda pomost o‘lchamlari",
+   "options": [
+    "6x6m",
+    "9x9m",
+    "8x8m",
+    "10x10m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chim ustida xokkey maydoni jihozlari",
+   "options": [
+    "to‘siq va savat",
+    "to‘r",
+    "maxsus jihozlar talab etilmaydi",
+    "darvoza"
+   ],
+   "answer": 3
+  }
+ ]
+}

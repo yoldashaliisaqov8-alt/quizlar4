@@ -351,7 +351,7 @@ async function btn(env, chat_id, text, cb, start) {
 const MAIN_TEXT = "📚 <b>ISAKOV SCHOOL — testlar</b>\n\nFanni tanlang, so'ng mavzuni bosing — test shu yerda boshlanadi 👇\n\n🔍 <i>Qidirish uchun mavzu nomini yozing, masalan: Amir Temur</i>";
 
 // Fanlar: bosh menyuda faqat fan nomlari; fan → guruhlar → bo'limlar → testlar
-const SUBJ_DEFAULT = [{"id": "tarix", "icon": "🏛", "title": "Tarix", "groups": ["ms", "att", "olimp", "shaxs", "tarix", "atama", "yangi"]}, {"id": "huquq", "icon": "⚖️", "title": "Huquq", "groups": ["huquq"]}, {"id": "istoriya", "icon": "🇷🇺", "title": "Istoriya (rus tilida)", "groups": ["istj", "istu", "istatt"]}, {"id": "ingliz", "icon": "🇬🇧", "title": "Ingliz tili", "groups": ["enm", "eng", "env"]}, {"id": "onatili", "icon": "📖", "title": "Ona tili va adabiyot", "groups": ["ottil", "otadab", "otmix"]}, {"id": "chqbt", "icon": "🎖", "title": "CHQBT", "groups": ["chqbt"]}, {"id": "tarbiya", "icon": "🤝", "title": "Tarbiya", "groups": ["tarbiya"]}, {"id": "biologiya", "icon": "🧬", "title": "Biologiya", "groups": ["bio"]}, {"id": "kimyo", "icon": "🧪", "title": "Kimyo", "groups": ["kimyo"]}, {"id": "rus", "icon": "🔤", "title": "Rus tili", "groups": ["rus"]}, {"id": "pedagogika", "icon": "🎓", "title": "Pedagogika", "groups": ["pedag"]}];
+const SUBJ_DEFAULT = [{"id": "tarix", "icon": "🏛", "title": "Tarix", "groups": ["ms", "att", "olimp", "shaxs", "tarix", "atama", "yangi"]}, {"id": "huquq", "icon": "⚖️", "title": "Huquq", "groups": ["huquq"]}, {"id": "istoriya", "icon": "🇷🇺", "title": "Istoriya (rus tilida)", "groups": ["istj", "istu", "istatt"]}, {"id": "ingliz", "icon": "🇬🇧", "title": "Ingliz tili", "groups": ["enm", "eng", "env"]}, {"id": "onatili", "icon": "📖", "title": "Ona tili va adabiyot", "groups": ["ottil", "otadab", "otmix"]}, {"id": "chqbt", "icon": "🎖", "title": "CHQBT", "groups": ["chqbt"]}, {"id": "tarbiya", "icon": "🤝", "title": "Tarbiya", "groups": ["tarbiya"]}, {"id": "biologiya", "icon": "🧬", "title": "Biologiya", "groups": ["bio"]}, {"id": "kimyo", "icon": "🧪", "title": "Kimyo", "groups": ["kimyo"]}, {"id": "rus", "icon": "🔤", "title": "Rus tili", "groups": ["rus"]}, {"id": "pedagogika", "icon": "🎓", "title": "Pedagogika", "groups": ["pedag"]}, {"id": "jismoniy", "icon": "🏃", "title": "Jismoniy tarbiya", "groups": ["jt"]}];
 function subjects(cat) {
   const S = (cat.subjects || SUBJ_DEFAULT).map((x) => ({ ...x, groups: x.groups.filter((id) => (cat.groups || []).some((g) => g.id === id)) })).filter((x) => x.groups.length);
   const used = new Set(S.flatMap((x) => x.groups));
@@ -1289,7 +1289,7 @@ async function saveDQ(env, c) {
 }
 async function pickDaily(env, secs) {
   const cat = await catalog(env);
-  const def = (cat.groups || []).filter((g) => g.id !== "huquq" && !/^(ist|en|ot|chqbt|tarbiya|bio|kimyo|rus|pedag)/.test(g.id)).flatMap((g) => g.secs).filter((id) => id !== "attru");
+  const def = (cat.groups || []).filter((g) => g.id !== "huquq" && !/^(ist|en|ot|chqbt|tarbiya|bio|kimyo|rus|pedag|jt)/.test(g.id)).flatMap((g) => g.secs).filter((id) => id !== "attru");
   const ids = secs && secs.length ? secs : def;
   const pool = cat.sections.filter((x) => ids.includes(x.id)).flatMap((x) => x.tests.map((t) => ({ sec: x, t })));
   for (let k = 0; k < 6 && pool.length; k++) {

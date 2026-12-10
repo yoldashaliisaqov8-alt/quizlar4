@@ -1,0 +1,306 @@
+{
+ "title": "Sport inshootlari · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Voleybol to‘rining balandligi (ayollar uchun)",
+   "options": [
+    "2.24m",
+    "2.43m",
+    "2.50m",
+    "2.20m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ring maydoni nima bilan o‘raladi va uning qalinligi",
+   "options": [
+    "kanat arqon, qalinligi 2.5-5sm",
+    "kanatarqon, qalinligi 5sm",
+    "kanat arqon, qalinligi 4sm.",
+    "kanat arqon, qalinligi 1.5-2sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gandbol maydonidagi darvoza chiziqlarining kengligi",
+   "options": [
+    "10sm",
+    "5sm",
+    "12sm",
+    "8sm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Futbol maydonining uzunligi",
+   "options": [
+    "80-160m",
+    "45-90m",
+    "90-120m",
+    "90-150m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chim ustida xokkey darvozasini pastgi kengligi",
+   "options": [
+    "2.5m",
+    "1.2m",
+    "1.44m",
+    "0.91m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Futbol maydoni burchak sektorini belglovchi yoy o‘lchami",
+   "options": [
+    "0,5m",
+    "2m",
+    "2,5m",
+    "1m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Badminton maydoni ustida ochiq muhit balandligi",
+   "options": [
+    "4m",
+    "9m",
+    "8m",
+    "10m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boks ringi devordan qancha masofada joylashtirish tavsiya etiladi",
+   "options": [
+    "2m",
+    "2.5m",
+    "1m",
+    "3m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Basketbol maydoni chiziqlarining kengligi",
+   "options": [
+    "3sm",
+    "8sm",
+    "5sm",
+    "10sm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol darvozasi kesmalari nechta rangda bo‘yalgan",
+   "options": [
+    "3",
+    "4",
+    "bir xil rangda bo‘yaladi",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol savati to‘rining uzunligi",
+   "options": [
+    "45-50sm",
+    "50-55sm",
+    "40-45sm",
+    "30-35sm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol maydoni jihozlari",
+   "options": [
+    "ochiq maydon",
+    "darvoza va to‘r",
+    "maxsus jihozlar talab etilmaydi",
+    "to‘siq va savat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sport yadrosi tarkibidagi keng tarqalgan futbol maydoni o‘lchami",
+   "options": [
+    "104x69m",
+    "104x70m",
+    "105x70m",
+    "100x65m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Juftlik o‘yinlari uchun tennis kortining eni",
+   "options": [
+    "8.23m",
+    "10,97m",
+    "11.34m",
+    "11.25m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol halqasi qaysi rangda bo‘lishi kerak",
+   "options": [
+    "qora",
+    "yashil",
+    "to‘qsariq",
+    "oq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Basketbol maydonidagi 3 ochkolik zona deb nimaga aytiladi",
+   "options": [
+    "maydon xujum chizig‘i davomidagi xavfsizlik zonasi",
+    "basketbol maydoni yuza chizig‘i bilan jarima kiritish aylanasi orasi",
+    "raqib jamoa savati oldidagi cheklangan zonadan tashqari butun maydon",
+    "maydondagi cheklangan zona"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbol maydonining markaziy aylana radiusi",
+   "options": [
+    "9.15m",
+    "11.5m",
+    "11m",
+    "9m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muz ustida xokkey maydonni teng uchga bo‘luvchi chiziq rangi",
+   "options": [
+    "oq",
+    "qizil",
+    "ko‘k",
+    "qora"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yakkalik o‘yinlari uchun kort o‘lchami",
+   "options": [
+    "13,4x6,1m",
+    "25x9m",
+    "23,77x8,23m",
+    "28x15m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maktab uchun ... o‘lchamdagi sport zalilari nazarda tutiladi",
+   "options": [
+    "6.1x13.4m, 15x28m, 20x40sm",
+    "10x20m,15x28m,20x30m",
+    "9x18m, 12x24m, 15x30m",
+    "9x18m, 23.71x10.9m, 13.4x 20m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maktab sport zallari eshiklarining kengiligi",
+   "options": [
+    "2.5m",
+    "0.75m",
+    "2m",
+    "1.5m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sport yadrosida xavsizlik zonasi",
+   "options": [
+    "1m",
+    "2m",
+    "1.5m",
+    "2.5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport yadrosida darvoza chiziqdan umumiy start chizig‘igacha bo‘lgan masofa",
+   "options": [
+    "10m",
+    "9.8m",
+    "darvoza chizig‘ida etadi",
+    "9.77m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Langar cho‘pda balandlikka sakrash joyi …. o‘z ichiga oladi",
+   "options": [
+    "yugurish yo‘lagi, qo‘nish joyi, qum to‘ldirilgan chuqur",
+    "yugurish yo‘lagi, qum to‘ldirilgan chuqur",
+    "yugurish yo‘lagi, qo‘nish maydoni, planka o‘rnatiladigan ustunlar",
+    "yugurish yo‘lagi, snaryad qo‘nadigan maydon, ustunlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muz ustida xokkey maydonining qoplamasi",
+   "options": [
+    "muz",
+    "rezina",
+    "tuproq",
+    "yog‘och"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muz ustida hokkey davozasi maydoni chizig‘ining rangi",
+   "options": [
+    "ko‘k",
+    "oq",
+    "qizil",
+    "qora"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol maydonida 7 metrli jarima zarbasi chizig‘i o‘lchami",
+   "options": [
+    "1m",
+    "2,2m",
+    "0,5m",
+    "2m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Badminton to‘rining o‘lchami",
+   "options": [
+    "15x1,5m",
+    "5,5x1m",
+    "6,1x0,76m",
+    "13,4x1,6m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "11 metrli jarima zarbasi nuqtasidan o‘tkaziladigan yoy radiusi",
+   "options": [
+    "12m",
+    "9,15m",
+    "8,5m",
+    "11m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sport suv xavzasining suzish yo‘lining eni",
+   "options": [
+    "0.75m",
+    "2.5m",
+    "3m",
+    "2m"
+   ],
+   "answer": 3
+  }
+ ]
+}

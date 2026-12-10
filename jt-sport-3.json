@@ -1,0 +1,306 @@
+{
+ "title": "Sport inshootlari · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Badminton maydonida yaqin to‘pni o‘yinga kiritish chizig‘i to‘rdan qancha masofada joylashgan?",
+   "options": [
+    "2.54m",
+    "2.17m",
+    "1.34m",
+    "1,98m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muz ustida xokkey maydoni darvoza chizig‘ining eni va rangi",
+   "options": [
+    "5sm, sariq",
+    "4sm qizil",
+    "4sm, yashil",
+    "5sm, qizil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gandbol darbozasining o‘lchami",
+   "options": [
+    "1.5x2m",
+    "3x6m",
+    "2x3m",
+    "2x5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Badminton maydonning qabul qilish imkoniyati",
+   "options": [
+    "4-6 kishi",
+    "2-3 kishi",
+    "5-8 kishi",
+    "2-4 kishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sport inshootlari kancha element tashkil topadi?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gandbolda darvoza maydoni chizig‘i dan keyin qancha masofada erkin tashlash chizig‘i belgilangan?",
+   "options": [
+    "9m",
+    "6m",
+    "2m",
+    "3m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Basketbol to‘sig‘i bo‘yalgan bo‘lsa belgilar qaysi rangda chiziladi",
+   "options": [
+    "to‘qsariq",
+    "qizil",
+    "qora",
+    "oq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chim ustida xokkey maydonining o‘lchami",
+   "options": [
+    "28-15m",
+    "92-55m",
+    "40-20m",
+    "120-90m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Uzunlikka va uch xatlab sakrash uchun qo‘nish joyining uzunligi",
+   "options": [
+    "6m",
+    "6.5m",
+    "5.5m",
+    "7m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Basketbol maydoni markaziy chizig‘idan raqib tomondagi Yuza chizig‘i orasidagi zona",
+   "options": [
+    "oldi zona",
+    "hujum zonasi",
+    "orqa zona",
+    "to‘p uzatish zonasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tennis kortining yon chiziqlaridan keyingi masofa",
+   "options": [
+    "2.5m",
+    "6.4m",
+    "3.66m",
+    "5.8m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol maydoni ustida ochiq muhit balandligi",
+   "options": [
+    "6m",
+    "10m",
+    "8m",
+    "3m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Basketbol maydoni o‘lchami",
+   "options": [
+    "19x8m",
+    "28x15m",
+    "28x16m",
+    "28x18m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybol maydoning Yuza chiziqlaridan keyingi havfsizlik zonasi",
+   "options": [
+    "7-9m",
+    "6-8m",
+    "5-8m",
+    "1-3m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbol maydonining chim qoplama qalinligi",
+   "options": [
+    "12-22sm",
+    "12-24sm",
+    "12-20sm",
+    "9-12sm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ring maydoni o‘ralgan kanat arqonlarning soni",
+   "options": [
+    "3-4",
+    "4-6",
+    "2-5",
+    "1-3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chim ustida xokkey maydoni darvozalarining o‘lchami",
+   "options": [
+    "5.5x2.7m",
+    "2.14x3m",
+    "7.32x2.44m",
+    "3.66x2.14"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ikki xavo rang chiziqlar orasida joylashgan maydonning markaziy qismi ... deb ataladi",
+   "options": [
+    "orqa chiziq",
+    "o‘rta zona",
+    "himoya zonasi",
+    "maydon markazi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol maydonining markazidagi aylananing radiusi",
+   "options": [
+    "1.8m",
+    "1.9m",
+    "3.6m",
+    "1.5m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybol maydon chiziqlarining rangi",
+   "options": [
+    "yashil",
+    "oq",
+    "qora",
+    "qizil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol savati xalqasining diametri",
+   "options": [
+    "45sm",
+    "55sm",
+    "50sm",
+    "40sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muz ustida xokkey maydoni chegaralangan devor balandligi",
+   "options": [
+    "120-130sm",
+    "115-122sm",
+    "110-120sm",
+    "115-125sm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muz ustida xokkey maydoni o‘lchami",
+   "options": [
+    "70x30m",
+    "80x40m",
+    "61x35m",
+    "61x30m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mil. avval 70 yilda qurilgan Pompey amfiteatrlari qancha tomoshabin qabul qilgan?",
+   "options": [
+    "15000 kishi",
+    "16000kishi",
+    "20000 kishi",
+    "1000 kishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sport suv xavzasini eng kichik chuqurligi",
+   "options": [
+    "1m",
+    "2.5m",
+    "2m",
+    "1.8m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ring maydoni poli arqonlardan qancha masofaga chiqib turishi kerak",
+   "options": [
+    "1m",
+    "arqondan chiqib turmaydi",
+    "0.35m",
+    "0.5m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sport yadrosi tarkibidagi Yugurish yo‘lagining o‘lchami",
+   "options": [
+    "800m",
+    "400m",
+    "300m",
+    "500m"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voleybol maydoni jihozlari",
+   "options": [
+    "maxsus jihozlar talab etilmaydi",
+    "to‘siq va savat",
+    "darvoza",
+    "to‘r"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "To‘pni o‘yinga kiritish chizig‘i kortning ko‘ndalang o‘qiga nisbatan qancha masofada joylashishi lozim?",
+   "options": [
+    "10,9m",
+    "5,5m",
+    "6,4m",
+    "10,5m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gandbol maydonining qabul qilish imkoniyati",
+   "options": [
+    "22 kishi",
+    "4 kishi",
+    "14 kishi",
+    "16 kishi"
+   ],
+   "answer": 2
+  }
+ ]
+}
