@@ -1,0 +1,256 @@
+{
+ "title": "Jismoniy tarbiya · attestatsiya · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Maktablar uchun qanday o‘lchamdagi sport zallari qurilishi belgilangan?",
+   "options": [
+    "9x18 m, 12x24 m va 15x30 m",
+    "10x20 m, 15x25 m va 20x40 m",
+    "12x20 m, 18x36 m va 24x48 m",
+    "8x16 m, 14x28 m va 16x32 m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kurashdagi baholashlar va ogohlantirishlar to‘g‘ri ko‘rsatilgan qatorni toping.",
+   "options": [
+    "Baholashlar: ippon, vazari, yuko; ogohlantirishlar: shido, xansoku",
+    "Baholashlar: sof, yarim, chorak; ogohlantirishlar: sariq va qizil kartochka",
+    "Baholashlar: halol, chala; ogohlantirishlar: tanbeh, jarima",
+    "Baholashlar: halol, yonbosh, chala; ogohlantirishlar: tanbeh, dakki, g‘irrom"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Milliy Olimpiya Qo‘mitasi (O‘zMOQ) qachon tashkil qilingan va qachon XOQga a‘zo bo‘lgan?",
+   "options": [
+    "1992-yil sentabrda tashkil qilingan, 1994-yilda a‘zo bo‘lgan",
+    "1993-yil 21-yanvarda tashkil qilingan, 1996-yilda a‘zo bo‘lgan",
+    "1992-yil 21-yanvarda tashkil qilingan, 1993-yil sentabrda a‘zo bo‘lgan",
+    "1991-yil 1-sentabrda tashkil qilingan, 1992-yilda a‘zo bo‘lgan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Musiqa ostida kombinatsiyalar va texnik elementlarni bajarishni o‘rganish qaysi suzish turiga kiradi?",
+   "options": [
+    "Amaliy suzish",
+    "Erkin usulda suzish",
+    "Sinxron suzish",
+    "Sportcha suzish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pastki start qaysi yugurish masofalarida qo‘llaniladi?",
+   "options": [
+    "Qisqa masofalarda: 60, 100, 200, 400 m",
+    "O‘rta masofalarda: 800, 1000, 1500 m",
+    "Faqat kross yugurishda",
+    "Uzoq masofalarda: 3000, 5000, 10000 m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Milliy Olimpiya Qo‘mitasining (MOQ) birinchi prezidenti kim bo‘lgan?",
+   "options": [
+    "Demetrius Vekelas",
+    "Obid Nazirov",
+    "Muhammadqodir Abdullayev",
+    "Lev Barxash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sport zali derazalarini himoya qilish uchun necha santimetr oraliqda yupqa setka tortiladi?",
+   "options": [
+    "25-30 sm oraliqda",
+    "40-50 sm oraliqda",
+    "10-15 sm oraliqda",
+    "5-10 sm oraliqda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi olimpiya o‘yinlari davrida \"Muqaddas tinchlik bitimi\" necha oyga berilgan?",
+   "options": [
+    "1 oyga",
+    "3 oyga",
+    "6 oyga",
+    "2 oyga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Milliy o‘yinlar qaysi sport turiga taalluqli?",
+   "options": [
+    "Gimnastika",
+    "Sport o‘yinlari",
+    "Harakatli o‘yinlar",
+    "Yengil atletika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qisqa vaqt ichida katta kuch namoyon bo‘lishi nima deb ataladi?",
+   "options": [
+    "Portlovchi kuch",
+    "Nisbiy kuch",
+    "Mutlaq kuch",
+    "Chidamlilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi olimpiya o‘yinlaridagi hakamlar nima deb atalgan?",
+   "options": [
+    "Ifkurt",
+    "Ellanodik",
+    "Olimpionik",
+    "Likurt"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2000-yil Sidney yozgi Olimpiya o‘yinlarida O‘zbekistonga oltin medal keltirgan sportchi kim?",
+   "options": [
+    "Muhammadqodir Abdullayev",
+    "Ruslan Nurudinov",
+    "Hasanboy Do‘smatov",
+    "Rishod Sobirov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gimnastika yakkacho‘pining (brevno) uzunligi va balandligi qancha?",
+   "options": [
+    "Uzunligi 6 m, balandligi 120 sm",
+    "Uzunligi 5 m, balandligi 120 sm",
+    "Uzunligi 4 m, balandligi 110 sm",
+    "Uzunligi 5 m, balandligi 150 sm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi olimpiada o‘yinlarida 24 stadiyga yugurish masofasi qanday nomlangan?",
+   "options": [
+    "Kross",
+    "Stadiy",
+    "Diolus",
+    "Dolixodrom"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shiddatli suzish bilan shug‘ullangandan keyin daqiqasiga yurak urishi nechtagacha yetadi?",
+   "options": [
+    "100-120 tagacha",
+    "200-240 tagacha",
+    "120-140 tagacha",
+    "150-200 tagacha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sport zali devorlari necha metrdan kam bo‘lmagan balandlikda tekis bo‘lishi kerak?",
+   "options": [
+    "2,5 metrdan kam bo‘lmagan balandlikda",
+    "1,5 metrdan kam bo‘lmagan balandlikda",
+    "3 metrdan kam bo‘lmagan balandlikda",
+    "2 metrdan kam bo‘lmagan balandlikda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalqaro Olimpiya Qo‘mitasi (XOQ) qachon va kim tomonidan tashkil qilingan?",
+   "options": [
+    "1900-yili Tomas Bax tomonidan",
+    "1894-yili Pyer de Kubertin tomonidan",
+    "1896-yili Demetrius Vekelas tomonidan",
+    "1880-yili Lev Barxash tomonidan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turnikning o‘lchami (eni va balandligi) qancha?",
+   "options": [
+    "Eni 120 sm, balandligi 2 m",
+    "Eni 100 sm, balandligi 1,8 m",
+    "Eni 150 sm, balandligi 2,5 m",
+    "Eni 180 sm, balandligi 2,2 m"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Erkaklar va ayollarda kross yugurish masofalari qanday?",
+   "options": [
+    "Erkaklar va ayollarda bir xil 1, 3, 5, 10 km",
+    "Erkaklarda 1, 2, 3, 5, 8, 12 km; ayollarda 1, 2, 3, 4, 6 km",
+    "Erkaklarda 5, 10, 15 km; ayollarda 2, 5, 8 km",
+    "Erkaklarda 2, 4, 6, 10 km; ayollarda 1, 3, 5 km"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Basketbol maydonining o‘lchami qancha va u qayerdan o‘lchanadi?",
+   "options": [
+    "26x14 m bo‘lib, tashqi chiziqlardan o‘lchanadi",
+    "28x15 m bo‘lib, tashqi chiziqlardan o‘lchanadi",
+    "30x16 m bo‘lib, o‘rta chiziqdan o‘lchanadi",
+    "28x15 m bo‘lib, ichki chiziqlardan o‘lchanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1996-yil Atlanta olimpiadasida O‘zbekiston nechta medal olgan va nechanchi o‘rinni egallagan?",
+   "options": [
+    "3 ta medal, 47-o‘rin",
+    "4 ta medal, 41-o‘rin",
+    "2 ta medal, 58-o‘rin",
+    "5 ta medal, 34-o‘rin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Futbol darvozasining o‘lchami (kengligi va balandligi) qancha?",
+   "options": [
+    "7,00 m ga 2,50 m",
+    "7,50 m ga 2,40 m",
+    "7,32 m ga 2,44 m",
+    "6,32 m ga 2,24 m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2016-yil Rio-de-Janeyro olimpiadasida O‘zbekiston nechta medal qo‘lga kiritgan va nechanchi o‘rinni olgan?",
+   "options": [
+    "4 ta medal, 41-o‘rin",
+    "6 ta medal, 40-o‘rin",
+    "13 ta medal, 21-o‘rin",
+    "5 ta medal, 32-o‘rin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odatda harakatli o‘yinlar darsning qaysi qismida o‘tkaziladi?",
+   "options": [
+    "Darsning boshida",
+    "Tayyorlov qismida",
+    "Faqat yakuniy qismda",
+    "Darsning ikkinchi yarmida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XOQning birinchi prezidenti kim bo‘lgan?",
+   "options": [
+    "Demetrius Vekelas",
+    "Tomas Bax",
+    "Obid Nazirov",
+    "Pyer de Kubertin"
+   ],
+   "answer": 0
+  }
+ ]
+}

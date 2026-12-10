@@ -3451,3 +3451,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 ⚽ Futbol
 /quiz jt-fut-1  —  Futbol · 1-variant (20 ta)
 /quiz jt-fut-2  —  Futbol · 2-variant (20 ta)
+🎓 Attestatsiya testlari (2024)
+/quiz jt-att-1  —  Jismoniy tarbiya · attestatsiya · 1-variant (25 ta)
+/quiz jt-att-2  —  Jismoniy tarbiya · attestatsiya · 2-variant (25 ta)

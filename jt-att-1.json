@@ -1,0 +1,256 @@
+{
+ "title": "Jismoniy tarbiya · attestatsiya · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Gimnastikaning asosiy vositalari nechta va turlari nechta?",
+   "options": [
+    "Asosiy vositalari 6 ta, turlari 2 ta",
+    "Asosiy vositalari 7 ta, turlari 3 ta",
+    "Asosiy vositalari 5 ta, turlari 4 ta",
+    "Asosiy vositalari 8 ta, turlari 3 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cho‘kayotgan odamga yordam berish uslublarini va suv marralarini yengib o‘tishni o‘rgatadigan suzish turi qaysi?",
+   "options": [
+    "Amaliy suzish",
+    "Sinxron suzish",
+    "Suv polosi",
+    "Sportcha suzish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi olimpiada o‘yinlari g‘olibi nima deb atalgan?",
+   "options": [
+    "Stadiy",
+    "Diolus",
+    "Olimpionik",
+    "Ellanodik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sportcha suzishning nechta turi bor va ular qaysilar?",
+   "options": [
+    "4 ta: erkin usul, amaliy suzish, brass, delfin",
+    "2 ta: ko‘krakda krol va chalqancha krol",
+    "3 ta: krol, brass, sinxron suzish",
+    "4 ta: chalqancha krol, ko‘krakda krol, brass, batterfley (delfin)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Olimpiya o‘yinlari o‘rtasidagi 4 yillik davr nima deb ataladi?",
+   "options": [
+    "Olimpionik",
+    "Ekexeyriya",
+    "Olimpiada",
+    "Olimpizm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yunonchadan tarjima qilinganda \"Muqaddas tinchlik\" nima deb ataladi?",
+   "options": [
+    "Olimpizm",
+    "Stadiy",
+    "Ellanodik",
+    "Ekexeyriya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gavdaning havoda erkin to‘ntarilishi gimnastikada nima deb ataladi?",
+   "options": [
+    "Kurbet",
+    "Salto",
+    "Shpagat",
+    "Rondat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi olimpiya o‘yinlarida 2 stadiyga yugurish masofasi nima deb atalgan?",
+   "options": [
+    "Diolus",
+    "Marafon",
+    "Dolixodrom",
+    "Stadiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voleybol setkasining eni, balandligi va katakchasining o‘lchami qancha?",
+   "options": [
+    "Eni 9 m, balandligi 1 m, katakchasi 10 sm",
+    "Eni 8 m, balandligi 1 m, katakchasi 5 sm",
+    "Eni 10 m, balandligi 1,5 m, katakchasi 15 sm",
+    "Eni 9,5 m, balandligi 1,2 m, katakchasi 10 sm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Basketbolda shit o‘lchami va balandligi qancha?",
+   "options": [
+    "Shit o‘lchami 1,5x1,00 m, balandligi 2,90 m",
+    "Shit o‘lchami 1,8x1,05 m, balandligi 3,20 m",
+    "Shit o‘lchami 1,8x1,05 m, balandligi 3,05 m",
+    "Shit o‘lchami 2,0x1,20 m, balandligi 3,00 m"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Badminton maydonining o‘lchami yakkalik va juftlik bahslarida qancha bo‘ladi?",
+   "options": [
+    "Yakkalikda 12,0x5,0 m, juftlikda 12,0x6,0 m",
+    "Yakkalikda 14,0x5,5 m, juftlikda 14,0x6,5 m",
+    "Yakkalikda 13,4x6,1 m, juftlikda 13,4x5,2 m",
+    "Yakkalikda 13,4x5,2 m, juftlikda 13,4x6,1 m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Gretsiyada 1 stadiy necha metrga teng bo‘lgan?",
+   "options": [
+    "100 metrga",
+    "192,27 metrga",
+    "150,5 metrga",
+    "200 metrga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekistonga yengil atletikani kim va nechanchi yili olib kirgan?",
+   "options": [
+    "1894-yili Pyer de Kubertin",
+    "1910-yili Demetrius Vekelas",
+    "1920-yili Obid Nazirov (Toshkentga)",
+    "1916-yili Lev Barxash (Farg‘onaga)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XV yozgi Paralimpiya o‘yinlarida O‘zbekiston umumjamoa hisobida nechanchi o‘rinni egallagan?",
+   "options": [
+    "12-o‘rinni",
+    "4-o‘rinni",
+    "21-o‘rinni",
+    "32-o‘rinni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yozgi va qishki Olimpiya o‘yinlari necha kun davom etadi?",
+   "options": [
+    "Yozgi Olimpiya o‘yinlari 14 kun, qishki Olimpiya o‘yinlari 10 kun",
+    "Yozgi va qishki Olimpiya o‘yinlari bir xil 15 kun",
+    "Yozgi Olimpiya o‘yinlari 16 kun, qishki Olimpiya o‘yinlari 12 kun",
+    "Yozgi Olimpiya o‘yinlari 20 kun, qishki Olimpiya o‘yinlari 14 kun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport zali eshiklarining kengligi necha metrdan kam bo‘lmasligi kerak?",
+   "options": [
+    "1 metrdan kam bo‘lmasligi kerak",
+    "1,2 metrdan kam bo‘lmasligi kerak",
+    "1,5 metrdan kam bo‘lmasligi kerak",
+    "2 metrdan kam bo‘lmasligi kerak"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishda burilishlar necha xil bo‘ladi va ular qanday nomlanadi?",
+   "options": [
+    "4 xil: har bir suzish turiga mos burilish",
+    "3 xil: oddiy, murakkab va tezkor burilish",
+    "2 xil: ochiq burilish va yopiq burilish",
+    "2 xil: oldinga va orqaga burilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ochiq va yopiq basseynlarda suv harorati necha daraja bo‘lishi kerak?",
+   "options": [
+    "Ochiq basseynlarda +18°C, yopiq basseynlarda +24°C",
+    "Ochiq basseynlarda +22°C, yopiq basseynlarda +27°C, +29°C",
+    "Ochiq basseynlarda +25°C, yopiq basseynlarda +30°C",
+    "Ochiq va yopiq basseynlarda bir xil +26°C"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Osiyo qit‘asida birinchi bor Olimpiya shon-shuhrati muzeyi qayerda va qachon ochilgan?",
+   "options": [
+    "1993-yil sentabrda Samarqand shahrida",
+    "1992-yil 21-yanvarda Toshkent shahrida",
+    "1996-yil 1-sentabrda Toshkent shahrida",
+    "2000-yil 1-sentabrda Farg‘ona shahrida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sport zalining mo‘tadil harorati necha daraja bo‘lishi kerak?",
+   "options": [
+    "20-24°C",
+    "12-14°C",
+    "18-22°C",
+    "15-17°C"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Olimpiya xartiyasi nechanchi yili tasdiqlangan?",
+   "options": [
+    "1864-yili Angliyada",
+    "1894-yili XOQning I kongressida",
+    "1896-yili Afinada",
+    "1992-yili Toshkentda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kurashda 1, 2 va 3 minutda gilamga chiqmasa qanday jazolar beriladi?",
+   "options": [
+    "1 minutda — \"chala\", 2 minutda — \"yonbosh\", 3 minutda — \"halol\"",
+    "1 minutda chiqmasa — \"tanbeh\", 2 minutda — \"dakki\", 3 minutda — \"g‘irrom\"",
+    "1 minutda — \"ogohlantirish\", 2 minutda — \"jarima\", 3 minutda — \"chetlatish\"",
+    "1 minutda — \"dakki\", 2 minutda — \"tanbeh\", 3 minutda — \"g‘irrom\""
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jismoniy mashqlarni olib borishda o‘quvchilar nechta tibbiy guruhga bo‘linadi?",
+   "options": [
+    "2 ta: asosiy va maxsus guruh",
+    "4 ta: kichik, o‘rta, katta va maxsus guruh",
+    "2 ta: o‘g‘il bolalar va qiz bolalar guruhi",
+    "3 ta: asosiy guruh, tayyorgarlik guruhi, maxsus guruh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kurash gilamiga kurashchi necha daqiqada chiqishi kerak?",
+   "options": [
+    "1 daqiqada",
+    "2 daqiqada",
+    "3 daqiqada",
+    "30 soniyada"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Angliyada yengil atletika qachon paydo bo‘lgan?",
+   "options": [
+    "1916-yil",
+    "1880-yil",
+    "1864-yil",
+    "1894-yil"
+   ],
+   "answer": 1
+  }
+ ]
+}
