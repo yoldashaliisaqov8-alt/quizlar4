@@ -3454,3 +3454,8 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 🎓 Attestatsiya testlari (2024)
 /quiz jt-att-1  —  Jismoniy tarbiya · attestatsiya · 1-variant (25 ta)
 /quiz jt-att-2  —  Jismoniy tarbiya · attestatsiya · 2-variant (25 ta)
+🎯 Tushishi mumkin bo‘lgan testlar
+/quiz tush10-1  —  10-sinf tarix · tushishi mumkin · 1-variant (25 ta)
+/quiz tush10-2  —  10-sinf tarix · tushishi mumkin · 2-variant (25 ta)
+/quiz tush10-3  —  10-sinf tarix · tushishi mumkin · 3-variant (25 ta)
+/quiz tush10-4  —  10-sinf tarix · tushishi mumkin · 4-variant (25 ta)
