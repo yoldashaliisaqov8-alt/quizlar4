@@ -1,0 +1,256 @@
+{
+ "title": "Suzish · 2-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "\"Oyoqlarda krol\" mashqi nima uchun kerak?",
+   "options": [
+    "Startdan sakrashni o'rganish uchun",
+    "Nafasni uzoq tutishni o'rganish uchun",
+    "Oyoq kuchini va suvda muvozanatni rivojlantirish uchun",
+    "Qo'l mushaklarini kuchaytirish uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishda \"Gipoksiya\" nima?",
+   "options": [
+    "Organizmda kislorodning ortiqcha bo'lishi",
+    "Organizmda kislorod yetishmasligi (ko'pincha nafasni tutib suzganda)",
+    "Suvda tana haroratining oshib ketishi",
+    "Mushaklarda sut kislotasining kamayishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sportcha suzishda \"Diskvalifikatsiya\"ga nima sabab bo'ladi?",
+   "options": [
+    "Texnika qoidalarini buzish yoki startda noto'g'ri harakat qilish",
+    "Murabbiyning tribunada bo'lmasligi",
+    "Masofani boshqalardan sekinroq bosib o'tish",
+    "Startdan oldin isinish mashqlarini bajarmaslik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Delfin\" usulida necha marta oyoq zarbasi uriladi?",
+   "options": [
+    "Har bir qo'l aylanishiga 4 marta",
+    "Har bir qo'l aylanishiga 2 marta",
+    "Har bir qo'l aylanishiga 1 marta",
+    "Har bir qo'l aylanishiga 3 marta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suzishda \"Gidromassaj\" effekti nima bilan bog'liq?",
+   "options": [
+    "Suvda tana og'irligining ortishi",
+    "Suvning tanaga bo'lgan bosimi va ishqalanishi natijasida qon aylanishining yaxshilanishi",
+    "Suvdagi xlor moddasining terini tozalashi",
+    "Suvning sovuqligi tufayli tana haroratining pasayishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Chalqancha krol\" usulida qo'llarning harakati qanday bo'ladi?\n1. Qo'llar navbatma-navbat eshadi.\n2. Qo'l suvga kichik barmoq (mizinda) tomondan kiradi.\n3. Qo'l suv ostida \"S\"simon shaklda tortiladi.\n4. Qo'l doimo suv sathidan pastda bo'ladi.\n5. Har bir qo'l eshishi 3 marta oyoq zarbasiga mos keladi.",
+   "options": [
+    "4, 5",
+    "1, 2, 3, 5",
+    "1, 4, 5",
+    "2, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Suvda ko'zlarni ochish\" mashqining metodik ahamiyati:\n1. Suvda mo'ljal olishni (orientatsiya) o'rganish.\n2. Qo'rquvni yengish.\n3. Suv ostidagi buyumlarni ko'ra olish.\n4. Ko'z mushaklarini chiniqtirish.\n5. Faqat shaffof suvda bajarish.",
+   "options": [
+    "1, 2, 3",
+    "2, 3, 5",
+    "1, 4, 5",
+    "4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suzishda \"Koordinatsiya\" nimalarni o'z ichiga oladi?\n1. Qo'l va oyoq harakatlarining uyg'unligi.\n2. Nafas olish bilan harakatning mosligi.\n3. Gavda tebranishlarining ritmi.\n4. To'p bilan o'ynash mahorati.\n5. Suv ostida tez suzish.",
+   "options": [
+    "1, 2, 5",
+    "4, 5",
+    "2, 3, 4",
+    "1, 2, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Sho'ng'ish\" (podvodnoe plavanie) vaqtida nima qilish mumkin emas?\n1. Nafasni haddan tashqari uzoq ushlab turish (xavfli).\n2. O'pkani juda kuchli havo bilan to'ldirish (giperventilyatsiya).\n3. Bir kishi o'zi nazoratsiz sho'ng'ishi.\n4. Suv ostida ko'zlarni yumib olish.\n5. Oyoqlarda delfin harakatini qilish.",
+   "options": [
+    "5",
+    "2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishni o'rgatishning \"Analitik-sintetik\" usuli nima?\n1. Harakatlarni qismlarga bo'lib o'rganish.\n2. Keyin qismlarni birlashtirib butun holga keltirish.\n3. Faqat butun harakatni ko'rsatish.\n4. Faqat nazariyani o'qitish.\n5. Xatolarni tahlil qilish.",
+   "options": [
+    "1, 2, 5",
+    "2, 4, 5",
+    "3, 4",
+    "1, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Krol\" usulida tayanch oyoqni qo'yish texnikasi (oyoq zarbasi):\n1. Zarbani sondan boshlash kerak.\n2. Tizza biroz bo'sh (elastik) bo'lishi lozim.\n3. Oyoq barmoqlari ichkariga qaratiladi.\n4. Oyoqlar suvdan butunlay chiqib ketishi kerak.\n5. Oyoqlar tizzadan 90 darajaga bukiladi.",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 2, 3",
+    "4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishda \"Startdan keyingi sirpanish\" necha metr bo'lishi mumkin?\n1. Qoidalarga ko'ra 15 metrdan oshmasligi kerak.\n2. Sportchi suv yuzasiga 15 metrgacha chiqishi shart.\n3. Faqat 5 metr bo'lishi lozim.\n4. 25 metrgacha ruxsat beriladi.\n5. Sirpanish vaqtida hech qanday harakat qilish mumkin emas.",
+   "options": [
+    "3, 4, 5",
+    "1, 3, 5",
+    "1, 2",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Brass\"da qo'l harakatining asosiy xatosi:\n1. Qo'llarni juda keng yoyib yuborish.\n2. Qo'llarni beldan orqaga o'tkazish.\n3. Eshishni juda erta boshlash.\n4. Qo'llarni tirsakdan bukmaslik.\n5. Qo'llarni suvdan tashqarida harakatlantirish.",
+   "options": [
+    "2, 4, 5",
+    "5",
+    "1, 3, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suzishda \"Musobaqa masofalari\"ni aniqlang:\n1. 50, 100, 200, 400 metrlar.\n2. 800 (ayollar) va 1500 (erkaklar) metrlar.\n3. Ochiq suvda 5, 10, 25 km masofalar.\n4. Faqat 1000 metr.\n5. Faqat 25 metr.",
+   "options": [
+    "1, 3, 5",
+    "4, 5",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Gidrodinamika\" qonunlariga ko'ra, suzuvchi tezligiga nima ta'sir qiladi?\n1. Eshish kuchi (tyaga).\n2. Suvning peshona qarshiligi.\n3. Suvning qovushqoqligi va ishqalanishi.\n4. Sportchining kiyimi (gidrokostyum).\n5. Suvning rangi.",
+   "options": [
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4",
+    "5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishda \"Gidrodinamik qarshilik\" turlariga nimalar kiradi?\n1. Peshona (frontall) qarshilik.\n2. Suvning qovushqoqligi natijasidagi ishqalanish qarshiligi.\n3. To‘lqin hosil bo‘lishi natijasidagi qarshilik.\n4. Suvning harorati natijasidagi qarshilik.\n5. Girdob (uyurmali) qarshilik.",
+   "options": [
+    "2, 3, 4",
+    "Barchasi to‘g‘ri",
+    "1, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Ko‘krakda krol\" usulida nafas olish texnikasidagi ketma-ketlikni aniqlang:\n1. Eshishni tugallayotgan qo‘l tomonga boshni burish.\n2. Og‘iz orqali tezkor nafas olish.\n3. Yuzni suvga qaytarish.\n4. Burun va og‘iz orqali suv ostida uzoq nafas chiqarish.\n5. Nafasni doimo suv sathidan yuqorida ushlab turish.",
+   "options": [
+    "1, 5",
+    "2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Brass\" usulida suzishda qo‘l harakatining \"tayyorgarlik\" fazasiga nimalar kiradi?\n1. Eshish yakunlangach, qo‘llarni ko‘krak ostida birlashtirish.\n2. Kaftlarning oldinga tomon cho‘zilishi.\n3. Qo‘llarni tirsakdan bukib, suvni \"kesib\" o‘tishi.\n4. Qo‘llarni suv ustidan baland ko‘tarish.\n5. Barmoqlarni jipslashtirib, oldinga yo‘naltirish.",
+   "options": [
+    "1, 4, 5",
+    "1, 3, 4",
+    "2, 3, 4",
+    "1, 2, 3, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suzishni o‘rgatishda \"Tayanch mashqlar\" (suv ustida yotish) nima uchun bajariladi?\n1. Gavdaning suvda muvozanat markazini aniqlash uchun.\n2. Statik suzuvchanlik ko‘nikmasini shakllantirish uchun.\n3. Suvning ko‘tarish kuchiga ishonch hosil qilish uchun.\n4. Nafasni maksimal darajada ushlab turishni o‘rganish uchun.\n5. Faqat suv ostida uzoq qolishni mashq qilish uchun.",
+   "options": [
+    "4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Chalqancha krol\" usulida oyoq harakatlarining ahamiyati:\n1. Gavdani suv sathida yuqori va gorizontal tutish.\n2. Oldinga harakatlantiruvchi kuch (tyaga) yaratish.\n3. Gavdaning yonboshga haddan tashqari tebranishini oldini olish.\n4. To‘lqinlarga qarshi qarshilikni oshirish.\n5. Nafas olish ritmini boshqarish.",
+   "options": [
+    "2, 3, 5",
+    "1, 2, 3",
+    "Barchasi to‘g‘ri",
+    "1, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suzish mashg‘ulotlarida \"Interval metod\"ining xususiyatlarini belgilang:\n1. Muayyan masofani qisqa dam olish tanaffuslari bilan takroran suzish.\n2. Ish yuklamasi va dam olish vaqtini qat’iy nazorat qilish.\n3. Maxsus chidamlilikni rivojlantirishga xizmat qiladi.\n4. Faqat bir marta maksimal tezlikda suzish.\n5. Dam olish vaqtida pulsni tiklanish darajasini kuzatish.",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 3, 5",
+    "1, 4, 5",
+    "1, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Batterfly\" (delfin) usulida qo‘llar suv ostida qanday shaklda harakatlanadi?\n1. \"Kalit teshigi\" (zamkovaya skvajina) shaklida.\n2. \"S\"simon egri chiziq bo‘ylab.\n3. Oldindan orqaga qarab keng eshish bilan.\n4. Qo‘llarni mutlaqo bukmasdan (tik holda).\n5. Kaftlarni tashqariga qaratgan holda.",
+   "options": [
+    "4, 5",
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suzishda \"Povorot\" (burilish) samaradorligini oshiruvchi omillar:\n1. Devorga yaqinlashish tezligini saqlash.\n2. Devordan oyoqlar bilan kuchli itarilish.\n3. Itarilishdan keyingi sirpanishda gidrodinamik holatni (strelka) saqlash.\n4. Devorga tegmasdan orqaga qaytish.\n5. Burilishdan so‘ng suv ostida delfin harakatini bajarish.",
+   "options": [
+    "1, 2, 3, 5",
+    "2, 3, 4",
+    "Barchasi to‘g‘ri",
+    "1, 4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amaliy suzishda \"Charchagan kishiga yordam berish\" usullari:\n1. Qutqaruvchi qutqarilayotgan shaxsning orqa tomonidan suzib kelishi.\n2. Qutqarilayotgan shaxsning iyagidan yoki qo‘ltig‘idan ushlash.\n3. Chalqancha holatda oyoqlar bilan kuchli eshib suzish.\n4. Qutqarilayotgan shaxsni o‘zidan uzoqroq tutish (xavfsizlik uchun).\n5. Qutqarilayotgan shaxsning kiyimlaridan ushlab tortish.",
+   "options": [
+    "1, 3, 4",
+    "4, 5",
+    "1, 2, 3, 5",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzuvchining \"Gidrostatik og‘irlik\" darajasiga nimalar ta’sir qiladi?\n1. Suyak to‘qimalarining zichligi.\n2. Yog‘ qatlamining miqdori.\n3. O‘pka hajmi va undagi havo miqdori.\n4. Gavdaning suv ichidagi hajmi (siqib chiqarilgan suv).\n5. Suvning mineral tarkibi (sho‘rligi).",
+   "options": [
+    "1, 5",
+    "2, 4, 5",
+    "1, 2, 4",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 3
+  }
+ ]
+}

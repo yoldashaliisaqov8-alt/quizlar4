@@ -1,0 +1,256 @@
+{
+ "title": "Suzish · 1-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Suzish darslarida suvda bajariladigan tayyorgarlik mashqlarining asosiy maqsadlarini aniqlang:\n1. Suvning qarshiligini his qilishni o‘rgatish.\n2. Suvda muvozanat saqlash ko‘nikmasini shakllantirish.\n3. Nafas olish va chiqarish tartibini o‘rganish.\n4. Suv ostida ko‘zlarni ochishga ko‘nikish.\n5. Suvda uzoq masofaga sho‘ng‘ish.",
+   "options": [
+    "1, 3, 5",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Ko‘krakda krol\" usulida suzish texnikasining asosiy elementlarini ko‘rsating:\n1. Qo‘llarning ketma-ket eshishi.\n2. Oyoqlarning vertikal yo‘nalishda (tepa-pastga) harakati.\n3. Nafasni yon tomonga burilib olish.\n4. Gavdaning gorizontal holatda bo‘lishi.\n5. Oyoqlarning \"qaychi\"simon harakati.",
+   "options": [
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4",
+    "4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chalqancha suzish usulining o‘ziga xos xususiyatlari nimalardan iborat?\n1. Yuz suv sathidan yuqorida bo‘lgani uchun nafas olish osonroq.\n2. Qo‘llar navbatma-navbat eshadi.\n3. Oyoqlar ko‘krakda krol kabi harakatlanadi.\n4. Suv ostida burilish vaqtida \"delfin\" harakati bajariladi.\n5. Nafasni suv ichiga chiqarish shart emas.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4",
+    "1, 5",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Brass\" usulida suzish texnikasidagi taqiqlangan yoki xato harakatlarni aniqlang:\n1. Oyoqlarning bir vaqtda emas, ketma-ket harakatlanishi.\n2. Oyoq panjalarini tashqariga burmaslik (bukmaslik).\n3. Eshish vaqtida qo‘llarning bel chizig‘idan ortga o‘tib ketishi.\n4. Gavdaning suvda juda tik turib qolishi.\n5. Qo‘l va oyoq harakatlarining sinxron (bir vaqtda) bajarilishi.",
+   "options": [
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzishda \"Nafas chiqarish\" (vydox) texnikasining qoidalari qanday?\n1. Nafasni suvning ostida chiqarish kerak.\n2. Nafas burun va og‘iz orqali baravar chiqariladi.\n3. Nafasni to‘liq va oxirigacha chiqarish shart.\n4. Nafas chiqarish vaqti nafas olish vaqtidan uzunroq bo‘ladi.\n5. Nafasni faqat suv sathidan yuqorida chiqarish kerak.",
+   "options": [
+    "1, 2, 4",
+    "2, 3, 5",
+    "4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Batterfly\" (delfin) usulida gavda va oyoq harakatlarini tavsiflang:\n1. Gavda to‘lqinsimon harakat qiladi.\n2. Oyoqlar bir vaqtda yuqoridan pastga kuchli zarba beradi.\n3. Bir marta qo‘l eshishiga ikki marta oyoq zarbasi to‘g‘ri keladi.\n4. Oyoqlar tizzadan haddan tashqari ko‘p bukilmasligi kerak.\n5. Oyoqlar ketma-ket harakatlanishi shart.",
+   "options": [
+    "1, 3, 4",
+    "1, 5",
+    "2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suzishni o‘rgatishning \"Guruhli o‘qitish\" metodikasining afzalliklari:\n1. Talabalarda o‘zaro musobaqa ruhini shakllantiradi.\n2. Metodik mashqlarni hamma bilan baravar bajarish imkoni.\n3. Suvdan qo‘rqish hissini tezroq yengishga yordam beradi.\n4. Murabbiy uchun barcha talabalarni nazorat qilish qulayligi.\n5. Faqat individual xatolar bilan ishlash imkoniyati.",
+   "options": [
+    "1, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suzishda \"Start\" (start olish) texnikasi qaysi turlarga bo‘linadi?\n1. Tumbochkadan suvga sakrash (krol, brass, batterfly uchun).\n2. Suvning ichidan start olish (chalqancha suzish uchun).\n3. Suvga yugurib kirish.\n4. Suv ostida uzoq vaqt nafas olmasdan turish.\n5. Sakrash vaqtida qo‘llarning oldinga cho‘zilishi.",
+   "options": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "3, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Brass\" usulida suzishda oyoq harakati fazalarini to‘g‘ri ketma-ketlikda aniqlang:\n1. Oyoqlarni bukib tayyorlanish (podtyagivanie).\n2. Oyoq panjalarini tashqariga burish.\n3. Itarilish (rabochiy udar).\n4. Oyoqlarni birlashtirib sirpanish (skoljenie).\n5. Oyoqlarni navbat bilan tepish.",
+   "options": [
+    "1, 5",
+    "1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 4, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzuvchining suvda \"Muallaq turishi\" (gidrostatik muvozanat) nimaga bog‘liq?\n1. O‘pkaning havo bilan to‘lganlik darajasiga.\n2. Gavdaning suv ostidagi holatiga.\n3. Suyak va mushak to‘qimalarining nisbatiga.\n4. Arximed qonunining ta’siriga.\n5. Suvning haroratiga.",
+   "options": [
+    "1, 5",
+    "Barchasi to‘g‘ri",
+    "2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suzishda \"Burilish\" (povorot) turlarini ko‘rsating:\n1. Oddiy ochiq burilish.\n2. Yopiq burilish (perekidnoy).\n3. \"Salto\" (kulincha) uslubidagi burilish.\n4. Suv ostida o‘rin almashish.\n5. To‘siqni ushlab burilish.",
+   "options": [
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suzish darslarida \"Xavfsizlik qoidalari\"ga nimalar kiradi?\n1. Murabbiy ruxsatisiz suvga kirmaslik.\n2. Bir-birini suv ostiga bosmaslik yoki hazillashmaslik.\n3. Oziq-ovqat iste’mol qilgandan keyin kamida 1,5 soat o‘tgach suzish.\n4. Suv harorati va gigiyena talablariga rioya qilish.\n5. Suv ichida qichqirib o‘ynash.",
+   "options": [
+    "Barchasi to‘g‘ri",
+    "1, 2, 3, 4",
+    "1, 5",
+    "2, 4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Batterfly\" usulida qo‘l harakatining asosiy fazalarini aniqlang:\n1. Qo‘llarni suvga kiritish va oldinga cho‘zilish.\n2. Tayyorgarlik va eshishning asosiy qismi.\n3. Qo‘llarni suvdan chiqarish (vynos).\n4. Qo‘llarni havoda oldinga o‘tkazish.\n5. Qo‘llarni suv ostida bukmasdan harakatlantirish.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suzishda \"Oyoq harakatlarining ahamiyati\" nimadan iborat?\n1. Gavdaning suv ustidagi muvozanatini saqlash.\n2. Oldinga harakatlanish uchun asosiy yoki qo‘shimcha kuch yaratish.\n3. Gavdaning gorizontal holatini ta’minlash.\n4. Faqat suzishni to‘xtatish uchun xizmat qilish.\n5. Qo‘l harakatlari bilan ritmni muvofiqlashtirish.",
+   "options": [
+    "1, 2, 3, 5",
+    "1, 2, 4",
+    "2, 4, 5",
+    "4, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suzishni o‘rgatishda \"Quruqlikdagi mashqlar\" nima uchun kerak?\n1. Suzish harakatlari mexanikasini suvga kirmasdan oldin tushunish uchun.\n2. Bo‘g‘imlarning egiluvchanligini oshirish uchun.\n3. Koordinatsiyani rivojlantirish uchun.\n4. Nafas olish texnikasini quruqlikda imitatsiya qilish uchun.\n5. Faqat jismoniy charchoqni chiqarish uchun.",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 4",
+    "1, 5",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ko‘krakda krol usulida \"Qo‘l eshish\" (grevok) fazasining to‘g‘ri tartibi:\n1. Suvni \"tutib olish\" (zaxvat).\n2. Tortilish (podtyagivanie).\n3. Itarilish (ottalkivanie).\n4. Qo‘lni suvdan chiqarish.\n5. Qo‘lni tizzagacha olib borish.",
+   "options": [
+    "1, 5",
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Suzish turlari\" (sportcha suzish) qaysi javobda to‘g‘ri ko‘rsatilgan?\n1. Krol, Brass, Batterfly, Chalqancha.\n2. Erkin usul, Kompleks suzish, Estafeta.\n3. Sho‘ng‘ish, Amaliy suzish.\n4. Faqat batterfly va brass.\n5. Faqat erkin usul.",
+   "options": [
+    "4, 5",
+    "1, 2, 3",
+    "3, 4, 5",
+    "1, 2, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suzishda \"Sirpanish\" (skoljenie) mashqi qachon bajariladi?\n1. Startdan keyin suv ostida.\n2. Burilishdan keyin devordan itarilganda.\n3. Har bir eshish harakatidan keyingi tanaffusda.\n4. Faqat suzishni tugatganda.\n5. Suvga tushgan zahoti harakatsiz turishda.",
+   "options": [
+    "2, 4, 5",
+    "1, 2, 3",
+    "1, 5",
+    "1, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amaliy suzishda \"Kiyimlarda suzish\" va \"Charchagan kishini qutqarish\" usullariga xos xususiyatlar:\n1. Kuchni tejash uchun sekinroq harakat qilish.\n2. Cho‘kayotgan kishining orqa tomonidan yaqinlashish.\n3. Nafas olishni tartibga solish.\n4. Faqat bir qo‘l bilan eshish.\n5. Suv ostida kiyimlarni yechishga harakat qilish.",
+   "options": [
+    "3, 4, 5",
+    "4, 5",
+    "1, 2, 3",
+    "1, 2, 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzish sportining \"Sog‘lomlashtirish\" ahamiyati nimada?\n1. Umurtqa pog‘onasidagi yuklamani kamaytiradi.\n2. Yurak-qon tomir tizimini mustahkamlaydi.\n3. Nafas olish a’zolari hajmini kengaytiradi.\n4. Modda almashinuvini yaxshilaydi.\n5. Faqat mushaklarni qattiqlashtiradi.",
+   "options": [
+    "1, 2, 3, 4",
+    "2, 4, 5",
+    "1, 5",
+    "Barchasi to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suzishda \"Gidrodinamik qarshilik\"ni kamaytirish uchun nima qilish kerak?",
+   "options": [
+    "Oyoqlarni chuqur botirib harakatlantirish kerak",
+    "Boshni suvdan baland ko'tarib suzish kerak",
+    "Qo'llarni keng yoyib eshish kerak",
+    "Gavdani maksimal darajada gorizontal va tekis tutish kerak"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Kompleks suzish\"da usullar qaysi ketma-ketlikda keladi?",
+   "options": [
+    "Batterfly, Chalqancha, Brass, Krol",
+    "Krol, Brass, Chalqancha, Batterfly",
+    "Brass, Batterfly, Krol, Chalqancha",
+    "Chalqancha, Brass, Batterfly, Krol"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kombinatsiyalangan estafeta suzishda (4x100 m) usullar tartibi qanday?",
+   "options": [
+    "Batterfly, Chalqancha, Brass, Krol",
+    "Brass, Chalqancha, Krol, Batterfly",
+    "Chalqancha, Brass, Batterfly, Krol",
+    "Krol, Batterfly, Brass, Chalqancha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Brass\"da nafas olish qachon amalga oshiriladi?",
+   "options": [
+    "Oyoqlar bilan itarilish vaqtida, bosh suvga botganda",
+    "Sirpanish fazasining o'rtasida",
+    "Qo'llar bilan tortilish fazasining oxirida bosh suvdan ko'tarilganda",
+    "Har uchinchi qo'l harakatida yon tomonga burilib"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suzish havzalarining standart uzunliklari qancha?",
+   "options": [
+    "25 metr va 50 metr",
+    "33 metr va 66 metr",
+    "20 metr va 40 metr",
+    "30 metr va 60 metr"
+   ],
+   "answer": 0
+  }
+ ]
+}

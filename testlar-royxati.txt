@@ -3442,3 +3442,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz jt-sport-5  —  Sport inshootlari · 5-variant (30 ta)
 /quiz jt-sport-6  —  Sport inshootlari · 6-variant (30 ta)
 /quiz jt-sport-7  —  Sport inshootlari · 7-variant (20 ta)
+🏊 Suzish
+/quiz jt-suz-1  —  Suzish · 1-variant (25 ta)
+/quiz jt-suz-2  —  Suzish · 2-variant (25 ta)
