@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Germaniyada tarqalgan hajviy hikoya janri qanday atalgan?",
+   "options": [
+    "Shvank",
+    "Fablio",
+    "Saga",
+    "Minnezang"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "To‘rtinchi salib yurishi natijasida 1204-yilda Konstantinopolda tashkil topgan davlatni aniqlang.",
+   "options": [
+    "Nikeya imperiyasi",
+    "Quddus qirolligi",
+    "Lotin imperiyasi",
+    "Trapezund imperiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Eyfel minorasi ochilgan 1889-yilgi Jahon ko‘rgazmasi qaysi tarixiy voqeaning yuz yilligiga to‘g‘ri kelgan?",
+   "options": [
+    "Buyuk fransuz inqilobining boshlanishi",
+    "Fransiyada Birinchi respublikaning e’lon qilinishi",
+    "Napoleonning imperator deb e’lon qilinishi",
+    "Vena kongressining yakunlanishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vashington konferensiyasida «To‘rtlar shartnomasi»ni imzolagan davlatlarni aniqlang.",
+   "options": [
+    "AQSH, Buyuk Britaniya, Yaponiya va Xitoy",
+    "AQSH, Buyuk Britaniya, Fransiya va Yaponiya",
+    "Buyuk Britaniya, Fransiya, Italiya va Yaponiya",
+    "AQSH, Buyuk Britaniya, Fransiya va Italiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1789-yilgi Rimnik jangida rus qo‘shinlariga boshchilik qilib, Usmonli qo‘shinlarini mag‘lub etgan sarkardani aniqlang.",
+   "options": [
+    "Pyotr Rumyansev",
+    "Mixail Kutuzov",
+    "Aleksandr Suvorov",
+    "Grigoriy Potyomkin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Turkiston Muxtoriyati e’lon qilingan 27-noyabr tunini «Milliy laylatulqadrimiz» deb atagan adib kim edi?",
+   "options": [
+    "Cho‘lpon",
+    "Abdulla Qodiriy",
+    "Mahmudxo‘ja Behbudiy",
+    "Abdurauf Fitrat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ikkinchi salib yurishiga chaqiriq e’lon qilgan Rim papasini aniqlang.",
+   "options": [
+    "Yevgeniy III",
+    "Urban II",
+    "Innokentiy III",
+    "Grigoriy VII"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mashinalarni ishsizlik va turmush yomonlashuvining sababi deb bilib, ularni buzishga qaratilgan ishchilar harakati qanday atalgan?",
+   "options": [
+    "Chartizm",
+    "Luddchilik",
+    "Tred-yunionizm",
+    "Kooperativ harakat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu davlat Pireney yarimorolida federatsiya shaklida tashkil topgan, qirol hokimiyati zaif bo‘lgan. Tarkibiga Sitsiliya, Sardiniya, Neapol va Balear orollari kirgan. XV asrning uchinchi choragida uning shahzodasi Kastiliya malikasi bilan turmush qurgan. Qaysi davlat haqida so‘z bormoqda?",
+   "options": [
+    "Navarra",
+    "Kastiliya",
+    "Aragon",
+    "Portugaliya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lokarno kelishuvlariga erishishdagi xizmatlari uchun 1926-yilgi Nobel tinchlik mukofotiga sazovor bo‘lgan Fransiya va Germaniya tashqi ishlar vazirlarini aniqlang.",
+   "options": [
+    "Raymon Puankare va Gustav Shtrezeman",
+    "Aristid Brian va Valter Ratenau",
+    "Aristid Brian va Gustav Shtrezeman",
+    "Lui Bartu va Konstantin fon Neyrat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Narshaxiy ma’lumotiga ko‘ra, Muqanna Marv yaqinidagi qaysi qishloqdan bo‘lgan?",
+   "options": [
+    "Varaxsha qishlog‘i",
+    "Som qishlog‘i",
+    "Narshax qishlog‘i",
+    "Koza qishlog‘i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fransiyada tarqalgan, oddiy odamlar zakovatini ulug‘lab, zodagon va ruhoniylarni hajv qilgan adabiy janr qanday atalgan?",
+   "options": [
+    "Sonet",
+    "Fablio",
+    "Ballada",
+    "Shvank"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘qish jarayonini tezlashtirgan «uchar moki»ni yaratgan ixtirochini aniqlang.",
+   "options": [
+    "Jeyms Xargrivs",
+    "Edmund Kartrayt",
+    "Jon Key",
+    "Richard Arkrayt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Farg‘ona vodiysining janubiy hududlarida suv ta’minotini yaxshilash uchun So‘x daryosidan oltita ariq qaysi hukmdor davrida qazilgan?",
+   "options": [
+    "Norbo‘tabiy",
+    "Umarxon",
+    "Olimxon",
+    "Muhammad Alixon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1956-yilda ko‘ppartiyaviylikka o‘tish harakati harbiy kuch bilan bostirilgan (a), 1968-yilda talabalar namoyishi ish tashlashlarga ulanib ketgan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Vengriya; b — Fransiya",
+    "a — Vengriya; b — GFR",
+    "a — Chexoslovakiya; b — Fransiya",
+    "a — Polsha; b — Italiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rimnik jangidagi g‘alabasi uchun Yekaterina II A. Suvorovga qanday faxriy graf unvonini bergan?",
+   "options": [
+    "Graf Rimnikskiy",
+    "Graf Zadunayskiy",
+    "Graf Chesmenskiy",
+    "Graf Tavricheskiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rimnik jangidagi g‘alabasi uchun A. Suvorovga «Graf Rimnikskiy» unvonini kim bergan?",
+   "options": [
+    "Yelizaveta Petrovna",
+    "Aleksandr I",
+    "Yekaterina II",
+    "Pavel I"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Xudoning qamchisi» deb atalgan xunnlar hukmdorini aniqlang.",
+   "options": [
+    "Odoakr",
+    "Alarix",
+    "Attila",
+    "Geyzerix"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qrim urushida Rossiyaning Bolqon va Yaqin Sharqdagi ta’siri kuchayishiga qarshi birlashgan uch davlatni aniqlang.",
+   "options": [
+    "Usmoniylar imperiyasi, Buyuk Britaniya, Fransiya",
+    "Usmoniylar imperiyasi, Avstriya, Prussiya",
+    "Buyuk Britaniya, Fransiya, Avstriya",
+    "Usmoniylar imperiyasi, Fransiya, Prussiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Avstriyani gabsburglar boshqargan davrda Brandenburgda qaysi sulola hukmronlik qilgan?",
+   "options": [
+    "Gogensollernlar",
+    "Gannoverlar",
+    "Burbonlar",
+    "Vittelsbaxlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1973-yilda shohi ag‘darilib, Muhammad Dovud prezident bo‘lgan (a), 1979-yilda shoh rejimi tugatilib, Islom Respublikasi e’lon qilingan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Afg‘oniston; b — Eron",
+    "a — Iroq; b — Eron",
+    "a — Afg‘oniston; b — Pokiston",
+    "a — Eron; b — Afg‘oniston"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Al-Jome as-sahih», «Ash-Shamoil an-nabaviya» asarlarining muallifini aniqlang.",
+   "options": [
+    "Abu Homid G‘azzoliy",
+    "Hakim Termiziy",
+    "Imom Buxoriy",
+    "Imom Termiziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "806-yilda Rofe ibn Lays boshchiligidagi qo‘zg‘olon boshlangan vaqtda Arab xalifasi kim bo‘lgan?",
+   "options": [
+    "Horun ar-Rashid",
+    "Abu Ja’far Mansur",
+    "Al-Ma’mun",
+    "Abul Abbos Saffoh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sun Yatsen 1912-yilda asos solgan partiyani aniqlang.",
+   "options": [
+    "Gomindan — «Milliy partiya»",
+    "Xitoy Kommunistik partiyasi",
+    "«Tunmenxoy» ittifoqi",
+    "«Ixetuan» jamiyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1648-yilgi Vestfal sulhining natijasini aniqlang.",
+   "options": [
+    "Ispaniya Gollandiyani qayta egalladi",
+    "Prussiya qirolligi tashkil topdi",
+    "Muqaddas Rim imperiyasining siyosiy tarqoqligi mustahkamlandi, imperator alohida maqomini yo‘qotdi",
+    "Rossiya Boltiq dengiziga chiqish imkoniyatini qo‘lga kiritdi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bug‘ mashinasini takomillashtirib, sanoatda keng qo‘llashga moslashtirgan ixtirochini aniqlang.",
+   "options": [
+    "Jeyms Uatt",
+    "Jorj Stefenson",
+    "Tomas Nyukomen",
+    "Robert Fulton"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zSSRda «inog‘omovchilik» siyosiy ayblovi nomi bilan bog‘langan Rahim Inog‘omov qanday lavozimda ishlagan?",
+   "options": [
+    "O‘zSSR Moliya xalq komissari",
+    "O‘zSSR Oliy sudining prokurori",
+    "O‘zSSR Maorif xalq komissari",
+    "O‘zSSR Adliya xalq komissari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mil. avv. 326-yilda Aleksandr Makedonskiy hind hukmdori Porga qarshi olib borgan jangni aniqlang.",
+   "options": [
+    "Iss jangi",
+    "Gidasp jangi",
+    "Gavgamela jangi",
+    "Granik jangi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1897-yilda tug‘ilgan bu arbob Xorazm Kompartiyasi mas’ul kotibi bo‘lgan. 1924-yilda Xorazmni milliy-hududiy chegaralanishga qo‘shmaslik haqidagi nuqtai nazarni qo‘llab-quvvatlagani uchun 1924-yil iyulida lavozimidan olib tashlangan. U kim?",
+   "options": [
+    "Mirkomil Mirsharopov",
+    "Bobon Mavlonbekov",
+    "Polvonniyoz Yusupov",
+    "Qalandar Odinaev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qutayba ibn Muslim 715-yilda qayerda o‘ldirilgan?",
+   "options": [
+    "Buxoroda",
+    "Farg‘onada",
+    "Marvda",
+    "Samarqandda"
+   ],
+   "answer": 1
+  }
+ ]
+}

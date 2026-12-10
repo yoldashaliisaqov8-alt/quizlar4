@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 10-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yunon-fors urushlari davridagi Salamin dengiz jangi qaysi yili bo‘lib o‘tgan?",
+   "options": [
+    "mil. avv. 480-yilda",
+    "mil. avv. 449-yilda",
+    "mil. avv. 490-yilda",
+    "mil. avv. 479-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1886-yilgi ma’muriy o‘zgarishlar vaqtida Qurama uyezdining nomi qanday o‘zgartirilgan?",
+   "options": [
+    "Avliyoota uyezdi",
+    "Chimkent uyezdi",
+    "Xo‘jand uyezdi",
+    "Toshkent uyezdi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi GESlardan qaysi biri Toshkentda (Chirchiq–Bo‘zsuv tizimida) joylashgan?",
+   "options": [
+    "Oqqovoq GES",
+    "Andijon GES",
+    "Farhod GES",
+    "Taligulyan GES"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ashtarxoniylardan Din Muhammad, Boqi Muhammad va Vali Muhammadlarning onasi bo‘lgan shayboniy malika kim edi?",
+   "options": [
+    "Iskandarxonning qizi Gulbadanbegim",
+    "Iskandarxonning qizi Zuhrabegim",
+    "Ubaydullaxonning qizi Mehribonu",
+    "Abdullaxonning qizi Xonzodabegim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi davrda xitoyliklar ixtiro qilgan yozuv materialini aniqlang.",
+   "options": [
+    "papirus",
+    "sopol taxtacha",
+    "qog‘oz",
+    "pergament"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1980-yilda AQSH prezidentligiga saylangan Ronald Reygan qaysi partiya vakili edi?",
+   "options": [
+    "Konservatorlar partiyasi",
+    "Demokratlar partiyasi",
+    "Respublikachilar partiyasi",
+    "Liberal partiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Badriddinovchilik» deb nomlangan siyosiy ishga nomi qo‘yilgan Shamsutdin Badriddinov qanday lavozimda ishlagan?",
+   "options": [
+    "O‘zSSR Oliy sudining prokurori",
+    "O‘zSSR Adliya xalq komissari",
+    "O‘zSSR Yer ishlari xalq komissari",
+    "O‘zSSR Maorif xalq komissari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1917-yil iyulda «Sho‘roi islomiya»dan ajralib chiqqan, «Turkiston federalistlar partiyasi» deb ham atalgan tashkilotni aniqlang.",
+   "options": [
+    "«Ittifoqi muslimin»",
+    "«Milliy ittihod»",
+    "«Turk adami markaziyat firqasi»",
+    "«Sho‘roi ulamo»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "837-yilda Afshin qo‘shini egallagan Bobakning asosiy qal’asini aniqlang.",
+   "options": [
+    "Navkat qal’asi",
+    "Som qal’asi",
+    "Bazz qal’asi",
+    "Alamut qal’asi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1904-yilda Yaponiya qo‘shinlarining Port-Arturdagi Rossiya flotiga hujumi bilan boshlangan urushni aniqlang.",
+   "options": [
+    "Birinchi jahon urushi",
+    "Birinchi yapon-xitoy urushi",
+    "Qrim urushi",
+    "Rus-yapon urushi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1950–1953-yillardagi Koreya urushida Janubiy Koreyaga yordam bergan BMT qo‘shinlarining asosiy qismini qaysi davlat qo‘shinlari tashkil etgan?",
+   "options": [
+    "AQSH",
+    "Turkiya",
+    "Yaponiya",
+    "Buyuk Britaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bu o‘zbekistonlik jangchi 1945-yil 23-aprelda Berlindagi tarixiy Silez vokzali (keyinchalik Ostbanhof) hududiga birinchilardan bo‘lib kirgan guruh safida bo‘lgan; jangchilar vokzal binosiga bayroq o‘rnatgan. U kim?",
+   "options": [
+    "Hamid Samadov",
+    "Hasan Islomov",
+    "Tojiali Boboyev",
+    "Sobir Rahimov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1924-yilda Germaniyaning reparatsiya to‘lovlarini tartibga solish uchun qabul qilingan reja kimning nomi bilan atalgan?",
+   "options": [
+    "Charlz Daues",
+    "Herbert Guver",
+    "Ouen Yung",
+    "Jorj Marshall"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1917-yil 8-aprelda Xivada tashkil etilgan Nozirlar Sho‘rosi raisini aniqlang.",
+   "options": [
+    "Islomxo‘ja",
+    "Husaynbek devonbegi Matmurodov",
+    "Bobooxun Salimov",
+    "Junaidxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Angliyadagi sayyor ko‘ngilochar tomosha ijrochisi qanday atalgan?",
+   "options": [
+    "Menestrel",
+    "Shpilman",
+    "Jonglyor",
+    "Trubadur"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mudofaa doktrinasi tasdiqlanishi bilan qaysi hujjat o‘z kuchini yo‘qotgan?",
+   "options": [
+    "2000-yil 3-maydagi «Mudofaa to‘g‘risida»gi qonun",
+    "2002-yil 12-dekabrdagi «Umumiy harbiy majburiyat va harbiy xizmat to‘g‘risida»gi qonun",
+    "1995-yil 30-avgustdagi «O‘zbekiston Respublikasining Harbiy doktrinasi to‘g‘risida»gi qaror",
+    "1992-yil 3-iyuldagi «Mudofaa to‘g‘risida»gi qonun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1854-yilgi shartnomada ikkita portini ochgan (a) va o‘sha portlardan foydalanish huquqini olgan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Yaponiya; b — AQSH",
+    "a — Koreya; b — Yaponiya",
+    "a — Xitoy; b — Buyuk Britaniya",
+    "a — Yaponiya; b — Rossiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qutayba ibn Muslim 709-yilda egallagan shaharni aniqlang.",
+   "options": [
+    "Samarqand",
+    "Poykand",
+    "Buxoro",
+    "Xorazm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "673–674-yillarda xalifa Muoviya I buyrug‘i bilan Xuroson noibi etib tayinlangan arab sarkardasini aniqlang.",
+   "options": [
+    "Nasr ibn Sayyor",
+    "Ubaydulloh ibn Ziyod",
+    "Qutayba ibn Muslim",
+    "Said ibn Usmon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Sho‘roi ulamo» jamiyatining Qo‘qon shu’basiga raislik qilgan ikki shaxsni aniqlang.",
+   "options": [
+    "Mulla Muhiddinxon va Ashurali Zohiriy",
+    "Munavvarqori va Ubaydullaxo‘ja",
+    "Mulla Abdurazzoq va Ashurali Zohiriy",
+    "Mulla Muhiddinxon va Mulla Uleg‘xon To‘rayev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shayboniylar davrida hukmdor foydasiga undirilgan maxsus soliqni aniqlang.",
+   "options": [
+    "Ushr",
+    "Ixrojot",
+    "Zobitona",
+    "Boj"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qishloq xo‘jaligini rivojlantirish xalqaro jamg‘armasi qanday nomlanadi?",
+   "options": [
+    "XVF",
+    "FAO",
+    "IFAD",
+    "UNIDO"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Muslim o‘ldirilganidan keyin uning qasosini olish shiori bilan Sumbod qo‘zg‘olon ko‘targan vaqtda xalifa kim bo‘lgan?",
+   "options": [
+    "Al-Mahdiy",
+    "Abul Abbos Saffoh",
+    "Horun ar-Rashid",
+    "Abu Ja’far Mansur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1918-yilgi Brest sulhini Germaniya tomonidan imzolagan tashqi ishlar davlat kotibini aniqlang.",
+   "options": [
+    "Maks Hoffman",
+    "Richard fon Kyulman",
+    "Gustav Shtrezeman",
+    "Paul fon Hindenburg"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1240-yilda Neva daryosi bo‘yida shved qo‘shinlarini mag‘lub etgan Novgorod knyazini aniqlang.",
+   "options": [
+    "Dmitriy Ivanovich",
+    "Daniil Aleksandrovich",
+    "Aleksandr Yaroslavich",
+    "Yaroslav Mudriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Temur tuzuklari»ning fors tiliga tarjimasi qaysi boburiy hukmdorga taqdim etilgan?",
+   "options": [
+    "Jahongir",
+    "Shoh Jahon",
+    "Akbar",
+    "Avrangzeb"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mahmud G‘aznaviy 1008-yilda qoraxoniylarni mag‘lub etganidan keyin Amudaryodan shimoldagi qaysi uch hudud g‘aznaviylar tasarrufida qolgan?",
+   "options": [
+    "Termiz, Qabodiyon va Xuttalon",
+    "Termiz, Chag‘oniyon va Shuman",
+    "Xuttalon, Vaxsh va Balx",
+    "Qabodiyon, Kesh va Nasaf"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1946-yilda qo‘shinlari Erondan olib chiqilgan ikki davlatni aniqlang.",
+   "options": [
+    "Buyuk Britaniya va SSSR",
+    "Buyuk Britaniya va AQSH",
+    "Fransiya va Buyuk Britaniya",
+    "AQSH va SSSR"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. 621-yilda qattiq qonunlarni joriy etgan, qonunbuzarlik uchun o‘lim jazosini belgilagan afinalik qonunchini aniqlang.",
+   "options": [
+    "Klisfen",
+    "Drakont",
+    "Solon",
+    "Perikl"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1927-yilda yer-suv islohoti Buxoro va O‘rta Zarafshon okruglarini birlashtirgan qaysi viloyatda o‘tkazilgan?",
+   "options": [
+    "Zarafshon viloyati",
+    "Navoiy viloyati",
+    "Buxoro viloyati",
+    "Samarqand viloyati"
+   ],
+   "answer": 0
+  }
+ ]
+}

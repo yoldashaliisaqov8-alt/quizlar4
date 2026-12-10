@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 4-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "738-yilda Xuroson noibi etib tayinlanib, arablar hokimiyatini mustahkamlash uchun islohot o‘tkazgan shaxsni aniqlang.",
+   "options": [
+    "Ashras ibn Abdulloh",
+    "Abu Muslim",
+    "Qutayba ibn Muslim",
+    "Nasr ibn Sayyor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1867-yilda tashkil etilgan Turkiston general-gubernatorligining dastlabki general-gubernatorini aniqlang.",
+   "options": [
+    "Nikolay Grodekov",
+    "Konstantin fon Kaufman",
+    "Dmitriy Romanovskiy",
+    "Mixail Chernyayev"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1955-yilda SSSR va Sharqiy Yevropadagi ittifoqchilari tuzgan harbiy-siyosiy tashkilotni aniqlang.",
+   "options": [
+    "Kominform",
+    "Kollektiv xavfsizlik shartnomasi tashkiloti",
+    "Varshava shartnomasi tashkiloti",
+    "O‘zaro iqtisodiy yordam kengashi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Tazkirat ush-shuaro» asarining muallifini aniqlang.",
+   "options": [
+    "Hasanxo‘ja Nisoriy",
+    "Sulton Ali",
+    "Abul Fayziy",
+    "Mutribiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1969-yilda ishga tushirilgan, internet tarixidagi muhim bosqich hisoblangan kompyuter tarmog‘i qanday nomlangan?",
+   "options": [
+    "ETHERNET",
+    "NSFNET",
+    "ENIAC",
+    "ARPANET"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1946-yilda ENIAC kompyuteri AQSHning qaysi universitetida yaratilgan?",
+   "options": [
+    "Stenford universitetida",
+    "Garvard universitetida",
+    "Massachusets texnologiya institutida",
+    "Pensilvaniya universitetida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Nasrulla 1842-yilda Qo‘qonni egallagach, kimni boshqaruvchi etib tayinlagan?",
+   "options": [
+    "Sheralixon",
+    "Musulmonqul",
+    "Ibrohim parvonachi",
+    "Muhammad Alixon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1147–1149-yillardagi Ikkinchi salib yurishida qatnashgan Fransiya qirolini aniqlang.",
+   "options": [
+    "Lyudovik VI",
+    "Lyudovik VII",
+    "Filipp II Avgust",
+    "Lyudovik IX"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2020-yilda Mahmudxo‘ja Behbudiy bilan birga «Buyuk xizmatlari uchun» ordeni bilan mukofotlangan yana ikki jadidni aniqlang.",
+   "options": [
+    "Cho‘lpon va Ishoqxon Ibrat",
+    "Abdulla Qodiriy va Abdurauf Fitrat",
+    "Abdulla Avloniy va Munavvarqori Abdurashidxonov",
+    "Hamza va Abdulla Avloniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Miloddan avvalgi III mingyillikda Yuqori va Quyi Misrni birlashtirgan hukmdorni aniqlang.",
+   "options": [
+    "Yaxmos",
+    "Menes",
+    "Xeops",
+    "Tutmos III"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mil. avv. 480-yilda Salamin jangi bilan bir yilda bo‘lib o‘tgan quruqlikdagi jangni aniqlang.",
+   "options": [
+    "Mikale jangi",
+    "Plateya jangi",
+    "Marafon jangi",
+    "Fermopil jangi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ilk o‘rta asrlarda Sharqiy Turkistondagi muhim savdo shaharlaridan birini aniqlang.",
+   "options": [
+    "Termiz",
+    "Marv",
+    "Poykand",
+    "Yorkent"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muhammad ibn Muso al-Xorazmiyning astronomik jadvallari («Zij») 1126-yilda kim tomonidan lotin tiliga tarjima qilingan?",
+   "options": [
+    "Leonardo Fibonachchi",
+    "Adelard Batlik",
+    "Gerard Kremonalik",
+    "Robert Chesterlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1842-yilgi «Majburiyatlar akti» tuzilishidan oldin Xivaga kelgan Rossiya elchilik missiyasining rahbarini aniqlang.",
+   "options": [
+    "T. Burnashev",
+    "G. Danilevskiy",
+    "N. Muravyov",
+    "N. Ignatyev"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yamaykada tug‘ilgan bu arbob 1914-yilda UNIA tashkilotiga asos solgan, «Qora tanlilar dunyosi» gazetasi va Black Star Line kompaniyasini tuzgan, 1920-yilda «Afrikaning muvaqqat prezidenti» deb e’lon qilingan. U kim?",
+   "options": [
+    "Martin Lyuter King",
+    "Markus Garvi",
+    "Uilyam Dyubua",
+    "Kvame Nkruma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1691-yilda Usmonli sultonining Eronga qarshi ittifoq taklifini Subhonqulixonga olib kelgan elchining ismini aniqlang.",
+   "options": [
+    "Ibrohim",
+    "Mahmud",
+    "Mustafo",
+    "Ahmad"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Doro I davrida davlat nechta satrapiyaga (viloyatga) bo‘lingan?",
+   "options": [
+    "40 ta",
+    "20 ta",
+    "30 ta",
+    "12 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Muqaddimayi dastur al-iloj» asarining muallifini aniqlang.",
+   "options": [
+    "Sulton Ali",
+    "Muhammad Sharif Buxoriy",
+    "Mutribiy",
+    "Hasanxo‘ja Nisoriy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nyu-Yorkdagi Ozodlik haykalining ichki metall tayanch tuzilmasini yaratgan muhandisni aniqlang.",
+   "options": [
+    "Gyustav Eyfel",
+    "Jon Rebling",
+    "Frederik Ogyust Bartoldi",
+    "Jorj Gyotals"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMTning Sanoatni rivojlantirish tashkiloti qanday nomlanadi?",
+   "options": [
+    "IFAD",
+    "UNESCO",
+    "UNIDO",
+    "UNCTAD"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Poytaxti Loyan bo‘lgan, hukmronligi davrida davlat chek yer tizimi shakllana boshlagan sulolani aniqlang.",
+   "options": [
+    "Tan sulolasi",
+    "Sui sulolasi",
+    "Sun sulolasi",
+    "Vey sulolasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chesma jangidagi g‘alabadan keyin Aleksey Orlovga qanday faxriy unvon berilgan?",
+   "options": [
+    "«Chesmenskiy»",
+    "«Rimnikskiy»",
+    "«Tavricheskiy»",
+    "«Zadunayskiy»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Turkiston Muxtoriyati tugatilganidan so‘ng, 1918-yil 22-fevraldagi «tinchlik shartnomasi» Qo‘qondagi qaysi bino ichida imzolangan?",
+   "options": [
+    "Qo‘qon qal’asida",
+    "Rus-Osiyo banki binosida",
+    "Xudoyorxon o‘rdasida",
+    "Jome masjidida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1894-yilda Yaponiya va Xitoy o‘rtasida Koreyada hukmronlik o‘rnatish uchun boshlangan urush qanday nomlangan?",
+   "options": [
+    "Rus-yapon urushi",
+    "Birinchi afyun urushi",
+    "Birinchi yapon-xitoy urushi",
+    "Ikkinchi yapon-xitoy urushi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1874-yildan Xiva xoni saroyidagi toshbosmada faoliyat boshlagan o‘zbek matbaachisini aniqlang.",
+   "options": [
+    "Muhammad Yusuf Bayoniy",
+    "Ishoqxon Ibrat",
+    "Otajon Abdalov",
+    "Ahmadjon Tabibiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abdurauf Fitrat mustaqillik yillarida qaysi orden bilan taqdirlangan?",
+   "options": [
+    "«El-yurt hurmati» ordeni",
+    "«Buyuk xizmatlari uchun» ordeni",
+    "«Mustaqillik» ordeni",
+    "«Fidokorona xizmatlari uchun» ordeni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mil. avv. 689-yilda Bobilni vayron qilgan Ossuriya hukmdorini aniqlang.",
+   "options": [
+    "Ashshurbanipal",
+    "Sinaxxerib",
+    "Asarxaddon",
+    "Sargon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Rangli shishalardan terib ishlangan tasvir yoki bezakli deraza qanday atalgan?",
+   "options": [
+    "Freska",
+    "Mozaika",
+    "Vitraj",
+    "Gobelen"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1956-yilda Imre Nad islohotlarga boshchilik qilgan, asosiy janglar Budapeshtda kechgan davlatni aniqlang.",
+   "options": [
+    "Chexoslovakiya",
+    "Polsha",
+    "Vengriya",
+    "Ruminiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Nal va Daman» dostonining muallifini aniqlang.",
+   "options": [
+    "Abul Fazl",
+    "Abul Fayziy",
+    "Hasanxo‘ja Nisoriy",
+    "Mutribiy"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 7-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "1837-yilda Hirotga yurish boshlagan davlat (a) va bunga qarshi diplomatik munosabatlarni uzgan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Afg‘oniston; b — Eron",
+    "a — Eron; b — Rossiya",
+    "a — Eron; b — Buyuk Britaniya",
+    "a — Buyuk Britaniya; b — Eron"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi hukmdor davrida Xan imperiyasi gullab-yashnagan?",
+   "options": [
+    "Sin Shixuandi",
+    "Lyu Ban",
+    "U-di",
+    "Van Man"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Saylangan davlat rahbarining qasamyod qilib, lavozimga kirishish marosimi qanday atalgan?",
+   "options": [
+    "Koronatsiya",
+    "Inauguratsiya",
+    "Investitura",
+    "Ratifikatsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1973-yilda Muhammad Dovud respublika tuzgan, 1979-yil dekabrda sovet qo‘shinlari kiritilgan davlatni aniqlang.",
+   "options": [
+    "Afg‘oniston",
+    "Pokiston",
+    "Iroq",
+    "Eron"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Sho‘roi ulamo» jamiyati tomonidan nashr etilgan ikki jurnalni aniqlang.",
+   "options": [
+    "«Al-Izoh» va «Al-Isloh»",
+    "«Al-Izoh» va «Hurriyat»",
+    "«Oyina» va «Al-Isloh»",
+    "«Kengash» va «Najot»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. 331-yilda bo‘lib o‘tib, Ahamoniylar imperiyasining qulashiga olib kelgan jangni aniqlang.",
+   "options": [
+    "Gavgamela jangi",
+    "Gidasp jangi",
+    "Iss jangi",
+    "Granik jangi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Niyozbek qal’asi qaysi daryoning chap sohilida joylashgan edi?",
+   "options": [
+    "Ohangaron daryosi",
+    "Chirchiq daryosi",
+    "Keles daryosi",
+    "Sirdaryo"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Tarixi anbiyo va hukamo» asarining muallifini aniqlang.",
+   "options": [
+    "Alisher Navoiy",
+    "Mirxond",
+    "Xondamir",
+    "Husayn Boyqaro"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ispaniyada xristianlikka o‘tkazilgan musulmonlar va ularning avlodlari qanday atalgan?",
+   "options": [
+    "Marranlar",
+    "Mosarablar",
+    "Morisklar",
+    "Mudejarlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sulton Sanjar Xorazmni egallagach, Otsiz o‘rniga uning qaysi jiyanini boshqaruvchi qilib qo‘ygan?",
+   "options": [
+    "El Arslon",
+    "Sulaymonshoh",
+    "Sultonshoh",
+    "Takash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yangi usul maktablariga qarshi chiqqan qadimchilar guruhining rahbarini aniqlang.",
+   "options": [
+    "Ibrohim Tohiriy",
+    "Ikrom domla",
+    "Ashurali Zohiriy",
+    "Mulla Abdurazzoq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "BMTning Ta’lim, fan va madaniyat masalalari bo‘yicha tashkiloti qanday nomlanadi?",
+   "options": [
+    "FAO",
+    "UNESCO",
+    "UNIDO",
+    "UNICEF"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Samuraylarning burch, sadoqat, jasorat va or-nomusga asoslangan axloq qoidalari qanday atalgan?",
+   "options": [
+    "Seppuku",
+    "Sinto",
+    "Busido",
+    "Dzen"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XX asrning 20-yillarida Yaponiya og‘ir sanoatida o‘z mavqeyini mustahkamlagan ikki konsernni aniqlang.",
+   "options": [
+    "«Mitsubisi» va «Sumitomo»",
+    "«Mitsui» va «Yasuda»",
+    "«Toyota» va «Nissan»",
+    "«Sony» va «Hitachi»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. 216-yilda Rim va Karfagen (Gannibal) o‘rtasida bo‘lib o‘tgan jangni aniqlang.",
+   "options": [
+    "Kanna jangi",
+    "Zama jangi",
+    "Trazimen jangi",
+    "Trebiya jangi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ipak qoldiqlari va po‘stloq tolalaridan tayyorlangan, dolchin rangli qog‘oz qanday atalgan?",
+   "options": [
+    "Qog‘ozi abrishumi",
+    "Nimkanop",
+    "Miri Ibrohimiy",
+    "Samarqand sulton qog‘ozi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "El Arslon vafotidan keyin Takash bilan taxt uchun kurashgan ukasini aniqlang.",
+   "options": [
+    "Otsiz",
+    "Sulaymonshoh",
+    "Alouddin Muhammad",
+    "Sultonshoh Mahmud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XVIII asrda Polshani taqsimlashda qatnashgan uch monarxiyani aniqlang.",
+   "options": [
+    "Rossiya, Prussiya, Gabsburglar monarxiyasi",
+    "Rossiya, Prussiya, Shvetsiya",
+    "Rossiya, Avstriya, Usmoniylar imperiyasi",
+    "Prussiya, Avstriya, Fransiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1865-yilda Toshkentni suv ta’minotidan uzish imkonini bergan, rus qo‘shinlari egallagan qal’ani aniqlang.",
+   "options": [
+    "Niyozbek qal’asi",
+    "Chimkent qal’asi",
+    "Chinoz qal’asi",
+    "Oqmachit qal’asi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi GESlardan qaysi biri Samarqand viloyatida joylashgan?",
+   "options": [
+    "Oqtepa GES",
+    "Tovoqsoy GES",
+    "Taligulyan GES",
+    "Salor GES"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qutayba ibn Muslim 706-yilda Buxoro vohasidagi qaysi savdo shahrini egallagan?",
+   "options": [
+    "Vardona",
+    "Poykand",
+    "Romitan",
+    "Varaxsha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi davrda xitoyliklar ixtiro qilgan, zilzilani aniqlovchi asbobni aniqlang.",
+   "options": [
+    "seysmograf",
+    "quyosh soati",
+    "astrolyabiya",
+    "kompas"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Eron va Afg‘oniston uchun 1970-yillarda umumiy bo‘lgan jihatni aniqlang.",
+   "options": [
+    "«Oq inqilob» islohotlari o‘tkazilgan",
+    "sovet qo‘shinlari kiritilgan",
+    "Islom Respublikasi e’lon qilingan",
+    "monarxiya tugatilib, respublika boshqaruviga o‘tilgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qal’a mudofaasini kuchaytirgan tashqi istehkom — devordan bo‘rtib chiqqan mudofaa minorasi qanday atalgan?",
+   "options": [
+    "Bastion",
+    "Donjon",
+    "Barbakan",
+    "Mashikuli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Britaniya konservatorlarining 1970-yillar o‘rtalarida qabul qilingan, Margaret Tetcher amalga oshira boshlagan dasturiy hujjati qanday nomlangan?",
+   "options": [
+    "«Yangi kurs»",
+    "«Umumiy ishonch»",
+    "«Uchinchi yo‘l»",
+    "«To‘g‘ri yondashuv»"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amaldagi qonunchilikka ko‘ra, muddatli harbiy xizmat muddati qancha?",
+   "options": [
+    "18 oy",
+    "12 oy",
+    "6 oy",
+    "24 oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Munavvarqori Abdurashidxonov boshchiligidagi «Milliy istiqlol» a’zolaridan 15 kishini otishga hukm qilgan Moskva sud majlisi qachon bo‘lib o‘tgan?",
+   "options": [
+    "1930-yil 25-aprelda",
+    "1929-yil 25-aprelda",
+    "1931-yil 25-oktabrda",
+    "1931-yil 25-aprelda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muqanna Kesh yaqinidagi qaysi qal’ani o‘z qarorgohiga aylantirgan?",
+   "options": [
+    "Bazz qal’asi",
+    "Niyozbek qal’asi",
+    "Som qal’asi",
+    "Narshax qal’asi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1934-yilda Manchjou-Go davlati imperatori deb e’lon qilingan shaxsni aniqlang.",
+   "options": [
+    "Pu I",
+    "Yuan Shikay",
+    "Sisi",
+    "Guansyuy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Orolni qutqarish xalqaro jamg‘armasining ekologik vaziyatni barqarorlashtirishga bag‘ishlangan majlisi qaysi shaharda o‘tkazilgan?",
+   "options": [
+    "Nukus",
+    "Dushanbe",
+    "Ashxobod",
+    "Olmaota"
+   ],
+   "answer": 2
+  }
+ ]
+}

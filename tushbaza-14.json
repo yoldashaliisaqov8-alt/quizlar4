@@ -1,0 +1,136 @@
+{
+ "title": "Tarix baza testlari · 14-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "704-yilda Xuroson noibi etib tayinlanib, Movarounnahrga istilochilik yurishlarini olib borgan sarkardani aniqlang.",
+   "options": [
+    "Nasr ibn Sayyor",
+    "Ubaydulloh ibn Ziyod",
+    "Hajjoj ibn Yusuf",
+    "Qutayba ibn Muslim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Mehnat va kunlar» poemasining muallifini aniqlang.",
+   "options": [
+    "Gomer",
+    "Pindar",
+    "Gesiod",
+    "Esxil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yangi Bobil podsholigining asoschisi bo‘lib, Midiya bilan ittifoqda mil. avv. 612-yilda Nineviyani egallashda qatnashgan hukmdorni aniqlang.",
+   "options": [
+    "Nabopolassar",
+    "Nabonid",
+    "Navuxodonosor II",
+    "Kiaksar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Delos va Peloponnes ittifoqlariga qaysi polislar yetakchilik qilgan?",
+   "options": [
+    "Delos ittifoqiga — Fiva; Peloponnes ittifoqiga — Sparta",
+    "Delos ittifoqiga — Afina; Peloponnes ittifoqiga — Sparta",
+    "Delos ittifoqiga — Sparta; Peloponnes ittifoqiga — Afina",
+    "Delos ittifoqiga — Afina; Peloponnes ittifoqiga — Korinf"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1847-yilda Aralsk yaqinida, Sirdaryo quyi oqimida qurilgan istehkomni aniqlang.",
+   "options": [
+    "Perovsk istehkomi",
+    "Kopal istehkomi",
+    "Kazalinsk istehkomi",
+    "Raim istehkomi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inklarda davlat foydasiga bajariladigan majburiy mehnat tizimi qanday atalgan?",
+   "options": [
+    "Ayllu",
+    "Mita",
+    "Enkomenda",
+    "Peonaj"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Italiyaning milliy uyg‘onishi va birlashuvi uchun kurash harakati qanday atalgan?",
+   "options": [
+    "Uyg‘onish davri",
+    "Risorjimento",
+    "Irredentizm",
+    "Karbonariylik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1925-yilgi Nobel tinchlik mukofotini birgalikda olgan AQSH va Buyuk Britaniya davlat arboblarini aniqlang.",
+   "options": [
+    "Ouen Yung va Ostin Chemberlen",
+    "Charlz Daues va Ostin Chemberlen",
+    "Frank Kellogg va Ostin Chemberlen",
+    "Charlz Daues va Remsi Makdonald"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1996-yilda Abdurauf Fitrat tavalludining necha yilligi nishonlangan?",
+   "options": [
+    "120 yilligi",
+    "115 yilligi",
+    "100 yilligi",
+    "110 yilligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bu davlat Afrika janubidagi Zimbabve va Limpopo daryolari oralig‘ida mavjud bo‘lgan. Hukmdori bir vaqtning o‘zida lashkarboshi va oliy ruhoniy bo‘lgan. Oltin qazib olish va savdo uning qudratini oshirgan. XVII asr oxirida ichki urushlardan zaiflashgan davlatni shona qabilalari egallagan. Qaysi davlat haqida so‘z bormoqda?",
+   "options": [
+    "Gana davlati",
+    "Mali davlati",
+    "Monomotapa davlati",
+    "Songay davlati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Panama kanali qurilishining yakuniy bosqichiga rahbarlik qilgan, 1907-yilda bosh muhandis etib tayinlangan shaxsni aniqlang.",
+   "options": [
+    "Gyustav Eyfel",
+    "Jon Stivens",
+    "Ferdinand Lesseps",
+    "Jorj Vashington Gyotals"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "751-yilgi Talas jangida arab qo‘shiniga qo‘mondonlik qilgan, keyinchalik Abu Muslimga qarshi isyon ko‘targan sarkardani aniqlang.",
+   "options": [
+    "Qutayba ibn Muslim",
+    "Nasr ibn Sayyor",
+    "Javhar ibn Marror",
+    "Ziyod ibn Solih"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shohrux va Ulug‘bek davrida qayta tiklanib, Zarafshon suvining bir qismini Qashqadaryo vohasiga yetkazgan kanalni aniqlang.",
+   "options": [
+    "Dorg‘om kanali",
+    "Angor kanali",
+    "Shohrud kanali",
+    "Barlos kanali"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 9-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘rta asrlarda xitoyliklar ixtiro qilgan, keyinchalik harbiy ishda inqilob yasagan moddani aniqlang.",
+   "options": [
+    "porox",
+    "qog‘oz",
+    "shisha",
+    "beton"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hindistonda buddizm (buddaviylik) asoschisini aniqlang.",
+   "options": [
+    "Siddxartxa Gautama",
+    "Chandragupta",
+    "Mahavira",
+    "Ashoka"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Birinchi yapon-xitoy urushi yakunida 1895-yilda imzolangan shartnomani aniqlang.",
+   "options": [
+    "Kanagava shartnomasi",
+    "Portsmut shartnomasi",
+    "Simonoseki shartnomasi",
+    "Nankin shartnomasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ispaniyadagi tabaqalar vakillari yig‘ini, keyinchalik parlament nomi qanday atalgan?",
+   "options": [
+    "Landtag",
+    "Kortes",
+    "Seym",
+    "General shtatlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu davlat XVI asrning uchinchi choragida Polsha qirolligi va Litva Buyuk knyazligining siyosiy birlashuvi natijasida tashkil topgan. Davlat boshlig‘i meros orqali emas, zodagonlar tomonidan saylangan. Umumiy parlament — seym faoliyat yuritgan. Davlat Livon urushida muhim o‘rin tutgan. Qaysi davlat haqida so‘z bormoqda?",
+   "options": [
+    "Rech Pospolita",
+    "Moskva podsholigi",
+    "Livon ordeni",
+    "Muqaddas Rim imperiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1736-yilda Nodirshohning Eron shohi deb e’lon qilinishi natijasida qanday o‘zgarish yuz berdi?",
+   "options": [
+    "Safaviylar hukmronligi tugab, afshariylar sulolasi hukmronligi o‘rnatildi",
+    "Zandlar sulolasi hukmronlik qila boshladi",
+    "Safaviylar Hindistonni bosib oldi",
+    "Qajarlar sulolasi hukmronligi o‘rnatildi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1683-yilda Vena qamalida Usmonli qo‘shiniga qo‘mondonlik qilgan buyuk vazirni aniqlang.",
+   "options": [
+    "Qora Mustafo posho",
+    "Ibrohim posho",
+    "Ko‘prulu Mehmed posho",
+    "Ko‘prulu Fozil Ahmad posho"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1871-yilda sulton Abdulaziz davrida ta’qib qilingan «yosh turklar»ning afv etilishiga erishgan bosh vazirni aniqlang.",
+   "options": [
+    "Ali posho",
+    "Fuod posho",
+    "Midxat posho",
+    "Mahmud Nadim posho"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muhammad Amin inoq vafotidan keyin, 1790-yilda hokimiyatni egallagan o‘g‘lini aniqlang.",
+   "options": [
+    "Eltuzar inoq",
+    "Muhammad Rahim inoq",
+    "Avaz Muhammad inoq",
+    "Qutlug‘ Murod inoq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1807-yilda Rossiya va Fransiya o‘rtasida tuzilgan Tilzit sulhidan so‘ng Eronda qanday o‘zgarish yuz berdi?",
+   "options": [
+    "Eron Fransiya bilan harbiy ittifoq tuzdi",
+    "Eron Buyuk Britaniya bilan yaqinlashdi, 1809-yilda fransuz vakolatxonasi Erondan chiqarildi",
+    "Eron Rossiyaga Kavkazni berdi",
+    "Eron Usmoniylarga qarshi urush boshladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abu Muslim o‘ldirilganidan keyin uning qasosini olish shiori bilan kim qo‘zg‘olon ko‘targan?",
+   "options": [
+    "Sumbod",
+    "Bobak",
+    "Muqanna",
+    "Sharik ibn Shayx"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ikkinchi Puni urushining hal qiluvchi jangi (mil. avv. 202-yil)ni aniqlang.",
+   "options": [
+    "Kanna jangi",
+    "Trazimen jangi",
+    "Pidna jangi",
+    "Zama jangi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Germaniyaning ikki qismi birlashgan davrda GFR kansleri bo‘lgan, 1982-yilda bu lavozimga saylangan siyosatchini aniqlang.",
+   "options": [
+    "Gelmut Kol",
+    "Gerhard Shryoder",
+    "Villi Brandt",
+    "Gelmut Shmidt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ahamoniylar davrida Persepol orqali O‘rta Yer dengizigacha o‘tkazilgan yo‘l qanday nomlangan?",
+   "options": [
+    "«Dasht yo‘li»",
+    "«Buyuk ipak yo‘li»",
+    "«Shoh yo‘li»",
+    "«Lazurit yo‘li»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1892-yilda lavozimidan chetlashtirilgan Toshkent Eski shahar oqsoqolini aniqlang.",
+   "options": [
+    "Sattorxon Abdug‘afforov",
+    "Abdusalom Hakimxo‘jayev",
+    "Muhammad Yoqub",
+    "Inog‘omxo‘ja Umriyoxo‘jayev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Umumiy harbiy majburiyat va harbiy xizmat to‘g‘risida»gi qonun qachon qabul qilingan?",
+   "options": [
+    "2002-yil 12-dekabrda",
+    "2000-yil 12-dekabrda",
+    "2002-yil 9-yanvarda",
+    "1992-yil 12-dekabrda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bir vaqtda bir nechta ip yigiradigan «Jenni» yigiruv mashinasini yaratgan ixtirochini aniqlang.",
+   "options": [
+    "Semyuel Kromton",
+    "Richard Arkrayt",
+    "Jon Key",
+    "Jeyms Xargrivs"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buxoroda Sharik ibn Shayx boshchiligidagi qo‘zg‘olon yuz bergan vaqtda Abbosiylar xalifasi kim bo‘lgan?",
+   "options": [
+    "Abu Ja’far Mansur",
+    "Abul Abbos Saffoh",
+    "Al-Mahdiy",
+    "Horun ar-Rashid"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpoqlarning Amudaryo sohillaridagi ikki bosh ma’muriy markazini chap va o‘ng sohilga moslab aniqlang.",
+   "options": [
+    "Chap sohilda — Qo‘ng‘irot; o‘ng sohilda — To‘rtko‘l",
+    "Chap sohilda — Chimboy; o‘ng sohilda — Qo‘ng‘irot",
+    "Chap sohilda — Qo‘ng‘irot; o‘ng sohilda — Chimboy",
+    "Chap sohilda — Xo‘jayli; o‘ng sohilda — Chimboy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xitoydan Qo‘qon orqali katta miqdorda keltirilgan qog‘oz qanday atalgan?",
+   "options": [
+    "Nimkanop",
+    "Abrisham",
+    "Qog‘ozi abrishumi",
+    "Ishtarxoniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birinchi afyun urushi yakunida 1842-yilda imzolangan shartnomani aniqlang.",
+   "options": [
+    "Pekin shartnomasi",
+    "Nankin shartnomasi",
+    "Tyanszin shartnomasi",
+    "Simonoseki shartnomasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qul savdosini 1807-yilda taqiqlagan (a) va 1808-yilda taqiqlagan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Buyuk Britaniya; b — AQSH",
+    "a — Buyuk Britaniya; b — Fransiya",
+    "a — Fransiya; b — AQSH",
+    "a — AQSH; b — Buyuk Britaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1206-yilda tashkil topgan Dehli sultonligining asoschisi va birinchi hukmdorini aniqlang.",
+   "options": [
+    "Muhammad G‘uriy",
+    "Alouddin Xalji",
+    "Qutbiddin Oyboq",
+    "Shamsiddin Eltutmish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "AQSH 1846-yilda Oregon hududining katta qismini qaysi davlat bilan kelishuv natijasida qo‘lga kiritgan?",
+   "options": [
+    "Ispaniya bilan",
+    "Meksika bilan",
+    "Rossiya bilan",
+    "Buyuk Britaniya bilan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1770-yilgi Chesma dengiz jangida rus eskadrasiga umumiy qo‘mondonlik qilgan shaxsni aniqlang.",
+   "options": [
+    "Pavel Naximov",
+    "Aleksey Orlov",
+    "Fyodor Ushakov",
+    "Grigoriy Spiridov"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘rta asrlarda xitoyliklar yaratgan kitob bosish usulini aniqlang.",
+   "options": [
+    "bo‘rtma iyerogliflar yordamida kitob bosish",
+    "pergamentga ko‘chirish",
+    "papirusga yozish",
+    "Gutenbergning harf quyish dastgohi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Muqaddimat ul-adab» asarining muallifini aniqlang.",
+   "options": [
+    "Mahmud Koshg‘ariy",
+    "Nosiriddin Rabg‘uziy",
+    "Mahmud Zamaxshariy",
+    "Abu Homid G‘azzoliy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1928–1929-yillarda yer-suv islohoti o‘tkazilgan uchta okrugni aniqlang.",
+   "options": [
+    "Farg‘ona, Andijon va Namangan",
+    "Buxoro, Zarafshon va Qashqadaryo",
+    "Toshkent, Samarqand va Farg‘ona",
+    "Qashqadaryo, Surxondaryo va Xorazm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Oq koloniyalar»dagi burjuaziya huquqlarini kengaytirib, ularni mustamlakalarni boshqarishga sherik qilishni taklif etgan «Yanada Buyuk Britaniya» asarining muallifi kim?",
+   "options": [
+    "Sesil Rods",
+    "Jozef Chemberlen",
+    "Benjamin Dizraeli",
+    "Charlz Dilk"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalifa Abu Ja’far Mansur Sumbod qo‘zg‘olonini bostirish uchun qaysi sarkardani yuborgan?",
+   "options": [
+    "Javhar ibn Marror",
+    "Afshin",
+    "Qutayba ibn Muslim",
+    "Ziyod ibn Solih"
+   ],
+   "answer": 0
+  }
+ ]
+}

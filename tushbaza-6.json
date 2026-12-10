@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 6-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jon Kennedi o‘ldirilishidan besh yil keyin fuqarolar tengligi uchun kurashgan Martin Lyuter King qaysi shaharda o‘ldirilgan?",
+   "options": [
+    "Memfis",
+    "Chikago",
+    "Atlanta",
+    "Dallas"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1794-yilda Buxoroga kelib, amirning oddiy kiyinishini va saroyida dabdaba yo‘qligini tasvirlagan rus vakili kim edi?",
+   "options": [
+    "F. Nazarov",
+    "T. Burnashev",
+    "G. Danilevskiy",
+    "N. Muravyov"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1840-yilda Xivaga kelib, Olloqulixonni Rossiyaga qarshi harbiy istehkomlar qurishga undagan ingliz kapitanini aniqlang.",
+   "options": [
+    "Charlz Stoddart",
+    "Artur Konolli",
+    "Jeyms Ebbot",
+    "Richmond Shekspir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "618-yilda hokimiyatni egallab, Tan sulolasiga asos solgan mahalliy hokimni aniqlang.",
+   "options": [
+    "Chjao Kuanin",
+    "Li Yuan",
+    "Li Shimin",
+    "Yan Szyan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kushon podsholigi qachon paydo bo‘lgan?",
+   "options": [
+    "milodiy I asrda",
+    "mil. avv. III asrda",
+    "milodiy III asrda",
+    "mil. avv. I asrda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ispan mustamlakalarida shahar yoki okrugni boshqargan amaldor qanday atalgan?",
+   "options": [
+    "Ensomendero",
+    "Korrexidor",
+    "Vitse-qirol",
+    "Alkald"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "581-yilda Sui sulolasiga asos solib, Vendi nomi bilan hukmronlik qilgan sarkardani aniqlang.",
+   "options": [
+    "Chjao Kuanin",
+    "Yan Szyan",
+    "Yan Di",
+    "Li Yuan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buxoroning Somonjuq dashtiga suv chiqarib, yangi yerlarning o‘zlashtirilishiga erishgan hukmdor kim?",
+   "options": [
+    "Shohrux Mirzo",
+    "Amir Temur",
+    "Mirzo Ulug‘bek",
+    "Abdullaxon II"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nasr ibn Sayyor islohoti bo‘yicha islomni qabul qilgan mahalliy aholi qaysi soliqdan ozod etilgan?",
+   "options": [
+    "jizya solig‘idan",
+    "xiroj solig‘idan",
+    "zakotdan",
+    "ushr solig‘idan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Soliq yig‘ilishi haqidagi xabarni yetkazuvchilar uchun olinadigan yig‘imni aniqlang.",
+   "options": [
+    "Mushrifona",
+    "Mirobona",
+    "Darg‘ona",
+    "Chopar puli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tan va Sun sulolalari oralig‘ida, 907–960-yillarda Xitoyni boshqargan sulolani aniqlang.",
+   "options": [
+    "Vey",
+    "U Day",
+    "Sui",
+    "Yuan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buxoro amirligida zakot yig‘ish ishlaridan tashqari Qorako‘l suv ta’minoti ham zimmasiga yuklangan amaldor kim edi?",
+   "options": [
+    "Devonbegi — quyi qo‘shbegi",
+    "Mirob",
+    "Kutvol",
+    "Otaliq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1130-yilda tashkil topgan Sitsiliya qirolligining birinchi qirolini aniqlang.",
+   "options": [
+    "Vilgelm I",
+    "Fridrix II",
+    "Robert Gviskar",
+    "Rojer II"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1206-yilda Shimoliy Hindistonda tashkil topgan sultonlikni aniqlang.",
+   "options": [
+    "Dehli sultonligi",
+    "Boburiylar davlati",
+    "Bahmaniylar sultonligi",
+    "Bengal sultonligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1966-yil yanvardagi muzokaralardan so‘ng Toshkent deklaratsiyasini imzolagan, birining bosh vaziri shu tashrifda vafot etgan ikki davlatni aniqlang.",
+   "options": [
+    "Hindiston va Xitoy",
+    "Pokiston va Afg‘oniston",
+    "Eron va Iroq",
+    "Hindiston va Pokiston"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rossiya imperiyasi bosib olgan yerlarda tashkil etilgan Zarafshon okrugi dastlab qaysi ikki bo‘limdan iborat bo‘lgan?",
+   "options": [
+    "Samarqand va Xo‘jand bo‘limlari",
+    "Samarqand va Jizzax bo‘limlari",
+    "Samarqand va Kattaqo‘rg‘on bo‘limlari",
+    "Kattaqo‘rg‘on va Panjikent bo‘limlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi hukmdor davrida Yangi Bobil davlati tugagan?",
+   "options": [
+    "Navuxodonosor II",
+    "Nabopolassar",
+    "Valtasar",
+    "Nabonid"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1907-yilda J. Gyotalsni Panama kanali qurilishiga bosh muhandis etib tayinlagan AQSH prezidentini aniqlang.",
+   "options": [
+    "Uilyam Taft",
+    "Vudro Vilson",
+    "Teodor Ruzvelt",
+    "Uilyam Mak-Kinli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1803-yilda Luizianani AQSHga 15 million dollarga sotgan Fransiya hukmdorini aniqlang.",
+   "options": [
+    "Lyudovik XVI",
+    "Karl X",
+    "Napoleon Bonapart",
+    "Lyudovik XVIII"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1946–1949-yillardagi Gretsiya fuqarolar urushida hukumat kuchlarini navbatma-navbat qo‘llab-quvvatlagan ikki yirik davlatni aniqlang.",
+   "options": [
+    "Buyuk Britaniya va Fransiya",
+    "Buyuk Britaniya va AQSH",
+    "AQSH va Turkiya",
+    "AQSH va Fransiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Narshaxiy keltirgan parchaga ko‘ra, Abu Ja’far Davonaqiy davrida Xuroson amirining lashkarboshilaridan bo‘lgan Muqannaning otasi kim edi?",
+   "options": [
+    "Sumbod",
+    "Sharik",
+    "Hoshim",
+    "Hakim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1949-yilda Vashington shartnomasi asosida tuzilgan harbiy-siyosiy tashkilotni aniqlang.",
+   "options": [
+    "NATO — Shimoliy Atlantika shartnomasi tashkiloti",
+    "SENTO — Markaziy shartnoma tashkiloti",
+    "ANZUS",
+    "SEATO — Janubi-Sharqiy Osiyo shartnomasi tashkiloti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Muzakkiri ahbob» tazkirasining muallifini aniqlang.",
+   "options": [
+    "Mutribiy",
+    "Alisher Navoiy",
+    "Hasanxo‘ja Nisoriy",
+    "Davlatshoh Samarqandiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Alisher Navoiyga bag‘ishlangan «Risola» asarining muallifini aniqlang.",
+   "options": [
+    "Abdurahmon Jomiy",
+    "Muhammad Shayboniyxon",
+    "Zahiriddin Muhammad Bobur",
+    "Husayn Boyqaro"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1691-yilda Subhonqulixon huzuriga elchi yuborib, Eronga qarshi birgalikda kurashishni taklif qilgan Usmonli sultonini aniqlang.",
+   "options": [
+    "Sulaymon II",
+    "Mehmed IV",
+    "Mustafo II",
+    "Ahmad II"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Teshikli kartalar bilan boshqariladigan to‘quv dastgohini yaratgan ixtirochini aniqlang.",
+   "options": [
+    "Semyuel Kromton",
+    "Jon Key",
+    "Edmund Kartrayt",
+    "Jozef Mari Jakkard"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1925-yilgi Qoraqalpog‘iston Sovetlarining birinchi qurultoyida viloyat Ijroiya qo‘mitasi raisi etib kim saylangan?",
+   "options": [
+    "A. Qudaboyev",
+    "Q. Avezov",
+    "A. Dosnazarov",
+    "O. Erejepov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1819-yilda Umarxon farmoni bilan qaysi ariq uzaytirilib, uzunligi 120 chaqirimga yetkazilgan?",
+   "options": [
+    "Ulug‘nahr",
+    "Andijonsoy",
+    "Yangiariq",
+    "Shohrixonsoy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qutayba ibn Muslimni 704-yilda Xuroson noibi etib tayinlagan amaldorni aniqlang.",
+   "options": [
+    "Ubaydulloh ibn Ziyod",
+    "Hajjoj ibn Yusuf",
+    "Abdulmalik ibn Marvon",
+    "Nasr ibn Sayyor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Afsonaga ko‘ra, troyalik Paris Yelenani o‘g‘irlab ketishi qaysi urushga sabab bo‘lgan?",
+   "options": [
+    "Peloponnes urushi",
+    "Yunon-fors urushlari",
+    "Messeniya urushlari",
+    "Troya urushi"
+   ],
+   "answer": 3
+  }
+ ]
+}

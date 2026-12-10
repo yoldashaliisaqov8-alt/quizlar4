@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 12-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "1991-yil yanvarda xalqaro kuchlar Kuvaytni Iroq qo‘shinlaridan ozod qilish uchun boshlagan operatsiya qanday nomlangan?",
+   "options": [
+    "«Iroqqa erkinlik»",
+    "«Cho‘l tulkisi»",
+    "«Sahro qalqoni»",
+    "«Sahrodagi bo‘ron»"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Och sariq — novvot rangli Samarqand qog‘ozi qanday atalgan?",
+   "options": [
+    "Samarqand sulton qog‘ozi",
+    "Nimkanop",
+    "Ishtarxoniy",
+    "Samarqand shoyi qog‘ozi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Harbiy flotlarni cheklashga doir 1922-yilgi «Beshlar shartnomasi»ni imzolagan davlatlarni aniqlang.",
+   "options": [
+    "AQSH, Buyuk Britaniya, Yaponiya, Gollandiya va Italiya",
+    "AQSH, Buyuk Britaniya, Yaponiya, Fransiya va Italiya",
+    "AQSH, Buyuk Britaniya, Yaponiya, Fransiya va Xitoy",
+    "AQSH, Buyuk Britaniya, Germaniya, Fransiya va Italiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jadidlarni «Buyuk xizmatlari uchun» ordeni bilan mukofotlash to‘g‘risidagi farmon qaysi sanada chiqarilgan?",
+   "options": [
+    "2020-yil 1-oktabrda",
+    "2020-yil 30-sentabrda",
+    "2020-yil 30-avgustda",
+    "2021-yil 30-sentabrda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1923-yilda Germaniyaning Rur viloyatini bosib olgan ikki davlatni aniqlang.",
+   "options": [
+    "Belgiya va Gollandiya",
+    "Fransiya va Buyuk Britaniya",
+    "Fransiya va Belgiya",
+    "Buyuk Britaniya va Belgiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xivada 1763-yildan inoqlik lavozimini egallab, hokimiyatni amalda o‘z qo‘lida to‘plagan qo‘ng‘irotlar vakilini aniqlang.",
+   "options": [
+    "Muhammad Amin inoq",
+    "Eltuzar inoq",
+    "Avaz Muhammad inoq",
+    "Muhammad Rahim inoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1968-yilgi «Praga bahori» davrida Chexoslovakiyadagi islohotchi rahbar kim edi?",
+   "options": [
+    "Vatslav Gavel",
+    "Gustav Gusak",
+    "Aleksandr Dubchek",
+    "Imre Nad"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Muslim Buxorodagi Sharik ibn Shayx qo‘zg‘olonini bostirish uchun qaysi sarkardani yuborgan?",
+   "options": [
+    "Ziyod ibn Solih",
+    "Nasr ibn Sayyor",
+    "Javhar ibn Marror",
+    "Qutayba ibn Muslim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Hamma narsa atomlardan iborat» degan ta’limotni ilgari surgan yunon faylasufini aniqlang.",
+   "options": [
+    "Geraklit",
+    "Demokrit",
+    "Aristotel",
+    "Platon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1130-yilda Janubiy Italiya va Sitsiliya hududlarini birlashtirish natijasida tashkil topgan qirollikni aniqlang.",
+   "options": [
+    "Sitsiliya qirolligi",
+    "Aragon qirolligi",
+    "Sardiniya qirolligi",
+    "Neapol qirolligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1701-yilda Brandenburg knyazi qanday nom bilan Prussiya qiroli deb e’lon qilingan?",
+   "options": [
+    "Fridrix I",
+    "Fridrix Vilgelm I",
+    "Fridrix II",
+    "Vilgelm I"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XX asr boshlarida Buxorodagi taraqqiyparvar ulamolar guruhiga rahbarlik qilgan muftiyni aniqlang.",
+   "options": [
+    "Ikrom domla",
+    "Abdulvohid Burhonov",
+    "Sadriddin Ayniy",
+    "Mulla Abdurazzoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jahon urushlari oralig‘ida ozodlik harakatiga Farhod Abbas (a), Habib Burg‘iba (b), Abdul Karim (c) rahbarlik qilgan mamlakatlarni aniqlang.",
+   "options": [
+    "a — Tunis; b — Jazoir; c — Marokash",
+    "a — Marokash; b — Tunis; c — Jazoir",
+    "a — Jazoir; b — Marokash; c — Tunis",
+    "a — Jazoir; b — Tunis; c — Marokash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XIV–XVI asrlarda Italiya shaharlari va hukmdorlariga shartnoma asosida xizmat qilgan yollanma qo‘shin boshlig‘i qanday atalgan?",
+   "options": [
+    "Kondotta",
+    "Kondotyer",
+    "Konkistador",
+    "Landsknext"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mil. avv. 594-yilda boshqaruvni o‘zgartirib, qarzdorlarni qul qilishni bekor qilgan va Xalq majlisi faoliyatini tiklagan afinalik arbobni aniqlang.",
+   "options": [
+    "Drakont",
+    "Klisfen",
+    "Solon",
+    "Pisistrat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sovet hukumati tomonidan O‘rta Osiyoning favqulodda komissari etib Toshkentga yuborilgan bolshevikni aniqlang.",
+   "options": [
+    "M. Frunze",
+    "V. Kuybishev",
+    "P. Kobozev",
+    "F. Kolesov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1512-yilgi Ko‘li Malik jangidagi mag‘lubiyatdan keyin Bobur qaysi hudud tomon chekingan?",
+   "options": [
+    "Qunduz",
+    "Balx",
+    "Hisor",
+    "Kobul"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Bahr ul-hudo» asarining muallifini aniqlang.",
+   "options": [
+    "Abdullaxon II",
+    "Husayn Boyqaro",
+    "Muhammad Shayboniyxon",
+    "Ubaydullaxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Misrda Yangi podsholikka asos solgan hukmdorni aniqlang.",
+   "options": [
+    "Yaxmos",
+    "Ramzes II",
+    "Exnaton",
+    "Menes"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi davrda xitoyliklar ixtiro qilgan magnitlangan qoshiq shaklidagi asbobni aniqlang.",
+   "options": [
+    "astrolyabiya",
+    "seysmograf",
+    "gnomon",
+    "kompas"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vyetnam urushida Janubiy Vyetnam hukumatini qo‘llab, mamlakatga yirik harbiy kuch kiritgan davlatni aniqlang.",
+   "options": [
+    "Fransiya",
+    "AQSH",
+    "Avstraliya",
+    "Buyuk Britaniya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muqaddas Rim imperiyasida hukmdorni (imperatorni) saylash huquqiga ega knyaz qanday atalgan?",
+   "options": [
+    "Gersog",
+    "Markgraf",
+    "Kurfyurst",
+    "Landgraf"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sopol taxtachalardan iborat mashhur kutubxonani to‘plagan Ossuriya hukmdorini aniqlang.",
+   "options": [
+    "Asarxaddon",
+    "Ashshurbanipal",
+    "Sinaxxerib",
+    "Sargon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuzasida oq dumaloq suv tomchisi izlari bo‘lgan qog‘oz turi qanday atalgan?",
+   "options": [
+    "Ishtarxoniy",
+    "Miri Ibrohimiy",
+    "Nimkanop",
+    "Abrisham"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Makedoniyaga qarshi nutqlari bilan mashhur bo‘lgan afinalik notiqni aniqlang.",
+   "options": [
+    "Demosfen",
+    "Isokrat",
+    "Perikl",
+    "Sokrat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aleksandr Makedonskiydan qochib ketgan, Baqtriya satrapi bo‘lgan shaxsni aniqlang.",
+   "options": [
+    "Spitamen",
+    "Bess",
+    "Oksiart",
+    "Porus"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu arbob AQSH tarixida prezident va vitse-prezident lavozimlarini umumxalq saylovlarida g‘olib chiqmasdan egallagan yagona kishidir. U Uotergeyt janjali tufayli iste’foga chiqqan prezident o‘rniga o‘tirgan va 1975-yilda Xelsinki Yakunlovchi aktini imzolagan. U kim?",
+   "options": [
+    "Jimmi Karter",
+    "Lindon Jonson",
+    "Richard Nikson",
+    "Gerald Ford"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Frada qo‘zg‘olonini bostirgan Ahamoniy sarkardasini aniqlang.",
+   "options": [
+    "Dadarshish",
+    "Mardoniy",
+    "Gobriy",
+    "Datis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1512-yilda Najmi Soniyni Boburga yordamga yuborgan Eron hukmdorini aniqlang.",
+   "options": [
+    "Shoh Ismoil I",
+    "Shoh Tahmasp I",
+    "Shoh Ismoil II",
+    "Shoh Abbos I"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1961–1971-yillarda O‘zbekiston SSR Ministrlar Soveti raisi lavozimini egallagan shaxsni aniqlang.",
+   "options": [
+    "Rahmonqul Qurbonov",
+    "Sharof Rashidov",
+    "Orif Alimov",
+    "Narmaxonmadi Xudoyberdiyev"
+   ],
+   "answer": 0
+  }
+ ]
+}

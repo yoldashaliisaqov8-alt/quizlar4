@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 5-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qadimgi davrda shumerlar yaratgan yozuvni aniqlang.",
+   "options": [
+    "22 ta undosh harfli alifbo",
+    "mixxat yozuvi",
+    "iyeroglif yozuvi",
+    "runik yozuv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1571-yilgi Lepanto jangida og‘ir yaralanib, chap qo‘li ishlamay qolgan ispan yozuvchisini aniqlang.",
+   "options": [
+    "Fransisko Kevedo",
+    "Kalderon de la Barka",
+    "Migel de Servantes",
+    "Lope de Vega"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1911–1912-yillardagi Sinxay inqilobiga rahbarlik qilgan shaxsni aniqlang.",
+   "options": [
+    "Yuan Shikay",
+    "Sun Yatsen",
+    "Kan Yuvey",
+    "Chan Kayshi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qal’a devori yoki minorasining yuqorisidan pastdagi dushmanga zarba berishga xizmat qilgan ochiq teshiklar qanday atalgan?",
+   "options": [
+    "Shinak",
+    "Barbakan",
+    "Mashikuli",
+    "Donjon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi davlatning NATOga qo‘shilishi Varshava shartnomasi tashkiloti tuzilishiga bevosita turtki bo‘lgan?",
+   "options": [
+    "Gretsiya",
+    "Germaniya Federativ Respublikasi",
+    "Turkiya",
+    "Ispaniya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Salamin jangida yunonlar foydalangan uch qator eshkakli harbiy kemalar qanday atalgan?",
+   "options": [
+    "karavella",
+    "triyera (treyer)",
+    "galera",
+    "drakkar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1571-yilgi Lepanto dengiz jangida Muqaddas ittifoq flotiga qo‘mondonlik qilgan shaxsni aniqlang.",
+   "options": [
+    "Avstriyalik Xuan",
+    "Filipp II",
+    "Andrea Doria",
+    "Fransis Dreyk"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. 539-yilda Ahamoniylar (Kir II) va Bobil (Nabonid) o‘rtasida bo‘lib o‘tgan jangni aniqlang.",
+   "options": [
+    "Opis jangi",
+    "Nineviya jangi",
+    "Kadesh jangi",
+    "Marafon jangi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fermopil jangida 300 spartalikka boshchilik qilgan Sparta podshosini aniqlang.",
+   "options": [
+    "Pavsaniy",
+    "Leonid",
+    "Miltiad",
+    "Lisandr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1925-yil martda O‘zSSR Markaziy Ijroiya Komiteti huzurida tashkil etilgan Davlat apparatini mahalliylashtirish Markaziy komissiyasining raisi kim edi?",
+   "options": [
+    "Akmal Ikromov",
+    "Yo‘ldosh Oxunboboyev",
+    "Bobon Mavlonbekov",
+    "Fayzulla Xo‘jayev"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "AQSH–Meksika urushidan keyin AQSH egallagan hududlarda keyinchalik tashkil topgan beshta shtatni aniqlang.",
+   "options": [
+    "Kaliforniya, Arizona, Vashington, Ayova, Nyu-Meksiko",
+    "Kaliforniya, Texas, Oregon, Yuta, Nyu-Meksiko",
+    "Kaliforniya, Arizona, Nevada, Yuta, Nyu-Meksiko",
+    "Arizona, Nevada, Kolorado, Kanzas, Luiziana"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nodir Muhammadxon tomonidan qozoqlarga qarshi yuborilgan, lekin norozi amirlar tomonidan xon deb e’lon qilingan shahzoda kim edi?",
+   "options": [
+    "Subhonqul",
+    "Abdulaziz",
+    "Imomqulixon",
+    "Boqi Muhammad"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vena kongressidan keyin Varshava gersogligining bir qismini olgan (a) hamda Malta, Seylon va Kap yerlarini olgan (b) davlatlarni aniqlang.",
+   "options": [
+    "a — Prussiya; b — Buyuk Britaniya",
+    "a — Avstriya; b — Fransiya",
+    "a — Rossiya; b — Buyuk Britaniya",
+    "a — Rossiya; b — Gollandiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1886-yilgi Nizom asosida Zarafshon okrugi o‘rnida tashkil etilgan Samarqand viloyatiga qaysi to‘rtta uyezd kiritilgan?",
+   "options": [
+    "Xo‘jand, O‘ratepa, Jizzax va Samarqand",
+    "Jizzax, Kattaqo‘rg‘on, Panjikent va Samarqand",
+    "Toshkent, Xo‘jand, Jizzax va Samarqand",
+    "Xo‘jand, Jizzax, Kattaqo‘rg‘on va Samarqand"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Turkiston general-gubernatorligi tarkibidagi Yettisuv viloyatining markazi qaysi shahar bo‘lgan?",
+   "options": [
+    "Verniy (hozirgi Olmaota)",
+    "Pishpek",
+    "Avliyoota",
+    "Kopal"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Buxoro yaqinida temiryo‘l qurilishi munosabati bilan tashkil etilgan, hozirgi Kogon shahriga to‘g‘ri keladigan stansiyani aniqlang.",
+   "options": [
+    "Eski Buxoro stansiyasi",
+    "Kogon-Sharqiy stansiyasi",
+    "Karmana stansiyasi",
+    "Yangi Buxoro stansiyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xiva xonligini konstitutsiyaviy monarxiya deb belgilagan manifest qachon imzolangan?",
+   "options": [
+    "1917-yil 5-aprelda",
+    "1917-yil 8-aprelda",
+    "1917-yil 5-martda",
+    "1918-yil 5-aprelda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rofe ibn Laysni xalifaga taslim bo‘lishga ko‘ndirgan Somonxudotning ikki nabirasini yozing.",
+   "options": [
+    "Nasr va Ismoil",
+    "Nuh va Ahmad",
+    "Yahyo va Ilyos",
+    "Ahmad va Yahyo"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Germaniya va Fransiyaning iqtisodiy imkoniyatlarini birlashtirish tashabbusi bilan chiqqan Fransiya tashqi ishlar vazirini aniqlang.",
+   "options": [
+    "Sharl de Goll",
+    "Robert Shuman",
+    "Jan Monne",
+    "Jorj Bido"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Barcha forslarni birlashtirib, Midiya, Lidiya va Bobilni bosib olgan Ahamoniy hukmdorni aniqlang.",
+   "options": [
+    "Kambiz II",
+    "Doro I",
+    "Kserks",
+    "Kir II"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalqaro mehnat tashkilotining qisqartma nomini aniqlang.",
+   "options": [
+    "XMT",
+    "XEI",
+    "JST",
+    "XVF"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Umumiy harbiy majburiyat va harbiy xizmat to‘g‘risida»gi qonunga ko‘ra, tinchlik davrida muddatli harbiy xizmatga qaysi erkak fuqarolar chaqiriladi?",
+   "options": [
+    "salomatligiga ko‘ra yaroqli, 18 yoshdan 30 yoshgacha bo‘lgan",
+    "salomatligiga ko‘ra yaroqli, 18 yoshdan 25 yoshgacha bo‘lgan",
+    "salomatligiga ko‘ra yaroqli, 18 yoshdan 27 yoshgacha bo‘lgan",
+    "salomatligiga ko‘ra yaroqli, 17 yoshdan 27 yoshgacha bo‘lgan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mil. avv. 612-yilda Bobil–Midiya ittifoqi va Ossuriya o‘rtasida bo‘lib o‘tib, Ossuriya imperiyasi qulashiga olib kelgan jangni aniqlang.",
+   "options": [
+    "Karkemish jangi",
+    "Opis jangi",
+    "Kadesh jangi",
+    "Nineviya jangi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Xatm ul-avliyo», «Navodir al-usul» asarlarining muallifini aniqlang.",
+   "options": [
+    "Najmiddin Kubro",
+    "Imom Termiziy",
+    "Ahmad Yassaviy",
+    "Hakim Termiziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Taxtga o‘tirgunicha ismi In Chjen bo‘lgan, mil. avv. III asrda Xitoyni birlashtirgan hukmdorni aniqlang.",
+   "options": [
+    "Yan Szyan",
+    "Sin Shixuandi",
+    "U-di",
+    "Lyu Ban"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Rus-yapon urushi yakunida 1905-yilda imzolangan shartnomani aniqlang.",
+   "options": [
+    "Portsmut sulh shartnomasi",
+    "Simonoseki shartnomasi",
+    "Pekin shartnomasi",
+    "Brest sulhi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saklar ustiga yurish qilgan va darik tangasini muomalaga kiritgan Ahamoniy hukmdorni aniqlang.",
+   "options": [
+    "Kserks",
+    "Doro I",
+    "Kambiz II",
+    "Kir II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Eski Buxoroda dastlabki telefon aloqasi qaysi ikki qarorgohni bog‘lagan?",
+   "options": [
+    "Ark va Qozikalon uyini",
+    "Amir saroyi va Yangi Buxoro stansiyasini",
+    "Qo‘shbegi uyi va Rossiya imperatorining siyosiy agentligi qarorgohini",
+    "Qo‘shbegi uyi va Amir saroyini"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1240-yilda Neva bo‘yidagi g‘alaba bilan bog‘liq holda Aleksandr Yaroslavichga qanday laqab berilgan?",
+   "options": [
+    "«Donskoy»",
+    "«Kalita»",
+    "«Nevskiy»",
+    "«Mudriy»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1892-yilda Inog‘omxo‘ja o‘rniga tayinlangan, qo‘zg‘olon paytida shahar boshlig‘i huzuriga qochib borgan oqsoqolni aniqlang.",
+   "options": [
+    "Sattorxon Abdug‘afforov",
+    "Inog‘omxo‘ja Umriyoxo‘jayev",
+    "Muhammad Yoqub",
+    "Muhammad Solih"
+   ],
+   "answer": 2
+  }
+ ]
+}

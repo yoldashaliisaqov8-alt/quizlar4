@@ -1,0 +1,306 @@
+{
+ "title": "Tarix baza testlari · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Tug‘luq Temur vafotidan keyin uning o‘rniga taxtga chiqqan o‘g‘lini aniqlang.",
+   "options": [
+    "Xizrxo‘ja",
+    "Ilyosxo‘ja",
+    "Amir Husayn",
+    "Qamariddin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1827-yilda soliqlarning oshirilishidan norozi qoraqalpoqlarni qo‘zg‘olonga boshlagan biy kim edi?",
+   "options": [
+    "Oydo‘stbiy",
+    "Maman biy",
+    "Ernazarbiy",
+    "Yernazar Olako‘z"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. 338-yilda Makedoniya (Filipp II) va yunon shaharlari o‘rtasida bo‘lib o‘tgan jangni aniqlang.",
+   "options": [
+    "Iss jangi",
+    "Mantineya jangi",
+    "Xeroneya jangi",
+    "Granik jangi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Musulmonqul Qo‘qonga qaytishidan oldin qizini Xudoyorxonga qaysi shaharda nikohlab bergan?",
+   "options": [
+    "Namangan",
+    "O‘sh",
+    "Marg‘ilon",
+    "Andijon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Samarqandda ipakdan tayyorlangan qog‘oz qanday atalgan?",
+   "options": [
+    "Nimkanop",
+    "Miri Ibrohimiy",
+    "Qog‘ozi abrishumi",
+    "Ishtarxoniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Feodalning yer-mulklari va xo‘jaligi birlashgan hududiy majmua qanday atalgan?",
+   "options": [
+    "Len",
+    "Allod",
+    "Manor",
+    "Senyoriya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Bir daryoga ikki marta tushib bo‘lmaydi», «Hamma narsaning asosi — olov» degan fikrlar qaysi yunon faylasufiga tegishli?",
+   "options": [
+    "Fales",
+    "Geraklit",
+    "Pifagor",
+    "Demokrit"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vengriya (1956) va Chexoslovakiya (1968) voqealari uchun umumiy bo‘lgan jihatni aniqlang.",
+   "options": [
+    "mamlakat NATOga a’zo bo‘lgan",
+    "harakat «baxmal inqilob» bilan g‘alaba qozongan",
+    "monarxiya tugatilib, respublika e’lon qilingan",
+    "sotsialistik tuzumni isloh qilish harakati tashqi harbiy aralashuv bilan bostirilgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1683-yilda Venani qamaldan qutqargan ittifoqchi qo‘shinlarga boshchilik qilgan Polsha qirolini aniqlang.",
+   "options": [
+    "Stefan Batoriy",
+    "Yan III Sobeski",
+    "Avgust II",
+    "Sigizmund III"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yangi Bobil podsholigi qaysi hukmdor davrida gullab-yashnagan?",
+   "options": [
+    "Nabopolassar",
+    "Navuxodonosor II",
+    "Xammurapi",
+    "Nabonid"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1648-yilda Buxoro xoni Abdulazizxon Balxni boburiylardan qaytarib olish uchun kimni yuborgan?",
+   "options": [
+    "Mahmud otaliq",
+    "Ahmad Ali otaliq",
+    "Nodir devonbegi",
+    "Yalangto‘sh Bahodir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1451-yilda Abulxayrxonga turmushga berilgan Mirzo Ulug‘bekning qizini aniqlang.",
+   "options": [
+    "Robiya Sultonbegim",
+    "Xonzodabegim",
+    "Gavharshodbegim",
+    "Saroymulkxonim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Qisasi Rabg‘uziy» («Qisas ul-anbiyo») asari kimning iltimosiga ko‘ra yozilgan?",
+   "options": [
+    "Amir Temur",
+    "Tug‘luq Temur",
+    "Nosiriddin To‘qbug‘a",
+    "Ulug‘bek"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yunon-fors urushlari qaysi yillarda bo‘lib o‘tgan?",
+   "options": [
+    "mil. avv. 490–431-yillarda",
+    "mil. avv. 490–449-yillarda",
+    "mil. avv. 431–404-yillarda",
+    "mil. avv. 500–479-yillarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘rta asrlarda nemislar ixtirosi hisoblangan Gutenbergning yangiligini aniqlang.",
+   "options": [
+    "bo‘rtma iyerogliflar yordamida kitob bosish",
+    "kitob bosish (harf quyish) mashinasi",
+    "magnitli kompas",
+    "porox"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1917-yil 8-aprelda Xivada xon huzurida tashkil etilgan Majlisga rahbar etib tayinlangan qozikalonni aniqlang.",
+   "options": [
+    "Islomxo‘ja",
+    "Husaynbek devonbegi Matmurodov",
+    "Polvonniyoz Yusupov",
+    "Bobooxun Salimov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur davrida, 1401-yilda Baylakon mavzeida Araks daryosidan chiqarilgan kanalni aniqlang.",
+   "options": [
+    "Barlos kanali",
+    "Shohrud kanali",
+    "Angor kanali",
+    "Dorg‘om kanali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Urushdan milliy siyosat vositasi sifatida voz kechishni nazarda tutgan 1928-yilgi pakt qaysi ikki davlat arbobining nomi bilan atalgan?",
+   "options": [
+    "Frank Kellogg va Aristid Brian",
+    "Ouen Yung va Frank Kellogg",
+    "Charlz Daues va Gustav Shtrezeman",
+    "Ostin Chemberlen va Aristid Brian"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Temur tuzuklari»ni XVII asrda fors tiliga o‘girgan shaxsni aniqlang.",
+   "options": [
+    "Nizomiddin Shomiy",
+    "Hofizi Abru",
+    "Sharafiddin Ali Yazdiy",
+    "Abu Tolib Husayniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Robert Shuman tashabbusi rivojlantirilib, 1951-yilda tuzilgan tashkilotni aniqlang.",
+   "options": [
+    "Yevropa Ittifoqi",
+    "Yevropa ko‘mir va po‘lat birlashmasi",
+    "Yevropa atom energiyasi hamjamiyati",
+    "Yevropa iqtisodiy hamjamiyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Mudofaa to‘g‘risida»gi qonunga ko‘ra, urush davrida Qurolli kuchlar Oliy Bosh qo‘mondoni o‘rinbosari kim hisoblanadi?",
+   "options": [
+    "Milliy gvardiya qo‘mondoni",
+    "O‘zbekiston Respublikasi mudofaa vaziri",
+    "Qurolli Kuchlar Bosh shtabi boshlig‘i",
+    "Xavfsizlik kengashi kotibi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1876-yilda buyuk vazir lavozimini egallab, Turkiya konstitutsiyasi loyihasini tayyorlagan shaxsni aniqlang.",
+   "options": [
+    "Ali posho",
+    "Rashid posho",
+    "Mahmud Nadim posho",
+    "Midxat posho"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oq, yupqa, silliq va yumshoq bo‘lgan Samarqand qog‘ozi qanday atalgan?",
+   "options": [
+    "Nimkanop",
+    "Samarqand shoyi qog‘ozi",
+    "Miri Ibrohimiy",
+    "Samarqand sulton qog‘ozi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qurolli Kuchlar oldiga qo‘yilgan vazifalarni bajarish yuzasidan ularga tezkor rahbarlikni kim amalga oshiradi?",
+   "options": [
+    "Qurolli Kuchlar Bosh shtabining boshlig‘i",
+    "Mudofaa vaziri",
+    "Oliy Bosh qo‘mondon",
+    "Xavfsizlik kengashi kotibi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1800–1803-yillarda qazilgan Namangan Yangiarig‘i qaysi daryodan suv olgan?",
+   "options": [
+    "Norin daryosidan",
+    "So‘x daryosidan",
+    "Chirchiq daryosidan",
+    "Qoradaryodan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi davrda misrliklar yaratgan yangilikni aniqlang.",
+   "options": [
+    "mixxat yozuvi",
+    "beton",
+    "seysmograf",
+    "365 kunlik taqvim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Afinada davlat uchun xavfli deb topilgan fuqaroni sopol parchalariga ismini yozib ovoz berish yo‘li bilan 10 yilga surgun qilish tartibi qanday atalgan?",
+   "options": [
+    "Proskripsiya",
+    "Anafema",
+    "Ellinizm",
+    "Ostrakizm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muhammad ibn Muso al-Xorazmiyning «Al-jabr val-muqobala» asari qaysi xalifaga bag‘ishlangan?",
+   "options": [
+    "Al-Mu’tasim",
+    "Horun ar-Rashid",
+    "Al-Mutavakkil",
+    "Al-Ma’mun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xan sulolasi va davlati asoschisini aniqlang.",
+   "options": [
+    "Li Yuan",
+    "Sin Shixuandi",
+    "Lyu Ban",
+    "U-di"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘rta asrlarda qo‘lyozmalar ko‘chirilgan va tayyorlangan ustaxona qanday atalgan?",
+   "options": [
+    "Kapitul",
+    "Refektoriy",
+    "Universitet",
+    "Skriptoriya"
+   ],
+   "answer": 3
+  }
+ ]
+}
