@@ -344,8 +344,25 @@ async function botUser(env) {
   return BOTU;
 }
 // Egasi uchun tugmalar havola (deep link) bo'ladi — forward qilinganda ham ishlaydi
+let OWNLINK = null, OWNLINK_AT = 0;
+async function ownLink(env) {
+  if (OWNLINK !== null && Date.now() - OWNLINK_AT < 300000) return OWNLINK;
+  try { await ensureLock(env); const r = await env.DB.prepare("SELECT v FROM settings WHERE k='ownlink'").first(); OWNLINK = !!(r && r.v === "1"); } catch (e) { OWNLINK = false; }
+  OWNLINK_AT = Date.now();
+  return OWNLINK;
+}
+async function ulashCmd(env, chat_id, text) {
+  await ensureLock(env);
+  const on = /on|yoq/i.test(text) ? true : /off|o'?chir/i.test(text) ? false : !(await ownLink(env));
+  await env.DB.prepare("INSERT OR REPLACE INTO settings (k, v) VALUES ('ownlink', ?)").bind(on ? "1" : "0").run();
+  OWNLINK = on; OWNLINK_AT = Date.now();
+  return send(env, chat_id, on
+    ? "🔗 <b>Ulashish rejimi yoqildi.</b>\nMenyu tugmalari havola bo'ladi — xabarni kanal yoki guruhga forward qilsangiz, tugmalar saqlanadi.\n\nO'chirish: /ulashish"
+    : "✅ <b>Oddiy rejim.</b>\nMenyu tugmalari bosilganda shu yerning o'zida ochiladi.\n\nForward qilish uchun havolali tugmalar kerak bo'lsa: /ulashish");
+}
 async function btn(env, chat_id, text, cb, start) {
-  if (String(chat_id) === OWNER(env)) return { text, url: `https://t.me/${await botUser(env)}?start=${start}` };
+  // Ustoz uchun havolali tugmalar (forward qilinganda saqlanadi) faqat /ulashish yoqilganda — oddiy bosishda Telegram ba'zan havolani ochmaydi
+  if (String(chat_id) === OWNER(env) && (await ownLink(env))) return { text, url: `https://t.me/${await botUser(env)}?start=${start}` };
   return { text, callback_data: cb };
 }
 const MAIN_TEXT = "📚 <b>ISAKOV SCHOOL — testlar</b>\n\nFanni tanlang, so'ng mavzuni bosing — test shu yerda boshlanadi 👇\n\n🔍 <i>Qidirish uchun mavzu nomini yozing, masalan: Amir Temur</i>";
@@ -2174,6 +2191,7 @@ async function onMessage(env, msg) {
   if (cmd === "/vip" && msg.chat.type === "private") return vipCmd(env, msg, text);
   if (cmd === "/taklifelon" && msg.chat.type === "private" && String(msg.from.id) === OWNER(env)) return taklifElonCmd(env, chat_id);
   if (cmd === "/pdfparol" && msg.chat.type === "private") return pdfParolCmd(env, msg, text);
+  if (cmd === "/ulashish" && msg.chat.type === "private" && String(msg.from.id) === OWNER(env)) return ulashCmd(env, chat_id, text);
   if (cmd === "/natijalar" && msg.chat.type !== "private") {
     if (!(await isAdmin(env, msg))) return;
     await ensureTeach(env);
@@ -2774,6 +2792,7 @@ export default {
           { command: "kanal", description: "📣 Testni kanalga quiz qilib yuborish" },
           { command: "paket", description: "📦 Boʻlim testlari posti (tugmalar): /paket t6" },
           { command: "pdfsync", description: "☁️ PDFlarni R2 omboriga koʻchirish" },
+          { command: "ulashish", description: "🔗 Forward uchun havolali tugmalar (yoqish/oʻchirish)" },
           { command: "shikoyat", description: "⚠️ Xato savollar haqidagi xabarlar" },
           { command: "xabar", description: "📢 Hammaga xabar" },
           { command: "excel", description: "📊 A'zolar jadvali" },
