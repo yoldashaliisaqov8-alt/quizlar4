@@ -444,11 +444,21 @@ async function showSection(env, chat_id, message_id, id, page, user, pdf = false
 
 // PDF fayllar Cloudflare R2 omborida (binding PDF). Ombor ulanmagan bo'lsa — GitHub'dan.
 const pdfUrl = (env, f) => (env.PDF ? `${BOT_URL(env)}/pdf/${f}` : new URL(`pdf/${f}`, env.QUIZ_BASE_URL).href);
+let PSIZE = null, PSIZE_AT = 0;
+async function pdfSizes(env) {
+  if (PSIZE && Date.now() - PSIZE_AT < 600000) return PSIZE;
+  PSIZE_AT = Date.now();
+  try { const r = await fetch(new URL("pdf-list.json?" + Math.floor(Date.now() / 600000), env.QUIZ_BASE_URL).href); if (r.ok) PSIZE = Object.fromEntries(await r.json()); } catch (e) {}
+  return PSIZE || {};
+}
 async function servePdf(env, ctx, key) {
   if (!/^[\w.-]+\.pdf$/.test(key)) return new Response("not found", { status: 404 });
   const H = { "content-type": "application/pdf", "cache-control": "public, max-age=3600", "content-disposition": `inline; filename="${key}"` };
-  if (env.PDF) { const o = await env.PDF.get(key); if (o) return new Response(o.body, { headers: H }); }
-  const r = await fetch(new URL(`pdf/${key}`, env.QUIZ_BASE_URL).href);
+  if (env.PDF) {
+    const o = await env.PDF.get(key), want = (await pdfSizes(env))[key];
+    if (o && (!want || o.size === want)) return new Response(o.body, { headers: H }); // hajmi o'zgargan bo'lsa — yangilangan, GitHub'dan qayta olinadi
+  }
+  const r = await fetch(new URL(`pdf/${key}`, env.QUIZ_BASE_URL).href + "?v=" + Math.floor(Date.now() / 600000));
   if (!r.ok) return new Response("not found", { status: 404 });
   if (env.PDF) { const buf = await r.arrayBuffer(); ctx.waitUntil(env.PDF.put(key, buf, { httpMetadata: { contentType: "application/pdf" } }).catch(() => {})); return new Response(buf, { headers: H }); }
   return new Response(r.body, { headers: H });
@@ -505,6 +515,34 @@ async function pdfInfo(env, name) {
   const t = sec && sec.tests.find((x) => x.n === name);
   return { sec: sec ? sec.id : "*", title: t ? t.t : name, c: t ? t.c : 0, nopdf: !!(sec && sec.nopdf), ansend: !!(sec && sec.ansend) };
 }
+// PDF yuborish: 1) saqlangan file_id, 2) havola orqali, 3) bo'lmasa — faylni o'zimiz yuklab, to'g'ridan-to'g'ri jo'natamiz
+// (Telegram ba'zi PDFlarni, ayniqsa parollilarini, havoladan ololmaydi)
+const PDF_FID = new Map();
+async function pdfBytes(env, f) {
+  if (env.PDF) { const o = await env.PDF.get(f), want = (await pdfSizes(env))[f]; if (o && (!want || o.size === want)) return await o.arrayBuffer(); }
+  const r = await fetch(new URL(`pdf/${f}`, env.QUIZ_BASE_URL).href + "?v=" + Math.floor(Date.now() / 600000));
+  return r.ok ? await r.arrayBuffer() : null;
+}
+async function sendPdfFile(env, chat_id, f, extra) {
+  const fk = f + ":" + ((await pdfSizes(env))[f] || 0), fid = PDF_FID.get(fk);
+  if (fid) { const r = await tg(env, "sendDocument", { chat_id, document: fid, ...extra }); if (r.ok) return r; PDF_FID.delete(fk); }
+  let r = await tg(env, "sendDocument", { chat_id, document: pdfUrl(env, f), ...extra });
+  if (!r.ok) {
+    const buf = await pdfBytes(env, f).catch(() => null);
+    if (!buf) return { ok: false, missing: true };
+    const fd = new FormData();
+    fd.append("chat_id", String(chat_id));
+    fd.append("document", new Blob([buf], { type: "application/pdf" }), f);
+    for (const [k, v] of Object.entries(extra)) fd.append(k, typeof v === "string" ? v : JSON.stringify(v));
+    if (PROTECT.has("sendDocument") && String(chat_id) !== OWNER(env) && extra.protect_content === undefined) fd.append("protect_content", "true");
+    const res = await fetch(API(env, "sendDocument"), { method: "POST", body: fd });
+    r = await res.json().catch(() => ({ ok: false }));
+    if (!r.ok) { console.log("TG xato sendDocument(upload)", f, JSON.stringify(r)); await alertOwner(env, "PDF yuborish " + f, new Error(r.description || "noma'lum")).catch(() => {}); }
+  }
+  const d = r.ok && r.result && r.result.document;
+  if (d && d.file_id) { if (PDF_FID.size > 3000) PDF_FID.clear(); PDF_FID.set(fk, d.file_id); }
+  return r;
+}
 async function sendPdf(env, chat_id, name, user, ans = false) {
   const I = await pdfInfo(env, name);
   if (user && !(await gate(env, user, chat_id, I.sec, `${ans ? "pj" : "p"}:${name}`))) return;
@@ -527,11 +565,10 @@ ${upw ? `🔓 Parol: <code>${esc(upw)}</code>` : `🔒 Fayl parolli. Parolni oli
 ${split ? "Javoblar alohida, parolli PDF faylda 👇" : "Javoblar va izohlar — fayl oxirida."}
 
 🤖 Test ishlash: @${u}`;
-  const r = await tg(env, "sendDocument", {
-    chat_id, document: pdfUrl(env, `${name}${ans ? "-javob" : ""}.pdf`), parse_mode: "HTML", caption,
-    ...(kb.length ? { reply_markup: { inline_keyboard: kb } } : {}),
+  const r = await sendPdfFile(env, chat_id, `${name}${ans ? "-javob" : ""}.pdf`, {
+    parse_mode: "HTML", caption, ...(kb.length ? { reply_markup: { inline_keyboard: kb } } : {}),
   });
-  if (!r.ok) await send(env, chat_id, "❌ Bu test uchun PDF hali tayyor emas.");
+  if (!r.ok) await send(env, chat_id, r.missing ? "❌ Bu test uchun PDF hali tayyor emas." : "❌ PDF yuborishda xato bo'ldi. Birozdan keyin qayta urinib ko'ring.");
   else await bump(env, ans ? "_pdfj" : "_pdf");
 }
 
