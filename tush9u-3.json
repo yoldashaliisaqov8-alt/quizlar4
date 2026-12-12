@@ -1,0 +1,256 @@
+{
+ "title": "Tarix tushishi mumkin · 9-O‘zbek testi · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "«Humoyunnoma» asari muallifi kim?",
+   "options": [
+    "Qutlug‘ Nigorxonim",
+    "Gulbadanbegim",
+    "Robiya Sultonbegim",
+    "Dilshod Otin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Tarixi Rashidiy» asari muallifi kim?",
+   "options": [
+    "Muhammad Solih",
+    "Hofiz Tanish al-Buxoriy",
+    "Kamoliddin Binoiy",
+    "Muhammad Haydar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1512-yil 28-aprelda qaysi jangda Bobur Ubaydulla Sulton qo‘shinidan yengilib, Hisorga ketdi?",
+   "options": [
+    "Marv jangida",
+    "Ko‘li Malik jangida",
+    "O‘ratepa jangida",
+    "Saripul jangida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Rossiya Sibir xonligiga qarshi kimning boshchiligida qo‘shin yubordi?",
+   "options": [
+    "V. Perovskiy",
+    "Ignatyev",
+    "Yermak",
+    "Bekovich-Cherkasskiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Shohnomayi nusratpayom» («G‘alabadan xabar beruvchi shohnoma») asari muallifi kim?",
+   "options": [
+    "Is‘hoqxon Ibrat",
+    "Muhammad Hakimxon to‘ra",
+    "Mirzo Olim Toshkandiy",
+    "Mirzo Qalandar Mushrif Isfarangiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Haft iqlim» asari muallifi kim?",
+   "options": [
+    "Amin Ahmad Roziy",
+    "Hoji Abdulazim Shar‘iy",
+    "Mahmud ibn Vali",
+    "Hasanxo‘ja Nisoriy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Anushaxon davrida Yangi Urganch yaqinida qaysi kanal qazildi?",
+   "options": [
+    "«Bo‘zsuv» kanali",
+    "«Barlos» kanali",
+    "«Yangiariq» kanali",
+    "«Shohobod» kanali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1839-yilda Xivaga harbiy ekspeditsiya uyushtirgan rus generali kim?",
+   "options": [
+    "V. Perovskiy",
+    "Chernyayev",
+    "Ignatyev",
+    "A. Bekovich-Cherkasskiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1832-yilgi Qo‘qon–Xitoy shartnomasiga ko‘ra Qo‘qon xoni qaysi shaharda savdogarlardan boj yig‘ish huquqini oldi?",
+   "options": [
+    "Urumchida",
+    "Qashqarda",
+    "Turfonda",
+    "Yorkentda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mang‘itlar davrida hukmdordan keyingi ikkinchi shaxs — bosh vazir lavozimi qanday atalgan?",
+   "options": [
+    "Yasovulboshi",
+    "Qushbegi",
+    "Otaliq",
+    "Mingboshi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechanchi yilda Olimxon davrida Toshkent Qo‘qon xonligi tarkibiga qo‘shib olindi?",
+   "options": [
+    "1709-yilda",
+    "1809-yilda",
+    "1853-yilda",
+    "1831-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpoqlarga bosim ostida o‘zini o‘zi boshqarish huquqini bergan Xiva xoni kim?",
+   "options": [
+    "Arab Muhammadxon",
+    "Said Muhammadxon",
+    "Muhammad Rahimxon I",
+    "Anushaxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oltin O‘rda davlatiga asos solgan hukmdor kim?",
+   "options": [
+    "Botuxon",
+    "Muhammad Shayboniyxon",
+    "Abulxayrxon",
+    "O‘zbekxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amudaryoning o‘ng sohilida joylashgan qoraqalpoqlarning bosh ma‘muriy markazi qaysi edi?",
+   "options": [
+    "Xo‘jayli",
+    "Nukus",
+    "Chimboy",
+    "Qo‘ng‘irot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shayboniylarda taxt vorisi qanday atalgan?",
+   "options": [
+    "«Beklarbegi»",
+    "«Amir ul-umaro»",
+    "«Navvob», «qolg‘a», «kichik xon»",
+    "«Qolxon»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shayboniyxon temuriylar saltanatini tugatish uchun qanday jang usulini qo‘lladi?",
+   "options": [
+    "«Borgoh» usulini",
+    "«Zabongiri» usulini",
+    "«Navvob» usulini",
+    "«To‘lg‘ama» usulini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nechanchi yilda Farg‘ona vodiysi Buxoro xonligidan ajralib chiqdi?",
+   "options": [
+    "1776-yilda",
+    "1709-yilda",
+    "1810-yilda",
+    "1723-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1620-yilda Buxoroga yuborilgan Rossiya elchisi kim?",
+   "options": [
+    "Danilevskiy",
+    "Antoniy Jenkinson",
+    "Florio Beneveni",
+    "I. D. Xoxlov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abu Said Mirzo minnatdorlik sifatida Ulug‘bekning qaysi qizini Abulxayrxonga nikohlab berdi?",
+   "options": [
+    "Gulbadanbegimni",
+    "Xonzodabegimni",
+    "Qutlug‘ Nigorxonimni",
+    "Robiya Sultonbegimni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1533-yilda poytaxtni Samarqanddan Buxoroga ko‘chirgan hukmdor kim?",
+   "options": [
+    "Abdullaxon II",
+    "Muhammad Shayboniyxon",
+    "Ubaydullaxon",
+    "Ko‘chkunchixon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Ubaydullanoma» asari muallifi kim?",
+   "options": [
+    "Abdurahmon Tole",
+    "Muhammad Yusuf Munshiy",
+    "Hofiz Tanish al-Buxoriy",
+    "Muhammad Amin Buxoriy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XI asrdan rus manbalarida Dashti Qipchoq hududi qanday nomlangan?",
+   "options": [
+    "«Oltin O‘rda yeri»",
+    "«Kumanlar dashti»",
+    "«Qipchoqlar o‘lkasi»",
+    "«Poloveslar yeri»"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qo‘qon xonligida harbiy xarajatlar uchun joriy etilgan «miltiq puli» solig‘ini o‘rtahol oila qancha miqdorda to‘lagan?",
+   "options": [
+    "12 kumush tanga",
+    "2,5 tilla",
+    "5 tilla",
+    "34 kumush tanga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1451-yilda Abulxayrxon qaysi temuriy shahzodaga Samarqand taxtini olishda yordam berdi?",
+   "options": [
+    "Boysung‘ur Mirzoga",
+    "Abu Said Mirzoga",
+    "Umarshayx Mirzoga",
+    "Sulton Ahmad Mirzoga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1997-yilda YUNESKO qarori bilan «Ming gumbaz shahri» — Xivaning necha yilligi nishonlandi?",
+   "options": [
+    "2000 yilligi",
+    "2750 yilligi",
+    "2500 yilligi",
+    "2200 yilligi"
+   ],
+   "answer": 2
+  }
+ ]
+}

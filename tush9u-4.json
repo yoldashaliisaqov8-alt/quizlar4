@@ -1,0 +1,256 @@
+{
+ "title": "Tarix tushishi mumkin · 9-O‘zbek testi · 4-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "1598-yilda Abdullaxon II vafot etgach, taxtga kim o‘tirdi?",
+   "options": [
+    "O‘g‘li Abdulmo‘min",
+    "Pirmuhammadxon II",
+    "Boqi Muhammad",
+    "Ubaydullaxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Abdullaxon II davrida XVI asr oxirida markazlashgan Buxoro xonligi Rossiyada qanday nom bilan atalgan?",
+   "options": [
+    "«O‘zbek ulusi»",
+    "«Velikaya Buxariya» (Buyuk Buxoro)",
+    "«Oltin O‘rda»",
+    "«Movarounnahr»"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechanchi yilda Shayboniyxon iqtisodni tartibga solish va savdoni rivojlantirish uchun pul islohoti o‘tkazdi?",
+   "options": [
+    "1501-yilda",
+    "1507-yilda",
+    "1510-yilda",
+    "1533-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Buxoro shoirlari taxtida sulton» deya e‘tirof etilgan shoir kim?",
+   "options": [
+    "Bedil",
+    "Ajiniyoz",
+    "Fazliy Namangoniy",
+    "Sayido Nasafiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1776-yilda Qo‘qon xonlaridan birinchi bo‘lib «fals» deb atalgan o‘z pulini zarb ettirgan hukmdor kim?",
+   "options": [
+    "Olimxon",
+    "Norbo‘tabiy",
+    "Shohruxbiy",
+    "Umarxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1497-yilda Bobur Mirzo tomonidan qal‘aga yashirinishga majbur etilgan Boysung‘ur qayerda turgan Shayboniyxondan yordam so‘radi?",
+   "options": [
+    "Turkistonda (Yassida)",
+    "Marvda",
+    "Toshkentda",
+    "Buxoroda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmning qadimdan 1825-yilgacha bo‘lgan tarixini aks ettiruvchi «Firdavs ul-iqbol» asari muallifi kim?",
+   "options": [
+    "Hasanbek Rumlu",
+    "Munis",
+    "Xudoyberdi Avaz Muhammad",
+    "Ogahiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Nasrullo nechanchi yilda muntazam qo‘shin tuzish bo‘yicha harbiy islohot o‘tkazdi?",
+   "options": [
+    "1837-yilda",
+    "1858-yilda",
+    "1832-yilda",
+    "1804-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shayboniylar sulolasining so‘nggi vakili kim?",
+   "options": [
+    "Abdulmo‘min",
+    "Pir Muhammadxon II",
+    "Iskandarxon",
+    "Abdullaxon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1832-yilda Buxoroga kelib, o‘zini arman savdogari deb tanitgan ingliz missiyasi rahbari kim?",
+   "options": [
+    "Baziner",
+    "Aleksandr Byorns",
+    "X. Vamberi",
+    "Antoniy Jenkinson"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abdullaxon II ga bag‘ishlangan «Muzakkiri ahbob» asari muallifi kim?",
+   "options": [
+    "Hasanxo‘ja Nisoriy",
+    "Hofiz Tanish Buxoriy",
+    "Xoja Samandar Termiziy",
+    "Amin Ahmad Roziy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Husayn Boyqaro Xorazmga qo‘ng‘irot qabilasidan chiqqan kimni noib etib tayinlagan?",
+   "options": [
+    "Mamanbiyni",
+    "Ibrohimbiyni",
+    "Chin So‘fini",
+    "Oydo‘stbiyni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xiva xonligida davlat yerini ijaraga oluvchi dehqon qanday nomlangan?",
+   "options": [
+    "Chorikor",
+    "Vaqfchi",
+    "Koranda",
+    "Bevatan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Shohmurod urush xarajatlari uchun qaysi soliqni joriy qildi?",
+   "options": [
+    "«Jul» solig‘ini",
+    "«Xiroj» solig‘ini",
+    "«Tanobona» solig‘ini",
+    "«Miltiq puli» solig‘ini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Majmuayi shoiron» to‘plamini tuzgan shoir kim?",
+   "options": [
+    "Sayido Nasafiy",
+    "Dilshod Otin",
+    "Mirzo Qalandar Mushrif",
+    "Fazliy Namangoniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Abulma‘oniy» («Ma‘nolar otasi») nomi bilan shuhrat qozongan shoir kim?",
+   "options": [
+    "Munis",
+    "Ogahiy",
+    "Bedil",
+    "Sayido Nasafiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Zamonasida «tabiblar iftixori» deb sharaflangan shayboniylar davri tabibi kim?",
+   "options": [
+    "Muhammad Mazid",
+    "Mavlono Baqo",
+    "Ubaydulloh Kahhol",
+    "Shohali ibn Sulaymon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Turkistonni egallab, o‘ziga «Amir al-muslimin» unvonini olgan Qo‘qon xoni kim?",
+   "options": [
+    "Olimxon",
+    "Madalixon",
+    "Umarxon",
+    "Xudoyorxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XI asrdan Vizantiya manbalarida Dashti Qipchoq aholisi qanday atalgan?",
+   "options": [
+    "«Kumanlar»",
+    "«Qipchoqlar»",
+    "«Poloveslar»",
+    "«Mang‘itlar»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nurota tumanidagi Oqchob yaqinida, Beklarsoy darasida «Abdullaxon bandi» to‘g‘oni qaysi hukmdor davrida qurilgan?",
+   "options": [
+    "Abdullaxon II",
+    "Ubaydullaxon",
+    "Amir Shohmurod",
+    "Muhammad Shayboniyxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Harbiy harakat vaqtida Oliy bosh qo‘mondon uchun rasmiy qabul marosimi o‘tkaziladigan va saralangan bo‘linma qo‘riqlaydigan joy nima deb atalgan?",
+   "options": [
+    "Tepaqo‘rg‘on",
+    "Bolo Hisor",
+    "Zabongiri",
+    "Borgoh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Go‘zal», «yoqimli», «shamol shahri» degan ma‘nolarni anglatuvchi Qo‘qon shahrining qadimgi nomi qaysi?",
+   "options": [
+    "Choch",
+    "Yassi",
+    "Binkat",
+    "Havoqand"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XVII asrda Samarqand hokimi Yalangto‘sh Bahodir o‘z mablag‘i hisobiga Registon maydonida qaysi madrasalarni qurdirdi?",
+   "options": [
+    "Sherdor va Tillakori madrasalarini",
+    "Ko‘kaldosh va Nodir Devonbegi madrasalarini",
+    "Chor Minor va Abdulazizxon madrasalarini",
+    "Ulug‘bek va Mir Arab madrasalarini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2009-yilda Toshkent shahrining necha yilligi nishonlandi?",
+   "options": [
+    "2200 yilligi",
+    "2000 yilligi",
+    "2500 yilligi",
+    "2750 yilligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shayboniylar harbiy istilohida dushman tomondan asir («til») olib keluvchi qanday atalgan?",
+   "options": [
+    "Qolg‘a",
+    "Borgoh",
+    "Navvob",
+    "Zabongiri"
+   ],
+   "answer": 3
+  }
+ ]
+}

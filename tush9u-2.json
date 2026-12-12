@@ -1,0 +1,256 @@
+{
+ "title": "Tarix tushishi mumkin · 9-O‘zbek testi · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Bobur qaysi qal‘ani o‘z qarorgohiga aylantirgan?",
+   "options": [
+    "Tepaqo‘rg‘onni",
+    "Ichan qal‘ani",
+    "Qum qal‘ani",
+    "Bolo Hisor qal‘asini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Qibla tomonini topish ma‘rifati» astronomik asari muallifi kim?",
+   "options": [
+    "Mahmud ibn Ahmad Faroziy",
+    "Muhammad Husayni Buxoriy",
+    "Mavlono Kavkaviy",
+    "Bobokalon Samarqandiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Gulshan ul-muluk» («Podshohlar gulshani») asari muallifi kim?",
+   "options": [
+    "Mir Olim Buxoriy",
+    "Mirzo Shams Buxoriy",
+    "Muhammad Ya‘qub ibn Doniyolbiy",
+    "Ahmad Donish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1613-yilda Toshkentni qozoqlardan ozod qilgan ashtarxoniy hukmdor kim?",
+   "options": [
+    "Imomqulixon",
+    "Abdulazizxon",
+    "Boqi Muhammad",
+    "Abulfayzxon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1512-yilda shayboniylar Movarounnahrni ikkinchi marta egallagach, viloyatlarni qayta taqsimlash kimga topshirildi?",
+   "options": [
+    "Jonibek Sultonga",
+    "Ubaydulla Sultonga",
+    "Suyunchxo‘jaga",
+    "Ko‘chkunchixonga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Abulfayzxon tarixi» asari muallifi kim?",
+   "options": [
+    "Muhammad Hakimxon",
+    "Ahmad Donish",
+    "Muhammad Amin Buxoriy",
+    "Abdurahmon Tole"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abdullaxon II harbiy yordami bilan Sibir xonligi taxtini egallagan shayboniy kim?",
+   "options": [
+    "Bobo Sulton",
+    "Ko‘chimxon",
+    "Iskandarxon",
+    "Pirmuhammadxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abdullaxon II qaysi hukmdorga Eronni o‘zaro taqsimlab olishni taklif qildi?",
+   "options": [
+    "Ismoil Safaviyga",
+    "Pyotr I ga",
+    "Shoh Jahonga",
+    "Akbarshohga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Mehmonnomayi Buxoro» asari muallifi kim?",
+   "options": [
+    "Muhammad Yusuf Munshiy",
+    "Abdurahmon Tole",
+    "Fazlulloh ibn Ro‘zbexon",
+    "Hofiz Tanish al-Buxoriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Davolash bo‘yicha dastur» asari muallifi kim?",
+   "options": [
+    "Ubaydulloh Kahhol",
+    "Sultonali Samarqandiy",
+    "Muhammad Mazid",
+    "Xoja Samandar Termiziy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Fathnomayi sultoniy» asari muallifi kim?",
+   "options": [
+    "Abdurahmon Tole",
+    "Mir Olim Buxoriy",
+    "Mirzo Shams Buxoriy",
+    "Muhammad Hakimxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1714-yilda Pyotr I uyushtirgan va Rossiyaning Xivani bo‘ysundirishga birinchi urinishi bo‘lgan ekspeditsiyaga kim boshchilik qildi?",
+   "options": [
+    "Ignatyev",
+    "V. Perovskiy",
+    "A. Bekovich-Cherkasskiy",
+    "Yermak"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Buxoro amirligida porox tayyorlovchi hunarmandlar qanday atalgan?",
+   "options": [
+    "«Dorukash»",
+    "«Mardikor»",
+    "«Koranda»",
+    "«Zabongiri»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1723-yilda Samarqandni egallab, kuyovi Rajab Sultonni taxtga o‘tqazgan va o‘ziga «amir ul-umaro» unvonini olgan shaxs kim?",
+   "options": [
+    "Muhammad Hakimbiy",
+    "Ibrohimbiy",
+    "Mamanbiy",
+    "Doniyolbiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1831-yilda Muhammad Alixon joriy qilgan va faqat Toshkent hokimiga berilgan unvon qaysi?",
+   "options": [
+    "Mingboshi",
+    "Amir ul-umaro",
+    "Beklarbegi",
+    "Qushbegi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1804-yilda Buxoro amirligi savdogarlarining qarorgohi qaysi shaharda qurildi?",
+   "options": [
+    "Moskvada",
+    "Qozonda",
+    "Astraxanda",
+    "Orenburgda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1853-yilda graf Perovskiy tomonidan bosib olingan Qo‘qon qal‘asi qaysi?",
+   "options": [
+    "Pishpak",
+    "Chimkent",
+    "Avliyoota",
+    "Oqmasjid"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nodir Muhammad taxtni qaytarish uchun Hindiston podshohi kimdan yordam so‘radi?",
+   "options": [
+    "Akbarshohdan",
+    "Boburdan",
+    "Shoh Jahondan",
+    "Avrangzebdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Abdullanoma» («Sharafnomayi shohiy») asari muallifi kim?",
+   "options": [
+    "Hasanxo‘ja Nisoriy",
+    "Mahmud ibn Vali",
+    "Hofiz Tanish al-Buxoriy",
+    "Hojamqulixon Balxiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qo‘qon xonligida xususiy yerda hosilning 1/4 qismi uchun ishlovchi yersiz, ot-ulovsiz kambag‘allar kimlar deb atalgan?",
+   "options": [
+    "Chorikorlar",
+    "Korandalar",
+    "Mardikorlar",
+    "Bevatanlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1842-yil 27-dekabrda Xiva–Rossiya «Majburiyatlar akti» Rossiyaning qaysi vakili bosimi ostida imzolandi?",
+   "options": [
+    "V. Perovskiy",
+    "Florio Beneveni",
+    "Ignatyev",
+    "Danilevskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Dili g‘aroyib» (1831–1832) asari muallifi kim?",
+   "options": [
+    "Ogahiy",
+    "N. Vasilevskiy",
+    "Xudoyberdi Avaz Muhammad",
+    "Munis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Tarixi Muqimxoniy» asari muallifi kim?",
+   "options": [
+    "Abdurahmon Tole",
+    "Muhammad Amin Buxoriy",
+    "Muhammad Yusuf Munshiy",
+    "Mir Olim Buxoriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Ko‘z kasalligiga doir asosiy kitob» muallifi kim?",
+   "options": [
+    "Ubaydulloh Kahhol",
+    "Mavlono Baqo",
+    "Shohali ibn Sulaymon",
+    "Sultonali Samarqandiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bobur va Jahongir Mirzo o‘rtasidagi sulhga ko‘ra Sirdaryoning janubi Andijon bilan kimga tegdi?",
+   "options": [
+    "Sulton Ahmadga",
+    "Umarshayx Mirzoga",
+    "Jahongir Mirzoga",
+    "Boburga"
+   ],
+   "answer": 3
+  }
+ ]
+}

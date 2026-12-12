@@ -3473,3 +3473,7 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz tushbaza-12  —  Tarix baza testlari · 12-variant (30 ta)
 /quiz tushbaza-13  —  Tarix baza testlari · 13-variant (30 ta)
 /quiz tushbaza-14  —  Tarix baza testlari · 14-variant (13 ta)
+/quiz tush9u-1  —  Tarix tushishi mumkin · 9-O‘zbek testi · 1-variant (25 ta)
+/quiz tush9u-2  —  Tarix tushishi mumkin · 9-O‘zbek testi · 2-variant (25 ta)
+/quiz tush9u-3  —  Tarix tushishi mumkin · 9-O‘zbek testi · 3-variant (25 ta)
+/quiz tush9u-4  —  Tarix tushishi mumkin · 9-O‘zbek testi · 4-variant (25 ta)
