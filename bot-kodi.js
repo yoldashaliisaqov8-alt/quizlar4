@@ -360,6 +360,10 @@ async function ulashCmd(env, chat_id, text) {
     ? "🔗 <b>Ulashish rejimi yoqildi.</b>\nMenyu tugmalari havola bo'ladi — xabarni kanal yoki guruhga forward qilsangiz, tugmalar saqlanadi.\n\nO'chirish: /ulashish"
     : "✅ <b>Oddiy rejim.</b>\nMenyu tugmalari bosilganda shu yerning o'zida ochiladi.\n\nForward qilish uchun havolali tugmalar kerak bo'lsa: /ulashish");
 }
+async function shareBtn(env, chat_id, text, cb, start) {
+  if (String(chat_id) === OWNER(env)) return { text, url: `https://t.me/${await botUser(env)}?start=${start}` };
+  return { text, callback_data: cb };
+}
 async function btn(env, chat_id, text, cb, start) {
   // Ustoz uchun havolali tugmalar (forward qilinganda saqlanadi) faqat /ulashish yoqilganda — oddiy bosishda Telegram ba'zan havolani ochmaydi
   if (String(chat_id) === OWNER(env) && (await ownLink(env))) return { text, url: `https://t.me/${await botUser(env)}?start=${start}` };
@@ -568,8 +572,9 @@ async function sendPdf(env, chat_id, name, user, ans = false) {
   const u = await botUser(env), split = PDF_SPLIT(I.sec) && !I.ansend;
   if (ans && !split) ans = false;
   const kb = [];
-  if (split && !ans) kb.push([await btn(env, chat_id, "🔑 Javoblar (parolli PDF)", `pj:${name}`, `pj_${name}`)]);
-  if (!I.whole) kb.push([await btn(env, chat_id, "📝 Shu testni ishlash", `q:${name}`, name)]);
+  // PDF xabarlari kanalga forward qilinadi — ustozda tugmalar doim havola (forwardda saqlanadi)
+  if (split && !ans) kb.push([await shareBtn(env, chat_id, "🔑 Javoblar (parolli PDF)", `pj:${name}`, `pj_${name}`)]);
+  if (!I.whole) kb.push([await shareBtn(env, chat_id, "📝 Shu testni ishlash", `q:${name}`, name)]);
   const head = `📄 <b>${esc(I.title)}</b>${I.c ? ` · ${I.c} ta savol` : ""}`;
   const upw = ans && user && (await pdfUnlocked(env, user.id)) ? await pdfPw(env) : "";
   const caption = ans
