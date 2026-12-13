@@ -1,0 +1,236 @@
+{
+ "title": "Tarix tushishi mumkin · Xalqaro tashkilotlar testi · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Rim shartnomasini nechta davlat imzolagan?",
+   "options": [
+    "12 ta",
+    "15 ta",
+    "6 ta",
+    "10 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi qaysi ikki tashkilotning ta’sischi davlatlari ro‘yxati bir xil (Belgiya, Fransiya, GFR, Italiya, Lyuksemburg, Niderlandlar qirolligi)?",
+   "options": [
+    "TSBK va IHTT",
+    "YKPB va Rim shartnomasi (YIH / YEVROATOM)",
+    "Transatlantik xartiya va Parij Konvensiyasi",
+    "Yevropa Kengashi va YESA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2016-yil sentabrdagi YI rahbarlari yig‘ilishida Buyuk Britaniya nomidan kim qatnashmagan?",
+   "options": [
+    "Bosh vazir Uinston Cherchill",
+    "Bosh vazir Margaret Tetcher",
+    "Bosh vazir Toni Bler",
+    "Bosh vazir Treza Mey"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "YKPBning asosiy maqsadlaridan biri nimadan iborat edi?",
+   "options": [
+    "Qishloq xo‘jaligi mahsulotlariga narx belgilash",
+    "Ko‘mir va metallurgiya sanoatining umumiy bozorini tashkil qilish",
+    "Atom energiyasini birgalikda rivojlantirish",
+    "Yagona yevropa armiyasini tuzish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iqlim o‘zgarishi haqidagi BMTning Parij Konvensiyasidan 2017-yilda kim chiqib ketdi?",
+   "options": [
+    "GFR kansleri A. Merkel",
+    "Buyuk Britaniya bosh vaziri Treza Mey",
+    "Fransiya prezidenti E. Makron",
+    "AQSH prezidenti D. Tramp"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Keyinchalik Tariflar va savdo bo‘yicha bosh kelishuv (TSBK) qaysi tashkilotga aylantirildi?",
+   "options": [
+    "Yevropa Ittifoqi (YI)",
+    "Yevropa Kengashi",
+    "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (IHTT)",
+    "Jahon savdo tashkiloti (JST)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Maastrixt shahri qaysi davlatda joylashgan?",
+   "options": [
+    "Fransiyada",
+    "Belgiyada",
+    "Gollandiyada (Niderlandiyada)",
+    "Germaniyada"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1948-yilda tashkil etilgan YIHT keyinchalik qaysi tashkilotga aylantirilgan?",
+   "options": [
+    "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (IHTT)",
+    "Yevropa Kengashi",
+    "Jahon savdo tashkiloti (JST)",
+    "Yevropa Ittifoqi (YI)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maastrixt shartnomasiga ko‘ra Yevropa iqtisodiy hamjamiyati (YIH) endilikda nima deb atala boshladi?",
+   "options": [
+    "Yevropa Konfederatsiyasi",
+    "Yevropa Kengashi",
+    "Yevropa erkin savdo assotsiatsiyasi",
+    "Yevropa Ittifoqi (YI)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1949-yilda tashkil etilgan Yevropa Kengashiga nechta davlat a’zo bo‘lgan?",
+   "options": [
+    "8 ta",
+    "15 ta",
+    "6 ta",
+    "10 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yevropa ko‘mir va po‘lat birlashmasini tuzgan davlatlarni aniqlang.",
+   "options": [
+    "Polsha, Vengriya, Chexiya, Slovakiya, Latviya, Litva",
+    "Buyuk Britaniya, Daniya, Irlandiya, Norvegiya, Shvetsiya, Avstriya",
+    "Ispaniya, Portugaliya, Gretsiya, Fransiya, Italiya, Belgiya",
+    "Fransiya, GFR, Italiya, Belgiya, Niderlandiya qirolligi, Lyuksemburg"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1995-yilda Yevropa Ittifoqiga qo‘shilgan davlatlar soni nechta edi?",
+   "options": [
+    "2 ta",
+    "3 ta",
+    "10 ta",
+    "15 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "YIHT keyinchalik qaysi tashkilotga aylantirildi?",
+   "options": [
+    "Yevropa ko‘mir va po‘lat birlashmasi",
+    "Yevropa erkin savdo assotsiatsiyasi (YESA)",
+    "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (IHTT / OECD)",
+    "Jahon savdo tashkiloti (JST)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xronologik ketma-ketlikni toping: 1) Transatlantik xartiya; 2) Transatlantik Iqtisodiy Kengash; 3) Bratislava yig‘ilishi.",
+   "options": [
+    "1, 3, 2",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 2, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2002-yilgi Kopengagen sammitida YIga qabul qilinishi belgilangan Boltiqbo‘yi davlatlari qaysilar?",
+   "options": [
+    "Latviya, Litva, Estoniya",
+    "Sloveniya, Vengriya, Kipr",
+    "Polsha, Chexiya, Slovakiya",
+    "Daniya, Shvetsiya, Finlandiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "AQSH prezidenti D. Tramp BMTning Parij Konvensiyasidan nechanchi yilda chiqib ketdi?",
+   "options": [
+    "2007-yilda",
+    "2000-yilda",
+    "2017-yilda",
+    "2016-yilda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gretsiya nechanchi yilda Yevropa iqtisodiy hamjamiyatiga a’zo bo‘ldi?",
+   "options": [
+    "1981-yilda",
+    "1986-yilda",
+    "1973-yilda",
+    "1985-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi yilda Yevropa Ittifoqi a’zolari soni 27 taga yetdi?",
+   "options": [
+    "1995-yilda",
+    "2007-yilda",
+    "2002-yilda",
+    "1996-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kopengagen qaysi davlatning poytaxti?",
+   "options": [
+    "Shvetsiya",
+    "Norvegiya",
+    "Finlandiya",
+    "Daniya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysilari 2002-yilgi Kopengagen sammitida YIga qabul qilinishi belgilangan Markaziy Yevropa davlatlari?",
+   "options": [
+    "Avstriya, Germaniya, Shveytsariya, Lyuksemburg",
+    "Belgiya, Gollandiya, Irlandiya, Daniya",
+    "Polsha, Slovakiya, Sloveniya, Chexiya",
+    "Bolgariya, Ruminiya, Gretsiya, Italiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi davlatlardan qaysi biri Yevropa erkin savdo assotsiatsiyasi (YESA) tarkibiga kirgan?",
+   "options": [
+    "Lyuksemburg",
+    "Avstriya",
+    "Niderlandlar qirolligi",
+    "Belgiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xronologik ketma-ketlikni toping: 1) Rim shartnomasi; 2) YKPB tuzilishi; 3) Maastrixt shartnomasi.",
+   "options": [
+    "1, 2, 3",
+    "2, 1, 3",
+    "2, 3, 1",
+    "3, 1, 2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bratislava shahri qaysi davlatda joylashgan?",
+   "options": [
+    "Slovakiyada",
+    "Polshada",
+    "Sloveniyada",
+    "Chexiyada"
+   ],
+   "answer": 0
+  }
+ ]
+}

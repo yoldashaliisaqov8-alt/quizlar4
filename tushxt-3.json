@@ -1,0 +1,236 @@
+{
+ "title": "Tarix tushishi mumkin · Xalqaro tashkilotlar testi · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "2016-yil sentabr oyida YI rahbarlarining yig‘ilishi qaysi shaharda bo‘lib o‘tdi?",
+   "options": [
+    "Rimda (Italiya)",
+    "Maastrixtda (Gollandiya)",
+    "Bratislavada (Slovakiya)",
+    "Kopengagenda (Daniya)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (IHTT / OECD)ga nechanchi yilda Yaponiya qo‘shildi?",
+   "options": [
+    "1973-yilda",
+    "1964-yilda",
+    "1949-yilda",
+    "1948-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maastrixt shartnomasi nechanchi yilda kuchga kirgan?",
+   "options": [
+    "1995-yilda",
+    "1993-yilda",
+    "2002-yilda",
+    "1990-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Rim shartnomasi qachon imzolangan?",
+   "options": [
+    "1957-yil 25-martda",
+    "1949-yil 4-aprelda",
+    "1993-yil 1-noyabrda",
+    "1951-yil 18-aprelda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "YESA tarkibidagi 8 ta davlat qatoriga qaysi davlat kiradi?",
+   "options": [
+    "Portugaliya",
+    "Polsha",
+    "Gretsiya",
+    "Ispaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "2007-yil — 10 ta davlat Kopengagenda YIga a’zo bo‘ldi",
+    "1995-yil — Bolgariya va Ruminiya YIga a’zo bo‘ldi",
+    "1995-yil — Avstriya, Finlandiya, Shvetsiya YIga a’zo bo‘ldi",
+    "2002-yil — Gretsiya YIHga a’zo bo‘ldi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi davlatlardan qaysi biri Yevropa Kengashi (1949) a’zolari ro‘yxatida berilgan?",
+   "options": [
+    "Niderlandlar qirolligi",
+    "Finlandiya",
+    "Shveytsariya",
+    "Avstriya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2007-yilda Yevropa Ittifoqiga qaysi davlatlar a’zo bo‘ldi?",
+   "options": [
+    "Kipr va Malta",
+    "Bolgariya va Ruminiya",
+    "Latviya va Litva",
+    "Polsha va Vengriya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2000-yilda YI va AQSH qaysi sohalar bo‘yicha bayonot imzoladi?",
+   "options": [
+    "Ko‘mir va po‘lat savdosini tartibga solish to‘g‘risida",
+    "Atom qurolini tarqatmaslik to‘g‘risida",
+    "Ikki tomonlama energetika samaradorligi, xavfsizlik va iqlim o‘zgarishi to‘g‘risida",
+    "Marshall rejasini qayta tiklash to‘g‘risida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kopengagen (Daniya) sammitida nechanchi yilda YIga 10 ta davlat a’zo bo‘lishi belgilandi?",
+   "options": [
+    "2002-yilda",
+    "1995-yilda",
+    "2007-yilda",
+    "2016-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "YKPBning bosh boshqaruvchisi qanday huquqqa ega bo‘ldi?",
+   "options": [
+    "BMT Xavfsizlik Kengashi nomidan qaror chiqarish",
+    "Yangi davlatlar chegarasini belgilash",
+    "A’zo davlatlar hukumatlarini tarqatib yuborish",
+    "Ishtirokchi mamlakatlar hududida qonun kuchiga ega qarorlar qabul qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1973-yilda YIHga qo‘shilgan davlatlar soni nechta edi?",
+   "options": [
+    "10 ta",
+    "3 ta",
+    "6 ta",
+    "2 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysilari 2002-yilgi Kopengagen sammitida YIga qabul qilinishi belgilangan 10 ta davlat qatoriga kiradi?",
+   "options": [
+    "Bolgariya, Ruminiya, Xorvatiya",
+    "Avstriya, Finlandiya, Shvetsiya",
+    "Ispaniya, Portugaliya, Gretsiya",
+    "Vengriya, Kipr, Malta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuk Britaniya, Daniya va Irlandiya nechanchi yilda YIHga a’zo bo‘ldi?",
+   "options": [
+    "1957-yilda",
+    "1981-yilda",
+    "1973-yilda",
+    "1986-yilda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "1957-yil — Maastrixt shartnomasi",
+    "1948-yil — Yevropa Kengashi",
+    "1947-yil — Tariflar va savdo bo‘yicha bosh kelishuv (TSBK)",
+    "1951-yil — Rim shartnomasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi shartnoma Gollandiyaning Maastrixt shahrida imzolangan?",
+   "options": [
+    "Maastrixt shartnomasi (1993-yil)",
+    "BMT Parij Konvensiyasi (2000-yil)",
+    "Rim shartnomasi (1957-yil)",
+    "Transatlantik xartiya (1990-yil)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maastrixt shartnomasida qanday fuqarolik masalasi ko‘zda tutildi?",
+   "options": [
+    "Milliy pasportlarni butunlay bekor qilish",
+    "Ikki fuqarolikni taqiqlash",
+    "AQSH bilan umumiy fuqarolik joriy etish",
+    "Yevropa fuqaroligini joriy etish (ta’mirlash)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yevro pul birligi nechanchi yilda amalda joriy qilingan?",
+   "options": [
+    "1999-yilda",
+    "2002-yilda",
+    "2007-yilda",
+    "1993-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yevropa Kengashi (1949) tarkibiga kirgan, ammo YKPB (1951) tarkibiga kirmagan davlatni aniqlang.",
+   "options": [
+    "Italiya",
+    "Buyuk Britaniya",
+    "Belgiya",
+    "Fransiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "1981-yil — Ispaniya YIHga a’zo bo‘ldi",
+    "1985-yil — Portugaliya YIHga a’zo bo‘ldi",
+    "1981-yil — Gretsiya YIHga a’zo bo‘ldi",
+    "1986-yil — Buyuk Britaniya YIHga a’zo bo‘ldi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yevropa iqtisodiy hamkorlik tashkiloti (YIHT) nechanchi yilda tashkil etilgan?",
+   "options": [
+    "1948-yilda",
+    "1957-yilda",
+    "1949-yilda",
+    "1947-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yevropa ko‘mir va po‘lat birlashmasi (YKPB) nechanchi yilda tuzilgan?",
+   "options": [
+    "1951-yilda",
+    "1957-yilda",
+    "1960-yilda",
+    "1949-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Portugaliya nechanchi yilda YIHga a’zo bo‘ldi?",
+   "options": [
+    "1981-yilda",
+    "1986-yilda",
+    "1985-yilda",
+    "1973-yilda"
+   ],
+   "answer": 1
+  }
+ ]
+}
