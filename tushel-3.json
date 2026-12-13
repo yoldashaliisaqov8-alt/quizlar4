@@ -1,0 +1,336 @@
+{
+ "title": "Tarix tushishi mumkin · O‘zbek elchiliklari (9-sinf) · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "1726-yilda Abulxayrxon elchiligi Rossiya bilan nima haqida muzokaralar olib borgan?",
+   "options": [
+    "Orolbo‘yi oltin qumlarini qazib olish haqida",
+    "Buxoroga qarshi birgalikda urush boshlash haqida",
+    "Kichik juz qozoqlari va quyi qoraqalpoqlarni Rossiya fuqaroligiga qabul qilish haqida",
+    "Kaspiy-Volga savdo yo‘lini yopish haqida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1574-yilda Sibir xonligi hukmdori Kuchumxon qayerga elchilar yuborgan?",
+   "options": [
+    "Istanbulga (Sulton Murod III huzuriga)",
+    "Moskvaga (Pyotr I huzuriga)",
+    "Hindistonga (Akbarshoh huzuriga)",
+    "Buxoroga (Abdullaxon II huzuriga)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sirdaryo bo‘yi qoraqalpoqlari hukmdori kim edi?",
+   "options": [
+    "Kuchumxon",
+    "Mamanbiy",
+    "Eshmuhammadxon",
+    "Abulxayrxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kichik juz xoni kim edi?",
+   "options": [
+    "Kuchumxon",
+    "Eshmuhammadxon",
+    "Sherg‘ozixon",
+    "Abulxayrxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi elchilik maqsadida 'Orolbo‘yidagi oltin qumlarni qo‘lga kiritish' ko‘rsatilgan?",
+   "options": [
+    "Knyaz Aleksandr Bekovich-Cherkasskiy boshchiligidagi harbiy-elchilik qo‘shini",
+    "Mamanbiy elchiligi",
+    "Florio Beneveni elchiligi",
+    "Mulla Farrux elchiligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Imomqulixon XVII asrning birinchi yarmida Hindistonga yuborgan elchilikda noma bilan birga yana nima yuborgan?",
+   "options": [
+    "Oltin qumlar",
+    "Sovg‘alar",
+    "Harbiy qurol-yarog‘",
+    "Tibbiyot kitoblari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi elchilik maqsadida 'Buxoro oltini qayerdan va qancha olinishini aniqlash' vazifasi qo‘yilgan?",
+   "options": [
+    "Xiva xonligi elchilari (XVI–XIX asrlar)",
+    "Usmonli sultoni Ahmad II elchisi (1691-yil)",
+    "Akbarshoh elchilari (1586-yil)",
+    "Rossiya hukumati / Pyotr I elchilari (XVII–XVIII asr boshlari)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XVIII asr oxirida Amir Shohmurod Istanbulga (Usmonli sultonligiga) yuborgan elchilar orqali nimalarni so‘ragan?",
+   "options": [
+    "50 ming oltin rubl miqdorida qarz",
+    "Qurol-yarog‘, ustalar, tog‘-kon, metallurgiya va tibbiyotga oid kitoblar",
+    "Qalmiqlarga qarshi 12 minglik qo‘shin",
+    "Sayyid va shayxlardan iborat ulamolar guruhi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpoqlar vakili Mamanbiy boshchiligidagi elchilar kimdan yorliq olishni maqsad qilgan?",
+   "options": [
+    "Buxoro amiridan",
+    "Usmonli sultonidan",
+    "Rossiya hukumatidan (Peterburgdan)",
+    "Xiva xonidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aka-uka Pazuxinlar, Ivan Xoxlov va Muhammad Yusuf Qosimov qaysi davlat elchilari bo‘lgan?",
+   "options": [
+    "Boburiylar imperiyasi",
+    "Usmonli sultonligi",
+    "Xiva xonligi",
+    "Rossiya hukumati / Pyotr I"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abdullaxon II Mir Quraysh boshchiligidagi elchilarni Hindistonga qachon yuborgan?",
+   "options": [
+    "XVI asrning ikkinchi yarmi (1580-yillar)",
+    "1640-yilda",
+    "1574-yilda",
+    "XVII asrning birinchi yarmi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi hukmdorlardan qaysi biri 1574-yilda Abdullaxon II huzuriga elchi yuborgan?",
+   "options": [
+    "Eshmuhammadxon (Sirdaryo bo‘yi qoraqalpoqlari)",
+    "Kuchumxon (Sibir xonligi)",
+    "Abulxayrxon (Kichik juz)",
+    "Sherg‘ozixon (Xiva xonligi)"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Shohmurod usmonlilardan qaysi sohalarga oid kitoblar so‘ragan?",
+   "options": [
+    "Huquqshunoslik va mantiqqa oid",
+    "Me’morchilik, naqqoshlik va musiqaga oid",
+    "Tog‘-kon, metallurgiya va tibbiyotga oid",
+    "Astronomiya, geografiya va tarixga oid"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1714–1717-yillarda Rossiya harbiy-elchilik qo‘shini Xivaga qaysi xon davrida kelgan?",
+   "options": [
+    "Kuchumxon",
+    "Sherg‘ozixon",
+    "Abulxayrxon",
+    "Subhonqulixon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sibir xoni Kuchumxon Abdullaxon II dan nimani so‘rab murojaatnoma yuborgan?",
+   "options": [
+    "Qalmiqlarga qarshi 12 amir boshchiligida qo‘shin yuborishni",
+    "Sibir xonligida islom dinini tarqatish uchun sayyid-u shayxlardan yuborishni",
+    "Qurol-yarog‘ va metallurgiya kitoblari yuborishni",
+    "Buxoroda madrasa qurish uchun mablag‘ ajratishni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "1586-yil — Florio Beneveni",
+    "1714–1717-yillar — Knyaz Aleksandr Bekovich-Cherkasskiy",
+    "1721–1725-yillar — Hakim Humom va Sadr Jahon",
+    "1691-yil — Olamgir Mehmed Sayidog‘"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sulton Murod III huzuriga noma orqali elchilar yuborgan Shayboniy shahzodasi kim?",
+   "options": [
+    "Imomqulixon",
+    "Abdullaxon II",
+    "Abdulmo‘minxon",
+    "Kuchumxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Usmonli elchisi Olamgir Mehmed Sayidog‘ Buxoroga qachon kelgan?",
+   "options": [
+    "1721-yilda",
+    "1586-yilda",
+    "1776-yildagi rus-turk munosabatlari keskinlashgan davrda",
+    "1691-yilda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pyotr I tomonidan Buxoroga yuborilgan rus elchilarining vazifalaridan biri nima edi?",
+   "options": [
+    "Qalmiqlarga qarshi Buxorodan yordam so‘rash",
+    "Buxoroda madrasa qurish uchun xayriya tarqatish",
+    "Islom dinini tarqatuvchi ulamolarni taklif qilish",
+    "Buxoro oltini qayerdan va qancha olinishini aniqlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Akbarshoh Hakim Humom va Sadr Jahon boshchiligidagi elchilarni Buxoroga nechanchi yilda yuborgan?",
+   "options": [
+    "1586-yilda",
+    "1574-yilda",
+    "1657-yilda",
+    "1580-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rustambiy va Muhammad Sharif qaysi Buxoro xoni tomonidan Hindistonga yuborilgan?",
+   "options": [
+    "Imomqulixon",
+    "Abdulazizxon",
+    "Subhonqulixon",
+    "Abdullaxon II"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abdulmo‘minxon Usmonli sultonligiga qaysi sulton huzuriga elchilar yuborgan?",
+   "options": [
+    "Sulton Murod III",
+    "Sulton Sulaymon",
+    "Sulton Ahmad II",
+    "Sulton Salim II"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XVI–XIX asrlar davomida Xiva xonligi (Qo‘ng‘irotlar sulolasi) qayerga elchilik guruhlari yuborgan?",
+   "options": [
+    "Yaponiya, Koreya va Mongoliyaga",
+    "Faqat Xitoy va Sibir xonligiga",
+    "Angliya, Fransiya va Germaniyaga",
+    "Rossiya, Eron (Qojarlar), Hindiston va Usmonli sultonligiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1586-yilda Akbarshoh tomonidan yuborilgan elchilar Buxoroga qaysi hukmdor huzuriga kelgan?",
+   "options": [
+    "Abdulazizxon",
+    "Subhonqulixon",
+    "Imomqulixon",
+    "Abdullaxon II"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1691-yilda Subhonqulixon huzuriga elchi yuborgan Usmonli sultoni kim edi?",
+   "options": [
+    "Sulton Ahmad II",
+    "Sulton Salim III",
+    "Sulton Mahmud I",
+    "Sulton Murod III"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qoraqalpoqlar vakili Mamanbiy boshchiligidagi elchilar qayerga yuborilgan?",
+   "options": [
+    "Peterburgga (Rossiyaga)",
+    "Istanbulga (Usmonli sultonligiga)",
+    "Buxoroga (Ashtarxoniylar saroyiga)",
+    "Hindistonga (Boburiylar saroyiga)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi hukmdorlardan qaysi biri 1691-yilda Usmonli elchisi Mustafoni qabul qilgan?",
+   "options": [
+    "Subhonqulixon",
+    "Imomqulixon",
+    "Abdullaxon II",
+    "Sherg‘ozixon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi hukmdorlardan qaysi biri 1640-yilda Moskvaga elchi yuborgan?",
+   "options": [
+    "Subhonqulixon",
+    "Imomqulixon",
+    "Abdullaxon II",
+    "Abdulazizxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mulla Farrux elchiligi Moskvaga nechanchi yilda yuborilgan?",
+   "options": [
+    "1671-yilda",
+    "1657-yilda",
+    "1691-yilda",
+    "1640-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Imomqulixon 1640-yilda Moskvaga yuborgan nomasida Rossiyaning kimlarga qarshi kurashida yordam berishga tayyorligini bildirgan?",
+   "options": [
+    "Usmonlilarga qarshi kurashida",
+    "Qalmiqlarga qarshi kurashida",
+    "Qojarlarga qarshi kurashida",
+    "Safaviylarga qarshi kurashida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi hukmdorlardan qaysi biri 1657-yilda Hindistonga elchilar yuborgan?",
+   "options": [
+    "Amir Shohmurod",
+    "Kuchumxon",
+    "Imomqulixon",
+    "Abdulazizxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi elchilardan qaysi biri Buxorodan Moskvaga yuborilgan?",
+   "options": [
+    "Florio Beneveni",
+    "Mustafo",
+    "Ivan Xoxlov",
+    "Mulla Farrux"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1640-yilda Buxoro xoni Imomqulixon qayerga elchilar yuborgan?",
+   "options": [
+    "Hindistonga (Akbarshoh huzuriga)",
+    "Xivaga (Sherg‘ozixon huzuriga)",
+    "Istanbulga (Usmonli sultonligiga)",
+    "Moskvaga (Rus davlatiga)"
+   ],
+   "answer": 3
+  }
+ ]
+}

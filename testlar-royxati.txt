@@ -3481,3 +3481,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz tushxt-2  —  Tarix tushishi mumkin · Xalqaro tashkilotlar testi · 2-variant (23 ta)
 /quiz tushxt-3  —  Tarix tushishi mumkin · Xalqaro tashkilotlar testi · 3-variant (23 ta)
 /quiz tushxt-4  —  Tarix tushishi mumkin · Xalqaro tashkilotlar testi · 4-variant (23 ta)
+/quiz tushel-1  —  Tarix tushishi mumkin · O‘zbek elchiliklari (9-sinf) · 1-variant (33 ta)
+/quiz tushel-2  —  Tarix tushishi mumkin · O‘zbek elchiliklari (9-sinf) · 2-variant (33 ta)
+/quiz tushel-3  —  Tarix tushishi mumkin · O‘zbek elchiliklari (9-sinf) · 3-variant (33 ta)
