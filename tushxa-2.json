@@ -1,0 +1,336 @@
+{
+ "title": "Tarix tushishi mumkin · Xorazmning Amir Temur davlatiga qo‘shilishi · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nima uchun Sevinchbeka Temuriylar sulolasida alohida mavqega ega bo‘lgan?",
+   "options": [
+    "U Amir Temurning xon avlodidan bo‘lgan ilk kelini edi",
+    "U Amir Temur nomiga tanga zarb ettirgan edi",
+    "U 1388-yilgi yurishga boshchilik qilgan edi",
+    "U Xorazmning so‘nggi hukmdori edi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "So‘fiylar sulolasi vakillarining Xorazmda hukmronlik qilish ketma-ketligini toping.",
+   "options": [
+    "Husayn So‘fi → Sulaymon So‘fi → Yusuf So‘fi",
+    "Sulaymon So‘fi → Husayn So‘fi → Yusuf So‘fi",
+    "Yusuf So‘fi → Husayn So‘fi → Sulaymon So‘fi",
+    "Husayn So‘fi → Yusuf So‘fi → Sulaymon So‘fi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mo‘g‘ullar davrida Shimoliy Xorazm qaysi ulusga bo‘ysundirildi?",
+   "options": [
+    "Chig‘atoy ulusiga",
+    "Hulokular ulusiga",
+    "Jo‘chi ulusiga",
+    "O‘qtoy ulusiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xorazmning qaysi qismi mo‘g‘ullar davrida Chig‘atoy ulusiga qaragan?",
+   "options": [
+    "Janubiy Xorazm",
+    "Shimoliy Xorazm",
+    "Hech qaysi qismi",
+    "Butun Xorazm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mo‘g‘ullar davrida Xorazm nechta qismga bo‘lindi?",
+   "options": [
+    "Uch qismga",
+    "Ikki qismga",
+    "To‘rt qismga",
+    "Besh qismga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temurning Xorazmga birinchi yurishi nechanchi yilda bo‘lib o‘tdi?",
+   "options": [
+    "1371-yilda",
+    "1375-yilda",
+    "1388-yilda",
+    "1360-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muhammad Sulton Mirzo nechanchi yilda tug‘ilgan?",
+   "options": [
+    "1375-yilda",
+    "1403-yilda",
+    "1371-yilda",
+    "1388-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi hukmdorlardan qaysi biri So‘fiylar sulolasiga mansub EMAS?",
+   "options": [
+    "Husayn So‘fi",
+    "Sulaymon So‘fi",
+    "To‘xtamishxon",
+    "Yusuf So‘fi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1371-yilgi birinchi yurishda Amir Temur qaysi shaharni egallagan, ammo Gurganjga kirmagan?",
+   "options": [
+    "Xiva shahrini",
+    "Urganch shahrini",
+    "Buxoro shahrini",
+    "Kat shahrini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi elchilardan qaysi biri Amir Temur tomonidan Gurganjga yuborilgan?",
+   "options": [
+    "Alafa tavochi va Jaloliddin Keshiy",
+    "Husayn So‘fi va Yusuf So‘fi",
+    "Sulaymon So‘fi va To‘xtamishxon",
+    "Jahongir Mirzo va Pirmuhammad Mirzo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1388-yilgi beshinchi yurish davomida Amir Temur qaysi shaharni egalladi?",
+   "options": [
+    "Saroy-Botuni",
+    "Gurganjni",
+    "Faqat Xivani",
+    "Faqat Katni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temurning Gurganjga yuborgan birinchi elchisi kim edi?",
+   "options": [
+    "Jaloliddin Keshiy",
+    "Pirmuhammad Mirzo",
+    "Alafa tavochi",
+    "Yusuf So‘fi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1388-yilda Xorazm hokimi Sulaymon So‘fi kimga tayanib Amir Temur davlati chegara yerlariga hujum qildi?",
+   "options": [
+    "Oltin O‘rda xoni O‘zbekxonga",
+    "Jaloliddin Keshiyga",
+    "Oltin O‘rda xoni To‘xtamishxonga",
+    "Akasi Husayn So‘figa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "So‘fiylar sulolasiga nechanchi yilda barham berildi?",
+   "options": [
+    "1388-yilda",
+    "1371-yilda",
+    "1403-yilda",
+    "1375-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur Alafa tavochini tinchlik nishonasi sifatida qayerga yubordi?",
+   "options": [
+    "Gurganjga",
+    "Buxoroga",
+    "Katga",
+    "Xivaga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sevinchbeka kimning qizi va kimning nabirasi (ona tomonidan) edi?",
+   "options": [
+    "O‘zbekxonning qizi, Yusuf So‘fining nabirasi",
+    "Yusuf So‘fining qizi, O‘zbekxonning nabirasi",
+    "Sulaymon So‘fining qizi, Jo‘chixonning nabirasi",
+    "Husayn So‘fining qizi, To‘xtamishxonning nabirasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazm necha marta Amir Temurning harbiy yurishlariga duch keldi?",
+   "options": [
+    "5 marta",
+    "4 marta",
+    "3 marta",
+    "2 marta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sevinchbeka kimning qizi edi?",
+   "options": [
+    "Sulaymon So‘fining",
+    "Yusuf So‘fining",
+    "To‘xtamishxonning",
+    "Husayn So‘fining"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1371-yilda Xorazmda qaysi hukmdor vafot etdi?",
+   "options": [
+    "Yusuf So‘fi",
+    "Jahongir Mirzo",
+    "Husayn So‘fi",
+    "Sulaymon So‘fi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur Xorazmga yurish boshlashda qanday huquqiy-tarixiy asosga tayangan?",
+   "options": [
+    "Janubiy Xorazmni Chig‘atoy ulusining ajralmas qismi deb hisoblagan",
+    "O‘zbekxonning vasiyatiga tayangan",
+    "Shimoliy Xorazmni Jo‘chi ulusidan sotib olgan",
+    "To‘xtamishxonning ruxsatini olgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temurning Xorazmga ikkinchi yurishiga nima sabab bo‘ldi?",
+   "options": [
+    "Alafa tavochi zindonga tashlandi",
+    "Yusuf So‘fi yarash shartlarini buzib, Amir Temur qaytganidan keyin Katni bosib oldi",
+    "Sevinchbekani turmushga berishdan bosh tortildi",
+    "Sulaymon So‘fi To‘xtamishxon bilan birlashdi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1388-yilda Gurganj egallangach, qamalda vayron bo‘lgan hududlar bo‘yicha qanday topshiriq berildi?",
+   "options": [
+    "Hududlarni yaylovga aylantirish topshirildi",
+    "Aholini boshqa viloyatlarga tarqatish buyurildi",
+    "Vayron bo‘lgan hududlarni tiklash va obodonlashtirish topshirildi",
+    "Shahar devorlarini butunlay buzib tashlash buyurildi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "Husayn So‘fi — Xonzoda begim",
+    "Jaloliddin Keshiy — birinchi elchi",
+    "Sevinchbeka — Xonzoda begim",
+    "Alafa tavochi — zindonga tashlangan ikkinchi elchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Husayn So‘fi Amir Temurning tinchlik taklifiga qanday javob berdi?",
+   "options": [
+    "«Men mamlakatni qilich bilan olganman, shuning uchun ham uni faqat qilich bilan olish mumkin»",
+    "«Sulh shartlarini so‘zsiz qabul qilaman»",
+    "«Janubiy Xorazmni darhol topshiraman»",
+    "«Oltin O‘rda xoni bilan maslahatlashaman»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temurning uchinchi va to‘rtinchi yurishlaridan so‘ng Yusuf So‘fi qanday yo‘l tutdi?",
+   "options": [
+    "To‘xtamishxon bilan birlashdi",
+    "Zindonga tashlandi",
+    "Mamlakatni tashlab qochdi",
+    "Yana tinchlik sulhini imzoladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi yurishdan keyin Janubiy Xorazm Amir Temur davlati tarkibiga qo‘shib olindi?",
+   "options": [
+    "Birinchi yurishdan keyin",
+    "Ikkinchi yurishdan keyin",
+    "Uchinchi yurishdan keyin",
+    "Beshinchi yurishdan keyin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gurganj qal’asida vafot etgan Xorazm hukmdori kim?",
+   "options": [
+    "Sulaymon So‘fi",
+    "O‘zbekxon",
+    "Husayn So‘fi",
+    "Yusuf So‘fi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xorazmning qaysi qismi mo‘g‘ullar davrida Jo‘chi ulusiga qaragan?",
+   "options": [
+    "Janubiy Xorazm",
+    "Faqat Xiva vohasi",
+    "Faqat Kat qal’asi",
+    "Shimoliy Xorazm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1388-yilgi qamalda vayron bo‘lgan Xorazm hududlari bo‘yicha Amir Temur qanday qaror qabul qildi?",
+   "options": [
+    "Xorazmni Oltin O‘rdaga berib yubordi",
+    "Aholini Kat qal’asiga ko‘chirdi",
+    "Xorazmda shahar qurishni taqiqladi",
+    "Hududlarni tiklash va obodonlashtirishni topshirdi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur Janubiy Xorazmni qaysi ulusning ajralmas qismi deb hisoblab, uni o‘z davlatiga qo‘shib olishga intildi?",
+   "options": [
+    "Oltin O‘rdaning",
+    "Mo‘g‘ulistonning",
+    "Jo‘chi ulusining",
+    "Chig‘atoy ulusining"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur Kat shahrini egallagach, Husayn So‘fi qanday yo‘l tutdi?",
+   "options": [
+    "Gurganj darvozalarini ochib berdi",
+    "Akasi Yusuf So‘fini elchi qilib yubordi",
+    "Darhol Oltin O‘rdaga qochib ketdi",
+    "Avval yarashishga rozi bo‘ldi, ammo keyin unga qarshi chiqdi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Husayn So‘fi vafotidan so‘ng uning o‘rniga kim Xorazm hokimi bo‘ldi?",
+   "options": [
+    "O‘g‘li Sulaymon So‘fi",
+    "Ukasi Jahongir Mirzo",
+    "Ukasi Yusuf So‘fi",
+    "To‘xtamishxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1388-yilda Xorazmda Amir Temur hokimiyati o‘rnatilganligining ramzi sifatida nimalar qilindi?",
+   "options": [
+    "Amir Temur nomiga xutba o‘qildi va tangalar zarb etildi",
+    "Yangi poytaxt qurildi",
+    "Oltin O‘rda bilan savdo to‘xtatildi",
+    "Barcha shaharlar aholisi Samarqandga ko‘chirildi"
+   ],
+   "answer": 0
+  }
+ ]
+}

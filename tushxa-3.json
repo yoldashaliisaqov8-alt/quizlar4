@@ -1,0 +1,336 @@
+{
+ "title": "Tarix tushishi mumkin · Xorazmning Amir Temur davlatiga qo‘shilishi · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Xorazmning yangi hokimi Sulaymon So‘fi kim bilan birlashib, chegara yerlarga hujum qildi?",
+   "options": [
+    "Mo‘g‘uliston xoni bilan",
+    "Chig‘atoy ulusi xoni bilan",
+    "Eron hukmdori bilan",
+    "Oltin O‘rda xoni To‘xtamishxon bilan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temurning Xorazmga beshinchi yurishi nechanchi yilda amalga oshirildi?",
+   "options": [
+    "1375-yilda",
+    "1388-yilda",
+    "1403-yilda",
+    "1371-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temurning Xorazmga nechanchi yurishi natijasida Janubiy Xorazm Amir Temur davlati tarkibiga kirdi?",
+   "options": [
+    "Ikkinchi yurishi",
+    "Birinchi yurishi",
+    "Beshinchi yurishi",
+    "Uchinchi yurishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yusuf So‘fi Husayn So‘figa kim bo‘lgan?",
+   "options": [
+    "Jiyani",
+    "Ukasi",
+    "O‘g‘li",
+    "Amakisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Husayn So‘fi qaysi davlatdagi g‘alayonlardan foydalanib, shimoliy Xorazmda mustaqil bo‘ldi?",
+   "options": [
+    "Eron (Hulokular) davlatidagi",
+    "Oltin O‘rdadagi",
+    "Movarounnahrdagi",
+    "Chig‘atoy ulusidagi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi yurishdan keyin butun Xorazm (jumladan, Gurganj) Amir Temur davlatiga qo‘shib olindi va So‘fiylar sulolasiga barham berildi?",
+   "options": [
+    "To‘rtinchi yurishdan keyin",
+    "Uchinchi yurishdan keyin",
+    "Ikkinchi yurishdan keyin",
+    "Beshinchi yurishdan keyin (1388-yil)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi shahar mo‘g‘ullar davrida Shimoliy Xorazmning markazi bo‘lgan?",
+   "options": [
+    "Xiva",
+    "Buxoro",
+    "Kat qal’asi",
+    "Urganch"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sevinchbekaning bobosi (onasi tomonidan) bo‘lgan Oltin O‘rda hukmdori kim edi?",
+   "options": [
+    "Berka",
+    "Botuxon",
+    "O‘zbekxon",
+    "To‘xtamishxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Husayn So‘fi Janubiy Xorazmni birlashtirish uchun qaysi shaharlarni egallagan?",
+   "options": [
+    "Kat va Xivani",
+    "Termiz va Balxni",
+    "Urganch va Gurganjni",
+    "Samarqand va Buxoroni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xronologik ketma-ketlikni toping: 1) Amir Temurning birinchi yurishi; 2) Muhammad Sulton Mirzoning tug‘ilishi; 3) Amir Temurning beshinchi yurishi.",
+   "options": [
+    "1, 3, 2",
+    "1, 2, 3",
+    "2, 1, 3",
+    "3, 2, 1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temurning Xorazmga uchinchi va to‘rtinchi yurishlari kimning harakatlari sababli amalga oshirildi?",
+   "options": [
+    "Sulaymon So‘fining",
+    "Yusuf So‘fining",
+    "Husayn So‘fining",
+    "To‘xtamishxonning"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pirmuhammad Mirzo Muhammad Sulton Mirzoga kim bo‘lgan?",
+   "options": [
+    "Ukasi",
+    "O‘g‘li",
+    "Akasi",
+    "Amakisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sevinchbekaning onasi kimning qizi bo‘lgan?",
+   "options": [
+    "Oltin O‘rda hukmdori O‘zbekxonning",
+    "Chig‘atoy ulusi xonining",
+    "Husayn So‘fining",
+    "Eron shohining"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1388-yilda Xorazmda kimning nomiga xutba o‘qildi va tangalar zarb etildi?",
+   "options": [
+    "Muhammad Sulton Mirzo nomiga",
+    "Jahongir Mirzo nomiga",
+    "Pirmuhammad Mirzo nomiga",
+    "Amir Temur nomiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri to‘g‘ri moslashtirilgan?",
+   "options": [
+    "1371-yil — Amir Temurning Xorazmga birinchi yurishi",
+    "1388-yil — Muhammad Sulton Mirzoning tug‘ilishi",
+    "1403-yil — So‘fiylar sulolasiga barham berilishi",
+    "1375-yil — Amir Temurning Xorazmga beshinchi yurishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yusuf So‘fining qizi Sevinchbeka Amir Temurning qaysi o‘g‘liga turmushga berildi?",
+   "options": [
+    "Umarshayx Mirzoga",
+    "Katta o‘g‘li Jahongir Mirzoga",
+    "Shohrux Mirzoga",
+    "Mironshoh Mirzoga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jahongir Mirzo Amir Temurning nechanchi (qaysi) o‘g‘li edi?",
+   "options": [
+    "Kenja o‘g‘li",
+    "Uchinchi o‘g‘li",
+    "Katta o‘g‘li",
+    "Ikkinchi o‘g‘li"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sulaymon So‘fi bilan birlashib, Amir Temur davlatining chegara yerlariga hujum qilgan Oltin O‘rda xoni kim edi?",
+   "options": [
+    "O‘zbekxon",
+    "Mamay",
+    "Jo‘chixon",
+    "To‘xtamishxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yusuf So‘fining qaysi harakatlari Amir Temurning uchinchi va to‘rtinchi yurishlariga sabab bo‘ldi?",
+   "options": [
+    "Sulh shartlarini buzishi va chegaradosh yerlarga yurishlari",
+    "Jaloliddin Keshiyni zindonga tashlashi",
+    "Gurganj tangalarini zarb etishi",
+    "Xonzoda begimni qaytarib olishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur kimni tinchlik nishonasi sifatida Gurganjga elchi qilib yubordi?",
+   "options": [
+    "Jaloliddin Keshiyni",
+    "Alafa tavochini",
+    "Jahongir Mirzoni",
+    "Pirmuhammad Mirzoni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nima sababdan Sevinchbeka ‘Xonzoda begim‘ deb atalgan?",
+   "options": [
+    "Pirmuhammad Mirzoning onasi bo‘lgani uchun",
+    "Temurning xon avlodidan bo‘lgan ilk kelini bo‘lgani uchun",
+    "1388-yilgi sulhni tuzgani uchun",
+    "Kat shahri hokimi bo‘lgani uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur ikkinchi yurishni boshlagach, Yusuf So‘fi nima qildi?",
+   "options": [
+    "Tavba qilib, sulh shartlarini bajarishga va’da berdi",
+    "Oltin O‘rdaga qochib ketdi",
+    "Gurganjda qattiq qarshilik ko‘rsatib halok bo‘ldi",
+    "To‘xtamishxonni yordamga chaqirdi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temurning Gurganjga yuborgan ikkinchi elchisi kim edi?",
+   "options": [
+    "Jaloliddin Keshiy",
+    "Sulaymon So‘fi",
+    "Alafa tavochi",
+    "Muhammad Sulton"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi shaxslardan qaysi biri Amir Temurning elchisi sifatida Gurganjga borgan?",
+   "options": [
+    "To‘xtamishxon",
+    "Alafa tavochi",
+    "O‘zbekxon",
+    "Sulaymon So‘fi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sevinchbeka Temuriylar saroyida qanday nom bilan atalgan?",
+   "options": [
+    "Gavharshodbegim",
+    "Ulug‘begim",
+    "Xonzoda begim",
+    "Saroymulkxonim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1388-yilgi beshinchi yurish arafasida Xorazmning yangi hokimi kim edi?",
+   "options": [
+    "Husayn So‘fi",
+    "Sulaymon So‘fi",
+    "Yusuf So‘fi",
+    "Muhammad Sulton Mirzo"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turon taxtiga Muhammad Sulton Mirzodan keyin voris etib belgilangan Pirmuhammad Mirzo kimning o‘g‘li edi?",
+   "options": [
+    "Shohruxning",
+    "Jahongir Mirzoning",
+    "Mironshohning",
+    "Umarshayxning"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1371-yilda zindonga tashlangan elchi Jaloliddin Keshiyni kim yuborgan edi?",
+   "options": [
+    "Husayn So‘fi",
+    "Amir Temur",
+    "To‘xtamishxon",
+    "Yusuf So‘fi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur birinchi yurishdan qaytganidan keyin Yusuf So‘fi qaysi shaharni bosib oldi?",
+   "options": [
+    "Buxoroni",
+    "Termizni",
+    "Katni",
+    "Samarqandni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temurning ikkinchi elchisi Jaloliddin Keshiyning taqdiri qanday kechdi?",
+   "options": [
+    "Sovg‘alar bilan qaytarildi",
+    "Oltin O‘rdaga yuborildi",
+    "Kat hokimi etib tayinlandi",
+    "Zindonga tashlandi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jahongir Mirzo va Sevinchbeka nikohidan kim tug‘ildi?",
+   "options": [
+    "Mirzo Ulug‘bek",
+    "Muhammad Sulton Mirzo",
+    "Pirmuhammad Mirzo",
+    "Xalil Sulton"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muhammad Sulton Mirzoning yashagan yillarini aniqlang.",
+   "options": [
+    "1371–1388-yillar",
+    "1360–1403-yillar",
+    "1388–1405-yillar",
+    "1375–1403-yillar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur yurishdan qaytganidan keyin yarash shartlarini buzib, Katni qayta bosib olgan hukmdor kim?",
+   "options": [
+    "Husayn So‘fi",
+    "Sulaymon So‘fi",
+    "Yusuf So‘fi",
+    "To‘xtamishxon"
+   ],
+   "answer": 2
+  }
+ ]
+}
