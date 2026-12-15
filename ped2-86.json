@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 86-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Bilim",
+    "Ko’nikma",
+    "Ta’lim",
+    "Ma’lumot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'lim jarayonini barcha ishtirokchilari bn 𝐬𝐚𝐦𝐢𝐦𝐢𝐲 muloqotda bo'lish, ularni tinglay olish, ularga ijobiy ta'sir ko'rsata olish pedagogning qanday kompitentligiga xos?",
+   "options": [
+    "Metodik kompitentlik",
+    "Psixologik kompitentlik",
+    "Kommunikativ kompitentlik",
+    "Shaxsiy kompitentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qitish maqsadini amalga oshirish bo'yicha pedogogning tartiblangan faoliyati nima ?",
+   "options": [
+    "O'rgatish",
+    "O'qitish",
+    "Ta'lim",
+    "O'rganish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "...- o'rganilayotgan obyekt, hodisa va jarayonlarni modellashtirish asosida o'quvchining bilishga bo'lgan qiziqishi va faollik darajasini rag'batlantiruvchi o'quv faoliyat turi.",
+   "options": [
+    "Tushuntirish",
+    "Amaliy metod",
+    "Hikoya",
+    "Didaktik o'yin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik jarayonning harakat vositasini aniqlang.",
+   "options": [
+    "Pedagog kirishuvchanligi",
+    "O'qituvchining faoliyati",
+    "O'qituvchining dars o'tish uslubi",
+    "O'qituvchining didaktik metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston Respublikasi Konstitutsiyasining nechanchi bobbi oilaga bagishlangan.",
+   "options": [
+    "5- bob",
+    "4 -bob",
+    "6 -bob",
+    "2 –bob"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Texnologiyalashtirish nima?",
+   "options": [
+    "Ta’lim evolyutsiyasining vazifalar davri",
+    "Ta’lim evolyutsiyasini amalga oshirish",
+    "Ob’ektiv jarayonida",
+    "Ob’ektiv jarayon bo’lib, ta’lim evolyutsiyasining yangi vazifalarini sifatli hal qilish uchun ....."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuqoridagi fikr muallifi kim?",
+   "options": [
+    "Yusuf Xos Hojib",
+    "Alisher Navoiy",
+    "Lutfiy",
+    "Abdurahmon Jomiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuqorida baholashning qaysi turiga ta’rif berilgan?",
+   "options": [
+    "Summtiv",
+    "Joriy nazoarat",
+    "Formativ",
+    "Diagnostik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Illyustratsiya, demonsratsiya ta'lim metodlarining qaysi turiga kiradi?",
+   "options": [
+    "Suhbat",
+    "Labaratoriya",
+    "Amaliy",
+    "Ko'rgazmali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "15.O'quv rejasi o'qitish faoliyatining tarkibiga kiradi.",
+   "options": [
+    "Yo'q",
+    "Xa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim jarayonida ta'limiy-ijtimoiy siyosatini amalga oshirish darajasini ifodalaydi. Mamlakat,mintaqa, ôquv muassalariga xos yaxlit talim jarayonni qamrab oladi.Bu pedagogik texnologiyaning qaysi turiga kiradi",
+   "options": [
+    "Mikrotexnologiya",
+    "Makrotexnologiya",
+    "Metatexnologiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Individdagi aqliy qobiliyatlarning nisbatan mukammal tuzilishi qanday ataladi?",
+   "options": [
+    "Zehn",
+    "Intelekt",
+    "talant",
+    "Daholik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "42. Qaysi talim turi?",
+   "options": [
+    "Мустақил таълим",
+    "Модул таълими",
+    "Муаммоли таълим"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi har qanday yangilikni dadil o'zlashtira oladi va targ'ib qila oladi. Qaysi\nijodkorlik turi namoyon bo‘lmoqda?",
+   "options": [
+    "Intelektual",
+    "Kreativ",
+    "Mahsuldor",
+    "Evristik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "qaysi hujjat umumiy o‘rta ta’lim muassasalarining dars jadvalini\nishlab chiqish uchun asos hisoblanadi?",
+   "options": [
+    "DTS",
+    "malaka talablari",
+    "Tayanch o'quv reja",
+    "O'quv dasturi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi darsda uchburchak va to‘rtburchak shaklidagi qog‘ozni qirqib, o‘quvchilarga ularning xossalarini amaliy ko‘rsatib berdi va tushuntirdi. Ustoz qaysi o‘qitish metodidan foydalandi?",
+   "options": [
+    "Amaliy",
+    "Tasvir",
+    "Tushuntirish",
+    "Namoyish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "4.Masofadan o’qitishning tarkibiy belgilari?",
+   "options": [
+    "kommunikatsiya- o’qituvchi-o’quvchi",
+    "o’qituvchi-kommunikatsiya-o’quvchi",
+    "o’qituvchi-o’quvchi-kommunikatsiya",
+    "o’quvchi-o’qituvchi-kommunikatsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu fikrlar muallifi kim?",
+   "options": [
+    "P.Rashchenko",
+    "K.Zaripov",
+    "Adolf Disterverg",
+    "Malla Ochilov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedogogning shaxs va mutaxassis sifatida muayyan xulq-atvor,odob, muomala,xatti-xarakat, ko'nikma malakalarni o'zlashtirish darajasi nima deyiladi?",
+   "options": [
+    "1,2,3,4",
+    "2,3,5,6",
+    "1,3,4,5",
+    "2,3,4,5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moslashtiring",
+   "options": [
+    "1b, 2a, 3d",
+    "1a, 2b, 3c",
+    "1b, 2a, 3c",
+    "1a, 2b, 3d"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ". Pedagog jamoada o’z mustaqil fikriga egaligi bilan ajralib turadi. Berilgan topshiriqlarni o’z vaqtida bajaradi. Unga berilgan topshiriqlar yangi g’oyalarga boyligi bilan ajralib turadi. Bu pedagogda qanday qobiliyat turi shakllangan?",
+   "options": [
+    "Komunikativ",
+    "Konstruktiv",
+    "Perseptiv",
+    "Kreativ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "15. — kasbiy mahorat darajasi yoki pog‘onasi kasbiy talablarning muayyan pog‘onasiga muvofiqligi darajasi;",
+   "options": [
+    "B. Kollej",
+    "C. Kvalifikatsiya",
+    "A. Kasb"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“... – muayyan, aniq maqsad hamda ijtimoiy-tarixiy tajriba asosida yosh avlodni har tomonlama o’stirish, uning ongi, xulq atvori va dunyo-qarashini tarkib toptirish jarayoni”. Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Bilim.",
+    "Ko’nikma.",
+    "Ta’lim.",
+    "Tarbiya."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars maqsadining asosiy tarkibiy qismlari?",
+   "options": [
+    "Oʻtilgan oʻquv materialini oʻquvchi xotirasida qoldirish",
+    "Taʼlim va tarbiya",
+    "Olgan bilimlarni amalda sinash",
+    "Bilim berish, malaka va koʻnikma bilan qurollantirish ,tarbiyalash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "12.Pedagogikaga oid adabiyotlarda mustaqil ishlarning qaysi turlari qayd qilingan?",
+   "options": [
+    "Ilmiylik va ijodiy tadqiqot",
+    "Shaxsiy va kasbiy",
+    "g’oyaviy, nazariy saviyasini oshirish, kasbiy mahorati va madaniyatini shakllantirish",
+    "Namunalar bo’yicha mustaqil ishlar: rekonstruktiv-variantiv, evristik, ijodiy tadqiqot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogning kasbiy jarayonini samarali tashkil etishga yônaltirilgan yaratuvchanlik faoliyatiga nima deyiladi?",
+   "options": [
+    "Pedagogik ijod",
+    "Pedagogik nizo",
+    "Pedagogik tajriba"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi metod ko'rsatmalar o'rganilayotgan obyektning subyekti va chizma yordamida kuzatiladi ?",
+   "options": [
+    "Tasvir metodi",
+    "Namoyish metodi",
+    "Amaliy metodi",
+    "Seminar metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "39, PISA 2022 tadqigotida O*zbekiston nechinchi o`rinni egalladi?",
+   "options": [
+    "B) 10-o`rin",
+    "D) 1-o`rin",
+    "A) 40-50 oraligida",
+    "C) 60-orin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Assalomu alaykum ustozlar bu savollar menejrlik kurslaridagi savollarga o'xshaydimi",
+   "options": [
+    "Harakat komleksi",
+    "Yuz ifodasini òqish",
+    "Fikrlarni sòzsiz muskullar orqali bayon etish"
+   ],
+   "answer": 2
+  }
+ ]
+}

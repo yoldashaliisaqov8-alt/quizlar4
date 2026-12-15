@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 31-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogning kreativlik sifatlarini aniqlovchi mezonlar nechta ?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1) O’quvchilarning bilimini baholash natijasida olingan ma’lumotlarni inobatga olgan holda rejalarni muvofiqlashtirish o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub zarur ko'nikmalar hisoblanadi?",
+   "options": [
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish",
+    "Ta’lim samaradorligini ta’minlash",
+    "O’quv jarayonini rejalashtirish",
+    "Ta’lim va tarbiya jarayonini boshqarish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Axborot modellashtirish metodlariga ega bo‘lgan o‘qituvchi o‘quvchilarni qanday faoliyatga jalb eta oladi?",
+   "options": [
+    "Diqqatni jamlash va anglash faoliyatiga",
+    "Murakkab dasturlar yaratish faoliyatiga",
+    "Tadqiqot va izlanish faoliyatiga",
+    "Nazorat va baholash faoliyatiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-onalar yig'ilishda o'qituvchi bir onaga bolasi ustidan shikoyat qildi natijada ota-ona va oʻqituvchi orasida nizonkelib chiqdi jahli chiqqan ota-ona bolasini boshqa maktabga olib ketdi. O'qituvchi xatosini tushunib yetdi.Refleksiya turi",
+   "options": [
+    "Ijtimoiy refleksiya",
+    "Relaksatsiya",
+    "Shaxsiy refeksiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bilm olishning asosiy manbai bo'yicha o‘qitish metodlariga qaysilar kiradi",
+   "options": [
+    "Og'zaki, ko'rgazmal, amaliy",
+    "Induktiv",
+    "Ta'lim metodlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har tomonlama rivojlangan barkamol shaxsni rivojlantirish, unda dunyoqarash va yuksak ahloqiy sifatlarni tarbiyalash masalasini o'rganadi ?",
+   "options": [
+    "Pedagogika fani nazariyasi",
+    "Pedagogning tarbiyalanganlik darajasi",
+    "Pedagogika fani predmeti",
+    "Pedagogik muloqot jarayoni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moslashtiring\n1. Induksiya\n2 .Deduksiya\n3. Anologiya\na) xususiydan umumiygaga qarab turish xususiy xulosalardan umumiy xulosalar chiqarish\nb) Umumiydan xususiy xulosalar chiqarish\nc) xususiy xulosalardan xususiy xulosalar chiqarish",
+   "options": [
+    "1-a,2-b,3-c",
+    "1-a,2-c, 3-b",
+    "1-c,2-b,3-a",
+    "1-b,2-a, 3-c"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oila psixologiyasi fanining maqsadi",
+   "options": [
+    "Individual farklarni",
+    "Metod va metodologiyalarni",
+    "Oila jamiyat bugini",
+    "Yoshlarni oilaviy xayotga tayyorlash va oilaga doir muhim bilimlarni berish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– muayyan harakat yoki faoliyatni bajarishning avtomatlashtirilgan shakli",
+   "options": [
+    "Bilim",
+    "Ko‘nikma",
+    "Kompetensiya",
+    "Malaka"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– pedagogning o‘quvchilar bilan turli\nfaoliyat shakllari bo‘yicha tashkil etiladigan muloqotda mavjud axloqiy tamoyillar hamda hulq-atvor qoidalarga rioya qilishi, ularga to‘g‘ri yondoshish malakalariga egaligi",
+   "options": [
+    "Pedagogik muloqot",
+    "Pedagogik takt",
+    "Pedagogik tajriba"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'z-o'zini tushunish nima degani?",
+   "options": [
+    "Barcha javoblar to'g'ri",
+    "O'zi haqida aniq ma'lumotlarga ega bo'lish",
+    "O'zi to'g'risida ijobiy ma'lumotlarni topish",
+    "O'zi to'g'risini shaxsiy fikirning atrofdagilar tomonidan berilayotgan bahoga mos kelishi b olindi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu ta'riflar qaysi o‘qitish metodiga tegishli?\nturli kolleksiya va ekspozitsiyalar orqali o‘quvchilarning qiziqishini oshiradi.",
+   "options": [
+    "Case study",
+    "Hamkorlikda o‘qitish",
+    "Qiziqishlar markazi",
+    "Colliqua"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quvchilarda mehnat ijtimoyi xulq va hayotiy tajriba kunikmalarini shakillantirish maqsadida qulaniladigan metod. Ushbu tarif tarbiyaning qaysi metodiga tegishli?",
+   "options": [
+    "Topshiriq",
+    "Tushintirish",
+    "Hikoya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsning o'zida kasbiy tajriba malaka va mahoratni takomillashtirish yo'lida aniq maqsad va puxta o'ylangan vazifalar asosida mustaqil ravishda harakatning yig'indisi nima deyiladi",
+   "options": [
+    "O'z-o'zini baholash",
+    "O'z-o'zini tahlil qilish",
+    "O'z-o'zini rivojlantirish",
+    "O'z-o'zini nazorat qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1.«Tizim» so’zining ma’nosi ko’rsatilgan qatorni belgilang?",
+   "options": [
+    "ijodiy yondashuv",
+    "gaplarni yozib, saqlab olish",
+    "o’quvchilarning bilish faoliyatini rivojlantirish",
+    "qismlardan tuzilgan, birikkan yaxlit narsa yoki hodisa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quydagi tarif qaysi mashģulot turiga tegishli?\nTa'lim jarayoni hamkorlikda kechadigan óqtuvchi va ôquvchilar ózaro faol ishtirok etadigan mashģulot hisoblanadi",
+   "options": [
+    "Interaktiv mashģulot",
+    "Individual mashģulot",
+    "Mustahkamlash mashģuloti",
+    "An'anaviy mashģulot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika mahortning komponentlari toʻliq berilgan qator",
+   "options": [
+    "Kasbiy bilim, kasbiy qobiliyat",
+    "Kasbiy bilim, shahsiy qobiliyat",
+    "Kasbiy bilim, kasbiy qobiliyat, pedagogik etika va pedagogik texnika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qobilyat turiga kiradi?\nO'qituvchining o'z hatti harakatlarini muvofiqlashtirish qobiliyati, harakat ohangini his qilgan\nholda yo'naltiradi, vaqtni harakat sur'ati bilan his qiladi, o'zi uchun maishiy qulayliklarni yarata\noladi, hayot marhamatlaridan rohatlanishni biladi.",
+   "options": [
+    "2-b; 1-a",
+    "1-c; 2-b",
+    "1-b; 2-c",
+    "1-a; 2-b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Integaratsiya bu..",
+   "options": [
+    "Inson tanasi tuzulishi ruhiyati xulqida biologik jarayonlar hamda atrof muhit tasirida o‘zgatishlar",
+    "Bola talim va rivojlanishidagi mazmun tarkibiy qismlari o‘rtasidagi bo‘liqlik",
+    "Mak.gacha yoshdagi bolalar qizishi iqtidori i dividual ruhiy xususuyatlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tushuntirish metodi qanday ta'riflanadi?",
+   "options": [
+    "O'quv materiali mazmunini isbot, tahlil, umumlashma, taqqoslash asosida bayon qilish",
+    "Savol-javob asosida bilim berish",
+    "Amaliy mashqlar bajarish",
+    "Faqat ko'rgazmali qurollar bilan ishlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Tajriba natijalarini tahlil qilib, olingan ma'lumotlar asosida xulosa chiqaring\" kabi topshiriq Bloom taksonomiyasining qaysi darajasiga mos keladi?",
+   "options": [
+    "tushunish",
+    "qo'llash",
+    "sintez",
+    "baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchini o'quvchilar bilan dars va darsdan tashqari jarayonlarda ijobiy muhit yarata olishi qaysi qobiliyat turiga mansub?",
+   "options": [
+    "kinestetik",
+    "muloqot qilish",
+    "eshitish va his qilish",
+    "voqealikni oldindan ko'ra olish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik nizoda yordam turlarini ko'rsating.\n1. Maslahat berish\n2. Tashxislash\n3. Axborotli yordam ko'rsatish\n4. Amaliy treninglar uyushtirish",
+   "options": [
+    "1.2.3",
+    "1.2.3.4",
+    "2.3",
+    "1.2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsning aniq bir estetik hodisaga munosabatini bildiruvchi aqliy harakati nima deb ataladi?\n1. Estetik ehtiyoj; 2. Estetik mulohaza;",
+   "options": [
+    "3, 4;",
+    "1, 2 ;",
+    "2",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muayyan óquv materiali bóyicha pedagog tomonidan óquvchiga bilimlarni uzatish,ta'limning aniq yónalishini belgilab beruvchi yetakchi ģoya nima deyiladi?",
+   "options": [
+    "Ta'lim maqsadi",
+    "Ta'lim metodi",
+    "Ta'lim texnologiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik jarayonning subyekti ?",
+   "options": [
+    "O'qituvchi",
+    "Pedagogik jamoa",
+    "Ota -onalar",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim yoki ma'naviy‐marifiy tadbirning asosiy kórsatkichlari va ularning texnologik tavsifini yorituvchi hujjatga nima deyadi",
+   "options": [
+    "Texnologik xarita",
+    "Texnologik tizim",
+    "Texnologik pasport"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "– bolalarni o‘qitish va tarbiyalash, ta’lim\nhamda tarbiya jarayonini tashkil etish asosida shaxsni har tomonlama kamol toptirishga doir tizimlangan ma’lumotlar yig‘indisi",
+   "options": [
+    "Pedagogik bilim",
+    "Pedagogik mahorat",
+    "Pedagogik muloqot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ginasiologiyaning lugʻaviy maʼnosi nima faoliyat logos",
+   "options": [
+    "Gnozis mohiyat -logos ta'limot",
+    "Gnozis faoliyat- logos tadqiqot",
+    "Gnozes qadriyat- logos ta'limot",
+    "Genozis bilish- logos ta'limot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "- oqitishning nimaga qaratilganligi, uning kuchlari kelgusida qay yosinda safarbar etilishi",
+   "options": [
+    "B.metod",
+    "C.maqsad",
+    "A.talim"
+   ],
+   "answer": 1
+  }
+ ]
+}

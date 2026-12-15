@@ -1,0 +1,295 @@
+{
+ "title": "Pedagogika 2 · 36-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Сейчас запущен тест «Didaktika nima». Пожалуйста, сначала остановите его: /stop",
+   "options": [
+    "Tizimlashtirilgan bilim",
+    "Koʻnikma va malaka",
+    "Ilmiy va uslubiy tajriba",
+    "Ta'lim va tarbiya natijasida hosil boʻladigan natija"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "PISA xalqaro dasturi 1-marotaba qachon qo'llanilgan?",
+   "options": [
+    "2018-yilda",
+    "2000-yilda",
+    "1997-yilda",
+    "2021-yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Dars jarayoniga zamonaviy axborot texnologiyalar integratsiyasini\nrejalashtirish quyidagilarning qaysi biriga taaluqli?",
+   "options": [
+    "Zarur Bilimlar",
+    "Zarur ko’nikmalar",
+    "Mehnat harakatlari",
+    "Boshqa tavsiflar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Kadrlar tayyorlash Milliy dasturi\" qachon qabul qilingan ?",
+   "options": [
+    "1997 - yil 29 -avgust",
+    "1996 - yil 29 -avgust"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tominidan ta'lim mazmuni vasifatiga nisbatan 𝐛𝐞𝐥𝐠𝐢𝐥𝐚𝐧𝐠𝐚𝐧 𝐭𝐚𝐥𝐚𝐛𝐥𝐚𝐫 majmui ?",
+   "options": [
+    "O'quv rejasi",
+    "O'quv dasturi",
+    "Yillik ish reja",
+    "Davlat Ta'lim Standarti"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Turkiston o'lkasida asosiy diniy-islomiy tarbiya muassasalari?",
+   "options": [
+    "Boshlangich diniy maktablar masjid,qorixona,madrasa,dalali xona va x.k",
+    "Qishloq maktablari,madrasalar,oqituvchi institutlari",
+    "Uy maktablari ,qorixonalar, universitit",
+    "Masjid,litsiy,internat maktablari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-onalarni ta’lim jarayonida ishtirok etishga jalb etish uchun o’qituvchi qanday zarur bilimlarga ega bo’lishi lozim?\n1. Samarali ijtimoiy muloqot asoslari.\n2. Insoniyatni o’qitish va tarbiyalashning zamonaviy nazariyalari.\n3. Yosh pedagogikasi, psixologiya asoslari\n4. Inkluzivlik",
+   "options": [
+    "1,2,3",
+    "1,3",
+    "1,3,4",
+    "1,2,3,4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qobilyatning tarkibiy qismini toping",
+   "options": [
+    "Istedod",
+    "Qiziqish",
+    "Faoliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sotsiometriya metodini birinchi bo‘lib qaysi olim ishlab chiqqan?",
+   "options": [
+    "D.Moreno",
+    "V.Smenal",
+    "G.Ayzenk",
+    "A.Rahmonov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– muayyan mavzu yoki muammoli vaziyatga turli nuqtai nazarlar bilan yondoshish va o‘z fikrini omma oldida himoya qilishga o‘rgatadi.",
+   "options": [
+    "Hamkorlikda o‘qitish",
+    "Diskussiya",
+    "Debrifing",
+    "Debat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "So'zingga ehtiyot bo'l, boshing ketmasin.\nTilingga ehtiyot bo'l, tishing sinmasin.\nYuqoridagi jumlalar qaysi asardan olingan ?",
+   "options": [
+    "Mahmud Qoshg'ariy \" Devoni lug'atit turk\"",
+    "Yusuf Hos Xojib \" Qutadg'u bilig\""
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi darsda darsliklarga asoslansa, dars jarayonining markazida bo'lsa, darsni klassik uslubda olib borsa bu ta'lim turli ?",
+   "options": [
+    "Interfaol ta'lim",
+    "Noananaviy ta'lim",
+    "Ana'naviy ta'lim",
+    "Rivojlantiruvchi ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'lim jarayoniga o'quv rejalari va o'quv dasturlarini joriy etish \"Ta'lim to'g'risida\"gi qonunning nechanchi moddasida aks etgan?",
+   "options": [
+    "46-modda",
+    "44-modda",
+    "35-modda",
+    "43-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar biz ahil bo‘lsak el yurt manfaati yo‘lida bir tanu bir jon bo‘lib yashasak o‘zimizdan sotqin chiqmasa o‘zbek xalqini hech kim hech qachon yenga olmaydi .Birinchi pre .IK ushbu so‘zlari qaysi asraridan olingan",
+   "options": [
+    "Vatan sajdagoh kabi muqaddasdir",
+    "Bizdan ozod va obod vatan qolsin",
+    "Yuksak manaviyat yengilmas kuch"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bo’linmalarning malakasini amalga oshirish dasturlari bu...",
+   "options": [
+    "amaliy ish tajribasiga qo’yiladigan talab",
+    "ta’lim va o’qitishga qo’yiladigan talab",
+    "faoliyatni amalga oshirishga ruxat\nberish uchun maxsus talab",
+    "A va B"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shahsning osonlik bilan biron faoliyatni egallay olishini ta'minlaydigan individual psixologik xususiyatiga nima deyiladi",
+   "options": [
+    "Umumiy qobiliyat",
+    "Tashkilotchilik qobiliyati",
+    "Qobiliyat",
+    "Muloqot madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarbiyava tarbiyalanuvchilar orasidagi munasabotlar turiga qarab qanday turkarga bòlinadi",
+   "options": [
+    "Pragmatik aksiolug jamoviy tarbiya",
+    "Avtoritar demokratik liberar erkin tarbiya",
+    "Aqlliymehnat jismoniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "фавқулотда вазиятлар (табиий\nофатлар, технологик жараѐн ишдан чиққан)да, педагогик низолар\nюзага келганда оқилона қарор қабул қилиш, тўғри ҳаракатланиш малакасига эгалик",
+   "options": [
+    "Shaxsiy komponetentlik",
+    "Ekstremal komponetentlik",
+    "Texnologik komponetentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tarbiya metodlari ta`rifi qaysi qatorda keltirilgan?",
+   "options": [
+    "umumiy metodning bir qismi, alohida harakati",
+    "tarbiyalanuvchilaming ongi, irodasi, tuyg`ulari va xulqiga ta`sir etish usullari yig`indisidir",
+    "Metodni tanlayotganda, tarbiyachida muvaffaqiyatga erishishga nisbatan ishonch bo`lishi kerak",
+    "bu usul ham emas, metod ham emas, usullar yig`indisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "23.Empatiya deganda nimani tushuniladi?",
+   "options": [
+    "Odamlarning psixologik xolatini tushunish, xamdardlik qilish",
+    "kishining ta'lim bera olish qobiliyati",
+    "o'z ishini reja qila olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qitish jarayonida egallanadigan bilm, ko'nikma, malaka kompetensiya va fikrlash usullari?",
+   "options": [
+    "1,2,3,4,5",
+    "1,3,4,5,6",
+    "2,3,4,5,7",
+    "1,2,3,5,6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qitishning individual tizimiga O'rta Osiyolik qaysi mutafakkir qarshi chiqqan ?",
+   "options": [
+    "Al- Xorazmiy",
+    "Abu Rayxon Beruniy",
+    "Abu Ali ibn Sino",
+    "Abu Nasr Forobiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti tomonidan tasdiqlangan qaysi qarorning mazmun-mohiyatida, maktabgacha ta'lim tizimini yanada takomillashtirush bo'yicha \"Yo'l xaritasi\" kiritilgan",
+   "options": [
+    "\"O'zbekiston Respublikasi Maktabgacha ta'lim vazirligi faoliyatini tashkil etish to'g'risida\"gi",
+    "\" No davlat ta'lim xizmatlari ko'rsatish faoliyatini yanada rivojlantirish chora-tadbirlari\"",
+    "\"Maktabgacha ta'lim tizimini tubdan takomillashtirish chora-tadbirlari to'g'risida\" gi PQ-3261",
+    "\"Maktabgacha ta'lim tizimi boshqaruvini tubdan takomillashtirish chora-tadbirlari to'g'risida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vaziyat\nMehnat ta’limi darsida o‘qituvchi avval mix qoqish usulini ko‘rsatadi, so‘ng har bir o‘quvchi o‘zi bajaradi. O‘qituvchi jarayonni kuzatib, xatolarni tuzatadi.\nBu metod qanday ataladi?",
+   "options": [
+    "Tushuntirish",
+    "Amaliy",
+    "Tasvir",
+    "Namoyish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Malaka talablarida kônikmaning vazifasi?",
+   "options": [
+    "Ôrganilgan bilimlarni tanish vaziyatlarda qôllay olish",
+    "Ôrganilgan bilim va shakillangan kônikmalarni notanish vaziyatlarda qôllay olish",
+    "Órganilgan malumotlarni eslab qolish va qayta tushuntirib berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi tomonidan yirik hajmdagi o‘quv materialini og‘zaki, tizimli va mantiqiy bayon qilish metodi nima deyiladi?",
+   "options": [
+    "Tushuntirish",
+    "Suhbat",
+    "Hikoya",
+    "Ma’ruza"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "o'qituvchining kasbiy faoliyati jarayonida hosil qilingan tajriba va bilimlar asosida bajariladigan ishning mukammal usuli nima deb ataladi?",
+   "options": [
+    "ko'nikma",
+    "bilim",
+    "qobiliyat",
+    "malaka"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik–psixologik tashxisning asosiy turlari nechta ular qaysilar?",
+   "options": [
+    "3 ta. Tezkor tashxis. Davomli tashxis. Uzluksiz tashxis",
+    "1 ta. Davomli tashxis",
+    "2 ta. Tezkor tashxis. Davomli tashxis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bolalar jamoasida ishbilarmonlik do'stona muhitni qo'llab quvvatlash nima",
+   "options": [
+    "boshqa",
+    "zaruriy bilim",
+    "mehnat harakati",
+    "zaruriy ko'nikma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Standart so'zining ma'nosi",
+   "options": [
+    "Jarayon andoza",
+    "Me'yor namuna andoza",
+    "Qoida jarayon",
+    "Andoza qoida"
+   ],
+   "answer": 1
+  }
+ ]
+}

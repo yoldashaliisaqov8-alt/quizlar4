@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 25-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Muayyan mavzu, vaziyat yoki holatni muhokama qilish.",
+   "options": [
+    "Debat",
+    "Diskussiya",
+    "Mulohaza",
+    "Suhbat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Zamonaviy pedagogikaning ibtidosi nima",
+   "options": [
+    "Xalq pedagogikasi",
+    "Mashq qonuni",
+    "Natijaviy qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".. – кўриш орқали қабул қилинадиган ахборот (образлар, расм, фильм)",
+   "options": [
+    "Кинестетик",
+    "Ақлий ҳужум",
+    "Визуал",
+    "Аудил"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‟quv jarayonining tashqi ifodasi, uning ichki mohiyati, mantig'i, mazmuni uchun qobiq\nbu …",
+   "options": [
+    "maqsad",
+    "uslub",
+    "ta'limning tashkil etish shakli",
+    "usul"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Matematika fani o'qituvchisi mantiqiy murakkab masalalarni bajarishni yoqtiradi.U hatto fikr yuritganda ham voqealarni sababi va qonuniyatlarini tushuna oladi.Bunda o'qituvchida qaysi qobiliyat turi yetakchi?",
+   "options": [
+    "Muloqot qilish qobiliyati",
+    "Kinestetik qobiliyat",
+    "Shaxsning ichki qobiliyati",
+    "Mantiqiy qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Bilim va malakalarni shakllantirish darsining tuzilishi\"da qaysi bosqich birinchi o'rinda keladi?",
+   "options": [
+    "Yangi bilimlar bilan tanishtirish",
+    "Ijodiy xarakterdagi mashqlarni bajarish",
+    "Tekshirish mashqlarini o'tkazish",
+    "Darsning maqsadini qo'yish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Berilgan jadval asosida yangi iqtisodiy model yarating va uning ustunlik hamda kamchiliklarini asoslang",
+   "options": [
+    "Bilish",
+    "Tushunish",
+    "Sintez",
+    "Tahlil qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"2022 -2026 Yillarda Xalq Ta'limini rivojlantirish bo'yicha milliy dasturni tasdiqlash to'g'risida\"gi 134 son farmon qachon imzolangan?",
+   "options": [
+    "2022 - yil 21 iyun",
+    "2022 -yil 11 may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tabiat bilan tarbiy bir biriga o‘xshaydi ushbu fikr qaysi faylasufga tegishli",
+   "options": [
+    "Arastu",
+    "Platon",
+    "Suqrot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Barkamol shaxsni rivojlantirish, ta’lim-tarbiya berish haqidagi fan?",
+   "options": [
+    "tarix",
+    "pedagogika",
+    "falsafa",
+    "psixologiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Masofadan o’qitishning afzallik tomonlari?",
+   "options": [
+    "elektron kutubxona, innovatsion o’qitish",
+    "masofadan o’qitish, mulg’timediya o’qitish",
+    "testlar, elektron kutubxona, lektor o’qitish",
+    "o’qish muddatini o’quvchi o’zi belgilaydi, qisqa muddat ichida ko’p hajmdagi axborotni uzatish ....."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Interaktiv metodning lug‘aviy ma'nosi?",
+   "options": [
+    "«Inter» - hamkor, «act» - texnologiya;",
+    "«Inter» - metod, «act» - harakat;",
+    "Inter- nofaol, faol-harakat;",
+    "«Inter» - hamkor, «act» - harakat;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "17.Ta'limning nazariy jihatlarini o'rganuvchi fan?",
+   "options": [
+    "Didaktika",
+    "Pedagogika nazariyasi",
+    "Metodika",
+    "Uslubiyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika so’zi qaysi tildan olingan?",
+   "options": [
+    "Yunoncha",
+    "Inglizcha",
+    "Fransuzcha",
+    "Lotincha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "38. TIMSS testlari nechta mamlakatda o'tkaziladi (taxminan)?",
+   "options": [
+    "A) 20 ta",
+    "B) 40 ta",
+    "D) 100 ta",
+    "C) 60 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kasbiy shakllanishni qisqa tarzda shaхsning nimasi dеb dеb tavsiflasa bo’ladi",
+   "options": [
+    "kasbga qiziqishining оrtishi",
+    "ilm оlishga kirishishi",
+    "ulug’likka initlishi",
+    "mехnatga kirishishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik madaniyatning tarkibiy elementlari\no‘qituvchining mutaxassis sifatida kasbiy madaniyati sifatlarini hosil qiluvchi tarkibiy element (unsur)lar",
+   "options": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "(Inson) shaxs kamoloti ga tasir kursativchi omillar qaysi javobda tug'ri ko'rsatilgan",
+   "options": [
+    "Irsiyat,muhit, talim tarbiya shaxsiy faoliyat",
+    "Maktab,oila va jamoatchilik",
+    "Talim tarbiya",
+    "Muhit,(oila muhiti,ijtimoiy muhiti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bixevioristik (ratsionalistik) paradigmaga ko‘ra, ta’limning asosiy vazifasi nima?",
+   "options": [
+    "Shaxs erkinligini rivojlantirish",
+    "O‘quvchilarning mustaqil ijodkorligini oshirish",
+    "Ilmiy kashfiyotlarni o‘rganish",
+    "Xulq-atvorni o‘zgartirish va moslashtirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik texnologiya usulining umumiy tuzilmasi nimalardan iborat?",
+   "options": [
+    "baho shkalasi o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish ....",
+    "o’zaro ta’sirlar, pedagogikada monitoring",
+    "predmet bo’yicha maqsad hamda vazifalar tizimini ishlab chiqish, ta’lim maqsadlarini nazorat .....",
+    "o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish koidalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kaykovus o'zining \" Qobusnoma \" asarida so'zlarni nechta turga bo'ladi ?",
+   "options": [
+    "7ta",
+    "6 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'limning umumiy qonuniyatlarini belgilang.\n1) O'qitish asosidagi ta\"lim, 2) Ta'limni tashkil etish jarayoni mazmuni, 3).Ta'lim shakli, 4) Ta'lim metodi, 5) Ta'lim vositalari, 6) Ta'lim tamoyillari",
+   "options": [
+    "1 2 3",
+    "1 2 3 4 5 6",
+    "1 4 5 6",
+    "1 2 3 4 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Test savoli\nNutqning sofligiga putur yetkazadigan unsurlar?",
+   "options": [
+    "Jargon, varvarizm, vulgarizm, konselyarizm",
+    "Jargon, varvarizm, konselyarizm, maqollar",
+    "Jargon, hikmatli so‘zlar, varvarizm, vulgarizm",
+    "Hikmatli so‘zlar, varvarizm, konselyarizm, maqollar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pеdagogik tеxnologiyaning eng asosiy xususiyati nimadan iborat?",
+   "options": [
+    "Ta'lim samaradorlini oshiradi.",
+    "YO’quv maqsadlariga erishishni kafolatlaydigan o’quv jarayonini loyihalashni nazarda tutadi.",
+    "Intеrfaol usullardan foydalanishni nazarda tutadi.",
+    "O’quv maqsadlarini bеlgilaydi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muloqot jarayonida turli nizolar kelib chiqishining oldini olish, maqsadlar birligiga erishish kabi faoliyatlar pedagogning qanday faoliyatini namoyo qiladi?",
+   "options": [
+    "pedagogic odob",
+    "pedagogic nazokat",
+    "pedagogic muloqot",
+    "pedagogic takt"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "50. Xalqaro baholash tadqiqotlarida ishtirok etishning afzaligi",
+   "options": [
+    "D) Baholashni murakkablashtirish",
+    "B) O'qituvchilarni kamaytirish",
+    "A) Milliy ta'lim tizimini tahlil va takomillashtirish",
+    "C) O'quv dasturlarini qisqartirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Ali ibn Sinoning \"Tadbiri Manzil\" asarida nimalarga koʻproq ahamiyat berilgan?",
+   "options": [
+    "Tibbiyotga",
+    "Astronomiyaga",
+    "Falsafaga",
+    "Oila muhiti, bola tarbiyasiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya metodlari tarifi qaysi qatorda tòģri kòsratilgan",
+   "options": [
+    "Tarbiyalanuvchilarning ongi irodasi va xulqiga tasiri",
+    "Bu usul ham emas metod ham emas usular yoģindisi",
+    "Umumiy metodning bir qismi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maktabdan tashqari ta‘lim",
+   "options": [
+    "Maktabdan tashqari ta'lim davlat vakolati tomonidan beriladi.",
+    "Hamma javob to‘g‘ri",
+    "Iste'dod va qobiliyatlarini sinash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik jarayonning vazifasi …",
+   "options": [
+    "bilim, ko'nikma, malaka hosil qilish",
+    "o'quv fanlarni mazmunini o'zlashtirib olish",
+    "bilim berish, tarbiyalash, rivojlantirish",
+    "bilish faoliyatini rivojlantirish"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "title": "Pedagogika 2 · 103-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Har bir shaxsda muayyan jismoniy, ruhiy, axloqiy , ma'naviy sifatlarni shakllantirishga qaratilgan amaliy pedagogik jarayon ?",
+   "options": [
+    "Pedagogik ma'suliyat",
+    "Ta'lim",
+    "Pedagogik mahorat",
+    "Tarbiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "8.O’quv jarayoni nimalardan iborat?",
+   "options": [
+    "harakatlarni, shakllar va chizuvlar",
+    "ta’limning maqsadi va mazmuni, baholash, o’qish-o’qitish.",
+    "matnli belgi, ovozli belgi.",
+    "ishchi fazo, yordamchi vositalar paneli."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talabaning ruhiy holatiga nisbatan ehtiyotkorona munosabatda bo’lish, unga nisbatan yuksak idrok bilan izchil talablar qo’yish, talabalarga ishonish va ularning faoliyatini nazorat qilib boorish orqali o’qituvchining qanday faoliyati namoyon bo’ladi?",
+   "options": [
+    "pedagogic nazokat",
+    "pedagogic takt",
+    "pedagogic odob"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Umumiy o‘rta ta’lim muassasalarining dars jadvalini ishlab chiqish uchun asos nima?",
+   "options": [
+    "DTS",
+    "O'quv dasturi",
+    "Tayanch o'quv reja",
+    "Metodik majmua"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuklatilgan vazifa va muammolarni bir guruh bo‘lib hal etishga o‘rgatadi.",
+   "options": [
+    "Demonstratsiya",
+    "Diskussiya",
+    "Hamkorlikda o‘qitish",
+    "Debrifing"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".Moslashtiring.\n1. Монолог\n2.Диалог\n3.Полилог\na) – ўқитувчи ва ўқувчи ўртасида ташкил этиладиган суҳбат\nb) – ўқитувчининг ўзига ѐки ўқувчиларга қаратилган нутқи (ички ва ташқи монолог\nc) – ўқитувчи ва бир нечта ўқувчи ѐки ўқувчилар жамоаси ўртасидаги суҳбатни ифодаловчи нутқ",
+   "options": [
+    "1-a,2-b,3-c",
+    "1-c,2-b,3-a",
+    "1-b,2-a,3-c"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi pedagogik muammolarni 𝐟𝐢𝐤𝐫𝐥𝐚𝐬𝐡 asosida, 𝐢𝐣𝐨𝐝𝐢𝐲 𝐡𝐚𝐥 qila olish jarayoni bu ?",
+   "options": [
+    "Shaxsiy refleksiya",
+    "Kooperativ refleksiya",
+    "Kommunikativ refleksiya",
+    "Intellektual refleksiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu ma'lumotlar \"Ta'lim va tarbiya jarayonini boshqarish\" kasb standartining qaysi mehnat vazifasiga kiradi?",
+   "options": [
+    "tarbiyaviy faoliyatni tashkil qilish",
+    "ta'lim samaradorligini ta'minlash",
+    "o‘quv jarayonini rejalashtirish",
+    "xavfsiz rivojlantiruvchi ta'lim muhitini yaratish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi zaruriy bilimni aniqlang.",
+   "options": [
+    "Oʻzaro darslarda qatnashish, ularni tahlil qilish",
+    "Didaktika asoslari, koʻp madaniyatli taʼlim, ijtimoiy tarmoqlarda oʻzini tutish qonuniyatlarini",
+    "Hamkorlikning shakl va usullari, individual va jamoaviy ishlash xususiyatlari",
+    "Oʻzining ish amaliyotida kerakli oʻzgarishlarni amalga oshirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "16.- — Xalqaro tasniflagichning 4-darajasigacha mos keluvchi ta’lim dasturlari asosida kadrlar tayyorlaydigan vazirliklar va idoralar tizimida faoliyat ko‘rsatadigan ta’lim muassasalari;",
+   "options": [
+    "B. Kasb hunar maktabi",
+    "A. Kollel",
+    "C. Professional talim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu daraja malum bir fanni óqitish jarayonini loyihalash va rejalashtirishni ôzida aks etadi.Bu pedagogik texnologiyaning qaysi darajasi?",
+   "options": [
+    "Xususiy-metodika (mezo)daraja",
+    "Umumiypedagogika (makro)daraja",
+    "Lakal (mikro)daraja"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: Quyidagilardan qaysi biri pedagogik texnikaga kirmaydi?",
+   "options": [
+    "Ovozni boshqarish texnikasi",
+    "Tana harakati va mimika",
+    "Ovqat tayyorlash malakasi",
+    "Diqqatni jamlash va o‘quvchini faollashtirish texnikasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik ijodkorlik nima?",
+   "options": [
+    "Kuzatuvchanlik",
+    "Tez ilgʻay bilish",
+    "Tirishqoqlik , irodali.",
+    "Tirishqoqlik, qat'iylik, izlanuvchanlik, oʻz ustida ishlash."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "11 Vatanparvarlik va baynalminallik qaysi tarbiya turining asosi hisoblanadi",
+   "options": [
+    "Iqtisodiy tarbiya",
+    "Ekalogik tarbiya",
+    "Fuqorolik tarbiyas",
+    "Huquqiy tarbiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Murakkab nuqsonlar (tayanch harakat apparatlarida nuqsoni borlar, ko‘r, soqov va kar bolalar) bilan ishlovchi soha nima deb ataladi?",
+   "options": [
+    "Motorli-harakat nuqsonlari pedagogikasi",
+    "Oligofrenopsixologiya",
+    "Tiflopedagogika",
+    "Maxsus harakat pedagogikasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi darsda mavzuga oid holatni barcha tafsilotlari bilan tasvirlab berdi. Bu vaziyatda o'qituvchi nutqning qaysi shaklidan foydalandi?",
+   "options": [
+    "dialog va polilog",
+    "polilog",
+    "dialog",
+    "monologik"
+   ],
+   "answer": 3
+  }
+ ]
+}

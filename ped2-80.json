@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 80-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogikaning metadalogik asosi qaysi fan",
+   "options": [
+    "Sotsologiya",
+    "Psexalogea",
+    "Falsafa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "28.— ta’limning nazariy qismi ta’lim muassasasida va amaliy qismi ish joylarida tashkil etiladigan o‘qitish turi;",
+   "options": [
+    "C. oquv dasturi",
+    "A.oquv rejasi",
+    "B.oqitishning dual tizimi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pеdаgоgik qоbiliyatning sifаtlаri keltirilmagan qatorni toping ?",
+   "options": [
+    "Pеdаgоgik fаоliyat o’quvchilаrning yosh хususiyatlаrigа vа qiziqishlаrigа to’g’ri kеlmasligi",
+    "O’z kаsbigа muhаbbаt, o’quvchilаrni sеvа оlish, mutахаssisligi bo’yichа puхtа bilimgа egа bo’lishi",
+    "Pеdаgоgik tаkt vа pеdаgоgik nаzоkаtgа egа bo’lish,pеdаgоgik tехnikаni qo’llаy оlish",
+    "O’quvchilаr jаmоаsigа singib kеtа оlishi, o’z mеhnаtigа ijоbiy yondаshish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bunda o'qituvchining ta'lim jarayoni ishtirokchilariga qanday munosabati aks etgan?",
+   "options": [
+    "pedagogik antipatiya",
+    "pedagogik texnika",
+    "pedagogik hamdardlik",
+    "pedagogik tasavvur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Укувчиларнинг таълимий максадлари ва ёш хусусиятларига мос келадиган укитиш усуллари ва ёндашувларини танлаш qaysi turiga mansub?",
+   "options": [
+    "Хавфсиз ривожлантирувчи таълим мухитини яратиш ва таъминлаш",
+    "Таrбиявий fаолиятни ташкил этиш",
+    "Таълим самарадорлигини таъминлаш (таълим дастурлариниамалга оши иш",
+    "Узлашти ишни бахолаш ва кайта алокани такдим этиш"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchining qaysi ijodkorligida jamiyatda ro'y berayotgan 𝐤𝐚𝐬𝐛𝐢𝐲 faoliyatiga oid yangiliklarni dadil o'zlashtirish va targ'ib qilishini anglatadi ?",
+   "options": [
+    "Evrestik ijodkorlik",
+    "Kreativ ijodkorlik",
+    "Mahsuldor ijodkorlik",
+    "Kommunikativ qobiliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik mahorat tizimidan uchta asosiy: estetik, ijtimoiy, psixologik va texnologik tarkibiy qismlarni ajratib olgan olimlarni aniqlang?",
+   "options": [
+    "Evert",
+    "Barcha javoblar to'g'ri",
+    "Kuliyev",
+    "Sasnovskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "17.... Eshitish qobiliyati buzulgan bolalarni rivojlantirish o'qitish va tarbiyalashni o'rganadi. Nuqtalar o'rniga mos so'z qo'ying",
+   "options": [
+    "Olinofrenopedagogika",
+    "Logopediya",
+    "Surdopedagogika",
+    "Tiflopedagogika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qitish jarayonida egallanadigan bilm, ko'nikma, malaka kompetensiya va fikrlash usullari?",
+   "options": [
+    "Ta'lim",
+    "O'qitish",
+    "O'rgatish",
+    "O'rganish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktika atamasi birinchi bulib kim fanga kiritgan?",
+   "options": [
+    "Yan Amos Komenskiy",
+    "V. Ratke",
+    "Arastu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Diagnostikaning asosiy vositasi – bu dastlabki....",
+   "options": [
+    "Darslik",
+    "Test",
+    "O‘quvchi",
+    "Dars"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fransiyada maktablar nechta turga bo'linadi va ular qaysilar",
+   "options": [
+    "2 turga Davlat maktablari Xususiy maktablar",
+    "4 turga Davlat maktablari Xususiy maktablar Maxsus maktablar oraliq maktablari",
+    "3 turga Xususiy maktablar Maxsus maktablar Davlat maktablari",
+    "3 turga Oraliq maktalar Davlat maktablari Xususiy maktablar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "14. — Xalqaro tasniflagichning 3-darajasiga mos keluvchi ta’lim dasturlari asosida 9-sinf bitiruvchilarini ijtimoiy qo‘llab-quvvatlashga qaratilgan boshlang‘ich professional ta’lim bosqichida kadrlar tayyorlaydigan ta’lim muassasalari;",
+   "options": [
+    "B.Kvalifikatsiya",
+    "A. Kasb hunar maktabi",
+    "C. Kollej"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Alisher Navoiyning qaysi asarida pedagogik qarashlar haqida ko'proq yoritilgan?",
+   "options": [
+    "Sabbayi sayyor",
+    "Mahbub-ul qulub",
+    "Hayrat-ul abror",
+    "Farhod va Shirin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kar bolalar guruhlarida bola soni nechta bo'lishi kerak?",
+   "options": [
+    "Ko'pi bilan 15 ta",
+    "Ko'pi bilan 10 ta",
+    "Ko'pi bilan 12 ta",
+    "Ko'pi bilan 20 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik tizim komponentlari.",
+   "options": [
+    "Ta’lim mazmuni, shakllari, metodlari",
+    "Nazariya va amaliyot",
+    "o’qitish metodlari va o’qitishning texnik vositalari",
+    "o’quvchi, maqsad, mazmun, didaktik jarayon, tashkiliy shakllar, pedagog, ma’ruza va dastur."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Malaka talablarida bilimning vazifasi?",
+   "options": [
+    "Órganilgan bilim va shakillangan kônikmalarni notanish vaziyatlarda qôllay ish",
+    "Mavjud bilim,kônikma va malakalarni kundalik faoliyatda qóllay olish",
+    "Ôrganilgan malumotlarni eslab qolish va qayta tushuntirib berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsning ichki dunyosiga kira olish, psixologik kuzatuvchanlik, psixik holatlar bilan bog'liq nozik jihatlarni tushuna olish qobiliyati ?",
+   "options": [
+    "Perseptiv qobiliyat",
+    "Shaxsiy qobiliyat",
+    "Anglash qobiliyati",
+    "Bilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi metod o'quv materisli mazmunini 𝐢𝐬𝐛𝐨𝐭, 𝐭𝐚𝐡𝐥𝐢𝐥, 𝐮𝐦𝐮𝐦𝐥𝐚𝐬𝐡𝐦𝐚, 𝐭𝐚𝐪𝐪𝐨𝐬𝐥𝐚𝐬𝐡 asosida bayon qiladi ?",
+   "options": [
+    "Tasvir",
+    "Tushuntirish",
+    "Ma'ruza",
+    "Suhbat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "#tushgansavol\nInformatika fani o'qituvchisi dars jarayonining qiziqarli va tushunarli bo'lishi uchun kompyuter sistema blokini ochib ishlash jarayonini oʻquvchilarga ko'rsatib berdi. Ushbu vaziyatda pedagog qaysi metodni qoʻllagan?",
+   "options": [
+    "Mashq",
+    "Namoyish (demonstratsiya)",
+    "Amaliy",
+    "Tasvir (illyustratsiya)"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muayyan harakat yoki faoliyatni bajarishning avtomatlashtirilgan shakli bu....",
+   "options": [
+    "Ko`nikma",
+    "Ma`lumot",
+    "Malaka",
+    "Tarbiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Farzand qanchalik bilimli,aqilli, hushli bulsa ota-onasinig yuzi shunchalik yoruğ buladi. Ushbu fikr muallifi kim ?",
+   "options": [
+    "Farobiy",
+    "Yusuf Xos Hojib",
+    "Xorazmiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik nizoni hal qilishning 𝐩𝐞𝐝𝐚𝐠𝐨𝐠𝐢𝐤 𝐮𝐬𝐮𝐥𝐥𝐚𝐫𝐢ni to'g'ri moslashtiring.\n1 Suhbat. 2 Iltimos. 3 Ishontirish. 4 Nizoga kirishgsn tomon harakatlari noto'g'riligini tushuntirish. 5 Kuch ishlatish\n6 Sud qarori",
+   "options": [
+    "1 2 3 4",
+    "1 2 3 4 5 6",
+    "1 2 3 4 5",
+    "1 2 3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maxsus pedagogik tavsiyalarni sinfda qo‘llab, ularning natijasini kuzatib, umumiy xulosaga kelasiz. Bu metod qaysi?",
+   "options": [
+    "Anketa",
+    "Pedagogik tajriba",
+    "Kuzatish",
+    "Suhbat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaqat bir javobni – “Ha”, “Yo‘q” yoki aniq to‘g‘ri\njavobni nazarda tutadi. Bu turdagi savollar o‘z g‘oyalar va qarashlarni bildirishga undamaydi.",
+   "options": [
+    "Ochiq savollar",
+    "Yopiq savollar",
+    "Barcha turdagi savollar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogikaning boshqa fanlar bilan aloqadorligi mavjud bo`lmagan fan qaysi qatorda keltirilgan?",
+   "options": [
+    "Ta`lim menejmenti",
+    "Etika",
+    "Mantiq",
+    "Estetika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "‘‘O‘zini nomunosib tutgan odam hech vaqt bolalarga bilm va odob bera olmaydi‘‘. Deb qaysi alloma aytgan.",
+   "options": [
+    "Mahmudxo'ja Behbudiy",
+    "Imom Al buxoriy",
+    "Abdurahmon Jomiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qobilyat qaysi sifatlar bilan bir qatorga qo'yiladi?",
+   "options": [
+    "aql sifatlariga",
+    "xotira va xarakter xususiyatlariga",
+    "his tuyg'ularga",
+    "barchasiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi olimlar va ularning yashagan davrlari bn to'g'ri moslashtiring.\n1) Bahovuddin Valad, 2) J.Rumiy, 3) H.Voiz Koshifiy.\na XII asr, b XIII asr, c XV asr",
+   "options": [
+    "1 -b 2 - c 3 - a",
+    "1 -a 2 - b 3 - c"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“O’qituvchi” atamasiga berilgan ta’rifning qaysi biri mukammal?",
+   "options": [
+    "ziyo nurini tarqatuvchi shaxs",
+    "yoshlarga ta’lim beruvchi kishi",
+    "murabbiy, ustoz",
+    "inson qalbining muhandisi"
+   ],
+   "answer": 2
+  }
+ ]
+}

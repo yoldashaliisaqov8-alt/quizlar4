@@ -1,0 +1,301 @@
+{
+ "title": "Pedagogika 2 · 85-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Egallangan bilimlaming aniq xatti-harakatdagi ifodasi, o'zlashtirilgan bilimlami amaliyotga qo'llash usullarini egallash bu - ..?",
+   "options": [
+    "Didaktika",
+    "O'rganish",
+    "Ko'nikma",
+    "O'rgatish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fanlararo kompetensiyalarni fanga\nsingdirish,o'z fanini boshqa fanlar bilan\no'zaro bog'lash bu ....",
+   "options": [
+    "korreksiya",
+    "Fanlararo kompetensiyalarni fanga singdirish,o'z fanini boshqa fanlar bilan o'zaro bog'lash bu ....",
+    "korelyatsiya",
+    "malaka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning qaysi sohasi shaxsi va faoliyatida nuqsoni bor bolalarni\no’qitish va tarbiyalash bilan shug‘ullanadi?",
+   "options": [
+    "korreksion pedagogika",
+    "maktab pedagogikasi",
+    "kasbiy pedagogika",
+    "xalq pedagogikasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquq fani o'qituvchisi darslarni turli metodlar yordamida qiziqarli tushuntirishi bn birga o'qituvchining irodasi, qat'iyati va o'z fikrlarini erkin bayon qilishi bn ajralib turadi.Bunda o'qituvchida qaysi qobiliyat turi yetakchi?",
+   "options": [
+    "Eshitish va his qilish qoiliyati",
+    "Mantiqiy qobiliyat",
+    "Anglash qobiliyat",
+    "Shaxsning ichki qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "6-test\nO'quvchi yangi mavzuni tushunadi, lekin eshitish apparatisiz muloqot qila olmaydi. Darsni moslashtirishda qaysi yo'nalish yetakchi hisoblanadi?",
+   "options": [
+    "Surdopedagogika",
+    "Logopediya",
+    "Oligofrenopedagogika",
+    "Tiflopedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’lim amaliyotida “pedagogik texnologiya” tushunchasi uch darajada qo‘llaniladi. Bular qaysilar?",
+   "options": [
+    "Lokal daraja (mikro)",
+    "Umumpedagogik (makro) daraja",
+    "Xususiy-metodik (mezo) daraja",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchilarning bilim va qiziqishlarini chuqur tushunish uchun ularni individual suhbat orqali so‘roq qilmoqchisiz. Bu metod qaysi?",
+   "options": [
+    "Pedagogik tahlil",
+    "Anketa",
+    "Suhbat",
+    "Kuzatish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’quvchining o’quv-bilim faoliyati tuzilmasi.",
+   "options": [
+    "To’g’ri va teskari aloqadan iborat",
+    "Muloqotmandlik va tashkilotchilik",
+    "Boshqarishning ob’ekt va sub’ektlaridan tashkil topgan.",
+    "Mo’ljalli, boshqaruvchi, tekshiruvchi, kuzatuvchi harakatlar bosqichidan iborat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aniqlash va o'lchash nima deb ataladi?",
+   "options": [
+    "Nazorat",
+    "Tekshirish",
+    "Hisobga olish",
+    "Baholash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "19..Aqli zaif bolalarni o'qitish va tarbiyalash va rivojlantirishni o'rgandi. Nuqtalar o'rniga mos so'z qo'ying",
+   "options": [
+    "Oligofrenopedagogika",
+    "Tiflopedagogika",
+    "Logopediya",
+    "Surdopedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Real hayotdagi vaziyatni tahlil qilib, guruhda muhokama qilish orqali yechim topish.",
+   "options": [
+    "Kashfiyot",
+    "Case-stadi",
+    "Debat",
+    "Diskussiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "Nutq ifodaliligi",
+    "Nutq go'zalligi",
+    "Nutq mantiqiyligi",
+    "Nutq tozaligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Variantlar",
+   "options": [
+    "Tajribali pedagoglarning faoliyatini tahlil qilish",
+    "Ota-onalar bilan hamkorlikni rivojlantirish",
+    "Dars jarayonini baholash va takomillashtirish",
+    "Doimiy ravishda fanga oid adabiyotlar bilan tanishib, yangi bilimlarni amaliyotda qo‘llash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchining sinfi maktabdagi tadbirlarda juda faol. Sinfda bolalar ham birbirlari bilan juda inoq.\nBunday holatda o'qituvchida qaysi qobilyat yaxshi rivojlangan?",
+   "options": [
+    "anglash",
+    "perseptiv",
+    "tashkilotchilik",
+    "kommunikativ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Innovasiya so’zining lug’aviy ma’nosi ayting?",
+   "options": [
+    "yunoncha innovation – zamonaviy yangilik.",
+    "arabcha nova – yangilik kiritish.",
+    "inglizcha innovation - yangilik kiritish, yangilikdir.",
+    "lotincha innotion – yangilik yaratish."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Eksternat ta‘lim qoidasi qaysilar",
+   "options": [
+    "Tarbiyadagi ta'lim olish o'quv dasturini mustaqil ravishda o'zlashtirishni o'z ichiga oladi",
+    "Ta'lim oluvchilar tomonidan zarur bilm malaka va ko'nikmalarini olishga qaratilgan.",
+    "Katta yoshdagilarni o‘qitish va ularga ta'lim berish."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "... - egallangan bilim, ko'nikma va malakalarni kundalik va kasbiy faoliyatda qo'llay olish layoqati.",
+   "options": [
+    "Ta'lim",
+    "Maqsad",
+    "Bilim",
+    "Kompetensiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ko'rish qobiliyati buzilgan bolalarni o'qitish tarbiyalash va rivojlantirishni koreksion pedagogikaning qaysi sohasi o'rganadi",
+   "options": [
+    "Oligofrenopedagogika",
+    "Logopediya",
+    "Tiflopedagogika va tiflopsixologiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dars maqsadining asosiy tarkibiy qismlari?",
+   "options": [
+    "Talim- tarbiya",
+    "Bilim berish ,malaka va ko'nikma bilan qurollantirish ,munosabat tarbiyalash",
+    "Olgan bilimlarini amalda sinash",
+    "O'tilgan o'quv materialini o'quvchining xotirasida qoldirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson.ng ilgarigi tajri.lar asosida muayyan faoliyat yoki harakatni amalga oshirish qobiliyati nima",
+   "options": [
+    "Qobiliyat",
+    "Malaka",
+    "Ko‘nikma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyida blum taksnomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Takrorlash",
+    "Qo'llash",
+    "Bilish",
+    "Tushunish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchilarning obro'-e’tiborini ta’minlaydigan ilk vosita bu...",
+   "options": [
+    "uning bilim darajasidir",
+    "uning jismoniy holatidir",
+    "To'g'ri javob yo'q",
+    "uning tarbiyalanganlik darajasidir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’qituvchining innovatsion faoliyati qaysi masalalarni yechishga qaratilgan?",
+   "options": [
+    "Shaxsiy ijodiy-motivatsion yo’nalganligini aniqlashga qaratilgan;",
+    "Innovatsion faoliyatga bo’lgan zaruriyatni anglashga qaratilgan;",
+    "Kasbiy faoliyatni baholashga qaratilgan;",
+    "Voqelikni o’zgartirishga, uning muammolari va usullarini yechishni aniqlashga qaratilgan;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’quv jarayoni nimalardan iborat?",
+   "options": [
+    "ta’limning maqsadi va mazmuni, baholash, o’qish-o’qitish.",
+    "harakatlarni, shakllar va chizuvlar.",
+    "matnli belgi, ovozli belgi.",
+    "ishchi fazo, yordamchi vositalar paneli."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "... - qat’iy ketma-ketlikka (algoritmik xarakterga), ilgari o‘rnatilgan reja (qoida), tizimga aniq rioya qilish bo‘lib, biror bir ishni maqsadga muvofiq\no‘tkazish metodlari, yo‘llari majmuasi.",
+   "options": [
+    "Mahorat",
+    "Metod",
+    "Texnologiya",
+    "Metodika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik madaniyatning tarkibiy elementlari nechta",
+   "options": [
+    "9ta",
+    "5 ta",
+    "6 ta",
+    "8 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'quvchi nutqinig kikrlashi, shaxsning sensorli va harakatlanish sohalari, emotsional-irodaviy, intellektual sohalarini rivojlantirishda o'z aksini topadi. Ushbu tarif oqitish jarayoning qaysi vazifasiga tegishli?",
+   "options": [
+    "Tarbiyaviy",
+    "Rivojlantiruvchi",
+    "Maqsadli"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Globallashuv\" atamasiga birinchi bulib kim tushincha bergan?",
+   "options": [
+    "Giddins R. Robertson",
+    "Charlz Taz Rassel",
+    "Giddins"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maktabgacha bo'lgan yosh davr.",
+   "options": [
+    "Tug'ilgandan toki umumiy o'rta ta'limga qamralgunga qadar",
+    "1 yoshdan 7 yoshga qadar",
+    "6 yoshda 7 yoshga qadar",
+    "3 yoshdan 7 yoshga qadar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "15.Bilish jarayoniga alohida ahamiyat berib, insonlarning bilishga bo’lgan intilishlarini keng yoritgan alloma asari bilan ko’rsating?",
+   "options": [
+    "Abu Rayxon Beruniy “Mashud qonuniy”",
+    "Alisher Navoiyning”Maxbub-ul qulub»",
+    "Forobiyning ”Baxt saodatga erishuv” to’g’risida",
+    "Abdurahmon Jomiyning ”Musiqa” risolasi"
+   ],
+   "answer": 2
+  }
+ ]
+}

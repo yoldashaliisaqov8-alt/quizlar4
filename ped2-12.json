@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 12-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagi fikr muallifini aniqlang.",
+   "options": [
+    "Suxomlinskiy",
+    "Komenskiy",
+    "Makrenko",
+    "Ushenskiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Eramizdan avvalgi V asrda Yunonistonda notiqlik san'ati necha turga bo'lingan?",
+   "options": [
+    "4 ta",
+    "6 ta",
+    "7 ta",
+    "3 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim jarayonida 𝐤𝐚𝐭𝐭𝐚𝐥𝐚𝐫 𝐬𝐮𝐛𝐲𝐞𝐤𝐭𝐢 bilan shug'ullanadigan ta'lim turi ?",
+   "options": [
+    "Shaxsga yo'naltirilgan ta'lim",
+    "Individual ta'lim",
+    "Ana'naviy ta'lim",
+    "Androgogika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'quvchilarni muloqot asosida ma'naviy madaniyatini shakllanish mezonlarini keltirgan vaziyatni aniqlang.",
+   "options": [
+    "Bilim, ko'nikma va malakalarni hosil qilish",
+    "Ta'lim va tarbiyaviy faoliyatda yuqori darajaga erishish",
+    "Vatangs muhabbat, sadoqat o'z manfaatlaridan jamiyat manfaatlarini ustun ko'rish",
+    "Pedagogik faoliyatni o'qituvchi tomonidan tashkiliy ta'minlay olish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qobilyatga ega bo'lgan insonlar musiqani sevadi, ohangni yaxshi his qiladi, deklomatsiya asosida proza va poeziyani yaxshi o'qishadi. Eshitgan narsasi xotirada qoladi, ayniqsa she'r va qo'shiqlarni sevib tinglaydi.",
+   "options": [
+    "Muloqot qilish (kommunikativ) qobiliyati",
+    "Kinestetik (teri-muskul) qobiliyat",
+    "Eshitish va his qilish qobiliyati",
+    "Mantiqiy qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quvchining ijobiy hatti - harakatlariga baho berish, qo'llab quvvatlash, DALDA berish bu ?",
+   "options": [
+    "Rag'batlantirish",
+    "Kelajakka yo'naltirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Учитель физики провёл урок на тему атомов урана и, после объяснения темы, нарисовал на доске таблицу. Он попросил учеников заполнить таблицу информацией об атомах урана. Какому уровню таксономии Блума соответствует это задание?\nA) Знание\nB) Понимание\nC) Анализ\nD) Синтез",
+   "options": [
+    "С",
+    "В",
+    "Д",
+    "А"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Перцептив қобилият нима?",
+   "options": [
+    "Ташқи оламни ва муҳитни сезиш ва идрок этиш.",
+    "Дарс олиб бориш жараёнида мулоқотни тўғри ташкил этиш.",
+    "Шахслараро ва техник тизимлараро алоқа.",
+    "Ўкувчилар билан ҳамжиҳатликда фаолият олиб бориш."
+   ],
+   "answer": 0
+  },
+  {
+   "q": ", ustoz vaqtini qisqartiraylik",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".. o‘ziga xos xususiyatlarga ega\nbo‘lib, u pedagogning pedagogik jarayonga obyektiv, haqqoniy yondasha olishi, uning talabalar hulq-atvorini jamoa oldidagi\nxizmatlariga muvofiq baholash olishdagi axloqiy tarbiyalanganlik darajasini ifodalaydi.",
+   "options": [
+    "Pedagogik ong",
+    "Pedagogik odob",
+    "Pedagogik bilimdonlim",
+    "Pedagogik adolat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Illyustratsiya, demonstratsiya ta'lim metodlarining qaysi turiga kiradi?",
+   "options": [
+    "Ko'rgazmali",
+    "Laboratoriya",
+    "Suhbat",
+    "Amaliy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O`qituvchining kuzatuvchanlik qobilyati",
+   "options": [
+    "Hamkorlikdagi faoliyatni tashkil etish qobilyati",
+    "Bolalarga yaqinlasha olish qobilyati.",
+    "Guruhiy faoliyatni shakllantirish qobilyati.",
+    "O`quvchining ichki dunyosi va u= ruhiy holatini tushuna bilish psixologik kuzatuvchanlik qobilyati."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’quvchilarga to’g’ri muomala qila olish bolalarga yaqinlasha olish ular bilan pedagogik nuqtai\nnazardan juda samarali munosabat o’rnata olish qobilyati qanday nomlanadi",
+   "options": [
+    "Pedagogik nazokat.",
+    "pedagogik mahorat",
+    "pedagogik takt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "qaysi kasbiy kompetensiyada namoyon bo'ladi?",
+   "options": [
+    "psixologik",
+    "maxsus",
+    "metodik",
+    "ijtimoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchining ma’lum xatti-harakatlariga jamoa yoki uning tarbiyasi uchun mas’ul bo‘lgan\nsubyektlar (ota-onalar, vasiylar, jamoatchilik vakillari va boshqalar) oldida baho berish bu…",
+   "options": [
+    "uyaltirish",
+    "rag'batlantirish",
+    "tanbeh berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "3-test\nO'quvchi darsni diqqat bilan kuzatadi, ammo og'zaki ko'rsatmalarni eshitmaydi. O'qituvchi imo-ishora tilidan foydalanishni boshladi.",
+   "options": [
+    "Surdopedagogika",
+    "Oligofrenopedagogika",
+    "Logopediya",
+    "Tiflopedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ". К.Д. Ушинскийнинг таъкидлашича, ўқитувчи қалбининг болаларга нисбатан меҳрини билдирувчн ахлоқий хислатларидан бири.... ?",
+   "options": [
+    "Юксак педагогик маҳорати, ўқувчиларни сева олиши.",
+    "Чукур билими, маданияти, маърифатли бўлиши.",
+    "Ўқитувчининг педагогик такти ва психологик билими",
+    "Муаллимнинг тарбиявий кучи ва қобилиятини кўрсатадиган ойина."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi darsga kirdi, o'quvchilar baland ovozda topolon qilioshayotgan edi, o'qituvchi unga gapirib o'tirmasdan ko'zi va qoshi bilan jiddiy ohangda qaradi, o'qituvchi o'quvchiga qanday tasir ko'rsatdi ?",
+   "options": [
+    "Pantomimika",
+    "diapazon",
+    "Jest",
+    "Mimika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "3.Internet, yoki biror bir kommunikativ moslama (masalan lakal) tarmoq orqali sizga qulay bo’lgan vaqtda o’qitishga nima deb ataladi?",
+   "options": [
+    "masofadan o’qitish",
+    "internet tarmoqlararo",
+    "lektor o’qitish",
+    "innovatsion o’qitish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "10.Pedagog uchun eng zarur nutq madaniyatini belgilang?",
+   "options": [
+    "Keng fikrlilik, tinglovchini zeriktirmaydigan muloqot o’rnatish",
+    "Tinglay olish, qo’llab-quvvatlash",
+    "Nutqning grammatik to’g’riligi, uning leksik boyligi, aniq va ravshan ifodalanganligi",
+    "Tanqidiy nuqtai nazar, o’z fikrini himoya qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Педагогик мулоқот услублари: 1.Авторитар 2.Демократик 3.Либерал 4. Ахборот алмашиш",
+   "options": [
+    "1,2,4",
+    "1,2",
+    "2,3,4",
+    "1,2,3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "..... kishilarning har bir jamiyatga xulq normalari",
+   "options": [
+    "Tarbiya",
+    "Axloq",
+    "Ta'lim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi atama lotincha \" 𝐠𝐨'𝐳𝐚𝐥𝐥𝐢𝐤𝐧𝐢 𝐡𝐢𝐬 𝐞𝐭𝐦𝐨𝐪\" degan ma'noni bildiradi ?",
+   "options": [
+    "Estetika",
+    "Kibernetika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi baholash turi baholash kurs yoki dasturining samaradorligini baholashga o'zlashtirishni tekshirishga mo\"ljallangan ?",
+   "options": [
+    "Summativ",
+    "Diagnosti",
+    "Oraliq",
+    "Formativ"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moslashtiring.\n1. Kommunikatsiya 2. koolobratsiya\na) Bunda o‘quvchining o‘z fikr va mulohazalarini boshqalarga aniq ifodalagan holda axborot almashish qobiliyati tushuniladi.\nb) Bu oʻquvchilarning maqsadga erishish uchun boshqalar bilan ishlash qobiliyatini anglatadi.",
+   "options": [
+    "1-b,2-a",
+    "1-a,2-b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'limni boshqarishning asosiy tashkiliy shakli qanday mashg'ulotlar yo'sunida amalga oshiriladi?",
+   "options": [
+    "Faqat individual maslahatlar",
+    "Faqat mustaqil o'qish orqali",
+    "Har yili va har bir o'qish kuni bir paytda boshlanadigan mashg'ulotlar",
+    "Erkin, jadvalsiz mashg'ulotlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "...muayyan faoliyat yuzasidan layoqati va ishni muvaffaqiyatli amalga oshirish\nsubyektiv shart-sharoitini ifodalovchi individual psixik sifatlar yig'indisidir.",
+   "options": [
+    "bilim",
+    "Ko'nikma",
+    "qobiliyat",
+    "malaka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi ta’lim tamoyilini Ya.A.Komenskiy didaktikaning oltin qoidasi deb atagan?",
+   "options": [
+    "Tabiat bilan uyg'unligi",
+    "Korstmalilik",
+    "ilmiylik",
+    "Tushunarlilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kasbiy pedagogik BKM ni boyitadigan ilg'or texnologiyalarni o'zlashtirish, zamonaviy vosita va texnologiyalardan foydalana olish pedagogga xos qanday kompitentlik ?",
+   "options": [
+    "Innovatsion kompitentlik",
+    "Informatsion kompitentlik",
+    "Metodik kompitentlik",
+    "Texnologik kompitentlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aniq reja,maqsad,uning natijalanishini kafolatlagan holda pedagogik faoliyat mazmunini ishlab chiqishga qaratilgan harakat mahsuliga nima deyiladi?",
+   "options": [
+    "Tarbiya maqsadi",
+    "Loyiha",
+    "Ta'lim metodi"
+   ],
+   "answer": 1
+  }
+ ]
+}

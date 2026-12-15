@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 24-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zaruriy bilim?",
+   "options": [
+    "Oʻzining kasbiy rivojlanishini rejalashtirish",
+    "Oʻquvchilarning ehtiyojlarini inobatga olgan holda rivojlanishiga hissa qoʻshadigan taʼlim maqsadlar",
+    "Oʻquvchilarning jamoaviy va loyihaviy ishlarini tashkil etish.",
+    "Dars mavzusiga mos keladigan namoyish va tarqatma materiallardan foydalanish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Toifasiz o'qituvchiga necha yil ish tajribasi talab qilinadi?",
+   "options": [
+    "3",
+    "5",
+    "8",
+    "0"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– shaxsga xos individual psixologik\nxususiyatning shunday turi bo‘lib, u juda kam sonli shaxslardagina kuzatiladi va ko‘p uchraydigan psixologik hodisa sanalmaydi",
+   "options": [
+    "Noyob qobiliyatlar",
+    "Anglash qobiliyati",
+    "Bilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tamoyil ta’lim mazmunini\nzamonaviy fan va texnika rivojlanish darajasi, jahon sivilizatsiyasi to‘plagan\ntajribaga mos kelishini ifodalaydi?",
+   "options": [
+    "Ta'limning tabiat bilan uyg'unlik tamoyili",
+    "Ta'limning madaniyat bilan uyg'unlik tamoyili",
+    "Ta'limni insonparvarlashtirish",
+    "Ta’limning ilmiylik tamoyili"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiyaviy faoliyatni tashkil etish kompetensiyasining zarur ko‘nikmasi berilgan qatorni toping.",
+   "options": [
+    "o‘quvchilarni tenglik, adolat va hurmat tamoyillari asosida boshqalar bilan munosabatlarni o‘rnatish",
+    "diagnostik va baholash testlarining har xil turlarini ishlab chiqishni",
+    "zamonaviy axborot texnologiyalarini fanga singdirish",
+    "interaktiv usullarni qo‘llash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quv kasbiy mahoratning asosi......................",
+   "options": [
+    "Pedagogik takid",
+    "Pedagogik muloqot",
+    "Pedagogik insonparvarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’qituvchi o’quvchiga tanbeh berdi. O’quvchi e’tiroz bildirib gap qaytardi.\nO’qituvchi o’quvchining ota-onasini chaqirtirib ularning ko’z oldida gaplashib\noldi. O’qituvchi qanday yo’l tutgan?",
+   "options": [
+    "Topshiriq",
+    "tanbeh berish",
+    "pedagogik talab",
+    "uyaltirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kompetentsiyaviy yondashuvda ta’limning an’anaviy tarkibidagi oltita birlik (sikstet) - qaysilar kiradi",
+   "options": [
+    "1.Bilim 2.- Ko‘nikma",
+    "3. Malaka 4. - Amaliy faoliyat",
+    "5.Kompetensiya 6.– Kompetentlik",
+    "barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchilarning dars materialini qanchalik o‘zlashtirganini aniqlash maqsadida, ularning fikrlarini yozma shaklda to‘plash va natijalarni tahlil qilmoqchisiz. Qaysi metodni qo‘llaysiz?",
+   "options": [
+    "Kuzatish",
+    "Anketa",
+    "Suhbat",
+    "Pedagogik tahlil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’qituvchining ongli faoliyatni bajarish jarayonida hosil qilingan kasbiy intellectual faoliyatlarining yig’indisi nima deb ataladi?",
+   "options": [
+    "Ko'nikma",
+    "Malaka",
+    "Qobiliyat",
+    "Bilim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qobiliyatni ilk va boshlang‘ich tarkibiy\nqismini toping.",
+   "options": [
+    "Ziyraklik",
+    "Faoliyat",
+    "Iste'dod",
+    "Qiziqish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi mehnat harakatini aniqlang.",
+   "options": [
+    "Oʻzining kasbiy rivojlanishini rejalashtirish",
+    "Oʻquvchilarning ota-onalarini oʻquvchilarni rivojlanishi va taʼlim muhiti toʻgʻrisida qaror qabul..."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Taʼlim natijalarini baholash uchun turli usul va vositalardan foydalanish\nTaʼlim natijalarini diagnostika qilish uchun turli usul va vositalardan\nfoydalanish",
+   "options": [
+    "OʻQUV JARAYONINI REJALASHTIRISH",
+    "OʻZLASHTIRISHNI BAHOLASH VA QAYTA ALOQA",
+    "TAʼLIM SAMARADORLIGINI TAMINLASH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktika qaysi sozdan olingan va qanday manoni anglatadi?",
+   "options": [
+    "«chex» tilidan olingan boiib, «didacticos» - orgatish, Oqitish manosini bildiradi",
+    "«yunoncha» sozdan olingan boiib, «didacticos» - orgatish, oqitish manosini bildiradi.",
+    "«lotincha» sozdan olingan boiib, «didacticos» - orgatish, 0qitish manosini bildiradi",
+    "«inglizcha» sozdan olingan boiib, «didacticos» - orgatish, 0qitish manosini bildiradi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“... – shaxsning muayyan faoliyatni tashkil eta olish layoqati”. Nuqtalar\no’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Ma’lumot",
+    "Tarbiya",
+    "Ta’lim",
+    "Ko’nikma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Uqitish shakillari tuliq berilgan qatorini topig",
+   "options": [
+    "Mashğulotdan tashqari ishlar, ekskursiya, sinfdan tashqari mashģulotlar",
+    "Maruza, seminar, amaliy, labaratoriya mashğulotlari, individual, mustaqil talim, amalyot",
+    "Mashğulot, turli sayohatlar, sinfdan tashqari mashģulotlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’sir etish va ma’qullash usuli orqali o‘qituvchi o‘quvchilarga qanday ta’sir o‘tkazadi?",
+   "options": [
+    "O‘quvchilarning barcha xatti-harakatlarini cheklash orqali",
+    "O‘quvchilarni doimiy nazorat qilish orqali",
+    "Ularning ruhiyatiga sezilarsiz psixologik ta’sir ko‘rsatish orqali",
+    "O‘quvchilarga bevosita buyruq berish orqali"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ekstremal kompetentlikni aniqlang?",
+   "options": [
+    "Kasbiy rivojlanish va yangilik yaratish;",
+    "O'zini ijtimoiy kasbiy rivojlantira olish",
+    "O'z-o'zini boshqarish",
+    "Kutilmagan vaziyatda ishlay olish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Индивидуал педагогик техникани шакллантиришда нималар эътиборга олинади?",
+   "options": [
+    "Устозларнинг меҳнат тажрибасини ўзлапггириши, таълим-тарбияни тўгри йўналтира олиш.",
+    "Педагогик маҳоратни мукаммал эгаллаш учун меҳнат кўникмаси ва малакаларини шакллантириш",
+    "Ўқитувчининг ўз-ўзини бошқаришда эришадиган ютуқлари, педагогик маҳорати.",
+    "Ўқитувчининг ёши, жинси, мижози, феъл-атвори, саломатлиги, анатомик ва физиологик хусусиятлари."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Musiqa darsida o'qituvchi darsga oid bolgan tushunchalarni emas, balki bolalarga erkin zamonaviy, estrada qo'shiqlarini hohlaganlaridek kuylashlariga imkon yaratmoqda. Ushbu vaziyatda pedagogik odobning qaysi shakli buzilmoqda?",
+   "options": [
+    "Pedagogik burch",
+    "Pedagogik obro‘",
+    "Pedagogik adolat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– o‘qituvchining pedagogik jarayonda o‘zaro\nmantiqiy bog‘lanmagan yoki, mantiqiy xulosaga kelish uchun dalillar yetarli bo‘lmagan chuqur mulohaza yuritish asosida ta’limiy va tarbiyaviy muammolarni yechishga qaratilgan\nevrestik fikrlash jarayoni",
+   "options": [
+    "Pedagogik muloqot",
+    "Pedagogik ong",
+    "Pedagogik qobiliyat",
+    "Pedagogik intuitsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘rganilayotgan kishi berayotgan ma’lumotlar diagnostikaning maqsadiga mos kelishi nima deyiladi?",
+   "options": [
+    "Ishonchlilik",
+    "Relevantlilik",
+    "Maqsadlilik",
+    "konfidensiallik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Joriy etmoq, hisoblab chiqmoq, namoyish etmoq, foydalanmoq, o’rgatmok, belgilash, joriy etish, aniqlamoq, ruyobga chiqarish, yechmoq qaysi tushunchaga kiradi?",
+   "options": [
+    "qo’llash",
+    "bilish",
+    "baholash",
+    "tushunish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: Nutq texnikasining asosiy tarkibiy qismlaridan biri quyidagilardan qaysi?",
+   "options": [
+    "amoa bilan ishlash qobiliyati",
+    "Emotsional holatni tushunish",
+    "Savol-javoblar o‘tkazish mahorati",
+    "Diktsiya, tembr va pauza"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Variantlar",
+   "options": [
+    "Rag‘batlantirish orqali ta’sir o‘tkazish",
+    "Ishontirish orqali ta’sir o‘tkazish",
+    "Talab orqali ta’sir o‘tkazish",
+    "Jamoatchilik fikri orqali ta’sir o‘tkazish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qituvchining o‘quvchilar bilimini chuqur, ongli va mustaqil egallab olishlariga qaratilgan va o‘quvchilar bilish faoliyatini boshqarishni ta'minlaydigan faoliyat usullari nima deb yuritiladi?",
+   "options": [
+    "O‘qitish jarayoni",
+    "O‘qitish tamoyillari",
+    "Ta‘lim metodlari",
+    "O‘qitish qoidalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yoqtirmaslik, xush ko‘rmaslik– bir shaxsning ikkinchi shaxsga, muayyan subyektlar\nguruhiga yoki qandaydir ijtimoiy hodisaga nisbatan salbiy hissiy munosabati",
+   "options": [
+    "anipatiya",
+    "sezish",
+    "simpatiya",
+    "empatiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muosharat odobiga ega insonni o’z asarlarida Fozil kishi\nobrazida tasvirlagan allomani toping",
+   "options": [
+    "A. Navoiy",
+    "Bedil",
+    "Forobiy",
+    "Beruniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatning mazmunini belgilovchi asosiy omillar nechta?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qishga eng kuchli rag‘bat deb ichki motivatsiya hisoblanadi, uning yordamida sinchkovlik yoki\nmas’uliyatdan kelib chiqib, bola o‘z xohishi bilan harakat qiladi.",
+   "options": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "answer": 0
+  }
+ ]
+}

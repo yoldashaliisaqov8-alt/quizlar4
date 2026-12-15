@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 15-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ijtimoiy ong shakllaridan biri bo'lib, insonlarning o'ziga, oilasiga, do'st - birodarlariga, jamoa a'zolariga va tabiatiga bo'lgan munosabatlarini tartibga solib turuvchi xulq odob qoidasi ?",
+   "options": [
+    "Axloq",
+    "Jamiyat",
+    "Oila",
+    "Shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktik maqsadlariga ko’ra ta’lim metodlari tasnifi qanday?",
+   "options": [
+    "Bilimlarni amaliyotda qo’llash metodlar",
+    "Ko’nikma va malakalarni shakllantirish metodlari",
+    "Barchasi to'g'ri",
+    "Yangi bilimlarni egallash metodlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "— shaxsning ongida tushunchalar, sxemalar, ma'lum obrazlar ko'rinishida aks etuvchi borliq haqidagi tizimlashtirilgan ilmiy ma'lumotlar majmui",
+   "options": [
+    "Kompetensiya",
+    "Ko‘nikma",
+    "Bilim",
+    "Malaka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4K metodlarini to'g'ri ketma- ketlikda joylashtiring.\n1. kretik 2. kreativlik, 3. koolobratsiya 4. kommunikatsiya",
+   "options": [
+    "3,4,2,1",
+    "1,2,3,4",
+    "2,1,3,4",
+    "2,3,4,1"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "AFZALLIGI\nMavzu obrazli va tushunarli yetkaziladi\nKAMCHILIGI\nÓquvchilar passiv tinglovchi bólib qolishi mumkin\nQuyidagi afzallik va kamchilikda qaysi ôqitish metodiga xos?",
+   "options": [
+    "Suhbat",
+    "Namoyish",
+    "Tushuntirish",
+    "Hikoya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "(yunoncha- paida- bola, gogos- yetaklovchi) atamasi bo‘lib, “bola yetaklovchi” degan ma’noni bildiruvchi grekcha “paydogogos” so‘zidan kelib chiqqan",
+   "options": [
+    "Psixologiya",
+    "Pedagogika",
+    "Surdopedagogika",
+    "Androgogika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "43. Ta'lim turini toping",
+   "options": [
+    "Муаммоли таълим",
+    "Модул таълими",
+    "Мустақил таълим"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagog tomonidan kasbiy faoliyatda tashkil etayotgan o'z amaliy harakatlari mohiyatini o'rganilishi ?",
+   "options": [
+    "O'z - o'zini tahlil qilish",
+    "Pedagogik yondashuv",
+    "O'z ustida ishlash",
+    "O'z - o'zini baholash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Blum taksonomiyasi bosqichlari ketma - ketligi moslashtiring.\n1Bilish, 2 Tushunish, 3 Qo'llash, 4 Tahlil qilish, 5 Sintez qilish, 6 Baholash",
+   "options": [
+    "2 1 3 4 5 6",
+    "6 5 4 3 2 1",
+    "1 2 3 4 5 6",
+    "1 3 4 5 6 2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yangi materialni o'zlashtirish jarayonida o'qituvchi va talabalar tomonidan\nfoydalaniladigan ob'ekt nima deb ataladi?",
+   "options": [
+    "vosita",
+    "uslub",
+    "shakl",
+    "metod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muayyan pedagog tomonidan óquvchiga hayotiy tajribani uzatish,unda ma'lum ijtimoiy-axloqiy,jismoniy,estetik sifatlarni hosil qilish yólida belgilangan yetakchi ģoyaga nima deyiladi?",
+   "options": [
+    "Pedagogik tajriba",
+    "Tarbiya maqsadi",
+    "Ta'lim maqsadi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1401 - yil 11 -avgust sanasida A Temur bn uchrashgan qaysi tarixchiga Temur o'z hayoti haqidagi voqealarni saralab, boblashtirib kitob holiga keltirishini buyuradi ?",
+   "options": [
+    "Nizomiddin Shomiy",
+    "Kamoliddin Binoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogning an'anaviy pedagogik fikrlashidan farqli ravishda ta'lim va tarbiya jarayonini samaradorligini ta'minlashga xizmat qiluvchi yangi g'oyalar yig'indisi Pedagogning muammolarni ijobiy hal qilishga bo'lgan tayyorgarlik qobiliyati?",
+   "options": [
+    "Pedagogik takt",
+    "Pedagogik kreativlik",
+    "Pedagogik ijodkorlik",
+    "Pedagogik kompitentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nutq faoliyatining turini toping?",
+   "options": [
+    "bilish, o‘rganish",
+    "o‘rganish",
+    "og’zaki",
+    "og’zaki, yozma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi asarda notiqlikning qiymati so'z qo'llash mahoratiga uni jilovlantirish qobiliyatiga qarab belgilanadi deyilgan?",
+   "options": [
+    "A.Navoiy \" Muhokamat ul Lug'atayn\"",
+    "Nizomiddin Ganjaviy \" Xamsa\""
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu tamoyil 2 jihatni ôzida aks ettirdi:ta'lim, tarbiya, shaxs kamolotibirligi;pedagogik texnologiyaning muayyan,qatiy tizimga ega,umumiy ta'lim jarayoniga hoslikni anglatadi.Bu pedagogik texnologiyaning qaysi tamoyili?",
+   "options": [
+    "Bir butunlik,yaxlitlik tamoyili",
+    "Asoslilik tamoyili",
+    "Madaniyatni anglash tamoyili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "savoli yuqorida",
+   "options": [
+    "1.3",
+    "2.3",
+    "1.2",
+    "1.2.3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "14...bu o'quvchini talim oluvchilar bilan faol muloqotga kirishishiga yo'nalyirilgan nazariy bilimlarni amaliy faoliyatida amalga oshirish uchun zarur sharoitni ta'minlovchi ta'limni tashkil etish shaklidir.",
+   "options": [
+    "Mustaqil ish",
+    "Amaliy mashg'ulot",
+    "Maruza",
+    "Seminar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"O'qituvchilarni tarbiyalash to'g'risida\" nomli asar muallifi ?",
+   "options": [
+    "Ibn Sino",
+    "Al - Xorazmiy",
+    "Abu Nosir Tusiy",
+    "A.Farg'oniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekistonda kam bolali oilalar deb necha farzanddan tashkil topgan oilalarni aytamiz",
+   "options": [
+    "5 farzand",
+    "2 farzand",
+    "1 farzand",
+    "3 farzand"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ôqituvchining pedagogik jarayonda sog'lom muhitni yarata olishi, óquvchilar va ta'lim jarayonining boshqa ishtirokchilari bilan ijobiy muloqotni tashkil etishi, turli ziddiyatlarni óz vaqtida anglay olishi va bartaraf etishi qaysi kasbiy kompetensiyada namoyon bóladi?",
+   "options": [
+    "Maxsus",
+    "Metodik",
+    "Ijtimoiy",
+    "Psixologik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qituvchi óquvchilarga biror vazifa, topshiriq beradi, ularga tushintiradi va óquvchilarning fikriga ham quloq soldi, so‘ng o‘zlari mustaqil ishlashga qo‘yib berdi. Bu qanday muloqot turi?",
+   "options": [
+    "Demokratik",
+    "Avtoritar",
+    "Liberal"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– muayyan vaziyat yoki holatga nisbatan yangilik yoki o‘z nuqtai nazarni ilgari surishni taqazo etadi.",
+   "options": [
+    "Debrifing",
+    "Ta'limiy o‘yinlar yoki raqobatchilik",
+    "Kashfiyot yoki tadqiqotchilik",
+    "Debat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Nasr Forobiyning «O‘qituvchi aql-farosatga, chiroyli nutqqa ega bo‘lishi va o‘quvchilarga aytmoqchi bo‘lgan fikrlarini to‘la va aniq ifodalay olishni bilmog‘i zarur», degan fikrlari hozirgi kunda nutqining qaysi xususiyatiga toʻgʻri keladi?",
+   "options": [
+    "Nutqning tog'riligi va ravonligi",
+    "Nutqning aniqligi va tasirchanligi",
+    "Nutqning sofligi",
+    "Nutqning boyligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muammoli ta'limning asosiy turlari nechta ular qaysilar",
+   "options": [
+    "2 ta. Muammoli bayon, Ijodiy ta'lim",
+    "4 ta. Muammoli bayon, Modulli ta'lim, Hamkorlikda ôqitish, Ijodiy ta'lim",
+    "3 ta. Muammoli bayon, Hamkorlida ôqitish, Ijodiy ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysilari ma‟ruza-seminar tizimining asosiy shakllariga kiradi? 1)\nlaboratoriya; 2) ma‟ruza; 3) fan to„garaklari; 4) seminar; 5) amaliy; 6) olimpiada",
+   "options": [
+    "2,3,5,6",
+    "1,2,4,5",
+    "1,2,4,6",
+    "1,2,3,5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog kasbiy faoliyatini tashkil etishda qaysi majburiyatlarni bajara olishi zarur ekanligi to'g'ri berilgan javobni toping.",
+   "options": [
+    "Muayyan mehnat vazifalarini asosan aqliy mehnat vazifalarini amalga oshirish",
+    "Talabalar ularning ota - onalari, hamkasblari bilan o'zaro munosabatni to'g'ri tashkil etish",
+    "Tanlangan kasbning talalab va pedagogik jamoat, jamiyat bo'lgan shaxsning munos/ni chuqur anglash",
+    "Javoblarning barchasi to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ezoterik paradigma ta’limning qaysi jihatlariga asoslanadi?",
+   "options": [
+    "Texnologiyalar yordamida o‘rganish",
+    "Mustahkam ilmiy asosga ega bo‘lish",
+    "Haqiqatga vijdon pokligi orqali erishish",
+    "Ijtimoiy muhitga moslashish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "22.педагогик технологиялардан бири бўлиб, ўқувчида янги\nғоя, меъёр, қоидаларни яратиш, ўзга шахслар томонидан яратилган илғор\nғоя, меъёр, қоидаларни табиий қабул қилишга оид сифат, малакаларни шакллантириш имкониятини яратувчи таълим. Bu qaysi talim turi?",
+   "options": [
+    "Инновацион таълим",
+    "Индивидуал таълим",
+    "Интерфаол таълим"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: Tajribali pedagoglar quyidagi qaysi xatti-harakatni ko‘proq namoyon etadi?",
+   "options": [
+    "Tashqi ko‘rinishga e’tibor qaratish",
+    "Darsni faqat o‘z yo‘nalishida o‘tkazish",
+    "Har bir vaziyatda moslashuvchan va yangicha yondashuv tanlash",
+    "Rejalashtirishda qat’iy qoliplarga yopishib olish"
+   ],
+   "answer": 2
+  }
+ ]
+}

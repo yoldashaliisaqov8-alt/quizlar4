@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 47-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Tarbiya san'ati qadimgi grek tilida shaxsni shakllantirishga qaratilgan muayyan tizimli faoliyat, ta'lim tarbiyaning mazmuni shakli metod va vositalari haqidagi fan nima ?",
+   "options": [
+    "Pedagogika",
+    "Kommunikativlik",
+    "Tarbiya",
+    "Psixologiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quv materiali mazmunini is both, tahlil, umumlashma, taqqoslash asosida bayon qilishdan iborat ta'lim metodi?",
+   "options": [
+    "Ma'ruza",
+    "Suhbat",
+    "Hikoya",
+    "Tushuntirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Касбий билимлар мукаммал бўлиши учун нималар талаб этилади?",
+   "options": [
+    "Фаннинг методологиясини билиш, назарий билим/, методик билим/, таълим= технологик томонини ўрганиш.",
+    "Фан методологияси, назарий билимлар, педагогик қобилият, кўникма ва малакалар",
+    "Методик билимлар, таълимнинг технологик томони, касбий қобилиятларга эга бўлиш.",
+    "Педагогик қобилиятга асосланган таълим ва тарбиявий режаларни мукаммал тузиш."
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".... – pedagogik muloqotda o‘qituvchining e’tiborsizligini ifodalovchi uslub",
+   "options": [
+    "Pedagogik muloqotning liberal uslubi",
+    "Pedagogik muloqotning demokratik uslubi",
+    "Pedagogik muloqotning avtoritar uslubi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Estetik tarbiyaning maqsadi tògri berilgan javobni kòrsating",
+   "options": [
+    "Yaxshi keyinishga va atrif muhitni tozza ozada saqlashga òrgatish",
+    "Komilikka eroshishga inson qalbi",
+    "Mehnat gòzaligini kòra olish va tejamkorlika òrgatish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik nazariy vazifalar qanday darajada amalga oshiriladi?",
+   "options": [
+    "Loyihalashtirish, ishlab chiqarish, baholash",
+    "Mashq, amaliyot, sinov",
+    "Tavsiflash, diagnostik, prognostik",
+    "Faoliyat, kuzatish, tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Olga Matveeva Qobiliyatlarni nechta turga bo'ladi?",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "10"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Motivatsion vazifa nima",
+   "options": [
+    "Talim jarayoni va uni tekshiruv usullari",
+    "O'quvchilarga axborotni yetkazish",
+    "O'quvchilar fanni organishga yo'naltirilgan ularda ishga pozitiv munosabatni shakllantirish",
+    "O'quvchi ongini rivojlantirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qarab qo’ying didaktika kategoriyalaridan bugun tushyapti",
+   "options": [
+    "Bilim",
+    "Dars",
+    "Ta'lim",
+    "Tarbiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "....-ma`lum bir obyektga tashkiliy, rejali, tizimli ta`sir ko`rsatish demakdir. Nuqtalar o`rnidagi so`zni toping?",
+   "options": [
+    "Boshqarish",
+    "Malaka",
+    "Amaliyot",
+    "Tajriba"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "9.Pedagogning umumiy madaniyati nimalardan iborat?",
+   "options": [
+    "Kasbiy faoliyatda yetukligi",
+    "Bilimi, ishonchi, qobiliyati va xulqi",
+    "Ijtimoiy madaniyat",
+    "Kasbiy ahamiyatli madaniyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aniq jarayonlarni raqamlar tizimi yordamida modellashtirish nima deb ataladi",
+   "options": [
+    "Baholash",
+    "Reyting",
+    "Shkalalash",
+    "Test"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi mehnat harakatini aniqlang.",
+   "options": [
+    "Oʻz-oʻzini baholash jarayoni, kuchli va kuchsiz tomonlarini aniqlash",
+    "Tarbiyaviy muammolarni hal qilishda va oʻquvchilarni hayotga tayyorlashda pedagogik xodimlar...",
+    "Tarbiya ishlarni olib borishda oʻquvchilarning jinsi, yoshi, madaniy va individual xususiyatlarini..",
+    "Oʻzingizning kasbiy oʻsishi, shu jumladan oʻz-oʻzini rivojlanish yoʻlini aniqlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fanlararo kompetensiyalarni fanga\nsingdirish,o'z fanini boshqa fanlar bilan\no'zaro bog'lash o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub ko'nikma hisoblanadi?",
+   "options": [
+    "Ta’lim samaradorligini ta’minlash",
+    "Ta’lim va tarbiya jarayonini boshqarish",
+    "O’quv jarayonini rejalashtirish",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mustaqil ta‘lim ma‘lum .......asosida amalga oshadi?",
+   "options": [
+    "Bilim ko‘nikma va malakalar hamda tajribalar zahirasi",
+    "Faol mustaqillik",
+    "Bilim o‘quv va yordam"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shunda sinf rahbari pedagogga xos bo`lgan qaysi qobiliyati namoyon qilgan?",
+   "options": [
+    "Perseptiv qobiliyat",
+    "Kommunikativ qobiliyat",
+    "Bilish qobiliyati",
+    "Anglash qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim to'g'risidagi qonuning nechanchi moddasida o'qituvchilarning kasbiy malakasini uzluksiz ravishda oshirib borish aytib o'tilgan?",
+   "options": [
+    "13-moddasida",
+    "42-moddasida",
+    "46-moddasida",
+    "36-moddasida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktika qaysi so'zdan olingan va nima ma'noni anglatadi?",
+   "options": [
+    "\"Inglizcha\" so'zdan olingan bo'lib, \"didacticos \"- o'rgatish, o'qitish ma'nosini bildiradi",
+    "\"Yunoncha \" so'zdan olingan bo'lib, \"didacticos \"- o'rgatish, o'qitish ma'nosini bildiradi",
+    "\"Lotincha \" so'zdan olingan bo'lib, \"didacticos \" - o'rgatish, o'qitish ma'nosini bildiradi",
+    "\"Arabcha \" so'zdan olingan bo'lib, \"didacticos \"- o'rgatish, o'qitish ma'nosini bildiradi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktik jarayonda barcha jarayonlarni oydinlashtirish, uning natijalarini belgilash o'qituvchi darsga tayyorgarliining qaysi bosqichida amalga oshiriladi ?",
+   "options": [
+    "Loyihalash",
+    "O'z ustida ishlash",
+    "Bashoratlash",
+    "Tashxislash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "moslashtring",
+   "options": [
+    "1-c; 2--c; 3-b",
+    "1-b; 2-c; 3-b",
+    "1-a; 2-c; 3-b",
+    "1-a; 2-b; 3-c;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ontologiya - qanday ta’limot?",
+   "options": [
+    "tafakkur usullari va metodlari haqidagi ta’limot",
+    "borliq uning mohiyati, shakllari, asosiy tamoyillari haqidagi ta’limot",
+    "mahsuldorlik tomoniga yo‘naltirish yo‘llarini o‘rgatadigan falsafaning sohasi",
+    "inson mohiyati to‘g‘risidagi ta’limotdir."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Ta'lim metodi bu - o'quvchini bilimini o'zlashtirishga yetaklovchi yo'ldir\" deb qaysi olim ta'rif bergan.",
+   "options": [
+    "Yu.K.Babanskiy",
+    "R.G.Lemberg",
+    "M.N.Skatkin",
+    "M.M Pistrak"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "(yunoncha- paida- bola, gogos- yetaklovchi) atamasi bo‘lib, “bola yetaklovchi” degan ma’noni bildiruvchi grekcha “paydogogos” so‘zidan kelib chiqqan",
+   "options": [
+    "Pedagogika",
+    "Androgogika",
+    "Surdopedagogika",
+    "Psixologiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuqoridagi hukm ?",
+   "options": [
+    "To'g'ri",
+    "Noto'g'ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umumiy o'rta ta'lim bosqichlari necha bosqichga bo'linadi?",
+   "options": [
+    "6",
+    "7",
+    "4",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktikaning funksiyalari...",
+   "options": [
+    "Ta'lim berish, rivojlantirish va sog'lomlashtirish",
+    "Ta'lim berish, rivojlantirish va tarbiya berish",
+    "Ta'lim berish va tarbiyalash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilarning qaysi birida didaktik qobiliyat namoyon bo'ladi?",
+   "options": [
+    "Nazorat ishlarini tashkil etishga ijodiy yondashish",
+    "Pedagogik jarayonda yuzaga keladigan pedagogik nizolarni bartaraf etish",
+    "Rag'batlantirish va jazolashning o'quvchilariga ta’sirini munosib baholash",
+    "O'quvchilarga fanlarga qiziqishni uyg'ota olish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1.Noverbal nutq turlari to’g’ri keltirilgan qatorni toping?",
+   "options": [
+    "Mimika, fantomimika, og’zaki nutq.",
+    "So’z mimika aks sado axborot",
+    "Mimika, pantomimika nutq, signifikatsiya, daktilogik nutq, Morze alifbosi",
+    "Og’zaki va yozma nutq."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "..... Reaksiya ijobiy bolsa bilim mustahkamlanadi agar salbiy bolsa xotira uni ochirb tashlaydi deyiladi",
+   "options": [
+    "Mashq qonun",
+    "Natijaviy qonun",
+    "Assimiliatsiya qonuni",
+    "Intensevlik qonun"
+   ],
+   "answer": 1
+  }
+ ]
+}

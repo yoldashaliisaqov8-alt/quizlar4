@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 102-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "19. TIMSSda O'zbekiston nechanchi sinf o'quvchilari ishtirok etadi?",
+   "options": [
+    "A) 4 va 8-sinflar",
+    "B) 2 va 6-sinflar",
+    "C) 1 va 5-sinflar",
+    "D) 3 va 7-sinflar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "(лот. “intuitio” < “intueri” – “синчиклаб, иққат билан қарамоқ”) –мантиқий боғланмаган ѐки мантиқий хулосага келиш учун далиллар етарли бўлмаганда чуқур мулоҳаза юритиш асосида масалани ечишнинг таркибини бўлган эврестик (унумли ижодий фикрлаш) жараѐни",
+   "options": [
+    "Empatiya",
+    "Diksiya",
+    "Intuitsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Óqituvchi dars jarayonida yuzaga kelgan muammoni chuqur fikrlab, tahlil qilib, eng maqbul yechimni topdi. U vaziyatni hissiyot bilan emas balki mantiqiy fikirlash orqali ijobiy hal qildi.\nUshbu holatda qaysi refleksiya turi qóllanilgan?",
+   "options": [
+    "Kooperativ refleksiya",
+    "Shaxsiy refleksiya",
+    "Intellektual refleksiya",
+    "Kommunikativ refleksiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Og'zaki ta'lim metodlari ko'rsatilgan qatorni toping?",
+   "options": [
+    "Hikoya, suhbat, tushuntirish, ma'ruza, munozara",
+    "Mashq, amaliy, laboratoriya, didaktik, o'yin",
+    "Ko'rish, o'rganish, nazorat qilish",
+    "Illyustratsiya, demonstratsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Ta'lim to'g'risidagi qonun\" qachon qabul qilingan?",
+   "options": [
+    "1992 - yil mart",
+    "1997 -yil 29 avgust"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi yangi mavzuni o'tdi shundan so'ng bilimlarni mustahkamlash maqsadida bolalar bilan savol-javob o'tkazdi. Bunday holatda o'qituvchi qaysi an'anaviy ta'lim metodidan foydalandi?\nA) suhbat B) ma'ruza C) tushuntirish D) tasvir",
+   "options": [
+    "Tushintirish",
+    "Ta'svir",
+    "Ma'ruza",
+    "Suhbat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktik qobiliyatni aniqlang.",
+   "options": [
+    "Ta'lim bera olish ta'lim usullarining to'g'ri tanlay olish",
+    "Bilim bera olish, tushuntira olish, kuzatuvchanlik",
+    "Kasbiy bilim va pedagogik qobiliyat",
+    "Pedagog mahoratining tarkibiy qismlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "1,2",
+    "2,3",
+    "3,4",
+    "1,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tasvirda berilgan jadvalga mos javobni belgilang.",
+   "options": [
+    "Pedagigning o'z ustida ishlash bosqichi",
+    "Pedagogik mahorat turlari",
+    "Pedagogik qobiliyatning shakillantirish bosqichlari",
+    "Pedagogning kasbiy rivojlanishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nazariy bilimlarni amaliyotga qo‘llash usullarini egallash orqali shakllanadigan aniq xatti-harakat.",
+   "options": [
+    "Kompetensiya",
+    "Malaka",
+    "Bilim",
+    "Ko‘nikma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Blum taksonomiyasi qaysi bosqichida o'quvchi 𝐦𝐚𝐧𝐭𝐢𝐪𝐢𝐲 𝐟𝐢𝐤𝐫𝐥𝐚𝐬𝐡 asosida xatolarni ko\"radi.Faktlar va oqibatlar orasidagi farqlarni ajratadi.Ma'lumotlarni ahamiyatini baholaydi ?",
+   "options": [
+    "Qo'llash",
+    "Tahlil qilish",
+    "Sintezlash",
+    "Baholash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik texnologiyani bugungi kundagi ahamiyati qanday?",
+   "options": [
+    "pedagogikada monitoringda",
+    "ta’limning baholash shkalasida",
+    "o’quv jarayonini uzluksizligida",
+    "sohadagi nazariy va amaliy izlanishlarni birlashtirish doirasidagi faoliyatni aks\nettiradi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mutaxassis sifatida pedagogning individual rivojlanishida o'zida u yoki bu kasbiy pedagogik sifat,BKM kasbiy kompetentlik sifatlarini rivojlantirish ehtiyojlariga tayangan holda ishlab chiqarilgan shaxsiy amaliy harakatdagi dasturni ko'rsating ?",
+   "options": [
+    "Pedagogning o'zini o'zi baholash dasturi",
+    "Shaxsning individual rivojlanish dasturi",
+    "Pedagogning o'zini-o'zi tahlil qilish dasturi",
+    "Pedagogning individual rivojlanish dasturi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mazkur tamoyil ôqituvchilarning kasbiy sifatlarga ega bôlishlari,mavjud sifatlarning hayotir faoliyat davomida takomillashtirib borishini nazarda tutadi.Bu pedagogik texnologiyaning qaysi tamoyili?",
+   "options": [
+    "Asoslilik tamoyili",
+    "Ta'limning uzluksizlik tamoyili",
+    "Madaniyatni anglash tamoyili"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogning kreativ sifatlari darajasini 𝐚𝐧𝐢𝐪𝐥𝐨𝐯𝐜𝐡𝐢 mezonlarni belgilang.\n1) Tashsbbuskorlik\n2) Kreativ qobiliyat 3) Kreativ faollik 4) Izlanuvchanlik",
+   "options": [
+    "1 2 3 4",
+    "1 2 3",
+    "1 3 4",
+    "1 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "menga oʻqituvchi oʻquvchiga tanbeh berdi oʻquvchi ustozga eʼtiroz bildirib gap qaytardi, ota-onasini chaqirtirib ota-onasini oldida oʻquvchi bn gaplashdi. Oʻqituvchi qanday yoʻl tutadi mazmunda savol tuwdi",
+   "options": [
+    "Tanbeh berish",
+    "Uyaltirish",
+    "Maʼmuriy huquqbuzarlik un jazo",
+    "Ogohlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ". Ta`lim-tarbiya natijasida o`zlashtirilgan va tizimlashtirilgan bilim, hosil\nqilingan ko`nikma va malakalar hamda tarkib topgan dunyoqarash majmui.” ushbu\nta`rif quydagi keltirilgan tushunchalardan qaysi biriga tegishli?",
+   "options": [
+    "Ma`lumot",
+    "Malaka",
+    "Ko`nikma",
+    "Bilim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Muammoli o’qitish – rivojlanayotgan ta’limning shunday turiki, unda o’quvchilarning muntazam mustaqil izlanuvchi faoliyati ular tomonidan fanning tayyor xulosalarini o’zlashtirish bilan birga\nuyg’unlashadi” – bu tahrif kimga tegishli?",
+   "options": [
+    "Mahmudov M.I",
+    "Y.A.Komenskiy",
+    "Saidaxmedov N.S",
+    "M.A.Danilov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“... – shaxsning fiziologik va intellektual o’sishida namoyon bo’ladigan miqdor va sifat o’zgarishlar mohiyatini ifoda etuvchi murakkab jarayon”. Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Rivojlanish.",
+    "Ta’lim.",
+    "Ma’lumot.",
+    "Bilim."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchining darsga tayyorgarligi nimalarda bilinadi? 1. tashxislash, 2.bashoratlash, 3.loyihalashtirish 4. rejalashtirish.",
+   "options": [
+    "1,2,3,4",
+    "1,2,3",
+    "3,2,1",
+    "1,3,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Axborot muhitida zarur, muhim, keraklu, foydali ma'lumotlarni 𝐢𝐳𝐥𝐚𝐬𝐡, 𝐲𝐢𝐠'𝐢𝐬𝐡, 𝐬𝐚𝐫𝐚𝐥𝐚𝐬𝐡, 𝐪𝐚𝐲𝐭𝐚 𝐢𝐬𝐡𝐥𝐚𝐛,ulardan maqsadli foydalanish pedagogning qanday kompitentligi ?",
+   "options": [
+    "Informatsion kompitentlik",
+    "Innovatsion kompitentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar o'rgatish metodi tushuntirish bo'lsa, o'rganish metodi sifatida nima xizmat qiladi?",
+   "options": [
+    "Izlanishga doir metod",
+    "Ko’rgazmali amaliy metod",
+    "Reproduktiv metod",
+    "Evristik metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "-o'quv jarayonining predmetli qo'llab -quvvatlanishi , yangi materialni o'zlashtirish jarayonida o'qituvchi va talabalar tomonidan foydalaniladigan ob'ekt.",
+   "options": [
+    "Natija",
+    "Shakl",
+    "Vosita",
+    "Mazmun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fikrlar muallifi kim?",
+   "options": [
+    "Adolf Disterverg",
+    "Abdurauf Fitrat",
+    "Suqrot",
+    "Abdulla Avloniy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'z o'zini nazorat qilish tushunchasiga mos javoblarni aniqlang",
+   "options": [
+    "O'zi to'g'risida fikrning boshqalar tomonidan unga berilayotgan bahoga mos kelishi",
+    "O'zi haqida aniq ma'lumotlarga ega bo'lish",
+    "O'zi to'g'risida ijobiy ma'lumotlarni topish",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Savol: O‘qituvchining pedagogik madaniyati quyidagilardan qaysi birini o‘z ichiga olmaydi?",
+   "options": [
+    "Texnologiyadan foydalanish madaniyati",
+    "Axloqiy qadriyatlar",
+    "Shaxsiy manfaatni ustuvor qo‘yish",
+    "Nutq madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "​Didaktikadagi mavjud ilmiy tushunchalar (kategoriyalar) qaysi ikki asosiy guruhga ajratiladi?",
+   "options": [
+    "Nazariy va amaliy tushunchalar",
+    "Oddiy va murakkab tushunchalar",
+    "Falsafiy va xususiy ilmiy tushunchalar",
+    "Tarixiy va zamonaviy tushunchalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik fanining asosiy tushunchalar",
+   "options": [
+    "Tarbiya dars malumot",
+    "Tarbiya talim rivojlantirish",
+    "Talim tarbiya malumot",
+    "Tarbiya talim ehtiyoj malumot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi tomonidan 𝐝𝐢𝐝𝐚𝐤𝐭𝐢𝐤 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥 𝐯𝐚 𝐤𝐨'𝐫𝐬𝐚𝐭𝐦𝐚𝐥𝐢 qurollarni ishlab chiqish o'qituvchining qanday qobiliyati ?",
+   "options": [
+    "Tashkilotchilik qobiliyati",
+    "Bilish qobiliyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining nechanchi sessiyasida \"Ta'lim to'g'risidagi\" qonun va \"Kadrlar tayyorlash Milliy dasturi\"qabul qilingan?",
+   "options": [
+    "VII sessiysi",
+    "IX sessiyasi",
+    "XI sessiyasi",
+    "VIII sessiyasi"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "title": "Pedagogika 2 · 89-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "PISA tadqiqotlari har necha yilda o'tkaziladi?",
+   "options": [
+    "4yilda",
+    "6yilda",
+    "2 yilda",
+    "3yilda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nutqida nuqsoni bor bolalar bilan ishlovchi soha qanday ataladi?",
+   "options": [
+    "Surdopsixologiya",
+    "Logopediya",
+    "Oligofrenopedagogika",
+    "Tiflopsixologiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "PRIL",
+    "PISA",
+    "TALIS",
+    "TIMSS"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik qobiliyatni rivojlantirish metodlarini aniqlang.",
+   "options": [
+    "Qobiliyatlarning muayyan darajasiga erishish,treninglar",
+    "Mavjud qobiliyatni qayta tiklab borish, amaliy faoliyat",
+    "Maxsus mashqlar ,treninglar tashkil etish",
+    "O'z-o'zini anglash va to'g'ri baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Taʼlim mazmunini belgilash va shakllantirish davlat taʼlim standartlarida aks etgan qaysi bosqich orqali yaxlit holda, oʻrganiladigan ijtimoiy tajriba elementlari koʻrinishida amalga oshiriladi?",
+   "options": [
+    "Amaliy bosqich",
+    "Quyi bosqich",
+    "Maxsus bosqich",
+    "Nazariy bosqich"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik jarayonda ishtirok etadigan tizim tarkibiy qismlariga nimalar kiradi?",
+   "options": [
+    "pedagoglar",
+    "tarbiyalanuvchilar",
+    "tarbiyaviy shart-sharoitlar.",
+    "barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gavda ,qo’l ,oyoq harakatini tartibga soluvchi uslub qaysi?",
+   "options": [
+    "Mimika",
+    "Pantomimika",
+    "Bilim",
+    "Qobiliyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi muloqot turida o’qituvchi va o’quvchilar jamoasi o’zaro bir-birlarini idrok qilishi anglashi tushiniladi?",
+   "options": [
+    "Individual muloqotda",
+    "Interaktiv muloqotda",
+    "Perseptiv muloqotda",
+    "Kommunikativ muloqotda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi xalqaro dasturning asosiy vazifasi hayotiy vazifalarni yechishda foydalana olish qobiliyatini baholashdir",
+   "options": [
+    "PIRLS",
+    "PISA",
+    "TALIS",
+    "Barchasi to'g'ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Онгли равишда юзага келтирилган педагогик вазият босқичларини олдиндан режалаштириш нима?",
+   "options": [
+    "Креативлик;",
+    "Педагогик техника",
+    "Педагогик маҳорат.",
+    "Конструктив қобилият"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "40. PISA testlari nechta asosiy moduldan iborat?",
+   "options": [
+    "B) 3 ta",
+    "C) 4 ta",
+    "A) 2 ta",
+    "D) 5 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan qaysilari jazolash metodlariga kiradi?",
+   "options": [
+    "Tanbeh berish,uyaltirish, ogohlantirish",
+    "Mashq , pedagogik talab, xayfsan berish",
+    "Ma'ruza, o'git, etik suhbat",
+    "O'z-o'zini baholash, uyaltirish, musobaqa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi tomonidan o'quvchilarning hatti - harakatidagi kamchiliklarga munosabat bildirish pedagogning qanday qobiliyati ?",
+   "options": [
+    "Kommunikativ qobiliyat",
+    "Bilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Учитель: \"Почему у млекопитающих сердце четырёхкамерное, а у рыб только двухкамерное?\"\nУченики на основе наблюдений и обсуждений представили свои выводы.\nКакой это метод?\nA) Метод самостоятельной работы\nB) Эвристический метод\nC) Практический метод\nD) Наглядный метод",
+   "options": [
+    "А",
+    "Д",
+    "В",
+    "С"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "– pedagogik jarayonda o‘qituvchining u\ntomonidan ta’lim jarayoni ishtirokchilarning fikrlari, xohish-istaklari, qiziqishlari, intilishlarining his etilishi, tushunilishi, qabul qilinishini ifodalovchi munosabati",
+   "options": [
+    "Pedagogik qobiliyati",
+    "Pedagogik hamdardlik",
+    "Pedagogik mahorat",
+    "Pedagogik muloqot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi qobilyat turiga kiradi?\nO'z-o'zini mukammal bilishi, tushunishi va his qilish qobiliyati, erkin shaxsda ichki qobiliyat\nmukammal rivojlanadi, irodasi mustahkam, qat'iyatli, har qanday vaziyatda o'z fikr-mulohazasini erkin bayon eta oladi",
+   "options": [
+    "muloqot qilish qobiliyati",
+    "anglash qobiliyati",
+    "shaxsning ichki qobiliyati",
+    "bilish qobiliyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarbiya texnologiyalarining asosiy turlarini kórsating",
+   "options": [
+    "Falsafiy asosiga kóra Ilmiy konsepsiyasiga kóra Ob'ekt turlariga kóra",
+    "Individual guruhli  jamoviy va ommaviy",
+    "Falsafiy ilmiy asosiga kóra"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dastlab arifmetikadan test orqali o'quvchi bilimini sinash tizimini kim tadbiq etgan?",
+   "options": [
+    "D.Seminyov",
+    "T.Staun",
+    "D Fisher",
+    "I Povlov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "1,2,3,5",
+    "2,4,5",
+    "4,5",
+    "1,4,5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ўқитувчи ўқувчиларни ўзи билан ҳамкорликка жалб эта олиши учун нима қилиши керак?",
+   "options": [
+    "Педагогик фаолият ўқувчиларнинг ёш хусусиятларига ва қизиқишларига тўғри келиши лозим.",
+    "Синф жамоасида ўқитувчи ҳам иштирокчи, ҳам маслаҳатчи вазифасини бажаради",
+    "Ўқитувчи ўкувчиларга педагогик ва психологик жиҳатдан тўғри вазифа Қўяди.",
+    "Барча жавоблар тўғри"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oʻquvchilar tomonidan bilimlarni egallash darajasini (hajmini) muntazam\ntizimli ravishda kuzatib borish\nOʻquvchilar erishgan yutuqlarni natijalarini tahlil qilish",
+   "options": [
+    "OʻQUV JARAYONINI REJALASHTIRISH",
+    "OʻZLASHTIRISHNI BAHOLASH VA QAYTA ALOQA",
+    "TAʼLIM SAMARADORLIGINI TAʼMINLASH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talabalarga hissiy irodaviy ta'sir etish orqali ular o'rtasida obro' qozonish imkoniyatini yaratuvchi qobiliyatni ko'rsating .",
+   "options": [
+    "pedagogik hayol",
+    "akademik qobiliyat",
+    "avtoritar qobiliyat",
+    "nutq qobiliyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gonobolin tomonidan pedagogda mujassam bo'lishi lozimligi uqtirilgan hislatlarga mos javobni toping.",
+   "options": [
+    "Pedagogik qobiliyat",
+    "Pedagogik bilimdonlik",
+    "Pedagogik mahorat",
+    "Ijtimoiy qobiliyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxs rivojlanishiga yaxlit holda qaraydigan personologik yo’nalish vakillarini ko’rsating?",
+   "options": [
+    "D.I.Felg’dshteyn, D.N.Uznadze",
+    "B)D)Anang’ev, K.K Platonov",
+    "E.Shpanger, A)Maslou",
+    "A)N.Leontev, A)C)Petrovskiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi?\n1.Kreativ 2.Kritik 3.Kombinaterika 4.Komminikatsiya 5.Kooperatsiya 6.Kollaboratsiya",
+   "options": [
+    "2.3.5.6",
+    "1.2.4.6",
+    "1.3.5.6",
+    "1.2.5.6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Blum taksonomiyasi nechta bosqichdan iborat?",
+   "options": [
+    "7ta",
+    "5ta",
+    "6ta",
+    "4ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushbu metod respindintlar tomonidan muayan fan sohasi yoki faoliyat bòyicha òzlashtirgan tarig qaysi qatorda",
+   "options": [
+    "Test metodi",
+    "Bolalar ijofini òrganish",
+    "Ped taxlil qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Olim ta’lim jarayonidagi muammolarni o‘rganib, sabab-oqibat bog‘liqligini aniqladi, ilg‘or tajribalarni tahlil qilib, umumlashtirdi va baholadi.\nBu qaysi vazifaga misol?",
+   "options": [
+    "Prognostik",
+    "Metodologik",
+    "Tashkiliy",
+    "Analitik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’qitishning interaktiv usullari nima?",
+   "options": [
+    "O’qituvchi va o’quvchining muloqati",
+    "Venn, Bumerang, FSMU",
+    "Esse, Rolli o`yin,Tushntirish",
+    "Suhbat, Klaster, SWOT"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "[18/40] ..... òquvchilarga hamkorlik qiliw, samarali fikr almashish va òzaro qòllab-quvvatlash kònikmalarini òrganiwga kòmaklashadi.",
+   "options": [
+    "Kollabaratsiya",
+    "Kreativ fikrlash",
+    "Kommunikativlik",
+    "Kritik (tanqidiy)fikrlash"
+   ],
+   "answer": 0
+  }
+ ]
+}

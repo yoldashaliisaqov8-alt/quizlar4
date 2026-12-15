@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 43-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "15.Pedagogik mahoratning komponenti to'liq berilgan qatorni toping",
+   "options": [
+    "Kasbiy bilimlar kasbiy qobiliyat nutq qobiliyati va pedagogik texnika",
+    "Kasbiy bilimlar kasbiy qobiliyat pedagogik etika",
+    "Kasbiy bilimlar va shaxsiy qobiliyat",
+    "Kasbiy bilimlar kasbiy qobiliyat pedagogik etika va pedagogik texnika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan mehnat harakati?",
+   "options": [
+    "Hamkorlikning shakl va usullari, individual va jamoaviy ishlash xususiyatlari",
+    "Oʻzining ish amaliyotida kerakli oʻzgarishlarni amalga oshirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻqituvchi oʻquvchilarga fe’l so‘z turkumini kinofilm, hikoya, diafilm orqali tushuntirdi.\nQanday usul qo‘llanildi?",
+   "options": [
+    "Tushuntirish",
+    "Koʻrgazmali",
+    "Suhbat",
+    "Amaliy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol\nO‘qituvchi dars davomida turli jadvallardan, sxemalardan foydalandi.\nShunda o‘qituvchi Blum taksonomiyasining qaysi turini qo‘llagan?\nTo‘g‘ri javobni belgilang",
+   "options": [
+    "Sintez",
+    "Bilish",
+    "Baholash",
+    "Tushunish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qishga va o’rgatishga yo’naltirilgan hozirgi zamon ta’lim paradigmasini belgilang?",
+   "options": [
+    "O'quvchi-o'qituvchi-darslik",
+    "O'qituvchi-darslik-o'quvchi",
+    "O'qituvchi-o'quvchi-darslik",
+    "Darslik-o'quvchi-o'qituvchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "8.Talim tarbiya berishda suhbat metodiga asos solgan faylasuf kim?",
+   "options": [
+    "Demosfen",
+    "Platon",
+    "Suqrot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dars jarayonida zamonaviy axborot tehnologiyalar integratsiyasi ni rejalashtirish quyidagilarning qaysi biriga kiradi?",
+   "options": [
+    "o'quv jarayonini rejalashtirish",
+    "xavfsiz rivojlantiruvchi ta'lim muhitini yaratish va ta'minlash",
+    "tarbiyaviy faoliyatni tashkil etish",
+    "kasbiy rivojlanish va hamkorlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nargiza ismli o’qtuvchi tadbir o’tkazishni rejalashtirdi va o’quvchilarning har biriga mos rol\nbo’lib berdi. Tadbir juda yaxshi o’tdi. Ushbu vaziyatda pedagog qanday uslub qo’lladi?",
+   "options": [
+    "Liberal",
+    "Demokratik",
+    "Avtoritar",
+    "Liberal-demokratik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Egallangan bilimlarning aniq xatti-harakatdagi ifodasi, o‘zlashtirilgan bilimlarni amaliyotga qo‘llash usullarini egallash.",
+   "options": [
+    "Metod",
+    "Malaka",
+    "Ko‘nikma",
+    "Kompetensiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol-javob asosidagi, o‘quvchining faolligini oshiruvchi va fikrlash qobiliyatini rivojlantiruvchi metod qaysi?",
+   "options": [
+    "Namoyish",
+    "Hikoya",
+    "Tushuntirish",
+    "Suhbat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi qobiliyatga ega o’qituvchi o'quvchilar bilan dars va darsdan tashqari\njarayonlarda, sinfda ijobiy ruhiy iqlim yarata oladi?",
+   "options": [
+    "Kinestetik (teri-muskul) qobiliya",
+    "Eshitish va his qilish qobiliyat",
+    "Muloqot qilish (kommunikativ) qobiliyat",
+    "Voqealami oldindan ko'ra olish qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Falsafiy mulohazalar yurita olish, raqamlarni , matematikani, murakkab masalalarni hal qilishni sevadi, sababiyat va oqibat natijalarini tushunish malakasiga ega, voqelikda asosiylikni ikkinchi darajadan ajrata oladi.\nUshbu ta'riflar qaysi qobilyat turiga tegishli.",
+   "options": [
+    "Mantiqiy qobiliyat",
+    "Muloqot qilish (kommunikativ) qobiliyati",
+    "Voqealami oldindan ko'ra olish qobiliyati",
+    "Eshitish va his qilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Kreativlik” tushunchasining lug‘aviy ma’nosi – bu...",
+   "options": [
+    "yangilik kiritish",
+    "yaratish",
+    "shaxs ijodkorligi",
+    "o‘zgartirish kiritish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻqitiladigan fan davlat taʼlim standartlari va asosiy umumtaʼlim dasturi, uning\ntarixi, shuningdek jahon madaniyati va fanidagi oʻrni talablar doirasida\nFanni oʻqitishning turli usullari",
+   "options": [
+    "TARBIYAVIY FAOLIYATNI TASHKIL QILISH",
+    "OʻQUV JARAYONINI REJALASHTIRISH",
+    "TAʼLIM SAMARADORLIGINI REJALASHTIRISH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quvchilar bilan muloqot qilishda, pedagogikaning ta’lim va tarbiyaviy qonuniyatlarini hamda metodlarini chuqur o'zlashtirgan holda samarali dars berish qobiliyati bu....",
+   "options": [
+    "Didaktik qobiliyat",
+    "Anglash qobiliyati",
+    "Konstruktiv qobiliyat",
+    "Bilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qanday kishilar barcha ishlarda faol, jiddiy va vazmin, osoyishtalikka va tashqi\nta’sirchanlikka moyil hisoblanadi",
+   "options": [
+    "Introvert",
+    "Xolerik",
+    "ekstravert",
+    "Barchasi to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nechanchi asrlar davlat birlashmasi ittifoqida Sug‘d ixshidlari katta siyosiy nufuzga ega bo‘lgan.",
+   "options": [
+    "V-VI asrlar",
+    "V-VII asrlar",
+    "IV-V aslar",
+    "IV-VI asrlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta‘lim jarayonida qo'llaniladigan ko‘rgazmali qurollar va texnika vositalariga ko‘p darajada bog'liq bo'lgan o‘quv materialini o'zlashtirish metodi qaysi bandda ko'rsatilgan?",
+   "options": [
+    "Og'zaki, amaliy",
+    "Reproduktiv",
+    "Induktiv, deduktiv",
+    "Ko‘rgazmali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bolalarga bo'lgan nmhabbatdan kelib chiqadigan o'quvchilarning his-tuyg'usini, psixologik holatlarini qalbdan his etish,\ntushunish, idrok etish, ularga achinish xususiyatlarini aks ettiruvchi qobiliyat bu ......",
+   "options": [
+    "Konstruktiv qobiliyat",
+    "Perseptiv qobiliyat",
+    "Empatik qobiliyat",
+    "Didaktik qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "oquv jarayonining tashqi ifodasi, uning ichki mohiyati, mantigi mazmini uchun qobiq",
+   "options": [
+    "A.metod",
+    "C.bilim",
+    "B.shakl"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ilmiy bilim, amaliy ko‘nikma va malakalar, faoliyat, fikrlash usullari tizimi.",
+   "options": [
+    "Natija",
+    "Mazmun",
+    "Metod",
+    "Shakl"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qitish jarayonida tahlil va sintez, deduktiv va induktiv xulosalash, taqqoslash kabi aqliy bilish shakllaridan faol foydalanish qoidasi qaysi tamoyil doirasida amalga oshiriladi?",
+   "options": [
+    "Tushunarlilik",
+    "Nazariya va amaliyot birligi",
+    "Mustahkamlik",
+    "Onglilik va faollik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muammoli talim-....",
+   "options": [
+    "Pedagogik voqealik hodisalar bayonining mazmuni",
+    "Talabalarda ijodiy izlanish",
+    "Malum bir shaxsning vazifa va majburiyatlarini bajarishdagi ruhiy holati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bilish qobiliyatiga ega o'qituvchilarda namoyon boʻladigan jihatni ko'rsating.",
+   "options": [
+    "O'quv-tarbiya jarayonini didaktik psixologik va metodik jihatdan rejalashtirish va tahlil qilish",
+    "Barcha javoblar to'g'ri",
+    "Har bir o'quvchini shaxs sifatida tushuna olish",
+    "Ijobiy nizolarni rivojlantira bilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’lim jarayonining tarkibiy qismlari orasidagi ob’yektiv, mavjud, barqaror, takrorlanuvchi aloqadorlik .. deb ataladi.",
+   "options": [
+    "Ta'lim qonuniyati",
+    "O'rganish",
+    "Vosita",
+    "Metod",
+    "Ko'nikma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Psixalogik jihatdan tarraqiy etgan shaxsiy hususiyatlari xati-harakatlari bilan boshqalardan ajralib turuvchi, muayyan xulq-atvor va dunyo qarashga ega bulgan jamiyat azosi ?",
+   "options": [
+    "Shakillantirish",
+    "Rivojlanish",
+    "Shaxs"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ped maxorat bu",
+   "options": [
+    "Peg .. ning konsiptual masalalari",
+    "Òqituvchilarni ped faoliyatga tayyorlash taktikasi",
+    "MTM yoshdagi bolalarni tarbiyalsh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "6) Dars rejasi va usullarini moslashtirishda tahlil natijalaridan foydalanish o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub harakatlar hisoblanadi?",
+   "options": [
+    "Ta’lim samaradorligini ta’minlash",
+    "Ta’lim va tarbiya jarayonini boshqarish",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish",
+    "O’quv jarayonini rejalashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sinf-dars tizimi nazariy jihatdan XVII asr kim tomonidan asoslangan.",
+   "options": [
+    "Kvintilian",
+    "Disterverg",
+    "Suqrot",
+    "Ya. K.Komenskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "(antipatiya; yunon. “antipatheia” – yoqtirmaslik, xush ko‘rmaslik) – bir shaxsning ikkinchi shaxsga, muayyan subyektlar\nguruhiga yoki qandaydir ijtimoiy hodisaga nisbatan salbiy hissiy munosabati",
+   "options": [
+    "Yoqtirmaslik",
+    "Hamdardlik",
+    "Yoqtirish"
+   ],
+   "answer": 0
+  }
+ ]
+}

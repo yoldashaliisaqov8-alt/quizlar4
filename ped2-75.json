@@ -1,0 +1,301 @@
+{
+ "title": "Pedagogika 2 · 75-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ta’limning ilmiylik tamoyili nimani ta’minlaydi?",
+   "options": [
+    "O‘quvchilarga ilmiy yutuqlar va qonuniyatlarni tushuntirishni",
+    "Faqat klassik ta’lim usullaridan foydalanishni",
+    "O‘quvchilarning faqatgina amaliy ko‘nikmalarini rivojlantirishni",
+    "Tajribaviy usullardan foydalanishni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika fanlar tizimi qaysi qatorda ko'rsatilgan?",
+   "options": [
+    "Umumiy pedagogika, qiyosiy pedagogika, matematika, pedagogika tarixi, ijtimoiy pedagogika",
+    "Umumiy pedagogika, qiyosiy pedagogika, iqtisod, pedagogika tarixi, ijtimoiy pedagogika",
+    "Umumiy pedagogika, qiyosiy pedagogika, ijtimoiy pedagogika, pedagogika tarixi",
+    "Umumiy pedagogika, qiyosiy pedagogika, algebra, pedagogika tarixi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "An’anaviy (bilimga yo‘naltirilgan) paradigmaning asosiy maqsadi nima?",
+   "options": [
+    "Faqat axloqiy qadriyatlarni shakllantirish",
+    "Talabalarni mustaqil fikrlashga o‘rgatish",
+    "Bilim, ko‘nikma va malakalarni uzatish va saqlash",
+    "O‘quvchilarning xulq-atvorini boshqarish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogning ta'lim jarayoni ishtirokchilari bn oson muloqotga kirishish, ular bn munosabatini to'g'ri yo'lga qo'yishga yordam beradigan individual psixologik hususiyat ?",
+   "options": [
+    "Metodik komoitensiya",
+    "Bilish qobiliyati",
+    "Sezish qobiliyat",
+    "Kreativ kompitentli"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "..... - bu muayyan loyiha asosida tashkil etiladigan, aniq maqsadga yo‘naltipilgan hamda ushbu maqsadning natijalanishini kafolatlovchi\npedagogik faoliyat japayoni mazmunidir",
+   "options": [
+    "Pedagogik adolat",
+    "Pedagogik mahorat",
+    "Pedagogik muloqot",
+    "Pedagogik texnologiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi metod ta'lim jarayonida aqliy fikrlash, 𝐡𝐨𝐳𝐢𝐫𝐣𝐚𝐯𝐨𝐛𝐥𝐢𝐤, 𝐦𝐮𝐥𝐨𝐪𝐨𝐭 𝐦𝐚𝐟𝐚𝐧𝐢𝐲𝐚𝐭𝐢 kabi sifatlarni shakllantiradi ?",
+   "options": [
+    "Hikoya metodi",
+    "Suhbat metodi",
+    "Namoyish metodi",
+    "Tushuntirish metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Egallangan BKM larni 𝐤𝐮𝐧𝐝𝐚𝐥𝐢𝐤 𝐯𝐚 𝐤𝐚𝐬𝐛𝐢𝐲 hayotda qo'llay olish layoqati ?",
+   "options": [
+    "Malaka",
+    "Bilim",
+    "Kompitensiya",
+    "Ko'nikma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxs yoki mutaxasiss tomonidan o'zini ijtimoiy hamda kasbiy jihatdan rivojlantirish, kamolotga erishish yo'lida maqsadli izchillik, tizimli harakatlar tashkil etish ?",
+   "options": [
+    "O'z o'zini baholash",
+    "Potensial yondashuv",
+    "O'z ustida ishlash",
+    "Kreativ yondashuv"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "5.Masofadan o’qitish uslubiy materiallari?",
+   "options": [
+    "masofadan o’qitish, lektor o’qitish, innovatsion o’qitish",
+    "innovatsion o’qitish, lektor o’qkitish, elektron kutubxona",
+    "mulg’timediya o’qitish, innovatsion o’qitish, testlar",
+    "audio va video darsliklar, online darslar elektron kutubxona,testlar, mulg’timedia-elektron darslik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "savoli yuqorida",
+   "options": [
+    "1-a,b 2-c",
+    "1-a, 2-c",
+    "1-d, 2-a"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ". 5E modelining qismlari ketma-ketligini toping\n1. Yangilik\n2. Tadbiq qilish\n3. Kengaytirish\n4. Jalb qilish\n5. Muloqot\n6. Baholash\n7. Tushuntirish\nVariantlar",
+   "options": [
+    "4,2,7,3,6",
+    "2,4,3,7,6",
+    "1,3,7,4,6",
+    "4,2,3,6,7"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi atama aslida insoniyat tomonidan yaratilgan tartib va qoidalarga nisbatan ishlatiladi",
+   "options": [
+    "Qoida",
+    "Qonuniyat",
+    "Qonun",
+    "Tamoyil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogning o'z ustida ishlashi necha bosqichdan iborat",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Olingan bilimlarga asoslanib qo'yilgan vazifalar va shartlarga binoan bajariladigan harakatlar yig'indisi qaysi pedagogik tushunchaga mos keladi?",
+   "options": [
+    "Ko'nikma",
+    "Ta'lim metodlari",
+    "Malaka",
+    "Bilim olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchilarda mehnat, ijtimoiy xulq va hayotiy tajriba ko‘nikmalarini shakllantirishga xizmat qiladigan metod qaysi?",
+   "options": [
+    "Pedagogik talab",
+    "Topshiriq metodi",
+    "Rag‘batlantirish",
+    "Uyaltirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "5.Muloqot texnologiyasi necha bosqichda olib boriladi.",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darsda sinf rahbar o'quvchilarni tarbiyasini samarali tashkil etish maqsadida o'quvchilarning individual qobiliyatlarini inobatga olib, mavzuni atroflicha tushuntirdi.Bunda pedagog ta'limning qaysi tamoyilidan foydalangan ?",
+   "options": [
+    "Ta'lim va madaniyatning uyg'unligi tamoyili",
+    "Ta'limda onglilik, faollik, mustaqillik tamoyili",
+    "Ta'limda ilmiylik tamoyili",
+    "Ta'lim va tarbiyaning uyg'unligi tamoyili"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchining noto‘g‘ri xatti-harakatlari jamoatchilik ishtirokida muhokama qilinadigan, izzat-nafs va or-nomusga ta’sir qiluvchi metod qaysi?",
+   "options": [
+    "Uyaltirish",
+    "Tanbeh berish",
+    "Pedagogik talab",
+    "Rag‘batlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Pedagog va ôquvchilarning ôzaro boģlangan va ta'lim maqsadini hal etishga yônaltirilgan faoliyatini tartibga soluvchi usul\"Bu qaysi tadqiqotchining fikri?",
+   "options": [
+    "Yu.K.Babasistiy",
+    "N.V.Savin",
+    "T.A.Ilina"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oʻqituvchi xato qilgan oʻquvchilarga salbiy fikir bildirsa ularni fanga boʻlgan qiziqishi pasayib ketayotganligini sezdi, bu holatda oʻqituvchi bolalarning qiziqishlari so'nmasligi uchun nima qilishi kerak?\n#tushgan\nBahor.2025",
+   "options": [
+    "Dars rejasi bo'yicha davom ettirish",
+    "Kamchiliklar va yutuqlarini umumlashtirib baholash",
+    "Xatoni aniq tushuntirib berib nima uchun xato qilganini sababini aytish",
+    "Faqat ijobiy fikrlar berish va ishtiyoq uyg'otish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "20. PISA tadqiqoti nechta davlatni qamrab oladi (taxminan)?",
+   "options": [
+    "C) 80ta",
+    "A) 30ta",
+    "B) 60ta",
+    "D) 120ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qitishning muayyan bir davrda o'quvchilar va o'qituvchilarning umumlashtirib, xulosalash nima deb ataladi ?",
+   "options": [
+    "Xulosalash",
+    "Umumlashtirish",
+    "Hisobga olish",
+    "Dekvidentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".............(maktabgacha talimdagi) pedagogik ishning asosiy tashkiliy shakli bulip unda uqtuvchi aniq belgilangan tartibda uquvchilarning doimiy tarkibi bilan qatiy jadval buyicha shuģillanadi jamoviy bilish faoliyatiga rahbarlik qilib uquv dasturida",
+   "options": [
+    "Maruza",
+    "Mashğulot",
+    "Seminar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– эшитиш орқали қабул қилинадиган ахборот (нутқ, шамолнинг ҳуштаги, томчилаѐтган сув, оҳанг, тембр, овоз баландлиги).",
+   "options": [
+    "Визуал",
+    "Аудил",
+    "Кинестетик",
+    "Ақлий ҳужум"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "26.— Xalqaro tasniflagichning 5-darajasiga mos keluvchi ta’lim dasturlari;",
+   "options": [
+    "C.oqitishning dual tizimi",
+    "B.orta professional talim",
+    "A. -o‘rta maxsus professional ta’lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikanig asosiy kategoriyalaridan biri bo`lgan tarbiyaga qaysi qatorda to`g`ri ta`rif berilgan?",
+   "options": [
+    "Aniq maqsad hamda ijtimoiy-tarixiy tajriba asosida yosh avlodni har tomonlama o`stirish, uning .....",
+    "Yaxlit Pedagogik Jarayon",
+    "Ta`lim-tarbiya jarayoni, mazmuni, qonuniyatlari, tamoyillari, shakl, metod va vositalari",
+    "o`quvchilami nazariy bilim, amaliy ko`nikma va malakalar bilan qurollantirish, kompetentlikni tar..."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– kasbiy faoliyatni tashkil etish jarayonida\npedagog tomonidan o‘zlashtirilgan orttirilgan BKM majmui",
+   "options": [
+    "Pedagogik kompetentlik",
+    "Pedagogik tajriba",
+    "Pedagogik hamdardlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Rahbar faoliyati jamoa fikriga asoslanib olib boriladigan, mas’uliyat bo‘linadigan boshqaruv uslubi bu",
+   "options": [
+    "Demokratik",
+    "Avtoritar",
+    "Liberal",
+    "Rivojlantiruvchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diskussiya bu ?",
+   "options": [
+    "ommaviy axborot vositalari umuman ommaga qarshi tura olishga va turli stereotiplarni еngish",
+    "muayyan vaziyat yoki holatga nisbatan yangilik yoki o‘z nuqtai nazarni ilgari surishni taqazo etadi",
+    "muayyan jarayon yoki qurilmani sihlash va faoliyat yuritishini ko‘rsatish ya’ni namoyish qilishdir",
+    "muayyan mavzu, vaziyat yoki holatni muhokama qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Darsga tayyorlanishning uch bosqichi qanday nomlanadi?",
+   "options": [
+    "Rejalashtirish, nazorat, hisobot",
+    "Kirish, asosiy qism, yakun",
+    "Tashxis, oldindan aytish, loyihalash (rejalashtirish)",
+    "Tayyorlash, o'tkazish, baholash"
+   ],
+   "answer": 2
+  }
+ ]
+}

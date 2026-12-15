@@ -1,0 +1,294 @@
+{
+ "title": "Pedagogika 2 · 64-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ta’lim-tarbiya jarayoni, mazmuni,\nqonuniyatlari, tamoyillari, shakl, metod va vositalari.",
+   "options": [
+    "Pedagogika fanining vazifasi",
+    "Pedagogika fanining predmeti",
+    "Pedagogika fanining rejasi",
+    "Pedagogika fanining maqsadi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nizoni hal qilishning pedagogik usullari nechta?",
+   "options": [
+    "5ta",
+    "7ta",
+    "4ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatning samarali bo'lishi uchun o'qituvchiga zarur bo'lgan qobiliyat tizimini aniqlang.",
+   "options": [
+    "O'quvchi bilan ishlash, zamonaviy metodlar bilan ishlash ko'nikmasi",
+    "O'qituvchining muloqot jarayonida ma'naviy madaniyatini shakllanish",
+    "Bilim tushuntira olish, kuzatuvchanlik, nutq malakasi tashkillashtirish",
+    "Pedagogning interfaol, interaktiv metodlar bilan ishlashi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi amerikalik olim oliy o’quv yurtlari uchun pedagogic texnologiya usulinining individuallashtirilgan tizimini ishlab chiqdi?",
+   "options": [
+    "V.Guzeev",
+    "F.S.Keller",
+    "R.Gane",
+    "A.Romishevskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "qoyilgan maqsadni samarali amalga oshirish uchun unga zaruriy shaklni taqdim etadigan, aniq mezonlar boyicha tartiblangan didaktik jarayon",
+   "options": [
+    "C.shakl",
+    "B.mazmun",
+    "A.tashkil etish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "SAVOLI YUQORIDA",
+   "options": [
+    "psixalogik ta'sir etish usuli",
+    "Tazyiq o'tkazish usuli",
+    "ishonchni qozonish usuli",
+    "ta'sir etish va maqullash usuli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talim va kadrlar tayyorlash tiziminig faoliyatinig tartibga solish va nazorat qilishni amalga oshiruvchi kadrlarni tayyorlash va ularni qabul qilb olishning kafillaridir?",
+   "options": [
+    "Davlat va jamiyat",
+    "Fan",
+    "Uzliksiz talim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1.tashkiliy qism;\n2.o'tilgan mavzuni takrorlash (uy vazifasini tekshirish)\n3.yangi mavzuni bayon qilish ; 4.o'rganilgan mavzuni mustahkamlash ; 5.o'quvchilarni baholash ; 6.uy vazifasini berish. Bular qaysi darsning tuzilishi sanaladi?",
+   "options": [
+    "Yangi bilimlarni bayon qilish darsining tuzilshi",
+    "Amaliy darsning tuzilishi",
+    "Aralash darsning tuzilishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2.Pedagogik tizim nimalardan iborat?",
+   "options": [
+    "pedagogik jarayonning obg’ektlari va sub’ektlari, shakl - usullari, ular o’rtasidagi munosabatlar",
+    "tankidiy-ijodiy yondashuv, o’zaro ta’sirlar",
+    "gaplarni yozib, saqlab olish, ijodiy yondashuv, bilim berishdan",
+    "o’quvchilarning bilish faoliyatini rivojlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchining xatti-harakatiga ijobiy baho berish, unga ishonch bildirish va qo‘llab-quvvatlashga asoslangan metod bu",
+   "options": [
+    "Rag‘batlantirish",
+    "Tanbeh berish",
+    "Pedagogik talab",
+    "Uyaltirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oilaning qaysi funktsiyasi «baxt» tushunchasini beradi",
+   "options": [
+    "Komunikativ",
+    "Felitsitologik",
+    "Iqtisodiy",
+    "Regulyativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kim o'z asarlarida \" Murabbiy munozaralarini to'g'ri olib borishni rad etib bo'lmaydigsn darajagacha isbot qilishi o'z fijrlarning to'g'riligigs ishonch hosil qilishi kerak deb ta'kidlaydi ?",
+   "options": [
+    "Abu Nosir Tusiy",
+    "Gestalossin",
+    "Kaykovus",
+    "Husayn Koshifiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi baholash turi o‘qitishdagi adaptiv o‘zgartishlarga ko‘maklashadi?",
+   "options": [
+    "Formativ",
+    "Summativ",
+    "Test",
+    "Diagnostik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fikrlar muallifi kim?",
+   "options": [
+    "Navoiy",
+    "Fuzuliy",
+    "Sheroziy",
+    "Koshifiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zaruriy bilim?",
+   "options": [
+    "Xorijiy til",
+    "Zamonaviy axborot texnologiyalarini fanga singdirish."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tug’ma qobiliyatlar nima deb ataladi?",
+   "options": [
+    "Mantiq",
+    "Zehn",
+    "Iqtidor",
+    "Iste'dod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òz daveining ,,aflotuni'deb kimga tarif berilgan",
+   "options": [
+    "Mavlono Ahmad",
+    "Mavlono Muhammad",
+    "Qozizoda Rumiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogika atamasining ma'nosi nima",
+   "options": [
+    "Pedagogos bola yitaklovchi",
+    "Ta lim tarbiya jarayoni",
+    "Donishmandlar suhbati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "jismoniy yoki ruhiy rivojlanishida nuqsoni bolgan bolalami tarbiyalash va oqitish bilan bogliq muammolami organad",
+   "options": [
+    "Oila pedagogikasi",
+    "Qiyosiy psixologiya",
+    "Umumiy psixologiya",
+    "Korrektsion (maxsus) pedagogika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim tòĝrisidagi Qonunning nechanchi moddasida òqituvchilarning kasbiy darajasini tizimli oshirib borishi aytilgan.",
+   "options": [
+    "46-modda",
+    "50-modda",
+    "36-modda",
+    "13-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bevosita o'qituvchi rahbarligida aniq belgilangan vaqt davomida muayyan o'quvchilar\nguruhi bilan olib boriladigan ta'lim jarayonining asosiy shakli nima deb ataladi?",
+   "options": [
+    "to'garak",
+    "ekskursiya",
+    "dars",
+    "uy vazifasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muayyan mavzu yoki holat yuzasidan fikr almashish, muhokama qilish.",
+   "options": [
+    "Debat",
+    "Case-stadi",
+    "Diskussiya",
+    "Brainstorming"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagog va o'quvchi, ota - ona, hamkasblar yokirahbariyat o'rtasida pedagogik jarayonda yuzaga kelgan manfaatlar to'qnashuvi, o'zaro qarama - qarshilik ?",
+   "options": [
+    "Pedagogik nizo",
+    "Pedagogik jarayon",
+    "Pedagogik kompitentlik",
+    "Pedagogik talab"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol\nTexnologiya ustoz lompani yoqib, uni qanday ishlatish kerakligini o'quvchilarga ko'rsatdi. Bu holatda o'qituvchi qaysi metoddan foydalandi?\nVariantlar",
+   "options": [
+    "Amaliy",
+    "Loyiha",
+    "Didaktik o'yin",
+    "Namoyish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bola yo‘l harakati qoidalarini biladi, svetofor ranglarini ajratadi va ko‘chadan o‘tishda qoidaga rioya qiladi.\nBu qaysi bosqichni anglatadi?",
+   "options": [
+    "Shakllantirish",
+    "Kompetensiya",
+    "Ko‘nikma",
+    "Bilim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim tamoyillari shartli ravishda nechta guruhga bólinadi ular qaysilar?",
+   "options": [
+    "3ta.Ta'limning mazmuniga aloqador;tashkiliy metodik aloqador;kibernetik",
+    "4 ta.Ta'lim mazmuniga aloqador;tashkiliy;tabiat bn uyģunlik;kibernetik",
+    "2ta.Ta'limning mazmuniga aloqador ;tashkiliy metodik aloqador"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ruhiy barqarorlik – ruhiy-hissiy holat (ta’sirlanish)larning davomiyligi va barqarorlik darajasi",
+   "options": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "10.Innovasiya so’zining lug’aviy ma’nosi ayting?",
+   "options": [
+    "arabcha nova – yangilik kiritish.",
+    "inglizcha innovation - yangilik kiritish, yangilikdir.",
+    "yunoncha innovation – zamonaviy yangilik.",
+    "lotincha innotion – yangilik yaratish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Egallanishi lozim bo‘lgan ilmiy bilim, amaliy ko‘nikma, malakalar, fikrlash usullari tizimi.",
+   "options": [
+    "Natija",
+    "Mazmun",
+    "Malaka",
+    "Shakl"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi muloqot turining asosiy jihati ikki tomonlama bir-biriga ta'sir etishdir.",
+   "options": [
+    "Interaktiv muloqot",
+    "Perseptiv muloqot",
+    "Kommunikativ muloqot"
+   ],
+   "answer": 0
+  }
+ ]
+}

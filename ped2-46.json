@@ -1,0 +1,301 @@
+{
+ "title": "Pedagogika 2 · 46-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagi javoblardan qaysi biri ta'lim jarayonini ifodalaydi?",
+   "options": [
+    "Bilmasdan bilishga tomon harakatni o'z ichiga oladigan jarayon",
+    "Muayyan dunyoqarash qaror tapa boradi",
+    "Tarbiyalash jarayoni",
+    "Shaxs shakllanadigan jarayon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "15-test. \"Texnologiya\" so'zining lug'aviy ma'nosi qaysi javobda to'g'ri ko'rsatilgan?",
+   "options": [
+    "Matematik hisob-kitoblar tizimi",
+    "Mahorat, san'at; tushuncha, ta'limot",
+    "Tarbiya jarayonining qoidalari",
+    "Faqat nazariy bilimlar majmui"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "7.Takrorlanadigan ta’lim siklining asosiy qismlari nimalardan iborat?",
+   "options": [
+    "o’quv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish va uni boshqarish tushuniladi",
+    "umumiy maqsadni oydinlashtirib, o’quv maqsadlariga aylantirish tag’lim natijasini baholash",
+    "baho shkalasi o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirishqoida",
+    "pedagogikada monitoring, o'kuv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "An'anaviy yondoshuvdagi baholash",
+    "Summativ baholash",
+    "Formativ baholash",
+    "Oraliq nazorat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Empatiya deganda nimani tushunasiz?",
+   "options": [
+    "Xotira obrazlarini solishtirish",
+    "Kishining ta’lim beraolish qobiliyatidir",
+    "O’qituvchining o’z ishini rejalashtiraolishidir",
+    "Boshqa odamlarning psixik holatlarini tushunish va ularga hamdardlik qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’quv materiallarini aniq, ravshan, oson tushuntirish, talabalarda fanlarga\nqiziqishni uyg’otish, mustaqil fikrlash ko’nikmalarini shakllantiruvchi qobiliyat\nqaysi javobda to’g’ri ko’rsatilgan?",
+   "options": [
+    "didaktik qobiliyat",
+    "perseptiv qobiliyat",
+    "akademik qobiliyat",
+    "nutq qobiliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dunyo qarash kimlga xos",
+   "options": [
+    "Shaxsga",
+    "Insonparvarlika",
+    "Individaga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kim mudarrislarni axloqli ekanligining birinchi belgisi uning suhandonligida deb biladi, hamma qobilyatning eng yaxshisi nutqdir deya uqtiradi ?",
+   "options": [
+    "S.Sheroziy",
+    "M.Tabriziy",
+    "Kaykovus",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktik vositalarni belgilang.",
+   "options": [
+    "o‘quv va ko‘rgazmali qo‘llanmalar",
+    "namoyishli qurilmalar",
+    "texnik vositalar tushuniladi.",
+    "barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim maqsadiga erishish jarayonining umumiy mazmuni,ya'ni,avvaldan loyihalashtirilgan ta'lim jarayonini yaxlit tizim asosida,bosqichma-bosqich amalga oshirish,aniq maqsadga erishish yôlida metod,usul va vositalar tizimini ishlab chiqish.Bu atamni toping",
+   "options": [
+    "Ta'lim metodi",
+    "Ta'lim metodikasi",
+    "Ta'lim texnologiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "5.Qaysi tushuncha ehtiyoj, intilish, qiziqish kabi ma'nolarni anglatadi?",
+   "options": [
+    "baholash",
+    "motiv",
+    "mazmun",
+    "maqsad"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ўқув жараѐнида мавзуни шахс тамонидан қабул қилиниш воситалари\n1) кўриш 2) эшитиш 3) ҳис-туйғудир\n4) филтирлаш",
+   "options": [
+    "1,3,4",
+    "1,2,3,4",
+    "1,2,3",
+    "1,2,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim jarayonining tarkibiy qismlari orasidagi obyektiv, mavjud, barqaror,\ntakrorlanuvchi aloqadorlik nima deb ataladi?",
+   "options": [
+    "Ta'lim qonunyatlari",
+    "Ta'lim tizimining obyekti",
+    "Ta'lim tamoyillari",
+    "Ta'lim tizizmi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "EGRA va EGMA bu .......",
+   "options": [
+    "boshlang‘ich o‘quvchilarining matnni o‘qish va tushunish darajasini baholash;",
+    "o‘quvchilarning o‘qish, matematika va tabiiy yo‘nalishdagi fanlardan savodxonlik darajasini baholash",
+    "boshlang‘ich sinflarda o‘qish hamda matematika bo‘yicha ko‘nikmalariga baho beradi.",
+    "4- va 8-sinf o‘quvchilarining tabiiy-ilmiy yo‘nalishdagi fanlardan savodxonligini baholash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "PISA xalqaro dasturi qachon ishlab chiqilgan?",
+   "options": [
+    "1997-yilda",
+    "1998-yilda",
+    "2007-yilda",
+    "2017-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "36. TALISda o'qituvchilarning qaysi jihatlari o'rganiladi?",
+   "options": [
+    "A) Moliyaviy holati",
+    "B) Ish muhiti va kasbiy rivojlanishi",
+    "C) Oilaviy ahvoli",
+    "D) Fikr erkinligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilarning qaysi biri noan’anaviy dars shakllari hisoblanadi?",
+   "options": [
+    "onlayn dars",
+    "oflayn dars",
+    "ochiq dars",
+    "interfaol dars"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "20.O'quvchi, talabada yangi g'oya, me'yor, qoidalarini yaratish va o'zga shaxslar tomonidan yaratilgan g'oyalarni tabiiy qabul qilishga oid malakalarni shakllantirish imkoniyatini qaysi ta'lim turi yaratadi",
+   "options": [
+    "Inkluziv ta'lim",
+    "Mustaqil ta'lim",
+    "Individual ta'lim",
+    "Innovatsion ta'lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qituvchining darsga tayyorgarlik ko‘rinishida muhim ahamiyatga ega bo‘lgan jarayonni belgilang",
+   "options": [
+    "Bilish tushunish faoliya",
+    "Rejalashtirish tashkil etish bashoratlash",
+    "Ilmiylik muammoni o‘z oldiga qo‘yish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktikaning asosiy kategoriyaiari bu...",
+   "options": [
+    "o'qitish, ta lim, bilim, ko'nikma, malaka, shillanish kompetensiya, mazmun, tarbiya usullari,..",
+    "o'qitish, ta lim, bilim, ko'nikma, malaka, jismoniy mashqlar kompetensiya, maqsad, mazmun,..",
+    "o'qitish, ta lim, bilim, ko'nikma, malaka, tarbiya kompetensiya, maqsad, mazmun, tashkil etish,..",
+    "Orgatish, o'rganish, o'qitish, ta lim, bilim, ko'nikma, malaka, kompetensiya, maqsad, mazmun,.."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Motivatsion vazifasi nima?",
+   "options": [
+    "Ta'lim jarayoni va uni tekshiruv jarayoni",
+    "O'quvchilarga axborotni yetkazish",
+    "Oquvchilarning fanni o'rganishga yo'naltirilgan , ularda ishga pozitiv munosabat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi o‘quvchilardan Yevropa davlatlarining poytaxtlarini aytib berishni so‘radi. Bu qanday kognitiv darajaga kiradi?\n#TUSHGAN\nBLUM TAKSONOMIYASI 18.04.2025",
+   "options": [
+    "Tushunish",
+    "Tahlil qilish",
+    "Baholash",
+    "Bilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bunda o'qituvchi pedagogga xos bo‘lgan qaysi qobiliyatni namoyon qiladi?",
+   "options": [
+    "Tashkilotchilik va ta'lim-tarbiya berish qobiliyat",
+    "Didaktik",
+    "Ta'lim jarayonini muqobillashtirish qobiliyati",
+    "Kommunikativ qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Brunerning talim jarayonida kuch ishlatilishi va tarbiya taʼsiri toʻgʻrididsi fikralri nechinci yili oʻz ifodasini topgan",
+   "options": [
+    "1970",
+    "1969",
+    "1974"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Turli soha mutaxassislarining jonli ijro yoki so‘zlari orqali o‘quvchilarga ta’sir ko‘rsatish.",
+   "options": [
+    "Debrifing",
+    "Colliqua",
+    "Debat",
+    "Demonstratsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2. Pedagogik muloqot uslublari to’g’ri keltirilgan qatorni toping",
+   "options": [
+    "Demokratik, Intelektual.",
+    "Liberal, Demokratik, Trening.",
+    "Avtoritar ,Demokratik.",
+    "Avtoritar, Liberal, Demokratik."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik tizim komponentlari.",
+   "options": [
+    "Nazariya va amaliyot.",
+    "Ta’lim mazmuni, shakllari, metodlari",
+    "o’quvchi, maqsad, mazmun, didaktik\njarayon, tashkiliy shakllar, pedagog, ma’ruza\nva dastur.",
+    "o’qitish metodlari va o’qitishning texnik\nvositalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’spirinlik davri xususiyatlari tahlilida qaysi sifat alohida ahamiyat kasb etadi?",
+   "options": [
+    "Yoshi",
+    "Harakat",
+    "Tashqi qiyofa",
+    "Faoliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "13.Chiqarmoq, ajratish, tabaqalashtirish, tasniflash, oldindan aytish, bo’lib chiqmoq, taqsimlash tekshirmoq.",
+   "options": [
+    "sintez",
+    "bilish",
+    "baholash",
+    "analiz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chochda sug‘diy til va yozuv qatorida turkiy til va yozuvning amal qilishi qaysi shahar xarobasidan topilgan sopol idishdagi bitiklarda o‘z aksini topgan.",
+   "options": [
+    "Balx",
+    "Sug‘d",
+    "Qanha",
+    "Quva"
+   ],
+   "answer": 2
+  }
+ ]
+}

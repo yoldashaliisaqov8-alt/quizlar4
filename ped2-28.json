@@ -1,0 +1,302 @@
+{
+ "title": "Pedagogika 2 · 28-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'qitish jarayonida egallanadigan bilm, ko'nikma, malaka kompetensiya va fikrlash usullari?",
+   "options": [
+    "1,2",
+    "2,3",
+    "1,3",
+    "1,4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yunonchadan tarjima qilingan bulib urgatish uqitish manosini bildiradigan so'z qaysi qatorda keltirilgan?",
+   "options": [
+    "Falsafa",
+    "Didaktika",
+    "Mantiq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻquvchi gʻazalni oʻrganish jarayonida undan radif boʻlib kelgan soʻzni aniqlab ajratib oldi. Quyida Blum taksonomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Sintez",
+    "Bilish",
+    "Tahlil qilish",
+    "Baholash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "[21/40] Qaysi tamoil orqali òquvchilar òz fikri va mulohazalarini shakllantirish kònikmalarini rivojlantirishni òrganadilar?",
+   "options": [
+    "Kritik (tanqidiy)fikrlash",
+    "Kreativ fikrlash",
+    "Kommunikativlik",
+    "Kollabaratsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o'rniga mos so'z qo'ying... Kishilarning har bir jamiyatda hulq normalar majmui....ijtimoiy shakllaridan biri bo'lib hamma sohada kishilarning hatti harakatini tartibga solish funktsiyalarini bajaradi",
+   "options": [
+    "Tarbiya",
+    "Talim",
+    "Axloq",
+    "Insonparvarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Paradigma so'zi qanday so'zdan olingan?",
+   "options": [
+    "Grakcha",
+    "lotincha",
+    "inglizcha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Isbotlamoq, o’lchamoq, asoslash, mahqullash, baho berish, tekshirmoq, nazorat etmoq, solishtirmoq, taqqoslash qaysi tushunchaga kiradi?",
+   "options": [
+    "baholash",
+    "sintez",
+    "analiz",
+    "bilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’lim jarayonida o‘qitishning asosiy ustuni nima bo‘lib kelgan?",
+   "options": [
+    "Talabalar mustaqil o‘rganishi",
+    "Qo‘llanmalar va amaliy maslahatlar",
+    "Faqat an’anaviy usullar",
+    "Faqat darsliklar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchining ma'lum bir fan asosida darsga tayyorgarlik ko'rishida quyidagi qaysi bosqich muhim ahamiyatga ega\n1) tashxislash\n2) bashoratlash 3) baholash 4) loyihalashtirish (rejalashtirish)",
+   "options": [
+    "1, 2, 3",
+    "1, 3, 4",
+    "1, 2, 4",
+    "1, 2, 3, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Tizim» so’zining ma’nosi ko’rsatilgan qatorni belgilang?",
+   "options": [
+    "gaplarni yozib, saqlab olish",
+    "ijodiy yondashuv",
+    "o’quvchilarning bilish faoliyatini rivojlantirish",
+    "qismlardan tuzilgan, birikkan yaxlit narsa yoki hodisa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Haq yolinda kim sanga bir harf òqitmish ranj ila\nAylamak oson emas haqqin ado yuz ganj ila\nKimning qalamiga mansub",
+   "options": [
+    "Beruniy",
+    "Alisher Navoiy",
+    "Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "........-bu talabalarni yoʻnaltiruvchi axborot beruvchi tarbiyalovchi rivojlantiruvchi yaxlit",
+   "options": [
+    "Amaliy mashgʻulot",
+    "Seminar",
+    "Maʼruza"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’quv diskussiyasining bosh maqsadi nima?",
+   "options": [
+    "ko’nikma va malakalar hosil qilish",
+    "tarbiyalash, rivojlantirish, ta’lim berish",
+    "bilishga bo’lgan qiziqishni rag‘batlantirish",
+    "nazorat, o’z-o’zini nazorat qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ", ustoz vaqtini qisqartiraylik",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quvchi darslikdagi matnni o'qib, uning mazmunini izohlashi kerak. Quyidagi vaziyatlardan qaysi biri \"tushunish\" darajasiga mos keladi?",
+   "options": [
+    "Matnga oid test topshirig'i yechish",
+    "Matn orqali yangi nazariya yaratish",
+    "Matndagi asosiy g'oyalarni ajratib olish",
+    "Matnga oid yangi misollar keltirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "12.Jismoniy tarbiyaning talimiy vazifalariga nimalar kiradi",
+   "options": [
+    "To'g'ri javob yo'q",
+    "Odamlarning sog'ligini mustahkamlash organizming shakl va funktsiyalarini uyg'un rivojlantirish",
+    "Odamlarni jismoniy tarbiyaning nazariyasi va tarixi bilan tanishtirish",
+    "Insonning axloqiy sifatlarini shakllantirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yangilik kiritishning ijtimoiy-psixologik aspekti kaysi olim tomonidan ishlab chiqilgan?",
+   "options": [
+    "M.Mayrs",
+    "R.Karlson",
+    "E.Rodjers",
+    "A)Xeyvlox"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chiqarmoq, ajratish, tabaqalashtirish, tasniflash, oldindan aytish, bo’lib chiqmoq, taqsimlash tekshirmoq.",
+   "options": [
+    "sintez",
+    "bilish",
+    "analiz",
+    "baholash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol: Quyidagi qaysi holat o‘qituvchining differensial qobiliyatiga misol bo‘la oladi?",
+   "options": [
+    "Darsda quvnoq muhit yaratish",
+    "Tarbiyaviy ishlarni jamoa bilan tashkil etish",
+    "Fan bo‘yicha mukammal bilimga ega bo‘lish",
+    "Har bir o‘quvchining o‘zlashtirish darajasiga mos topshiriqlar berish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Geografiya darsida oʻquvchilar oʻrganilayotgan mavzu yuzasidan chizma va jadvallarni qayta tuza oldi, mavjud maʼlumotlar asosida kelgusi oqibatlarni taxminiy tavsiflay oldi.\nBunda Blum taksonomiyasiga oid qanday koʻnikma turi shakllangan",
+   "options": [
+    "Tushunish",
+    "Sintez",
+    "Qoʻllash",
+    "Bilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tiflopedagogika fani nimani o‘rganadi?",
+   "options": [
+    "Eshitishida muammo bo‘lgan bolalarni",
+    "Aqli zaif bolalarni",
+    "Ko‘rish qobiliyati buzilgan bolalarni",
+    "Nutqida nuqsoni bo‘lgan bolalarni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktikaning obyekti nima?",
+   "options": [
+    "Ta’lim berish",
+    "Bilimlarni baholash",
+    "Dars jarayonida nazorat qilish",
+    "Faqat nazariy bilim berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "- бевосита жамоа бўлиб \"фикрлар ҳужуми\"ни олиб бориш",
+   "options": [
+    "Кинестетик",
+    "Брейнсторминг",
+    "Визуал",
+    "Ақлий ҳужум"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ko‘pchilik tadqiqotchilarning fikricha, jamoaning shakllanishi nechta bosqichda amalga oshiriladi?",
+   "options": [
+    "6 bosqich",
+    "5 bosqich",
+    "3 bosqich",
+    "4 bosqich"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars jarayonida óquvchilar zerikib qoldi, ularning diqqati pasaydi va darsni tinglamay qóydi. Óqtuvchi vaziyatni yahshilash uchun eng samarali usulni tanlamoqchi.\nBunday holatda qaysi metod eng maqsadga muvofiq?",
+   "options": [
+    "Óquvchilarni kichik guruhlarga bólish",
+    "Darsni erta yakunlash",
+    "Darsni faqat tushuntirish orqali davom ettirish",
+    "Mustaqil yozma ish berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "​Qaysi sharq mutafakkiri shaxsning uzluksiz kamol topishi nazariyasi ustida ishladi hamda induktiv va deduktiv tafakkurdagi alohidalik va umumiylikning birligi prinsipini muayyanlashtirdi?",
+   "options": [
+    "Nasriddin Tusiy",
+    "Ibn Sino",
+    "Abu Nasr Forobiy",
+    "Al-Xorazmiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kuzatuvchanlik qobiliyatning qaysi xususiyatiga kiradi?",
+   "options": [
+    "Yordamchi",
+    "Tayanch",
+    "Yetakchi",
+    "Asosiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy maktab pedagogikasining bosh muammosi nima?",
+   "options": [
+    "Idrok qilish qobiliyati",
+    "Oliy maktab o’qituvchisining innovatsion faoliyati",
+    "Yangilikka bo’lgan munosabati",
+    "Muloqot madaniyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog o’quvchilar uchun muammoli vaziyat tug’di, keyin ular javobini\naniqlayotganda o’qtuvchining o’zi aralashmay chetda turdi. Ushbu holatda o’qtuvchi\nqanday usul qo’lladi?",
+   "options": [
+    "Interfaol",
+    "Evristik",
+    "Didaktik",
+    "Suhbat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qituvchi o‘quvchilar bilan \"Atrof-muhitning ifloslanishi\" mavzusini o‘tmoqda. O‘quvchilarga muammoning kelib chiqish sabablarini chuqur tahlil qilish, ularning oqibatlarini aniqlash va yakuniy xulosa chiqarish vazifasi yuklatildi. Muammoni tizimli tahlil qilish uchun qaysi metod eng samarali hisob",
+   "options": [
+    "Baliq skeleti",
+    "Klaster",
+    "Akvarium",
+    "Ven diagrammasi"
+   ],
+   "answer": 0
+  }
+ ]
+}

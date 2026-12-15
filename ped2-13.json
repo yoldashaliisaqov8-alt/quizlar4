@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 13-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ta'lim jarayonini real muayyan bosqichlarga bo`lish har bir bosqich uchun xususiy maqsadlarni belgilab asosiy maqsadni amalga oshirish yo'lida juziy maqsadlarni ham hal etish texnologik loyihalashning nechanchi bosqichi hisoblanadi?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qayta ishlab chiqmoq, yozib qo’ymoq, mahlumot bermoq deb aytmoq, yozmoq, tasvirlamoq, ajratmoq, tanimoq, gapirib bermoq, takrorlamoq qaysi tushunchaga kiradi?",
+   "options": [
+    "sintez",
+    "analiz",
+    "baholash",
+    "bilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kadrlar tayyorlash milliy modelining qaysi komponentlari o’quvchi faoliyatining ilmiy-metodik ta’minotini ta’minlaydi?",
+   "options": [
+    "shaxs, ishlab chiqarish",
+    "fan, shaxs, ishlab chiqarish",
+    "shaxs, ishlab chiqarish, fan, davlat va jamiyat",
+    "davlat va jamiyat, fan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "11.Pedagogik texnologiyaning asosiy maqsadi nimalardan iborat?",
+   "options": [
+    "o’quv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish va uni boshqarishdan",
+    "o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish qoidalaridan",
+    "o’quvchilarning bilish faoliyatini rivojlantirishdan",
+    "takomillashtirish yoki o’quvchilarning bilish faoliyatini rivojlantirishdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsga yo'naltirilgan ta'lim texnologiyasi muallifi kim?",
+   "options": [
+    "Nazarova",
+    "Lerner",
+    "Bespalko",
+    "Saidahmedov"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aqlan ish ko‘rish, ratsional fikrlash va hayotiy muammolarni mohirona hal qilishning global qobiliyati bu?",
+   "options": [
+    "Intellekt",
+    "qobiliyat",
+    "Daholik",
+    "Istedod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsning o'z his tuyg'ularini nutq,shuningdek mimika,pantomimika yordamida aniq va ravshan ifodalab beruvchi qobiliyatni ko'rsating .",
+   "options": [
+    "avtoritar qobiliyat",
+    "pedagogik hayol",
+    "didaktik qobiliyat",
+    "nutq qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Al-Farobarobiyning t‘alim tarbiya to‘g‘risida fikrlari qaysi javobda to‘qri ko‘rsatilgan",
+   "options": [
+    "Yodlash",
+    "Fikrni boshqara olish",
+    "Ta‘lim tarbiyada mp‘tadillik tabiatga moslikka rioya qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedaogogik texnogiyalarning nechta qonuniyati mavjud?",
+   "options": [
+    "10ta",
+    "11ta",
+    "8ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Eshitish qobiliyati buzilgan bolalarni rivojlantirish o'qitish va tarbiyalashni korrektsion pedagogikaning qaysi sohasi o'rganadi",
+   "options": [
+    "Surdopedagogika va surdopsixologiya",
+    "Tiflopedagogika va tiflopsixologiya",
+    "Oligofrenopedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maktab ish rejasi asosan qanday rejalashtiriladi",
+   "options": [
+    "Haftalik reja",
+    "Yarim yillik reja",
+    "Joriy va istiqbolli reja",
+    "Oylik reja"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dars vaqtida oʻqituvchi oʻquvchilarga vazifa berdi .Oʻquvchilar maslahatlashib guruhga boʻlinishdi va oʻz fikrlarini erkin bayon etishdi . Dars oxirida sahna koʻrinish namoyish etib berishdi . Oʻqituvchi qaysi usuldan foydalandi",
+   "options": [
+    "Loyiha ishi",
+    "Suhbat",
+    "Intervyu",
+    "Didaktik o'yin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "darajasidagi tafakkurga\nega bo‘lganda esa,\no‘quvchi faktlar, qoidalar, chizmalar, jadvallarni tushunadi, qayta tuza oladi, o‘zgartira oladi , mavjud ma’lumotlar asosida ...qaysi bosqichi kelgusi oqibatlarni taxminiy tafsiflay oladi.",
+   "options": [
+    "Bilish",
+    "Baholash",
+    "Qo'llash",
+    "Tushunish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Talim beruvchi rivojlantiruvchi va tarbiyalovchi didaktikaning qaysi jihatini yoritadi",
+   "options": [
+    "Talim vositalari",
+    "Talim funksiyalari",
+    "Talim metodlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi amerikalik olim oliy o’quv yurtlari uchun pedagogik texnologiya usulining individuallashtirilgan tizimini ishlab chiqqan?",
+   "options": [
+    "R.Gang’e",
+    "A.Romishevskiy",
+    "F.S.Keller",
+    "C.Guzeev"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi elektr zanjirini yig‘ish bo‘yicha laboratoriya topshirig‘i berdi. O‘quvchilar voltmetr va ampermetr yordamida tok kuchi va kuchlanishni o‘lchab, tajriba olib borishdi.\nBu vaziyatda qanday metoddan foydalanilgan?",
+   "options": [
+    "Laboratoriya ishi",
+    "Namoyish",
+    "Mashq",
+    "Suhbat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik texnologiyada axborot\ntexnologiyalarning o’rni qanday?",
+   "options": [
+    "ijodiy yondashuvda",
+    "pedagogikada monitoringda",
+    "boshqarish imkoniyati tug’iladi va u\no’qituvchining yaqin ko’makdoshiga aylanadi\nhamda uning funktsiyalarini qisman o’z\nzimmasiga oladi",
+    "o’zaro ta’sirlarda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yunoncha \"didaktikos\" so'zi qanday ma'noni bildiradi?",
+   "options": [
+    "Boshqarish, rivojlantirish",
+    "O'qitish, o'rganish",
+    "Bilish, fikrlash",
+    "Tarbiyalash, yo'naltirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim tarbiya natijasida òzlashtirilgan va tizimlashtirilgan bilim hosil qilingan kònikmlar va malakalar hamda tarkib topgan dunyo qarash mujmuyi",
+   "options": [
+    "Bilim",
+    "Ma'laka",
+    "Ma'lumot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "savoli yuqorida",
+   "options": [
+    "2.1",
+    "1.4.",
+    "1.3.",
+    "1.2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darsga qo'yiladigan talablar",
+   "options": [
+    "bilim , kompetensiya , ko'nikma",
+    "O'qitish , tarbiyalash , anglash , o'rgatish",
+    "O'qitish, o'rgatish anglash",
+    "O'qitish, tarbiyalash, rivojlantirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Summativ baholash kurs yoki dasturning samaradorligini nima qilishga mo‘ljallangan?\n1) baholashga 2) o‘zlashtirishni tekshirishga\n3) rag‘batlantirishga",
+   "options": [
+    "1,2,3",
+    "1,3",
+    "2,3",
+    "1,2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "3.Zig-zak metodiga to’gri ta’rif berilgan qatorni ko’rsating.",
+   "options": [
+    "solishtirish, taqqoslash, mustahkamlash",
+    "siniq chiziq, ilonizi, egri-bugri.",
+    "tushuncha, tikish, chiziq.",
+    "ilonizi, uzun chiziq, solishtirish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qitish jarayoni uchta vazifani bajaradi1)ta’limiy, 2)tarbiyaviy\n3)rivojlantiruvchi.",
+   "options": [
+    "1,3",
+    "2.3",
+    "1,2,3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "товушнинг товланиши (товуш рангдорлиги,\nѐрқинлиги, юмшоқлиги ва алоҳидалиги)ни ифодаловчи\nхусусият",
+   "options": [
+    "Товуш пардози",
+    "Тембр",
+    "Ритм",
+    "Диапазон"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Moslashtiring",
+   "options": [
+    "1c, 2a",
+    "1b, 2a",
+    "1b, 2c",
+    "1a, 2b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushiniskiyning 1chi ilmiy ishi nechanchi yilda nashr qilingan",
+   "options": [
+    "1898yil",
+    "1484yil",
+    "1444yil",
+    "1894yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darslikning asosiy komponenti nima hisoblanadi?",
+   "options": [
+    "Rasmlar va illyustratsiyalardir",
+    "Mundarija va xulosalardir",
+    "Laboratoriya ishlari roʻyxatidir",
+    "Darslikning matnidir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "..... raqobatbardosh kadrlar tayyorlashning asosi bo’lib, ta’limning barcha turldarini DTS, kadrlar tayyorlash tizimi tuzilmasi va uni faoliyat ko’rsatish muxitini uz ichiga oladi",
+   "options": [
+    "Uzluksiz ta'lim",
+    "Ta'lim-tarbiya",
+    "Jamiyat",
+    "Davlat va jamiyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sinfga taklif qilingan mehmonlar orqali o‘quvchilarning bilim va qiziqishini oshirish.",
+   "options": [
+    "Debrifing",
+    "Diskussiya",
+    "Hamkorlikda o‘qitish",
+    "Colliqua"
+   ],
+   "answer": 3
+  }
+ ]
+}

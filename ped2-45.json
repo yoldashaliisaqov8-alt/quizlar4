@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 45-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi mehnat harakatini aniqlang.",
+   "options": [
+    "Oʻquvchining individual taʼlim trayektoriyasini loyihalashtirish va toʻgʻrilash uchun...",
+    "Oʻzingizning kasbiy oʻsishi, shu jumladan oʻz-oʻzini rivojlanish yoʻlini aniqlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "......o„quvchiga u yoki bu kasbning ijtimoiy-iqtisodiy, psixofiziologik o'ziga xosliklari haqida\naniqlangan bilimlarni berish maqsadida amalga oshiriladi.",
+   "options": [
+    "Kasb tanlash",
+    "Kasbiy diagnostika",
+    "Kasbiy bilim",
+    "Kasbiy konsultatsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat tarbiyasini tashkil etish shakllarini aniqlang. 1)muammoli; 2)hasharlar\nuyushtirish; 3)izlanuvchan-tadqiqotli; 4)mehnat bayrami; 5)konstruktorlash;\n6)ko'kalamzorlashtirish; 7)maktab binosoni ta‟mirlash",
+   "options": [
+    "1,2,4,6",
+    "1,3,5,6,7",
+    "1,2,4,5,7",
+    "2,4,6,7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchining pedagogik jarayonda sog'lom muhitni yarata olishi, o'quvchilar va ta'lim jarayonining boshqa ishtirokchilar bilan ijobiy muloqotni tashkil etishi, turli ziddiyatlarni o'z vaqtida anglay olishi va bartaraf etishi qaysi kasbiy kompetensiyada namoyon bo'ladi",
+   "options": [
+    "maxsus",
+    "metodik",
+    "psixologik",
+    "ijtimoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Biologiya fani o'qituvchisi o'quvchilarga yangi mavzuni tushuntirdi.Dars davomida o'quvchilar bn fikr - mulohazalar almashdi.Sinfda ijobiy ruh hukmron bo'ldi.Bunda o'qituvchida qaysi qobiliyat ustun?",
+   "options": [
+    "Perseptiv qobiliyat",
+    "Psixologik qobiliyat",
+    "Muloqot qilish ( kommunikativ) qobiliyat",
+    "Anglash qobiliyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi holatda avtoritar uslubdan foydalanish maqsadga muvofiq bo‘lishi mumkin?",
+   "options": [
+    "Dars jarayonida o‘quvchilarni faollashtirishda",
+    "Favqulodda vaziyatlarda, masalan, yong‘in yoki evakuatsiyada",
+    "O‘quvchilarning erkin fikrlashini rivojlantirishda",
+    "Jamoaviy muhitni shakllantirishda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik jarayonda o'qituvchining o'quvchilarning ichki kechinma, his tuyg'u, o'y - fikrlarini tushunishi asosida samarali muloqotni tashkil etish madaniyati Bu?",
+   "options": [
+    "Pedagogik hamkorlik",
+    "Pedagogik mahorat",
+    "Pedagogik his etish madaniyati",
+    "Pedagogik hayol"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatni yaxlit qamrab olishga qaratilgan pedagogik texnologiyani vertikal tuzilmasi belgila",
+   "options": [
+    "Metatexnalogiya",
+    "Metatexnalogiya makrotexnalogiya mezotexnologoya mikro tex",
+    "Metatexnalogiya va mikrotexnologoya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol Davomiyligiga ko'ra nizolarning qanday turlari farqlanadi?\n1. Tez yakun topuvchi nizolar\n2. Uzoq muddat davom etuvchi nizolar\n3. Kuchsiz, sust kecgadugan nizolar\n4. Kuchli tez kechadigan nizolar\n5 Kuchli sust kechadigan nizolar",
+   "options": [
+    "1,2,3,4,5",
+    "1,2,3,4",
+    "2,3,4,5",
+    "barchasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yan Amos Komenskiy o'zining qaysi mashhur asarida didaktikani \"barchani barcha narsaga o'qitishning universal san'ati\" deb atagan?",
+   "options": [
+    "\"Tarbiyalovchi ta'lim\"",
+    "\"Inson aqli to'g'risida\"",
+    "\"Maktab qoidalari\"",
+    "\"Buyuk didaktika\""
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Somoniylar davlatida usha davrining madaniy markazlari hisoblangan shaharlar",
+   "options": [
+    "Termiz, Buxoro, Samarqand , Urganch",
+    "Hirot,Urganch, Marv, Samarqand",
+    "Marv, Samarqand,Urganch, Buxoro",
+    "Marv ,Buxoro,Choch, Samarqand,Urganch"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi va o'quvchi muloqotini bog'lovchi asosiy vosita?",
+   "options": [
+    "Dialog",
+    "So'z",
+    "Nutq",
+    "Deklomatsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'rta asrlarga oid ta'lim turini aniqlang.",
+   "options": [
+    "masofali",
+    "dogmatik",
+    "modulli",
+    "muommoli"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oģzaki bayon qilish metodining qaysi turi kichik hajmda bòladi",
+   "options": [
+    "Hikoya va tushintirish",
+    "Maruza",
+    "Suhbat va hikoya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi metodlardan qaysilari ongni shakllantirish metodlariga kiradi: 1)hikoya; 2)pedagogik talab; 3)etik suhbat; 4)mashq; 5)tushuntirish",
+   "options": [
+    "1,3,5",
+    "3,4,5",
+    "1,2,4",
+    "2,3,4,5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’qituvchi axloqiy-ma’naviy qiyofasini namoyon etuvchi me’yor tuyg'usi yoki\nxulq va odob qoidalariga rioya qilish qaysi javobda to’g’ri ko’rsatilgan?",
+   "options": [
+    "Pedagogik mahorat",
+    "Pedagogik texnologiy",
+    "to’g’ri javob yo’q",
+    "Pedagogik nazokat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’lum bir fanni nazariy o‘zlashtirishni aks ettiradigan inson g‘oyalari yig‘indisi.",
+   "options": [
+    "Kompetensiya",
+    "Bilim",
+    "O‘qitish",
+    "Ko‘nikma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Flegmatik temperamentga xos bo‘lgan xususiyatlarni belgilang.\n1) qiziqqon 2) bosiq 3) jo‘shqin 4) xotirjam 5) qo‘rqoq 6) faol 7) passiv 8) kam gap 9) quvnoq 10) tezkor",
+   "options": [
+    "2,4,8",
+    "6,7,10",
+    "1,6,10",
+    "1,3,5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Hammani hamma narsaga o'rgatish san'ati\" didaktikaga nisbatan qo'llaniladigan ushbu ta'rif muallifi qaysi qatorda keltirilgan?",
+   "options": [
+    "Rene Dikart",
+    "Arastu",
+    "Yan Amos Komenskiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "6.Taraqqiyot strategiyasi neshta milliy maqsadlarni qamrab olgan",
+   "options": [
+    "B.87ta",
+    "A. 94ts"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òqituvchi oʻquvchiga xatti-harakati uchun tanbeh berdi. Òquvchi ustozga eʼtiroz bildirib gap qaytardi, Òqituvchi òquvchining ota-onasini chaqirtirib, ularning oldida oʻquvchi bn gaplashdi. Oʻqituvchi ta'lim amaliyotida qanday jazo chorasini qolladi?",
+   "options": [
+    "Ogohlantirish",
+    "Tanbeh berish",
+    "Uyaltirish",
+    "Hayfsan berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har tomonlama rivojlangan barkamol avlodni tarbiyalash jarayonining umumiy mohiyati ta'lim muassasalarida tashkil etiladigan pedagogik faoliyat mazmuni ?",
+   "options": [
+    "Pedagogika fani predmeti",
+    "Pedagogika fani mqsadi",
+    "Pedagogning muloqot qobiliyati",
+    "Kommunikativ muloqot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oʻqituvchi oʻquvchilarga aniq bir mavzu berdi va reja tuzib shu mavzu asosida matn tuzishlari kerakligini aytdi. Quyida Blum taksonomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Baholash",
+    "Bilish",
+    "Sintez",
+    "Tahlil qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nutqning vazifalari to'g'ri berilgan qatorni toping.",
+   "options": [
+    "Nutq vositasida muloqatga olib borish,olingan ma'lumotlarni ongli tahliliy idrok etish",
+    "Og'zaki usul vositalari orqali o'quvchiga ta'sir o'tkaza olish",
+    "Pedagogning og'zaki nutq belgilaring yaxshi va to'liq shakllanganligi",
+    "Tarbiyalanuvchiga ongli intizom fikr yuritish ko'nikmalarini hosil qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "……… - bu ta’lim-tarbiya natijasida olingan va tizimlashtirilgan bilim, hosil qilingan ko‘nikma\nva malakalar hamda shakllangan dunyoqarashlar majmuidir.",
+   "options": [
+    "O‘qish",
+    "Rivojlanish",
+    "Tarbiya",
+    "Ma’lumot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qitish jarayonida egallanadigan bilim, ko‘nikma, malakalar, kompetensiya va fikrlash usullari tizimi.",
+   "options": [
+    "Mazmun",
+    "Bilim",
+    "Natija",
+    "Ta’lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ўқитувчининг педагогик қобилиятини намоён этувчи ёрдамчи хусусиятларни белгиланг?",
+   "options": [
+    "Ақл-идрокнинг муайян турлари: ҳозиржавоблик, собитқадамлик.",
+    "Ўқитувчининг нутқи: нотиқлик санъати, сўз бойлиги.",
+    "Актёрлик хусусияти: мимика ва пантомимика, хаёлий фантазия.",
+    "Барчаситўғри"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'limning mazmuniga aloqador tamoyillarni toping?",
+   "options": [
+    "Ta'limni tizimli va izchilligi;ta'limda onglilik;faollik va mustaqillik;",
+    "A va B javoblar",
+    "Ta'limni insonparvarlashtirish;tabiat bn uyģunligi;madaniyat bn uyģunligi;ta'limning ilmiyligi;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchining dilkashligi 3 ta tarbiyaviy qismini birlashtiruvchi jarayon ?",
+   "options": [
+    "Muloqotda zaruriyatning mavjudligi yaxshi kayfiyat ko'nikma va malakaga ega bo'lish",
+    "O'quvching yoshi, jinsi, sog'ligi fe'l atvorini aniqlash",
+    "Pedagogik takt va pedagogik nazokatga ega bo'lish",
+    "Tarbiyaviy jarayonda o'qituvchining o'quvchi bilan kirushuvchanligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "a) to‘g‘ri b) noto‘g‘ri",
+   "options": [
+    "1-b, 2-b",
+    "1-a, 2-a",
+    "1-a, 2-b",
+    "1-b, 2-a"
+   ],
+   "answer": 1
+  }
+ ]
+}

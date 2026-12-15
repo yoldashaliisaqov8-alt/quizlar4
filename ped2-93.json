@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 93-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Oʻquvchi ona tili darsidan olgan bilimlaridan oʻz ogʻizaki nutqida hech ikkilanmay foydalana oladi\nSAVOL\nBlum taksonomiyasining qaysi bosqichi namoyon boʻlmoqda?",
+   "options": [
+    "Sintez",
+    "Tushunish",
+    "Tahlil qilish",
+    "Qoʻllash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oʻqituvchi o ʻquvchiga tanbeh berdi. Oʻquvchi ustozga e ʼtiroz bildirib gap qaytardi. Oʻqituvchi ota onasini chaqirtirib ota-onasini oldida o ʻquvchi bn gaplashdi. Oʻqituvchi qanday yo ʻl tutdi?",
+   "options": [
+    "jazolash",
+    "rag'bat",
+    "uyaltrish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'lim jarayonining barcha ishtirokchilari, jumladan, talabalar bilan samimiy muloqotda bo'lish, ularni tinglay bilish, ularga ijobiy ta'sir koʻrsata olish kompetentligini aniqlang",
+   "options": [
+    "Shaxsiy",
+    "Kommunikativ",
+    "Kreativ",
+    "Innovatsion"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yosh avlodga ta'lim-tarbiya berish yo'lida davlat tamoyillari asosida faoliyat yuritayotgan barcha turdagi o'quv-tarbiya muassasalari majmuiga nima deyiladi?",
+   "options": [
+    "Ta'lim vositalari",
+    "Ta'limni boshqarish",
+    "Ta'lim jarayoni",
+    "Ta'lim tizimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim va tarbiya jarayonini boshqarish kasb standartining qaysi vazifasiga kiradi?",
+   "options": [
+    "O‘quv jarayonini rejalashtirish",
+    "Tarbiyaviy faoliyatni tashkil etish",
+    "Xavfsiz rivojlantiruvchi ta'lim muhitini yaratish",
+    "Ta'lim samaradorligini ta'minlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turli xil manbalardan olingan ma'lumotlarni birlashtirib, taqdimot tayyorlash Bloom taksonomiyasining qaysi darajasiga tegishli?",
+   "options": [
+    "qo'lllash",
+    "sintez",
+    "bilish",
+    "tushunish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktik o'yin manbasiga ko'ra qanday ta'lim metodi sanaladi?",
+   "options": [
+    "amaliy",
+    "og'zaki",
+    "ko'rgazmali",
+    "videometod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik ta'sir o'tkazish usullarining eng muhimlari qaysilar?",
+   "options": [
+    "Qo'rquv va hayajonga asoslangan muloqot usuli",
+    "Ta'sir etish, ma'qullash, do'stona munosabat",
+    "O'quvchi ishonchini qozonish, ta'sir etish, ma'qullash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Globallizatsiya so'zinig tuliq manosi, konsipsiyasi kim tomonidan qachon ochib berilgan",
+   "options": [
+    "R. Robertson 1981-yil boshlarida",
+    "Charlz Taz Rassel 1990-yil o'rtalarida",
+    "Giddins 1965-yil oxirlarida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1.Qaysi davlat organi ta'lim muassasani akreditatsiyalash vakolatiga ega?",
+   "options": [
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "Bilim va malakalarni baholash agentligi",
+    "Maktabgacha va maktab ta'limi vazirligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik jarayonni metodik jihatdan oqilona tashkil etish, ta'lim yoki tarbiyaviy faoliyat shakllarini to'g'ri belgilash pedagogning qanday kompitentligi ?",
+   "options": [
+    "Kreativ kompitentlik",
+    "Metodik kompitentlik",
+    "Kommunikativ kompitentlik",
+    "Ijtimoiy kompitentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat ta’lim standarti va o’quv dasturi asosida muayyan o’quv fanining mavzulari to’liq yoritilgan, tegishli fan asoslarini mukammal o’zlashtirilishiga qaratilgan hamda turdosh ta’lim yo’nalishlarida foydalanalidagan nashr nima?",
+   "options": [
+    "darslik",
+    "uslubiy adabiyot",
+    "ma'ruzalar kursi",
+    "o'quv qo'llanma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik texnologiyaning didaktik maqsadlari bu - ...",
+   "options": [
+    "Rivojlantiruvchi maqsad",
+    "Talaba, o’qituvchi, o’quv materiallari",
+    "Talaba, ta’lim, tarbiya, maqsadi, ta’lim, tarbiya mazmuni.",
+    "Kommunikativ vositalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Yunonistonda g'arb sivilizatsiyasining beshigi va asoschisi sanalgan qaysi ikkita polis (shahar-davlat) alohida ahamiyatga ega edi?",
+   "options": [
+    "Fiva va Korinf",
+    "Marafon va Troya",
+    "Rodos va Sparta",
+    "Sparta va Afina"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Globalizatsiya atamasi birinchi bulib kim tomonidan va qachon qullanila boshlagan?",
+   "options": [
+    "O'lka shunos olimlar tomonidan 1981-yil",
+    "Iqtisodchi olimlar tomonidan 1982-yil",
+    "Iqtisodchi olimlar tomonidan 1981-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi metod o\"zlashtirgan bilimlarni amaliy masalalat yechimini topishga yo'naltirilgan jarayonda yo'naltirilgan jarayonda qo'llashni taqazo etadi ?",
+   "options": [
+    "Namoyish metodi",
+    "Amaliy metod",
+    "Tasvir metodi",
+    "Labaratoriya metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talablar… va … bo'lishi mumkin.",
+   "options": [
+    "Aniq va noaniq",
+    "Rejim, maxsus",
+    "To‘g‘ridan-to‘g‘ri, bilvosita",
+    "Jamoa, me’yoriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O`qituvchi faoliyati qirralari",
+   "options": [
+    "Yo`nalturuvchanlik, safarbarlik, loyihachilik",
+    "A va B javoblar",
+    "Ko`nikma, malaka",
+    "Bilimdonlik, rivojlantiruvchanlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "..... shaxsning oʻzidagi salbiy odatlar harakterdagi zararli sifatlarni ularni yoʻqotishga qaratilgan ichki faoliyat jarayoni",
+   "options": [
+    "O'zi va o'zgalarni qayta tarbiyalash",
+    "o'zini o'zi qayta tarbiyalash",
+    "Tarbiyalanganlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi ta'rifda nima haqida so'z borgan?\no'qituvchi maxsus tushuntirishda, o'quvchilarga tushunarli yetkazishda foydalanadigan usullar va uslublar",
+   "options": [
+    "Ta'lim vositalari",
+    "Ta'lim mazmuni",
+    "Ta'lim texnologiyasi",
+    "Ta'lim metodlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Savol: Pedagogik muloqotda “pauza” vositasidan foydalanishning asosiy vazifasi nima?",
+   "options": [
+    "Gapni uzib qo‘yish",
+    "Vaqtni to‘ldirish",
+    "Nutq ta’sirchanligini oshirish va diqqatni jamlash",
+    "O‘quvchini darsdan chalg‘itish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogika fanining tarkibiy tuzilishi deganda nimani tushunasiz",
+   "options": [
+    "Defiktalogiya.....",
+    "Maktabgacha yoshdagi pedagogika va maktab yoshidagi pedagogika.",
+    "Barcha javoblar to‘g‘ri",
+    "Katta yoshlilari pedagogikasi vakasbiy ijtimoiy pedagogika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Asosiy o'quv maqsadi mujjasamlashtiriladi va ular asosida yangi bilimlar yaratiladi",
+   "options": [
+    "Baholash",
+    "Analiz qilish",
+    "Sintez qilish",
+    "Tahlil qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4-va 8-sinf o‘quvchilarining tabiiy-ilmiy yo‘nalishdagi fanlardan savodxonligini baholash bu ....",
+   "options": [
+    "TIMSS",
+    "PISA",
+    "TALIS",
+    "PIRLS"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kim \" Jabrbustod boz mehr padar\" 𝐲𝐚'𝐧𝐢: o'qituvchi jabri va jazosi ota mehridan ham afzal deb aytgan edi ;?",
+   "options": [
+    "Ushenskiy",
+    "Abu Nosir Tusiy",
+    "Kaykovus",
+    "S.Sheroziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ogohlantiruvchi so'zlar, notiqlik sana'ti asosids ta'sir etish bu ?",
+   "options": [
+    "Og'zaki bayonning asosiy elrmenti",
+    "So'zning og'zaki ta'sir etish komponentlari",
+    "Bayon etish metodi birikmasi",
+    "Yozma nutq shakli turlaridan biri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kasbiy kompitentlik qanday jarayonlarda namoyon bo'ladi ?\n1) Murakkab jarayonlarda\n2) Noaniq vazifalarni bajarishda\n3) Bir - biriga zid ma'lumotlardan foydalanishda\n4) Kutilmagan vaziyatlarda",
+   "options": [
+    "1 2 3 4",
+    "1 2 3",
+    "1 4",
+    "1 2"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu texnologiyaning asosiy jihati ma'lumotlarni yetkazish va ôzlashtirishgina bôlmay, balki ôquvchilarda mashģulot jarayonida tadqiqot olib borish,ijodiy,izlanuvchanlik kónikmalarini shakllantirishdan iborat.Qaysi ta'lim texnologiyasi sóralyabdi?",
+   "options": [
+    "Shaxsga yônaltirilgan ta'lim",
+    "Shaxsga yônaltirilgan ta'lim texnologiyaning mohiyat",
+    "Shaxsga yônaltirilgan ta'lim texnologiyaning algoritmi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... – bu shifokor, psixolog yoki terapevt emas, uning vazifasi diagnostika qilish va mutaxassislarni jalb qilish bilan cheklanadi.",
+   "options": [
+    "Rahbar",
+    "O‘quchi",
+    "Tarbiyachi",
+    "O‘qituvchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Zamonaviy ta’limda eng muhim yondashuv – bu",
+   "options": [
+    "harakat va tajriba orqali o‘qitish",
+    "shaxaiy rivojlanish",
+    "faoliyatli yondashuv",
+    "harakatlar majmuasi"
+   ],
+   "answer": 2
+  }
+ ]
+}

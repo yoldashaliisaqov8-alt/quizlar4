@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 60-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Muloqot usullari qaysilar",
+   "options": [
+    "Liberal avtoritar demokratik",
+    "Mustaqil,liberal demokratik",
+    "Salbiy ijobiy mustaqil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... – bu o‘qituvchining ishlash vositasi.",
+   "options": [
+    "Summativ baholash",
+    "An’anaviy yondashuvda baholash",
+    "Diagnostika",
+    "Formativ baholash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sug‘d yozma yodgorliklari orasida Eski xatlar. nomi bilan yuritilgan qimmatli manbaalar kim tomonidan topilgan",
+   "options": [
+    "V.B.Xen",
+    "Syun-Szin",
+    "Mahmud koshg‘ariy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kechirasiz “Pedagogika 50 talik test” testi hozirda davom etmoqda. Avval testni toʻxtating: /stop.",
+   "options": [
+    "Bilim-odamlarning ijtimoiy tarixiy amaliyot jarayonida to’plagan umumlashgan tajribasidir",
+    "Bilim bu-ta’lim demakdir.",
+    "Bilim amaliyotdan sizga idrok, tasavvur va tafakkur asosida hosil bo’lib, yana unga qayt majmuadir.",
+    "Bilim-o’quvchilar tomonidan o’zlashtirilgan ko’nikma va malakalar yig’indisidir."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Pifagor teoremasidan foydalanib, to'g'ri burchakli uchburchakning gipotenuzasini hisoblang\" kabi topshiriq Bloom taksonomiyasining qaysi darajasiga mos keladi?",
+   "options": [
+    "tushunish",
+    "qo'llash",
+    "bilish",
+    "sintez"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "1,3,5,6",
+    "5,4,1,2",
+    "2,3,4,5",
+    "2,3,4,7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tanaffus vaqtida ikkita óquvchi tadbirga boshlovchi bo'lish uchun ózaro tortishib qolishdi. Bu holatning ustiga kelib qolgan óqituvchi vaziyatni yumshatish uchun qanday yól tutgani ma'qul?",
+   "options": [
+    "Xulqi yomon bo'lganligi sababli har ikkalasini tadbirda ishtirok etishdan chetlatish;",
+    "Birinchi óquvchining qobiliyati boshlovchilikka mos ekanligini asoslab berish;",
+    "Har bir o‘quvchiga alohida \"muhim\" rol berish;",
+    "Óquvchilar bilan she'riy musobaqa ótkazish;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Innovatsiya” so’zining lug’aviy ma’nosi nima?",
+   "options": [
+    "yunoncha “innovation” – zamonaviy yangilik",
+    "lotincha “innotion” – yangilik yaratish",
+    "arabcha “nova” – yangilik kititish",
+    "inglizcha “innovation” – yangilik kiritish, yangilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "...... ong mahsuli ayni vaqtda ong darajasi va uning rivojini belgilaydigan xalq manaviyatini boyitadigan eng muhim omilasir.nuqtalar òrnini tòldiring",
+   "options": [
+    "Talim tarbiya",
+    "Diniy bilimlar",
+    "Milliy qadriyatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'limni tashkil etishning amaliy shakillarini belgilang.",
+   "options": [
+    "Dars,seminar,amaliy mashg'ulot va konsultatsiyalar",
+    "Tashkiliy qism, yangi mavzu bayoni",
+    "Kommunikativlik",
+    "Yakuniy qism, Xulosalash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Refleksiya –so`zining ma’nosi",
+   "options": [
+    "Shaxsning xulq –atvorini shakllantirish jarayoni",
+    "Yunoncha, « san’at, mahorat , so`z, ta’limot»",
+    "Lotincha “reflexio”- ortga qaytish, aks etish",
+    "“qobiliyat, mos bo’lmoq”"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ishonchni qozonish usuliga taalluqli emas?\no‘tkazish",
+   "options": [
+    "D) Ma’naviy-tarbiyaviy mashg‘ulotlar",
+    "A) O‘quvchilar bilan yakka suhbatlar",
+    "C) O‘quvchini doimiy nazorat ostida saqlash",
+    "B) Dalillash va isbotlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Surdopedagogika suzining manosini izohlang",
+   "options": [
+    "Surdopedagogika ingilizcha rezus faktorning tuğri kelmasligi xromosoma kasaliklari",
+    "Surdopedagogika lotincha suzdan olingan bulib \" karlik\" degan manoni bildiradi",
+    "Aqli zaif oligofren demensiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "#attestatsiya_2025\n4K modelini nimalar tashkil qiladi?\n1.Kreativ 2.Kritik 3.Kombinaterika 4.Komminikatsiya 5.Kooperatsiya 6.Kollaboratsiya",
+   "options": [
+    "1. 3. 5. 6",
+    "1. 2. 5. 6",
+    "2. 3. 5. 6",
+    "1. 2. 4. 6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagog, pedagogika atamalari qaysi so‘zdan kelib chiqqan va qanday ma'noni bildiradi?",
+   "options": [
+    "Qadimgi grek tilidagi \"paydagogos\"so‘zidan kelib chiqqan bo'lib \"o‘qitaman,o‘rgataman\"",
+    "Qadimgi lotin tilidagi \"paydagogos\" so'zidan kelib chiqqan bo'lib \"bola yetaklovchi\"",
+    "Qadimgi grek tilidagi paydagogos so'zidan kelib chiqqan bo'lib \"bola yetaklovchi \"",
+    "Ingliz tilidagi \"payne\"so‘zidan olingan bo'lib yetaklash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oʻquvchilarning turli xil ehtiyojlari va qobiliyatlari bilan bogʻliq holda baholash\nusullarini shaxsga yoʻnaltirish\nOʻqitish metodikasi va amaliyotini moslashtirishda oʻquvchilarning baholanishiga oid maʼlumotlarini talqin qilish",
+   "options": [
+    "TAʼLIM SAMARADORLIGINI TAMINLASH",
+    "OʻZLASHTIRISHNI BAHOLASH VA QAYTA ALOQA",
+    "OʻQUV JARAYONINI REJALASHTIRISH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "5.P T mamalakatimiz tizimda yoki pedagogik nashrida qachon paydo bo'lgan?",
+   "options": [
+    "1997 yil \" Kadrlar tayyorlash milliy dasturi \" da",
+    "1992 yil \"Ta'lim to'g'risidagi qonun\" da",
+    "2004 yil \" Uzluksiz ta'lim \"da"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bolani o’sib borish jarayonida qaysi ta’sirlar xal qiluvchi rol o’ynaydi",
+   "options": [
+    "Dustlar ta’siri",
+    "Ota-onalar ta’siri",
+    "Oila muxiti",
+    "Maktab ta’siri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "3. PISA sozi qanday so'zlarning qsqartmasidir?",
+   "options": [
+    "c) Professional International Student Analysis",
+    "D) Program in Student Appraisal",
+    "A) Programnime for International Student Assessment",
+    "B) Program of International School Activity"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchining pedagogik faoliyatida muhim bo'lgan qaysi qobiliyat orqali pedagog o'quvchilar bilan dars va darsdan tashqari jarayonlarda, sinfda ijobiy ruhiy iqlim\nyarata oladi",
+   "options": [
+    "Muloqot qilish qobiliyati",
+    "Eshitish va his qilish qobiliyati",
+    "Mantiqiy qobiliyat",
+    "Kinestetik qobiliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– nutqni tinglovchi yoki o‘quvchiga yetkazishda qo‘llaniladigan vositalar majmui",
+   "options": [
+    "Nutq apparati",
+    "Pantomimika",
+    "Nutq texnikasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktikaning asosiy tushunchalari qaysi?",
+   "options": [
+    "Dars o‘quvchilarning mustaqil ishlari ekskursiya bayon",
+    "Ta‘lim jarayoni mohiyati qonuniyatlari prensiplari metodlari",
+    "Dars suhbat maruza hikoya tuzish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Modulli-kredit tizimida talabaning mehnat sarfi",
+   "options": [
+    "Talim uchun tòlangan mablaģni bildiradi",
+    "Auditoriya mashģulotlari mustaqil ishlar va òquv rejasidagi faoliyatlarnibòz ichiga oladi",
+    "Talabaning maoshidan tòlangan mablaģni bildiradi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“.... - egallangan bilim, ko’nikma va malakalarni kundalik va kasbiy faoliyatda qo’llay olish qobiliyati”. Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Malaka.",
+    "Ta’lim.",
+    "Kompetensiya.",
+    "Ma’lumot."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quvchining ilmiy qarama - qarshiliklariga duch keladigan va ilarni mustaqil hal qilishga o'rgatadigan ta'lim turi ?",
+   "options": [
+    "Inklyuziv ta'lim",
+    "Individual ta\"lim",
+    "Evrestik ta'lim",
+    "Muammoli ta'lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi zaruriy ko'nikmani aniqlang.",
+   "options": [
+    "Oʻquvchilarning ehtiyojlariga javob beradigan aniq koʻrsatmalar berish",
+    "Nizoli vaziyatlarni yetarli darajada hal qilish",
+    "Turli xil muhitda har xil emotsional holatlardagi odamlar bilan aloqa qila bilish",
+    "Faoliyatida chet tilidan foydalanish (zaruriyat boʻlganda)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bu qaysi metod?",
+   "options": [
+    "Demonstartsiya",
+    "Debat",
+    "Diskussiya",
+    "Debrifing"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Учитель биологии объяснил строение человеческого сердца с помощью рисунков и графиков. Ученики, опираясь на эти изображения, назвали части сердца.\nКакой метод использовал учитель в этом случае?\nA) Объяснение B) Описание C) Рассказ D) Демонстрация",
+   "options": [
+    "С",
+    "В",
+    "Д",
+    "А"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Metodologiya- qanday ta’limot?",
+   "options": [
+    "inson mohiyati to‘g‘risidagi ta’limotdir.",
+    "mahsuldorlik tomoniga yo‘naltirish yo‘llarini o‘rgatadigan falsafaning sohasi",
+    "tafakkur usullari va metodlari haqidagi ta’limot",
+    "borliq uning mohiyati, shakllari, asosiy tamoyillari va eng umumiy kategoriyalari haqidagi ta’limot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qituvchi faoliyati va o‘quvchilar bilish faoliyatining xususiyatini belgilaydigan asosiy qoidalar nima deb yuritiladi?",
+   "options": [
+    "O‘qitish jarayoni",
+    "Ta‘lim metodlari",
+    "O‘qitish qoidalari",
+    "O‘qitish tamoyillari"
+   ],
+   "answer": 3
+  }
+ ]
+}

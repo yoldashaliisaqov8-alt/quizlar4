@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 22-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Олимларнинг фикрича педагогик фаолиятда нечта қобилият етакчилик қилади?",
+   "options": [
+    "5 та қобилият.",
+    "6та қобилият.",
+    "4 та қобилият",
+    "2 та қобилият"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kreativlik qobilyati va sifatlari mavjudligini samarali aniqlash testni topig",
+   "options": [
+    "Tugallanmagan rasmlar testi",
+    "Ishbilarmonlik uyini",
+    "Insert jadvali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Talim metodlarining asosiy funksiyalarini kòrsating",
+   "options": [
+    "Motivatsiyali rivojlantiruvchi talimiy tashkiliy",
+    "Axborot kommunikativ",
+    "Tarbiyaviy bashorat qilish rivojlantiruvchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi sinfga real obyekt yoki uning modellashtirilgan shaklini ko‘rsatib, uning harakat dinamikasi yoki tuzilishini tushuntirib beradi. Bu qaysi metod?",
+   "options": [
+    "Ma’ruza",
+    "Mashq",
+    "Suhbat",
+    "Namoyish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kim 1956-yilda Blum taksonomiyasi usulini ishlab chiqqan?",
+   "options": [
+    "Suqrot",
+    "Benjamin Bloom",
+    "S.I.Perovckiy",
+    "Ya.Komenskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻqituvchi oʻquvchilarga mavzuga oid savollar berdi . Oʻquvchilar atamalar va aniq qoidalar bilan savollarga javob bera oldi. Bunda Blum taksonomiyasiga oid qanday koʻnikma turi shakllangan?",
+   "options": [
+    "Tahlil qilish",
+    "Tushunish",
+    "Qoʻllash",
+    "Bilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aqli zaif bolalar bilan ishlaydigan maxsus pedagogika sohasi qanday ataladi?",
+   "options": [
+    "Surdopedagogika",
+    "Logopediya",
+    "Tiflopedagogika",
+    "Oligofrenopedagogika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Motivatsion vazifasi nima",
+   "options": [
+    "Talim jarayoni va uni tekshiruv usullari",
+    "Oʻquvchilarning fanni oʻrganishga yoʻnaltirilgan ularda ishga pozitiv munosabat",
+    "Oʻquvchilarga axborotni yetkazish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quvchilar kichik guruhlarda laboratoriyada natriy gidroksid va xlorid kislotani aralashtirib, tuz va suv hosil qilish reaksiyasini o‘zlari bajarishdi. O‘qituvchi ularni kuzatib bordi.\nBu holatda qaysi metod ishlatilgan?",
+   "options": [
+    "Tasvir",
+    "Amaliy",
+    "Namoyish",
+    "Tushuntirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kreativlik sózinging ma'nosini toping",
+   "options": [
+    "Lot. relaxation– quvvatsizlik",
+    "Ing. kreativlik – yaratish",
+    "Lot. reflexio— oryga qaytish",
+    "Ing. create– yaratish; creativ – yaratuvchi ijodkor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lotincha \" intueri\" \" sinchiklab, diqqat bilan qaramoq\" ma'nolarini anglatuvchi atama ?",
+   "options": [
+    "Illuziylik",
+    "Diqqatni jamlash",
+    "Temperament",
+    "Intuitsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogika fani shaxsni rivojlantirishning nechta muhim jihati mavjud.",
+   "options": [
+    "2 ta",
+    "4 ta",
+    "5 ta",
+    "3 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "- egallangan bilim, konikma, malakalarni kundalik va kasbiy faoliyatda qollay olish layoqati",
+   "options": [
+    "C.shakl",
+    "B.kompetenciya",
+    "A.malaka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim jarayonining umumiy asosiy maqsadini belgilab olish ta'lim jarayonini texnologik loyihalashning nechanchi bosqichi hisoblanadi?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Аlishеr Nаvоiyning qаysi аsаridа ustоz-murаbbiy hаqidа fikrlаr bаyon\netilgаn?",
+   "options": [
+    "«Mаhbub ul-qulub» аsаri",
+    "«Хаzоyinul mаоniy» аsаri.",
+    "«Hаyrаt ul аbrоr» аsаri",
+    "«Qush tili» аsаri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hamkorlikdagi o'qishni tashkil etish usullariga qaysi metod kirmaydi ?",
+   "options": [
+    "Birgalikda o'qish",
+    "Arra",
+    "O'ylang, Juftlikda ishlang, Fikr almashing",
+    "Aqliy hujum"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogikada yosh davrlari nechta turga bo’linadi?",
+   "options": [
+    "4 turga",
+    "5 turga",
+    "3 turga",
+    "6 turga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya jarayoni qanday jarayon ?",
+   "options": [
+    "Tarbiyachi bevosita tashkil etadig",
+    "Tarbiyachi va tar.ch faoliyatini o‘i ichiga olgan 2 yoqlama tar.chi ongiga ruhiga tasir ko‘rsatish",
+    "Ta‘lim tarbiya ishini muvaffaqiyatli jarayon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’lim mazmunini saralashda PT qonuniyatlari nimalardan iborat?",
+   "options": [
+    "o’quvchilarni o’zlashtirish qobiliyatini hisobga olgan holda saralash",
+    "ta’lim maqsadiga mos holda saralash",
+    "kognitiv nazariyasi asoslangan qonuniyat",
+    "Fan rivojining abstraktsiya pog’onalari va o’quvchining o’zlashtirish faoliyati darajalari...."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika qaysi fanlar tizimiga kiradi?",
+   "options": [
+    "Biologiya",
+    "Ijtimoiy fanlar",
+    "Kimyo",
+    "Fizika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi o'quvchilar bilan maslahatlashib\ntadbir rejalashtirdi, har bir bola o'zi uchun rol tanlab oldi. Bu qanday ta'lim turi?",
+   "options": [
+    "Avtoritar",
+    "Demokratik",
+    "Liberal",
+    "Liberal-demokratik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talim jarayonini ishtirokchilarning huquq va burchlari qaysi meyoriy hujjatda kòrsatib òtilgan",
+   "options": [
+    "Konstitutsiyada",
+    "Mehnat kodeksida",
+    "Talim tògrisidagi qonunda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O`qituvchining tashkilotchilik qobilyati",
+   "options": [
+    "Hamkorlikdagi faoliyatni tashkil etish qobilyati.",
+    "Guruhiy faoliyatni shakllantirish qobilyati.",
+    "Bolalarga yaqinlasha olish qobilyati.",
+    "O`quvchilar jamoasini uyushtirsh, jipslashtirish,muhum vaifalarni hal etishga ruhlantirish qobilyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Savol: O‘qituvchi mavjud dars metodikasini yangicha formatga o‘zgartirdi va o‘quvchilar uchun o‘yinli topshiriqlar ishlab chiqdi. Bu holat qaysi sifatni ifodalaydi?",
+   "options": [
+    "Refleksiyani",
+    "Disiplinani",
+    "Ijodkorlikni",
+    "Tashkiliy mahoratni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogning kasbiy vazifalarini hal qilish usul va vositalarini o'zlashtirganlik,pedagogik bilimdonlik, Pedagogik takt, texnika va madaniyatini namoyon qila olishining yuqori darajasi bu ?",
+   "options": [
+    "Baholash madaniyati",
+    "Pedagogik madaniyat",
+    "Muloqot madaniyati",
+    "Pedagogik nazokat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".. – pedagogning o‘quvchilar\njamoasi, ota-onalar, hamkasblar, rahbariyat bilan pedagogik odob va muloqot talablariga muvofiq holda uyushtiriladigan suhbati",
+   "options": [
+    "Pedagogik muloqot",
+    "Pedagogik muloqot uslublari",
+    "Pedagogik muloqot madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarbiyalanuvchini psixikasi va jismoniy taraqqiyotida bosqichma-bosqich va\nqonuniy o'zgarishlarning sodir bo'lishi nima deb ataladi?",
+   "options": [
+    "Odat",
+    "Bilim",
+    "Ko'nikma",
+    "Rivojlanish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Учитель показал результаты нахождения площади фигуры двумя разными способами и попросил ученика определить, какой способ более надёжный и быстрый, а также обосновать своё мнение.\nНа каком уровне таксономии Блума действует ученик?\nA) Применение\nB) Анализ\nC) Оценка\nD) Понимание",
+   "options": [
+    "Д",
+    "С",
+    "В",
+    "А"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat ta'lim standarti o'zida o'quv rejaning qaysi turini aks ettiradi?",
+   "options": [
+    "O’quv dasturini",
+    "Ishchi o’quv rejani",
+    "Tayanch o’quv rejani",
+    "Namunaviy o’quv rejani"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Refleksiya nima?",
+   "options": [
+    "Barcha javoblar to'g'ri",
+    "O'z-o'zini tahlil qilish",
+    "O'z-o'zicha belgilangan maqsadga erishish emas, balki bilim olish, tajriba orttirish usuli",
+    "Kasbiy jihatdan takomillashishga nisbatan rahbarlantirish"
+   ],
+   "answer": 0
+  }
+ ]
+}

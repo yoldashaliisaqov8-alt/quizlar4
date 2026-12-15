@@ -1,0 +1,294 @@
+{
+ "title": "Pedagogika 2 · 97-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "\"Yangi O'zbekistonning taraqqiyot strategiyasi to'g'risidagi\" 60 son PF farmoni qachon imzolangan?",
+   "options": [
+    "2022 - yil 28 -yanvar",
+    "2017 - yil 17 -fevral"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demonstratsiya – bu",
+   "options": [
+    "Og’zaki metod",
+    "Ko’rgazmali metod",
+    "Amaliy metod",
+    "Kitob bilan ishlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-onalarni ta’lim jarayonida ishtirok etishga jalb etish uchun o’qituvchi qanday zarur bilimlarga ega bo’lishi lozim?\n1. Samarali ijtimoiy muloqot asoslari.\n2. Insoniyatni o’qitish va tarbiyalashning zamonaviy nazariyalari.\n3. Yosh pedagogikasi, psixologiya asoslari\n4. Inkluzivlik",
+   "options": [
+    "1-a,b; 2-d,c;",
+    "1-d; 2-c;",
+    "1-a,d; 2-b,c;",
+    "1-a,; 2-b,c;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ikkita nazariyani solishtiring va qaysi samaraliroq ekanini asoslang.Quyida Blum taksonomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Baholash",
+    "Sintez",
+    "Qoʻllash",
+    "Tushunish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsga yònaltirilgan talim-.....",
+   "options": [
+    "Talabaning qobiliyatini rivojlantirishga yònaltirigan",
+    "Talabaning fikrashi va harakat strategiyasini inobatga olish",
+    "Talabaning shaxsi oziga xos xususiyatlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol: O‘qituvchi o‘zining yuz ifodasi, tana harakatlari orqali o‘quvchilarga ta’sir ko‘rsata oldi. Bu qanday ta’sir shaklidir?",
+   "options": [
+    "Formal ta’sir",
+    "Noverbal kommunikatsiya",
+    "Lingvistik ta’sir",
+    "Boshqaruv texnikasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– mutaxassis sifatida o‘qituvchilarda namoyon bo‘lib, ta’lim jarayonini hech bir qiyinchiliksiz, osonlik bilan tashkil etilishini ta’minlovchi individual psixologik xususiyat",
+   "options": [
+    "Konstruktiv qobiliyat",
+    "Didaktik qobiliyat",
+    "Pedagogik mahorat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "9 A sinfrahbari bir o'quvchining ota - onasi bilan sodir bo'lgan pedagogik ziddiyatlarni 𝐣𝐚𝐧𝐣𝐚𝐥𝐬𝐢𝐳, 𝐟𝐢𝐤𝐫𝐚𝐧 izlanish asosida bartaraf etdi.Bunda sinf rahbarida qanday refleksiya yetakchi ?",
+   "options": [
+    "Kooperativ refleksiya",
+    "Shaxsiy refleksiya",
+    "Kommunikativ refleksiya",
+    "Intellektual refleksiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Standart soʻzining lugʻaviy maʼnosi nima?",
+   "options": [
+    "Qoida, jarayon",
+    "Jarayon, andoza",
+    "Meyor, namuna, andoza."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Siz nima deb o‘ylasiz...?”, “Bunga munosabatingiz qanday ..?”, “Vaziyatni qanday qilib hal etardingiz? Sizning nuqtayi nazaringizdan bu qanday ko‘rinadi?”\nbu.....",
+   "options": [
+    "aralash savollar",
+    "yopiq savollar",
+    "ochiq savollar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diagnostikada ma’lumotlarni sir saqlash nima deb ataladi?",
+   "options": [
+    "konfidensiallik",
+    "Relevantlilik",
+    "Ishonchlilik",
+    "Maqsadlilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchi turli manbalardagi ma’lumotlar asosida yangi loyiha ishlab chiqdi va sinfda taqdimot qildi.\nBu vaziyatda Bloom taksonomiyasining qaysi bosqichi qo‘llanilgan?",
+   "options": [
+    "Sintez",
+    "Baholash",
+    "Bilish",
+    "Tahlil qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Boshlang'ich sinflarda sinflarda o'qish hamda matematika bo'yicha ko'nikmalarga baho berish?",
+   "options": [
+    "TALIS",
+    "TIMSS",
+    "EGRA va EGMA",
+    "PISA"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Milliy g‘oyamizning uzviy tarkibiy qismlarini ko‘rsating",
+   "options": [
+    "Komil inson ijtimoiy hamkorlik millatlararo totuvlik manaviy xayot uyg‘unligi",
+    "Manaviyatni anglash ijtimoiy hamkorlik dinlarario bag‘rikenglik",
+    "Komil insonijtimoiy hamkorlik millatlararo totuvlik dinlararo bag‘rikenglik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogika fanining obyekti nima?",
+   "options": [
+    "Ta’lim jarayoni",
+    "Tarbiya jarayoni",
+    "Yaxlit pedagogik jarayon",
+    "O’qitish jarayoni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1.O‘zbekiston Respublikasi Prezidenti Shavkat Mirziyoyev tomonidan nechanchi yili Yangi O‘zbekistonning taraqqiyot strategiyasi to‘g‘risida”gi PF- 60-son Farmoni imzolandi.",
+   "options": [
+    "B. 2022-yil 28-yanvar kuni “2022-2026-yillarga mo‘ljallangan",
+    "A. 2022-yil 28-yanvar kuni “2022-2026-yillarga mo‘ljallangan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Harakat ohangini his qilgan holda yo'naltirish,vaqtni harakat sur'ati bilan his qilish, qaysi qobiliyatiga tegishli?",
+   "options": [
+    "shaxsning ichki qobiliyati",
+    "mantiqiy qobiliyat",
+    "eshitish va his qilish",
+    "kommunikativ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarbiya \"Pedagogiya\" ya'ni bola tarbiyasining fani demakdir qaysi pedagog fikri?",
+   "options": [
+    "A.Navoiy",
+    "Ibn Sino",
+    "Farobiy",
+    "A.Avloniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "изчил равишда касбий ўсишга\nэришиш, малака даражасини ошириб бориш, касбий фаолиятда ўз\nички имкониятларини намоѐн қилиш.",
+   "options": [
+    "Shaxsiy komponetentlik",
+    "Kreativ komponetentlik",
+    "Ijtimoiy komponetentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Surdopedagogika fani nima bilan shug‘ullanadi?",
+   "options": [
+    "Aqliy rivojlanishi normal bolalarni tarbiyalash",
+    "Eshitish qobiliyati buzilgan bolalarni o‘qitish va tarbiyalash",
+    "Harakat buzilishlarini davolash",
+    "Ko‘zi ojiz bolalarni o‘rgatish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilarning qaysi biri taʼlim berish usullariga kiradi?,",
+   "options": [
+    "Oʻgʻzaki ,koʻrgazmali, amaliy, muammoli izlanish",
+    "Ilmiy, amaliy , bir maqsadga qaratilgan",
+    "Induktiv va deduktiv",
+    "Bola shaxsini hurmat qilish, nazorat ostida taʼlim berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktik òyinlar-.....",
+   "options": [
+    "Òrganilayotgan obekt hodisa jarayonlarini modellashtirish",
+    "Malum bir shaxsning vazifa va majburiyatlarini bajarish",
+    "Pedagogik voqealik hodisalar bayoni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi ta'lim ģoyasi dastlab amerikalik olim B.F.Skinner tomonidan 1954 yilda ilgari surilgan",
+   "options": [
+    "Modul ta'lim",
+    "Dasturiy ta'lim",
+    "Interfaol ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Avtomatlashgan, biror bir uchul bilan bexato bajarish, ko'nikmaning takomillashgan\ndarajasi – bu …",
+   "options": [
+    "ko'nikma",
+    "bilim",
+    "malaka",
+    "ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ". Innovasiya so’zining lug’aviy ma’nosi ayting?",
+   "options": [
+    "arabcha nova – yangilik kiritish.",
+    "yunoncha innovation – zamonaviy yangilik.",
+    "inglizcha innovation - yangilik kiritish, yangilikdir.",
+    "lotincha innotion – yangilik yaratish."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talimning tashkil etishning asosiy shaklini ajrating ?",
+   "options": [
+    "Nazorat,maruza",
+    "Amaliyot ,tajriba",
+    "Sinf dars ,to'garak",
+    "Sinf -dars,amaliy tajriba"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quydagilardan qaysi biri ta'lim berish usullariga kiradi?",
+   "options": [
+    "Induktiv va deduktiv",
+    "Ilmiy,amaliy,bir maqsadga qaratilgan",
+    "Bola shaxsini hurmat qilish,nazorat ostida talim be- rish",
+    "Og'zaki,kurgazmali,amaliy, muomoli izlanish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "22. PISA natijalarini kim tahlil qiladi?",
+   "options": [
+    "B) Milliy markaz va OECD",
+    "D) Tuman hokimiyat",
+    "A) Maktablar",
+    "C) O'qituvchilar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qish va harakat qilish uchun bolalar va kattalarga nima zarur?",
+   "options": [
+    "Bilim",
+    "Motivatsiya",
+    "Ta'lim",
+    "Tarbiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchining pedagogik faoliyatida eng muhim kasbiy quroli bu ?",
+   "options": [
+    "Pedagogik mahorat",
+    "Pedagogik tarbiyalanganligi",
+    "Pedagogik muloqot",
+    "Pedagogik obro'"
+   ],
+   "answer": 2
+  }
+ ]
+}

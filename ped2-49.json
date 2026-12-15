@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 49-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Abu Rayhon Beruniy fikricha, astronomiya fanini o'rganishda nima g'oyatda foydali va o'quvchida malaka hosil qiluvchi vosita hisoblanadi?",
+   "options": [
+    "Doimiy sayohat va kuzatish",
+    "Tajriba va asboblardan foydalanish",
+    "Faqat hisoblash va formulalar tuzish",
+    "O'qish va takrorlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi tasvirda berilgan formulaga mos javobni toping.",
+   "options": [
+    "O'z o'zini rivojlantirish",
+    "Interaktiv metod",
+    "O'z ustida ishlash",
+    "O'z - o'zini baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muayan harakat yoki faoliyatni bajarishning aftomatlashtirilgan shakli",
+   "options": [
+    "Malaka",
+    "Bilim",
+    "Kònikma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogikada didaktika 2ga bo‘lib o'rganiladi bular qaysilar",
+   "options": [
+    "Umumiy va xususiy",
+    "Ma'lumot va konikma",
+    "Jismoniy va umumiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar bolalar ingliz tilidagi so‘zlarni to‘g‘ri qo‘llay olmasa, o‘qituvchi qanday yondashuvni qo‘llashi maqsadga muvofiq bo‘ladi?\n#tushgan\n18.04.2025",
+   "options": [
+    "Ularga xato qilganliklari uchun tanbeh berdi",
+    "Ularni boshqa fanlarga yo'naltiradi",
+    "Ularning xatolariga e'tibor ermaydi va darsni davom ettiradi",
+    "O'quvchilarning xatolarini to'g'rilab,to'g'ri talaffuz qilishini namuna orqali ko'rsatadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxs tushunchasi pedagogik nuqtai nazardan nimani bildiradi?",
+   "options": [
+    "Psixologik jihatdan taraqqiy etgan jamiyat a’zosi",
+    "O‘qituvchining ish haqi",
+    "Tarixiy shaxslar",
+    "Iqtisodiy faoliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qitish jarayoni tushunchasi va mohiyati, o‘qitishning tamoyillari, ta‘lim mazmuni, ta‘lim metodlari,o‘qitish jarayonini tashkil etish shakllari pedagogikaning qaysi bo'limiga tegishli?",
+   "options": [
+    "Tarbiya nazariyasi",
+    "Didaktika",
+    "O‘qitish vazifalari",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika faniga berilgan quyidagi ta‘riflardan qaysi birini to‘g‘ri deb hisoblaysiz?",
+   "options": [
+    "Ta‘lim -tarbiya va ma'lumot qonuniyatlar haqidagi fan",
+    "Inson tarbiyasi haqidagi fan",
+    "Uzluksizta'limtiziminazariyasoslariniprintsiplariniinsonshaxsinishakllantirismohiyati,qonuniyathaqid",
+    "Uzluksiz ta'limni amalga oshirish yosh avlodni tarbiyalash haqidagi fan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diskussiya bu nima?",
+   "options": [
+    "muayyan mavzu yoki holatni muhokama qilish, turli fikrlarni taqqoslash jarayoni.",
+    "ommaviy axborot vositalari ta’siriga qarshi turish",
+    "muayyan jarayon yoki qurilmaning ishlashini namoyish qilish usuli.",
+    "yuklatilgan vazifa va muammolarni birgalikda hal qilish ko‘nikmasini shakllantiradi."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kim o'qituvchining asosiy hislati bu uning bolalar bn munosabatda bo'layotgan sezishda, bolalar ruhiy dunyosini tushunishdir deya ta'kidlagan?",
+   "options": [
+    "Gestalossin",
+    "Ushenskiy",
+    "A.L.Gersen",
+    "A.Komenskiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dars rejasini tayyorlashda oʻqituvchi birinchi navbatda nimalarni oʻylab chiqadi ?",
+   "options": [
+    "mazkur oʻquv mashgʻulotining mazmuni va maqsadi",
+    "oʻz maqsadiga mos boʻlish uchun dars shakllangan boʻlishi kerak",
+    "barcha javoblar toʻgʻri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi jadvalda qaysi kompetentlik berilganini aniqlang",
+   "options": [
+    "A.Jomiy",
+    "P.Rachenko",
+    "Hikmatulla Abdullayev",
+    "Makarenko"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "13.Tizim so'zining ma'nosi bu...",
+   "options": [
+    "Bilish jarayonida rivojlanish usullar",
+    "Ijodiy hamkorlik",
+    "Qismlardan tuzilgan birlashgan yaxlit narsa xodisalar yig'indisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Pedagogik texnologiya\" tushunchasining qaysi darajasi?",
+   "options": [
+    "Lokal daraja ( mikro)",
+    "Xususiy metodik ( mezo) daraja.",
+    "Umumpedagogik (makro) daraja."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1) Mazkur atama grek tilidan olingan bo‘lib, andros — erkak, odam; agogeyn — olib borish, yetaklash ma’nosini anglatadi.\n2) So‘zma-so‘z tarjima qilinganda andragogika — bu “katta odamni boshqarish, yetaklash”ni bildiradi.\na) to‘g‘ri b) noto‘g‘ri",
+   "options": [
+    "1-b, 2-b",
+    "1-a, 2-b",
+    "1-a, 2-a",
+    "1-b, 2-a"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi uslubda dars jarayonida o'qituvchining hukmronligi, jazolash choralarini qo'llash, o'quvchilarning har qanday tashabbuslari rag'batlantirilmaydi ?",
+   "options": [
+    "Avtoritar uslub",
+    "Demokratik uslub"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim to'g'risidagi qonunning nechinchi moddasida o'qituvchining malaka toifasini olish haqida\naytilgan?",
+   "options": [
+    "46-modda",
+    "13-modda",
+    "43-modda",
+    "23-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quvchilar murakkab tushunchalarni osonroq tushunishlari uchun o‘qituvchi mavzuni turli taqqoslashlar, dalillar va misollar asosida izohlab beradi. Bu qaysi metod?",
+   "options": [
+    "Amaliy mashg‘ulot",
+    "Suhbat",
+    "Tushuntirish",
+    "Namoyish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatning obyekti ?",
+   "options": [
+    "O'qituvchi",
+    "O'quvchi",
+    "Ped mahorat",
+    "Ta'lim resuslari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darsda o'qituvchi o'quvchilarni guruhlarga ajratib, muammoli vaziyat topshirig'ini berdi.Har bir guruh turli usullardan foydalanib muammoni Hal qilib yechimi o'qituvchiga taqdim etdi.Bunda o'qituvchi qanday metoddan foydalangan?",
+   "options": [
+    "Everistik metod",
+    "Laboratoriya",
+    "Amaliy metod",
+    "Ekskursiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bir tomonlama axborot uzatiladi. Muomala o'z ichiga hamkorlik faoliyatining\nqatnashchilari bilan o’zaro axborot almashuvini qamrab olgan .Qaysi muloqot\nhaqida gap ketmoqda?",
+   "options": [
+    "Yashirin muloqotd",
+    "Interaktiv muloqotda",
+    "Perseptiv muloqotda",
+    "Kommunikativ muloqotda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qitishning muayyan bir davrda o'quvchilar va o'qituvchi faoliyatini umumlashtirib\nxulosalash nima deb ataladi",
+   "options": [
+    "Tekshirish",
+    "Nazorat qilish",
+    "Hisobga olish",
+    "Baholash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Anglash mashq qilish, egallangan tajiribalar asosida xulq atvor va faoliyatning yangi shakllarini egallash jarayoni, oldin egallangalari ozgaradi",
+   "options": [
+    "B.Organish",
+    "A.Talim",
+    "C.Oqitish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ananaviy tarbiyaning asosiy instituti qaysi qatorda keltirilgan ?",
+   "options": [
+    "Pedagogij kengash",
+    "Mahalla",
+    "Maktab oila"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fanlar bo`yicha taqvim-mavzu rejalarini\ntasdiqlashga tavsiya etish ushbu vazifa qaysi\nbirlashmaga tegishli?",
+   "options": [
+    "Metodik birlashma",
+    "Metodik kengash",
+    "Pedagogik kengash",
+    "Barcha javoblar to’g’"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "15.Isbotlamoq, o’lchamoq, asoslash, maqullash, baho berish, tekshirmoq, nazorat etmoq, solishtirmoq, taqqoslash qaysi tushunchaga kiradi?",
+   "options": [
+    "baholash",
+    "analiz",
+    "bilish",
+    "sintez"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Talim vositalari",
+   "options": [
+    "O'quv materialining ko'rgazmali taqdim etish",
+    "O'quv reja va darsliklar",
+    "Texnik vositalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chizma, rasm, fotosurat, model kabi ramziy ko‘rinishlar orqali o‘quv materialini tushuntirish metodi nima?",
+   "options": [
+    "Hikoya",
+    "Illyustratsiya",
+    "Namoyish",
+    "Laboratoriya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir o'qituvchining eng asosiy ijtimoiy burchi va\nmas’uliyati bu…….",
+   "options": [
+    "til shirinligi va notiqlik san’ati ustida ishlash",
+    "nutq madaniyatini takomillashtirib borish",
+    "yangi bilimlarni o’zlashtirish",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "…… anik mutaxassislik bo’yicha oliy kasbiy ta’lim bulib, bakalavrlik negizida kamida 1 yil davom etadi. Undagi taxsil yakuniy kvalifikatsion davlat attestatsiyasi va magistrlik dissertatsiyasini ximoya qilish bilan nihoyasiga yetkaziladi..",
+   "options": [
+    "Doktarantura",
+    "Kollej",
+    "Bakalavr",
+    "Magistratura"
+   ],
+   "answer": 3
+  }
+ ]
+}

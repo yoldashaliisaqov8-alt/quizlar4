@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 74-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogikaning qaysi sohasi shaxsi va faoliyatida nuqsoni bor bolalarni o‘qitish va tarbiyalash bilan shug‘ullanadi?",
+   "options": [
+    "korreksion pedagogika",
+    "kasbiy pedagogika",
+    "maktab pedagogikasi",
+    "xalq pedagogikasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuqoridagi fikrlar muallifi kim ?",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Abu Rayxon Beruniy",
+    "Ahmad Yassaviy",
+    "Abu Ali Ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ilk bolalik davri qaysi yosh davrni o'z ichiga oladi.",
+   "options": [
+    "1 yoshdan 2 yoshgacha",
+    "0 yoshdan 1 yoshgacha",
+    "1 yoshdan 5 yoshgacha",
+    "1 yoshdan 3 yoshgacha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi metod lotincha \" Sinab ko'rish\" ma'nosini anglatadi ?",
+   "options": [
+    "Pedagogik suhbat",
+    "Pedagogik tajriba",
+    "Pedagogik kuzatish",
+    "Pedagogik tahlil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1. Xalqaro baholash tadqiqotlari nima uchun otkaziladi?",
+   "options": [
+    "D) O'qjtuvchilarni sertifikatlash uchun",
+    "A) Oquvchilami jazolash uchun",
+    "B) Talim zimini baholash uchun",
+    "C) Oquy dasturlarini qisqartirish uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vaziyat\nBiologiya darsida o‘qituvchi “Inson yuragi” mavzusini o‘tmoqda. U yurakning tuzilishini rangli rasm va diagramma orqali tushuntiradi, har bir qismini ko‘rsatib, nomini aytadi.\nQaysi metoddan foydalanilgan?",
+   "options": [
+    "Tushuntirish",
+    "Namoyish",
+    "Amaliy",
+    "Tasvir (illyustratsiya)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu ta'riflar qaysi o‘qitish metodiga tegishli?\nmuayyan tajriba yoki sinovdan so‘ng hissiy kechinmalar va intellektual xulosalar bilan almashish jarayoni.",
+   "options": [
+    "Brainstorming",
+    "Demonstratsiya",
+    "Diskussiya",
+    "Debrifing"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Õqituvchi darsni atrof muhitga bog'lab hayot qonuniyatlari asosida tushuntirmadi. Nazariy bilimlarni chala-chulpa berib darsni yakunladi. Qanday xatoga yõl qõyilgan",
+   "options": [
+    "Ta’limning madaniyat bilan uyg‘unlik qoidasi",
+    "Ta’lim va tarbiyaning uyg‘unligi qoidasi",
+    "Ta’limning fundamentalligi va amaliy yo‘nalganligi qoidasi",
+    "Ta’limning ilmiylik tamoyili qoidasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Motivatsion vaziyatlarni yaratish, ularning samaradorligini tahlil qilish va kerakli\nnatijalarga erishishda oʻz harakatlarini oʻzgartirish.\nSinfni boshqarish, oʻquvchilar hamkorlikdagi va loyiha ishlarini tashkil etish.",
+   "options": [
+    "Oʻquv jarayonini rejalashtirish",
+    "TAʼLIM SAMARADORLIGINI TAMINLASH",
+    "TARBIYAVIY FAOLIYATNI TASHKIL QILISH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jismoniy yoki ruhiy rivojlanishda nuqsoni bo'lgan bolalarni tarbiyalash va o'qitish bilan bog'liq muammolarni o'rganadi?",
+   "options": [
+    "Qiyosiy psixologiya",
+    "Korrektsion(maxsus) pedagogika",
+    "Umumiy psixologiya",
+    "Oila pedagogikasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir shaxs yoki mutaxasissning o'zida ma'lum sifat BKM kasbiy kompetentlikni shakllantirish va rivojlantirish ehtiyojlari asosida ishlab chiqilgan shaxsiy amaliy harakterdagi dastur bu ?",
+   "options": [
+    "Individual rivojlanish dasturi",
+    "Texnologik kompetentlik",
+    "O'z o'zini baholash",
+    "Metodik kompetentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim jarayonining ketma - ketligi va almashuvchanligini, attestatsiys vs ta'til vaqtlarini belgilovchi hujjat ?",
+   "options": [
+    "O'quv rejasi",
+    "Yillik reja",
+    "O'quv jarayonining grafigi",
+    "O'quv dasturi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchining sinfi maktabdagi tadbirlarda faol sinfda bolalar ham bir birlari bilan inoq.Bunday holatda o'qituvchi qanday qobiliyat yaxshi rivojlangan ?",
+   "options": [
+    "Kommunikativ qobiliyat",
+    "Tashkilotchilik qobiliyati",
+    "Perseptiv qobiliyat",
+    "Shaxsiy qobiliyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogikaga oid adabiyotlarda mustaqil ishlarning qaysi turlari qayd qilingan?",
+   "options": [
+    "Namunalar bo’yicha mustaqil ishlar: rekonstruktiv-variantiv, evristik, ijodiy tadqiqot",
+    "Shaxsiy va kasbiy",
+    "g’oyaviy, nazariy saviyasini oshirish, kasbiy mahorati va madaniyatini shakllantirish",
+    "Ilmiylik va ijodiy tadqiqot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Professional ta'lim tizimini yanada takomillashtirishga doit qo'shimchs chora tadbirlar to'g'risidagi\" farmon qachon e'lon qilingan ? ( PF 5812 son)",
+   "options": [
+    "2022 -yil 13 -iyun",
+    "2019 - yil 6 -sentabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Texnologiya» so’zi haqida tushuncha?",
+   "options": [
+    "«texne» - mahorat, san’at, «logos» - tushuncha ta’limot",
+    "«texne» - san’at, «logos» – tushuncha o’qitish",
+    "«texne» - mehnat, san’at, «logos» - tushuncha bilim",
+    "«texne» - qobiliyat, san’at, «logos» - tushuncha ta’lim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Avtoritar uslubda faoliyat ko'rsatuvchi o'qituvchilarga xos xususiyat berilgan qatorni toping.",
+   "options": [
+    "Pedagogik faoliyatda sinf jamoasining fikrlariga tayanib ta'lim-tarbiyaviy ishlarni tashkil qiladi",
+    "Tashabbussiz, eski qolibda faoliyat olib boradi",
+    "O'zi yakka xolda guruh faoliyatining yo'nalishlarini belgilaydi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "25. PIRLS natijalari qanday baholanadi?",
+   "options": [
+    "B) Foizlarda",
+    "A) Ball asosida",
+    "C) Baholash tizimi orqali",
+    "D) Ranglar bilan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quv jarayoni nechta bosqichdan iborat deb ko'rsatiladi?",
+   "options": [
+    "6 ta",
+    "4 ta",
+    "5 ta",
+    "3 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogning umumiy madaniyati nimalardan iborat?",
+   "options": [
+    "Ijtimoiy madaniyat",
+    "Bilimi, ishonchi, qobiliyati va xulqi",
+    "Kasbiy ahamiyatli madaniyat",
+    "Kasbiy faoliyatda yetukligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchiga ta'rif bering",
+   "options": [
+    "Turli yo'nalishlarda o'quvchilar bilan ta‘lim tarbiya ishlarini olib boruvch mutaxasis.",
+    "Ta‘lim muassasalarini boshqaruvchi mutaxassis.",
+    "O'quvchilarga axborot beruvchi tayyorlangan mutaxassis."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "18.Muayyan yo'nalishda faoliyat ko'rsatib, oliy ma'lumotli, malakali mutaxasislarni tayyorlovchi oliy o'quv yurti yoki ilmiy muassasa qaysi?",
+   "options": [
+    "Madrasa",
+    "Akademiya",
+    "Institut",
+    "Universitet"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quv jarayonining predmetli qo'llab-quvvatlanishi, yangi materialni o'zlashtirish jarayonida o'qituvchi va o'quvchilar tomonidan foydalaniladigan obyekt bu - ?",
+   "options": [
+    "Ko'nikma",
+    "Vosita",
+    "Metod",
+    "o'rganish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qitish jarayonida egallanishi lozim bo'lgan ilmiy bilim, 𝐚𝐦𝐚𝐥𝐢𝐲 𝐤𝐨'𝐧𝐢𝐤𝐦𝐚, 𝐦𝐚𝐥𝐚𝐤𝐚𝐥𝐚𝐫, 𝐟𝐚𝐨𝐥𝐢𝐲𝐚𝐭 fikrlash usullari tizimi ?",
+   "options": [
+    "Mazmun",
+    "Maqsad",
+    "Metod",
+    "Malaka"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "An’anaviy ta’limning asosiy kamchiligini ko‘rsating?",
+   "options": [
+    "Ta'limda o'quvchining maqsadlari inobatga olinmaydi",
+    "Ta'lim faqat darslik va o'quv qo'llanmalarga asoslanadi",
+    "Talabaning aqliy, ijodiy, kommunikativ bilim olishini yetarlicha ta'minlanmaydi",
+    "Zamonaviy ta'limning talablariga butunlay javob bermaydi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "44.педагогик технологиялардан бири бўлиб, олинган билим,\nкўникма, малакаларни мустаҳкамлаш, қўшимча маълумот ёки материални\nмустақил ўрганишга имконият яратувчи таълим шакли",
+   "options": [
+    "Модул таълими",
+    "Мустақил таълим",
+    "Муаммоли таълим"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "10.Bolalar, o'smirlarning xatti-harakatlari, faoliyatlariga ijobiy baho berish asosida ularga ishonch bildirish, ko'ngillarini ko'tarish, ularni qo'llab-quvvatlash usuli?",
+   "options": [
+    "Ma'qullash usuli",
+    "Tushuntirish usuli",
+    "Taqdirlash usuli",
+    "Rag'batlantirish usuli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1.\"Pedagogika darsda muhim rol oʻynamasligi mumkin, lekin sinf soxasida rol o'ynashni bilmaydigan o'qituvchi faoliyat olib bora olmaydi \"ushbu fikr kimga tegishli?",
+   "options": [
+    "Komenskiy",
+    "Makarenko",
+    "Ushinskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi har daqiqa so'z aytishdan avval har daqiqa so'z ortidan keladiganlarini o'ylashi kerak, Ushbu so'zlar kimga tegishli ?",
+   "options": [
+    "I Pavlov",
+    "A.S Makarenko",
+    "N.Leontev",
+    "Rolf Emerson"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi shaxsiga qo'yilgan talablarning ortib borishi nimalar bilan bog'liq?",
+   "options": [
+    "Kasbini sevishimaktabda ta'lim tarbiya ishiniyuqorisaviyadaolibborishikasbiytayyorgarligiga",
+    "Nutqi ravon, ifoda usuliga bog'liq",
+    "Bolalarni sevishiga bog'liq",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 0
+  }
+ ]
+}

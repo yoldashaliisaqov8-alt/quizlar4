@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 70-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogika fanlari tizimiga qaysi fan kiradi?",
+   "options": [
+    "Umumiy pedagogika",
+    "Biologiya",
+    "Fizika",
+    "Matematika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "o'qituvchi dars o'tdi darsda fanning so'ngi yutuqlaridan, yangiliklardan va oqilona metod usulidan foydalandi. O'qituvchi didaktikaning qaysi talabini bajardi?",
+   "options": [
+    "Tarbiyaviy",
+    "Ta'limiy",
+    "Motivatsion",
+    "Rivojlantiruvchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yosh mutaxassis hamkasbining tajribasini oʻrganish va ta’lim jarayonini tahlil qilish maqsadida\nuning darsini kuzatdi. Dars davomida hamkasbi mavzuni oddiydan murakkabga tomon tushuntirgani,\nbarcha berilayotgan mavzular ilmiyligi, yangi axborotlarning hayotiyligini qayd qilib oʻtdi.",
+   "options": [
+    "psixologik tahlil",
+    "uslubiy tahlil",
+    "didaktik tahlil",
+    "metodik tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Замонавий мактаб ўқитувчисининг вазифалари нималардан иборат?",
+   "options": [
+    "Барчаси тўғри.",
+    "Уқитувчи энг аввало тарбиячи, тажрибали нотиқ, маданият ва маърифат тарғиботчиси.",
+    "Ўқитувчи синф жамоаси ташкилотчиси ва таълим соҳасида олиб борилаётv ислоҳот/= фаол иштирокчисидир.",
+    "Уқитувчи ижодкор, таълим-тарбиявий фаолият ташаббускори, ёш авлод келажаги учун жавобгар шахс."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik muloqot turlari berilgan qatorni toping\n1) Avtoritar uslub\n2) Demokratik uslub 3) Liberal uslub",
+   "options": [
+    "1,3",
+    "2,3",
+    "1,2",
+    "1,2,3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yangi pedagogik yondashuvni amalda qo‘llash va uning samaradorligini baholash uchun sinov o‘tkazasiz. Qaysi metod ishlatiladi?",
+   "options": [
+    "Suhbat",
+    "Pedagogik tajriba",
+    "Anketa",
+    "Kuzatish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik nizo turlari qaysilar?\n1) Tezda yakun topadigan nizolar\n2) Uzoq muddat davom etadigan nizolar 3) Kuchsiz, sust kechadigan nizolar 4) Kuchli, tez kechadigan nizolar",
+   "options": [
+    "2,3,4",
+    "1,3,4",
+    "1,2,3,4",
+    "1,2,3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talabalar bilan birgalikda maqsadga muvofiq o'zoro pedagogik aloqa bog'lovchi pedagogik taktning mavjudligini ifodalovchi qobiliyatni ko'rsating ?",
+   "options": [
+    "nutq qobiliyati",
+    "didaktik qobiliyat",
+    "kommunikativ qobiliyat",
+    "perseptiv qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maqsadga qaratilganligi va g`oyaviy yo`nalganligi – bu tarbiyaning . . . .",
+   "options": [
+    "Metodi",
+    "Qonuniyati",
+    "Tamoyili",
+    "Vositasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Estetik tarbiyaning asosiy vositalarini aniqlang.",
+   "options": [
+    "To'garaklar, ijodiy birlashmalar, maktab bayramlari",
+    "Konkurslar, viktorinalar, seminarlar",
+    "Kitob,rasm,maket",
+    "Tabiat,mehnat,badiiy adabiyot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Obyektning tashqi ko‘rinishi va harakat dinamikasini ko‘rsatish orqali bilim berish usuli qanday nomlanadi?",
+   "options": [
+    "Namoyish",
+    "Tushuntirish",
+    "Mashq",
+    "Amaliy metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ibn sinoning tarbiya haqidagi qarashlari qaysi qatorda berilgan",
+   "options": [
+    "Bolaga jamoada talim berish afzalligi",
+    "Maktabgacha talim ģoyasini ilgari surgan",
+    "Tarbiya yagona jarayon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dars davomida óqtuvchi óquvchilar bn muloqot qilib, ularning fikrlarini tushunishga va ular bilan ózaro tóģri munosabat órnatishga harakat qildi.\nUshbu vaziyat qaysi refleksiya turiga misol bóladi?",
+   "options": [
+    "Intellektual refleksiya",
+    "Shaxsiy refleksiya",
+    "Kooperativ refleksiya",
+    "Kommunikativ refleksiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aniq bir masalani hal etishda ta’lim oluvchining har bir harakati va\noperatsiyalarini kuzatib borishga imkon berish qaysi ta’lim shaklining yutug‘i\nhisoblanadi?",
+   "options": [
+    "Ma’ruza seminar",
+    "Fronta",
+    "Sinf-dars",
+    "Individual"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: Pedagogik qobiliyatlar tarkibiga kiruvchi sifatni belgilang",
+   "options": [
+    "Rasmiy hujjatlar bilan ishlash",
+    "Kompyuter dasturlarini bilish",
+    "O‘quvchilar shaxsiyatiga psixologik yondashuv",
+    "Nazariy bilimlarni chuqur o‘zlashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi nizoning sabablarini tushunishga yordam beradi va o‘quvchilarga kelishmovchilikni hal qilish yo‘llari bo‘yicha mustaqil ravishda\nqaror qabul qilish imkonini beradi.",
+   "options": [
+    "Mediatsiya",
+    "Muhokama",
+    "Muzokaralar",
+    "Diskussiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik texnologiyaning “xususiy-metodik” (mezo) darajasiga qaysi jarayon mos keladi?",
+   "options": [
+    "Mustaqil ta’lim olish imkoniyatlarini yaratish",
+    "O‘quv fanini o‘qitish jarayonini loyihalash va rejalashtirish",
+    "Ta’lim-tarbiya jarayonining alohida qismini loyihalash",
+    "O‘quvchilarning shaxsiy sifatlarini shakllantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "–pedagogik faoliyatni oqilona\ntashkillashtirish va olib borilishiga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta’minlashda ahamiyatli bo‘lgan pedagogga xos xususiyatlar",
+   "options": [
+    "Pedagogik faoliyat",
+    "Pedagogik qobiliyat",
+    "Pedagogik mahorat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Korreksion pedagogika fani qaysi fanlar bilan uzviy aloqador?",
+   "options": [
+    "Biologiya, anatomiya, oligofreno, pedagogika, tiflopedagogika",
+    "Psixopatolo-ya, tibbiyot fanlari, tilshunoslik va psixolingvitsika, maxsus psixo-ya va psixodiag-ika",
+    "Logopediya, tilshunoslik, anatomiya, nevropatologiya, ummuiy fiziologiya",
+    "Otalaringologiya, nevropatalogiya, psixopatologiya, pediatriya, umumiy maxsus psixologiya va psix..."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mutaxassis tomonidan kasbiy faoliyatni amalga oshirish uchun zarur bo'lgan bilim, ko'nikma va malakalarning egallanishi va ularni amalda yuqori darajada qo'llay olmaishi bu-....",
+   "options": [
+    "Pedagogik texnika",
+    "Kasbiy kompetentlik",
+    "Pedagogik mahorat",
+    "Kasbiy faoliyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi og'zaki bayon qilish metodi nisbatan qisqa hajmdagi o'quv materialini o'rganishda\nqo'llaniladi?",
+   "options": [
+    "Hikoya va tushuntirish",
+    "Ma’ruza va tushuntirish",
+    "Ma'ruza",
+    "Suhbat va hikoya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bilimlarni tekshirish darsining tashkiliy qismida qanday holat bo'lishi zarur deb ta'kidlanadi?",
+   "options": [
+    "Faol va shovqinli holat",
+    "Ishchan, sokin holat",
+    "Musobaqaviy holat",
+    "To'liq erkin holat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik texnologiyaning ôziga xos hususiyatlar nechta va ular qaysilar?",
+   "options": [
+    "Iliylik, Tavsifiylik",
+    "Ilmiylik, Amaliylik, Tavsifiylik",
+    "Ilmiylik, Amaliylik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu metoddan foydalinganda ôqituvchining ish faoyati,dars jarayoni kuztiladi.Erishgan yutuqlar õquvchilarning erishgan yutuqlari namuna sifatida kórsatiladi.bu qaysi metod",
+   "options": [
+    "Suhbat metodi",
+    "Pedagogik kuzatish metodi",
+    "Pedagogik tahlil metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonparvarlik (fenomenologik) paradigmasida ta’lim oluvchining asosiy o‘rni qanday belgilanadi?",
+   "options": [
+    "Sirli bilimlarni o‘zlashtirish",
+    "Shaxs erkinligi va rivojlanishiga yo‘naltirish",
+    "Aniqlangan standartlarga mos bilim olish",
+    "Ijtimoiy me’yorlarga moslashtirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu ta'riflar qaysi o‘qitish metodiga tegishli?\nijodiy fikrlarni to‘plash uchun ishlatiladi. Bunda ishtirokchilar tanqidsiz o‘z fikrlarini bildiradi",
+   "options": [
+    "Brainstorming",
+    "Ta’limiy o‘yinlar yoki raqobatchilik",
+    "Case study",
+    "Qiziqishlar markazi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik muloqot yo'nalishlari .",
+   "options": [
+    "3 -ta",
+    "4 -ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "…….– mutaxassis tomonidan kasbiy faoliyatni amalga oshirish uchun zarur bo‘lgan bilim, ko‘nikma va malakalarning egallanishi va ularni amalda yuqori darajada qo‘llay olinishi",
+   "options": [
+    "Umumiy kompitentlik",
+    "Kasbiy kompetentlik",
+    "Shaxsiy kompitentlik",
+    "Didaktik kompitentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Interaktiv metodlar deganda nimani tushunasiz ..",
+   "options": [
+    "O‘ta faol metodlar",
+    "Pedagogoik metodlar",
+    "Jamoa bo‘lib birgalashib suhbatlashish fikrlash mulohaza yuritish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "7.Keys stadi metodi birinchi boʻlib qayerda qo'llanilgan?",
+   "options": [
+    "Garvard universiteti 1870 yil",
+    "Manchester universiteti 1870 yil",
+    "Oksford universiteti 1870 yil"
+   ],
+   "answer": 0
+  }
+ ]
+}

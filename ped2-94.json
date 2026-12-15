@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 94-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Bilim.Ko'nikma, va shaxsiy sifatlar majmui ?",
+   "options": [
+    "Malaka",
+    "Ko'nikma",
+    "Bilim",
+    "Kompitensiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasining \"Ta'lim to'g'risida\"gi qonunida nechta bob, necha moddadan iborat?",
+   "options": [
+    "11 bob 75 moddadan",
+    "12 bob 75 moddadan",
+    "11 bob 70 moddadan",
+    "10 bob 70 moddadan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’lim mazmuniga aloqador tamoyillarga quyidagilar qaysi biri kiradi?\n1)insonparvarlashtirish; 2)tabiat bilan uyg‘unlik; 3)madaniyat bilan uyg‘unlik; 4)ilmiylik;\nta’limning fundamentalligi va amaliy yo‘nalganligi; ta’lim va tarbiyaning uyg‘unligi.",
+   "options": [
+    "2,3,5",
+    "4,3",
+    "1,2,3,4,5",
+    "1,2,3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "педагогик фаолиятга нисбатан\nтанқидий ва ижодий ѐндошиш, ўзининг ижодкорлик малакаларига\nэгалигини намойиш эта олиш;",
+   "options": [
+    "Kreativ komponetentlik",
+    "Informatsion komponetentlik",
+    "Innovatsion komponentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "SAVOLI YUQORIDA",
+   "options": [
+    "3.4.5.6.1",
+    "2.3.4.5.6",
+    "1.2.3.4.5.6",
+    "1..2.3.4.5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "20....nutqida nuqsonni bo'lgan bolalarni o'qitish va tarbiyalash rivojlantirishni o'rganadi",
+   "options": [
+    "Surdopedagogika",
+    "Oligofrenopedagogika",
+    "Logopediya",
+    "Tiflopedagogika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "baholash uch turga ajratiladi.\n1) diagnostik 2) test 3) formativ 4) summativ",
+   "options": [
+    "1,2,4",
+    "1,2,3",
+    "2,3,4",
+    "1,3,4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "17. PIRLS tadqiqotini kim o'tkazadi?",
+   "options": [
+    "C) UNESCO",
+    "D) PISA markazi",
+    "A) OECD",
+    "B) IEA"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogning shaxs ongi mohiyati va vazifalarini shu jumladan qadriyatlari, qiziqishlari,rag'batlantiruvchi omilar, fikrlash,idrok, qarorlar qabul qilish, hissiy tasirlanish, xatti - harakatlari va ularni mohiyatini anglab yetishi bu ?",
+   "options": [
+    "Pedagogik odob",
+    "Pedagogik refleksiya",
+    "Pedagogik bilimdonlik",
+    "Pedagogik anglash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktik jarayon kechadigan barcha sharoitlarni oydinlashtirish, uning natijalarini belgilash bu",
+   "options": [
+    "Tashxis",
+    "nazorat",
+    "Profilaktika",
+    "korreksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".....kategoriyal bo‘yicha o‘quv\nnatijalarga erishishni va aniq\nifodalangan mezonlarga asoslanib baholash mulohazalarini taqozo etadi. Ichki va tashqi mezonlar asosida baholaydi, o‘quvchi mezonlarni ajrata oladi.",
+   "options": [
+    "Tushunish",
+    "Baholash",
+    "Tahlil qilish",
+    "Sintez"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "​Ta'limning aniq yo'nalishini belgilab beruvchi yetakchi g'oya qanday ataladi?",
+   "options": [
+    "Ta'lim maqsadi (o'qish, bilim olish maqsadi)",
+    "Ta'lim tizimi",
+    "Ta'lim natijasi",
+    "Ta'lim mazmuni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Óquvchi yoki óquvchilar jamoasining ruhiy holatini ularning oģzaki va yozma javoblarini tahlil qilishdan iborat. Gap qaysi tashxis haqida?",
+   "options": [
+    "Uzluksiz tashxis",
+    "Tezkor tashxis",
+    "Davomli tashxis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "28. 0\"zbekistonda xalqaro baholash tadgiqotlarini kim muvofiqlashtiradi?",
+   "options": [
+    "D) Sog'ligni saglash vazirligi",
+    "A) Xalq ta'limi vazirligi",
+    "B) Adliya vazirligi",
+    "C) Moliya vazirligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoa rivojlanishining qaysi bosqichida faqat pedagoglar talab qo'yadi ?",
+   "options": [
+    "IV",
+    "II",
+    "I",
+    "III"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Turli nuqtai nazarlarni bildirgan holda muayyan mavzuni omma oldida himoya qilish.",
+   "options": [
+    "Debrifing",
+    "Diskussiya",
+    "Brainstorming",
+    "Debat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ular faqat o'z ichki olamigs beriluvchi, atrofdagi odamlarga aralashmaydigan, O'z -o'zini nazoratqilishga doimo ichki xavotirga moyil kishilar ?",
+   "options": [
+    "Melanxolik",
+    "Introverti",
+    "Ekstravertik",
+    "Sangivnik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2017 yilda 30 sentyabrdagi ppq 3305 son qarori asosida qaysi vazrlik tashkil topdi",
+   "options": [
+    "Oliyva Òrta ta'lim vazrligi",
+    "Xalq ta'lim vazirligi",
+    "MTM ta'lim vazrligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxs kamolotining omillari",
+   "options": [
+    "Ijtimoiy omil",
+    "Biologik omil",
+    "Ta‘lim-tarbiya",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Egallangan bilim, ko'nikma va malakalami\nkundalik va kasbiy faoliyatda qollay olish layoqati.",
+   "options": [
+    "Kompetensiya",
+    "Bilim",
+    "Ko‘nikma",
+    "Malaka"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Musiqa fani o'qituvchisi darsda mavzuni ilmiy dalil va isbotlar, qonunlar, zamonaviy yutuqlardan foydalanib o'quvchilarga tushuncha berdi.Bunda pedagog ta'limning qaysi tamoyilidan foydalangan?",
+   "options": [
+    "Ta'limning tarbiya bilan uyg'unligi tamoyili",
+    "Ta'limning izchilligi, tizimliligi tamoyili",
+    "Ta'limning tashkiliy metodik tamoyili",
+    "Ta'limning ilmiylik tamoyili"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars tahlilining qaysi turlari mavjud?",
+   "options": [
+    "Ilmiy",
+    "Didaktik",
+    "Metodik, didaktik, ilmiy, umum pedagogik, psixologik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kim \" Mard la'l toj ila bong uradigan xo'roz.G'arazgo'y vaysaqi nomard mokiyon degan edi ?",
+   "options": [
+    "A.Navoiy",
+    "Husayn Buxoriy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Brunerning ta'lim jarayonida kuch ishlatilishi va tarbiya taʼsiri toʻgʻrisidagi fikrlari nechinchi yili oʻz ifodasini topgan",
+   "options": [
+    "1970",
+    "1974",
+    "1969"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pеdаgоgik mаxorat tizimigа qaysilаr kirаdi?",
+   "options": [
+    "His-hаyojоnni аnglаtuvchi so’zlаr ishlаtish, o’zgаlаrni tushunish, yolg’оn хushоmаd qilish",
+    "Nаfаs оlish, оvоz o’zgаrishi, rаvоn nutq mаdаniyati",
+    "Tаdbirni tаnlаsh, uni tаyyorlаsh vа o’tkаzish, tаhlil qilish",
+    "Kаsbgа оid bilimlаr, insоnpаrvаrlik, pеdаgоgik qоbiliyat, pеdаgоgik tехnikа"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "15 -yoshli o'quvchilarning o'qish, matem tabiiy yo'nalishdagi fanlardan savodxonlik darajasi ?",
+   "options": [
+    "TIMSS",
+    "PISA",
+    "PRILS",
+    "TALIS"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O`zbekiston Respublikasi Prezidentining «Oliy o`quv yurtidan keyingi ta`lim\ntizimini yanada takomillashtirish to`g`risida»gi PF-4958-son Farmoni qachon\nqabul qilingan?",
+   "options": [
+    "2017-yil 15-mart",
+    "2017-yil 23-fevral",
+    "2017-yil 22-may",
+    "2017-yil 16-fevral"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'rgatish , o'rganish , o'qitish, ta'lim ,bilim,ko'nikma,malaka, kompetensiya, maqsad, mazmun , tashkil etish,shakl,metod,vosita, natija bular nimalar?",
+   "options": [
+    "Didaktikaning sosiy kategoriyalari",
+    "Zamonaviy ta'lim paradigmalari",
+    "Ta'lim turlari",
+    "Yaxit pedagogik tomoyil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ya.A.Komenskiyning “Buyuk didaktika” asari nechanchi yilda yozilgan?",
+   "options": [
+    "1631",
+    "1700",
+    "1630",
+    "1632"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kim o'z asarlarida odob - axloqni 8 -ta turiga to'xtalib o'tadi ?",
+   "options": [
+    "Husayn Voiz Koshifiy",
+    "Kaykovus",
+    "Abu Nosir Tusiy",
+    "Djon Look"
+   ],
+   "answer": 0
+  }
+ ]
+}

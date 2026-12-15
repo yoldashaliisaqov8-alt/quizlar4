@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 29-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sinf-dars tizimiga kim asos solgan?",
+   "options": [
+    "Ushinskiy",
+    "Aristotel",
+    "Demostrit",
+    "Yan Amos Kamenskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogika fanining asosiy vazifalari qaysi qatorda korsatilgan?",
+   "options": [
+    "Yaxlit pedagogik jarayon",
+    "Analitik, prognostik, tashkiliy, metodologik.",
+    "Tarbiya",
+    "talim-tarbiya jarayoni, mazmuni, qonuniyatlari, tamoyillari, shakl, metod va vositalari."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darsliklar, jadvallar, maketlar, modellar, o‘quv-texnik vositalar ta'lim vositalarining qanday turiga kiradi?",
+   "options": [
+    "O’rganish ta’lim vositalari",
+    "Material ta’lim vositalari",
+    "Idial ta’lim vositalari",
+    "O’rgatish ta’lim vositalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi?\n1.Kreativ\n2.Kritik\n6.Kollaboratsiya",
+   "options": [
+    "A) 2.3.5.6",
+    "D) 1.2.5.6",
+    "C) 1.3.5.6",
+    "B) 1.2.4.6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Ustoz muallimsiz qolganda zamon, Nodonlikdan qora bulardi jahon\" baytning muallifi kim?",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Abdurahmon jomiy",
+    "Abu Rayhon Beruniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoatchilik fikri nima ?",
+   "options": [
+    "Ko'pchilk fikri",
+    "Jamiyat tomonidan maqullangan hati harakat jaroyoni",
+    "Ikki -uch kishi fikri",
+    "Sinf jamosi fikri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi birining vazifasi pedagogik mahoratning shakllanish jarayonini tormozlovchi obyektiv omilni ajratadi, biroq oʻz-oʻzini baholash tarzida subyektiv namoyon bo'lishi, shaxs uchun faoliyatning tobora qiyin jihatini aniqlab beradi?",
+   "options": [
+    "Indikatorlik",
+    "Rag'batlantiruvchi",
+    "Emotsional ko'tarinkilik",
+    "Tetiklik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi uslub asosida faoliyat olib boradigan o'qituvchining bosh shiori\no'quvchilarda mustaqil va erkin fikr yuritish ko'nikmalarini va ongli intizomni hosil\nqilishdan iborat? A) Avtoritar uslubd B) Demokratik uslubd C) Liberal uslubd D) Zamonaviy uslubd",
+   "options": [
+    "c",
+    "a",
+    "da",
+    "b"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya maqsadi qaysi qatorda keltirilgan?",
+   "options": [
+    "Jamiyat rivoji uchun ijtirnoiy madaniyatga mos yetarlicha hajmdagi «inson kapitali»ni tayyorlash",
+    "Shaxsga jamiyatning ta`sir etishi, ijtimoiy hodisa sifatida qaraladi.",
+    "Qo`yilgan maqsad va vazifalar bilan bogliqlikda ta`lim oluvchilaming egallashi lozim bo`lgan bilim,",
+    "Har tomonlama barkamol shaxsni shakllantirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Uy vazifasini so‘rash, yangi materiallarni bayon qilish, yangi materiallarni mustaxkamlash, uy vazifalarini tekshirish qaysi dars turiga mansub?",
+   "options": [
+    "Yangi bilimlarni bayon qilish",
+    "Aralash dars",
+    "Bilimlarni mustahkamlash",
+    "Takrorlash-umumlashtirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talim oluvchining bilim kònikma va malakalarini darajasini aniqlash òlchash va baholash deganda nima tushuniladi",
+   "options": [
+    "Tekshirish",
+    "Baholash",
+    "Nazorat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Egallangan bilimlarning aniq xatti-harakatdagi ifodasi, o'zlashtirilgan bilimlarni\namaliyotga qo'llash usullarini egallash jarayoni qanday ataladi?",
+   "options": [
+    "bilim",
+    "ko'nikma",
+    "axloq",
+    "malaka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ko‘rgazma va tarqatma materiallardan foydalanishning maqsadi\n1)darslarni qiziqarli qilish,ularni yengil o‘zlashtirish\n2)o‘qituvchiga konsepsiyalarni oson bayon etishga imkon berish. 3)ishchi muhitni yaratish,o‘quvchilar vazifalarini ketma-ket bajarish",
+   "options": [
+    "1,2",
+    "2,3",
+    "1,2,3",
+    "1,3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ijtimoiy munosabatlarda faollik ko’rsatish ko’nikma, malakalariga\negalik, kasbiy faoliyatda sub’ektlar bilan muloqotga kirisha olish – bu ...",
+   "options": [
+    "shaxsiy kompetentlik;",
+    "maxsus kompetentlik;",
+    "ekstremal kasbiy kompetentlik",
+    "ijtimoiy kompetentlik;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "7) O’quvchilar erishgan yutuqlarning natijalarini tahlil qilish o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub harakatlar hisoblanadi?",
+   "options": [
+    "Ta’lim va tarbiya jarayonini boshqaris",
+    "Ta’lim samaradorligini ta’minlash",
+    "O’quv jarayonini rejalashtirish",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Birinchi toifali o’qituvchi - kamida\nbesh yillik ish tajribasi bu.....",
+   "options": [
+    "A. amaliy ish tajribasiga qo’yiladigan talab",
+    "B. ta’lim va o’qitishga qo’yiladigan talab",
+    "C. faoliyatni amalga oshirishga ruxat berish uchun maxsus",
+    "D. A va B"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogning kasbiy faoliyatini mavjud ijtimoiy talab huquqiy meyor va standartlarga muvofiq tashkil etishga bo'lgan qobilligi, kasbiy tayyorgarlik darajasi bu ?",
+   "options": [
+    "Kasbiy kompetentlik",
+    "Pedagogik mahorat",
+    "Tarbiyaviy kompetentlik",
+    "Pedagogik bilimdonlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'quvchilar imkoniyatlari individual - psixologik jismoniy nuqson va o'zlashtirish xususiyatlarini hisobga olgan holda o'tish bu ?",
+   "options": [
+    "Shaxsga yo'naltirilgan ta'lim",
+    "Inklyuziv ta'lim",
+    "Muammoli ta'lim",
+    "Individual ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– gapirayotgan shaxsning ijtimoiy\nvazifalari bilan bevosita bog‘liq holda nutqning tashkil etilishi (nutqiy tanaffuslar, kulgu, yo‘talish, nafas olish, yig‘lash, tutilish va б.)ни ifodalovchi tizim",
+   "options": [
+    "o‘zini o‘zi baholash",
+    "o‘zini o‘zi tahlil qilish",
+    "ekstralingvistik tizim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sifat jihatidan yangi, original va takrorlanmas biror yangilikni paydo qiluvchi faoliyat qanday nomlanadi?",
+   "options": [
+    "daholik",
+    "iqtidorli",
+    "iste'dodli",
+    "ijodkorlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oʻqituvchi ta'lim maqsadlariga erishish uchun har xil turdagi rejalarni tayyorlashning tuzilishi va tamoyillari bu uning qaysi zarur bilimlariga kiradi?",
+   "options": [
+    "ta'lim samaradorligini oshirishga",
+    "oʻquv jarayonini rejalashtirish",
+    "tarbiyaviy faoliyatni tashkil etish",
+    "oʻzlashtirish baholash va qayta aloqani taqdim etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Olingan bilimlar kònikma va malakalarni mustahkamlash qòshimcha malumotlarni òrganish maqsadiga ega bolgan òquv shakli",
+   "options": [
+    "Mustaqil talim",
+    "Amaliy mashģilot",
+    "Seminarlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi metod tabiiy obyektlarni namoyish qilishda uning tashqi ko'rinishi, shakli, hajmi, miqdori, rangi, qismlariga e'tibor qaratadi, so'ng ichki tuzilishi yoki alohida hususiyatlarini o'rganadi ?",
+   "options": [
+    "Labaratoriya mashqlari",
+    "Tasvir ( Illyustratsiya )",
+    "Namoyish /(demonstratsiya)",
+    "Amaliy metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dedaktik qonuniyat turini tanlang",
+   "options": [
+    "Talim bera olish talim usularini tòģri tanlay olish",
+    "Tarbiya qonuniyatlarini bilish",
+    "Jamoni jalb eta ish qonunuyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "23.Pedagogikaning qaysi soxasi shaxs va uning faoliyatida nuqsoni bor bolalarni o'qitish va tarbiya qilish bilan shugʻullanadi?",
+   "options": [
+    "maktab pedagogikasi",
+    "korreksion pedagogika",
+    "kasbiy pedagogika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Barcha illatlarning kelib chiqishi ilmsizlikdandir\"\nUshbu so'zlar muallifi kim?",
+   "options": [
+    "Navoiy",
+    "Suqrot",
+    "Arastu",
+    "Aflotun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qitishning nimaga qaratilganligi, uning kuchlari kelgusida qay yo‘sinda safarbar etilishi.",
+   "options": [
+    "Vosita",
+    "Maqsad",
+    "Natija",
+    "Mazmun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanining obyekti ?",
+   "options": [
+    "Ota - onalar",
+    "Pedagogik jamoa",
+    "O'qituvchi",
+    "O'quvchi va o'quvchilar jamoasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "4.Tanqidiy – ijodiy yondashuv mohiyatini ko’rsating?",
+   "options": [
+    "harakatning yangi usullarini topish, gaplarni yozib, saqlab olish",
+    "harakatlar, ovozlar va gaplarni yozib, saqlab olish",
+    "mustaqil o’zlashtirish,xarakatning yangi usullarini topish,shaxsantashabbus ko’rsatishniko’zdatutadi",
+    "shakllar va chizuvlar, matnli belgi, ovozli belgi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Laboratoriya ishi metodlar klassifikatsiyasiga ko‘ra qaysi metodlar qatoriga kiradi?",
+   "options": [
+    "Reproduktiv metodlar qatoriga",
+    "Tadqiqotchilik metodlari qatoriga",
+    "Og‘zaki-tushuntirish metodlari qatoriga",
+    "Muammoli ma'ruza metodlari qatoriga"
+   ],
+   "answer": 1
+  }
+ ]
+}

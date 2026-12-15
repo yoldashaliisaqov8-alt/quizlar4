@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 8-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "\"O'qituvchining til boyligi va notiqlik san'ati barcha zamonlarda yonma -yon yashab kelgan \" Ushbu so'zlar muallifi kim?",
+   "options": [
+    "I.Pavlov",
+    "A.P Chexov",
+    "V.Suxomlinskiy",
+    "L.Tolstoy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol: Pedagogik tajriba qanday yo‘l bilan orttiriladi?",
+   "options": [
+    "Darsliklarni yod olish orqali",
+    "Kasbiy faoliyatda tahlil, kuzatish va amaliyot orqali",
+    "Test yechish orqali",
+    "Nazariy bilimlarni takrorlash orqali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktika so'zining asl manosini ayting ?",
+   "options": [
+    "Tushunaman",
+    "O'qitish,o'rganish",
+    "Bilish faoliyati",
+    "Idrok qilaman"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quvchilar bilimini baholash qanday turlarga ajratiladi ?\n1) Diagnostik, 2).Test, 3).Formativ, 4).Summativ 5).Nazorat",
+   "options": [
+    "1 3 4",
+    "1 2 3",
+    "1 2 5",
+    "1 3 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "4-va 8-sinf o‘quvchilarining tabiiy-ilmiy yo‘nalishdagi fanlardan savodxonligini baholash bu ....",
+   "options": [
+    "TALIS",
+    "PIRLS",
+    "PISA",
+    "TIMSS"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Modul dasturi nima",
+   "options": [
+    "O'quv jarayonini o'quv axborotlarni modul shaklida taqdim etilishi asosida tashkil etish yo'li",
+    "Mazmuniy va mantiqiy hakunga ega bo'lgan didaktik jihatdan ishlab chiqilgan natijaga qaratilgan",
+    "Nisbatan mustaqil mantiqiy yakunga ega bo'lgan o'quv kursing bo'lagidir",
+    "Bir fan doirasidagi modul buloklarning yig'indisi bo'lib erishish lozim bo'lgan didaktik maqsad"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "STEAM ta'limi",
+   "options": [
+    "Amaliy mashg'ulotlar yordamida ilmiy texnik bilimlarni real hayotda qo'llash tushuniladi",
+    "Nazariy bilimlar yordamida amaliyot o'tash tushuniladi",
+    "Ham amaliy ham nazariy bilimlarni o'rgatish tushuniladi",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "qaysi javob toʻgʻri",
+   "options": [
+    "45d 46 B 47d",
+    "45 b 46C 47 B",
+    "45 A 46 D 47 A",
+    "45C 46 A 47 C"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'lim tarbiya jarayoni yaxlitlikda òrganadigon fan soxasi ushbu tarif qaydi fanga qòlanilgan",
+   "options": [
+    "Mantiq",
+    "Falsafa",
+    "Mantiq pedagogika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'lim vositalarini tasniflash qaysi qaysi asoslarga ko'ra yondashish mumkin ?\n1. Faoliyat subyektiga ko‘ra;\n2. Faoliyat obyektiga ko‘ra;\n3. O‘quv axborotiga munosabatiga ko‘ra;\n4. O‘quv jarayonidagi vazifasiga ko‘ra",
+   "options": [
+    "2.4",
+    "1.2.3.4",
+    "1.2.3",
+    "1.2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim metodining asosiyfunksiyalarini belgilang.",
+   "options": [
+    "Bilim, Malaka, Ko'nikma",
+    "Izlanuvchanlik, harakatchanlik",
+    "Yondashuvchanlik, Kirishuvchanlik, Moslashuvchanlik",
+    "Metodologik rivojlash, ta'limiy tashkiliy yondashuv"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Farobiyning talim-tarbiya tògrisidagi fikrlari qaysi javobda tòģri kòrsatilgan?",
+   "options": [
+    "Talim-tarbiyada mòtadillik tabiatga moslikka rioya qilish",
+    "Yodlash",
+    "Har xil metodlardan foydalanish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "An’anaviy yondashuvning asosiy\nxususiyati nimada?",
+   "options": [
+    "gapirib berish, tushuntirish, talaba esa bu\naxborotni xotirada saqlaydi",
+    "ijodiy yondashuv",
+    "o’zaro ta’sirlar",
+    "nazorat turlari (joriy, oraliq, yakuniy)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "35. TIMSSda baholash darajalari ganday ifodalanadi?",
+   "options": [
+    "A) Past, o'rta, yuqori, ilg'or",
+    "B) Zaif, o'rtacha, a'lo",
+    "D) 1-10 ballgacha",
+    "C) Boshlang'ich, o'rta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Zig-zak metodiga to’gri ta’rif berilgan\nqatorni ko’rsating.",
+   "options": [
+    "Solishtirish, taqqoslash, mustahkamlash;",
+    "Tushuncha, tikish, chiziq;",
+    "Siniq chiziq, ilonizi, egri-bugri;",
+    "Ilonizi, uzun chiziq, solishtirish;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kim nutqida so'zning o'rni, uni tanlashda voizning didi, nazokati, tinglovchining umumiy saviyasini hisobga olish zaruriyati, rost nutqning hosiyati voizning su'rati va siyrati masalalariga alohida ta'kidlangan ?",
+   "options": [
+    "Kaykovus",
+    "H.Voiz Koshifiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "......koʻrish qobilyati buzilgan bolalarni oʻqitish tarbiyalash va rivojlantirish ni oʻrganadi",
+   "options": [
+    "Surdopedagogika",
+    "Tiflopedagogika",
+    "Logopedeiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoiy voqelik, tabiat, san’at bilan bevosita muloqot jarayonida – nazariyalar, qarashlar, badiiy ta’ilm va tarbiya natijasida shakllanadigan xususiyat nima deb ataladi?",
+   "options": [
+    "Estetik ehtiyoj",
+    "Estetik ideal",
+    "Estetik mulohaza",
+    "Estetik ong"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’qitishning jarayonini tashkil etishda bir muncha keng tarqalgan yondashuvlarni belgilang.",
+   "options": [
+    "Stapionar, erkin-eksternat",
+    "Individual, guruhli, frontal",
+    "Izohli-tasvirli, texnologik, ijodiy",
+    "Nazariy va amaliy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Педагогик назокатда такт сўзи қандай маънони билдиради?",
+   "options": [
+    "Ихтисосликка доир виждонлилик, адолатпарварлик..",
+    "Демократик талаблар асосида ўкувчиларга педагогик таъсир ўтказиш.",
+    "Ўқитувчининг адолат мезони, ор-номус, иззат-нафс, маънавий билим.",
+    "Ўқитувчининг ўқувчилар олдида ташқи қиёфасини намоён этиши."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Liberal uslubda faoliyat ko'rsatuvchi o'qituvchiga xos xususiyatni belgilang.",
+   "options": [
+    "O'z mustaqil fikriga ega emas, javobgarlikdan o'zini olib qochadi",
+    "Pedagogik jarayonida o'quvchilar fikrini inobatga oladi",
+    "Qattiq nizom asosida ish olib boradi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bunda u darsning qaysi turidan foydalandi?",
+   "options": [
+    "Bilimlarni mustahkamlash va takrorlash",
+    "Aralash (kombinatsiyalangan) dars",
+    "Ko'nikma va malakalarni ishlab chiqish darsi",
+    "Organilgan bilimlarni tekshirish darsi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bilish faoliyati masalalari qaysi psixolog va pedagog olimning ijodida yoritib berilgan?",
+   "options": [
+    "B)P.Esipov",
+    "M.N.Skatkin",
+    "L.P.Aristova",
+    "P.P.Blonskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogikaning boshqa fanlar bilan aloqasi.",
+   "options": [
+    "Falsafa etika estetika iqtisod sotsiologiya fizalogiya gegeniya psixologiya tabiiy fanlar",
+    "psixologiya, tarix etnografiya, falsafa,fizika, sotsialogiya, kibrnetika",
+    "Matematika, fizika, biologiya, geografiya.",
+    "psixologiya, xuquq, falsafa,dinshunoslik, sotsiologiya, kibernetika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "9.Tarixiy voqea-hodisalarning mohiyati, xalq qahramonlarining faoliyatini badiiy to'qimalar vositasida nasr va nazmda ifodalaydigan epik asar?",
+   "options": [
+    "Rivoyat",
+    "Latifa",
+    "Afsona",
+    "Doston"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi olimlardan qay biri o'qituchining kasbiy mahoratlarini takomillashtirish to'g'risidagi ma'lumotlarni keltiradi ?",
+   "options": [
+    "A.Komenskiy",
+    "Ushenskiy",
+    "Djon Lok",
+    "Disterverg"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "18.— muayyan vazifani bajarish uchun egallangan qobiliyat;",
+   "options": [
+    "B.Konikma",
+    "A. Kompetensiya",
+    "C.Mutaxasislik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi pedagogik atams lotincha - inglizcha \"𝐲𝐚𝐫𝐚𝐭𝐢𝐬𝐡\" 𝐲𝐚𝐫𝐚𝐭𝐮𝐯𝐜𝐡𝐢\" \"𝐢𝐣𝐨𝐝𝐤𝐨𝐫\" ma'nosini anglatadi ?",
+   "options": [
+    "Refleksiya",
+    "Ijodkorlik",
+    "Kompitentlik",
+    "Kreativlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik ta’sir ko’rsatish usuli sifatida ishontirish nimalarni talab etadi?",
+   "options": [
+    "Mantiqni",
+    "Isbotlashni",
+    "Dalillarni keltirishni",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "31.— ta’lim jarayonining ketma-ketligi va almashuvchanligini, attestatsiya va ta’til vaqtlarini belgilovchi hujjat.",
+   "options": [
+    "C. Oquv rejasi",
+    "A. Oquv jarayonining grafigi",
+    "B. Oquv dasturi"
+   ],
+   "answer": 1
+  }
+ ]
+}

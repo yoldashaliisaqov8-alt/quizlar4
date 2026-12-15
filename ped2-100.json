@@ -1,0 +1,294 @@
+{
+ "title": "Pedagogika 2 · 100-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'qituvchining \"til boyligi va notiqlik san’ati barcha\nzamonlarda yonma-yon yashab kelgan” deb ta’kidlagan kim\nedi?",
+   "options": [
+    "Rolf Emerson",
+    "I.Р. Pavlov",
+    "A. Ya. Komenskiy",
+    "A. P. CHexov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri pedagogik texnologiyaning umumpedagogik (makro) darajasiga tegishli?",
+   "options": [
+    "Muammoli, tabaqalashtirilgan va rivojlantiruvchi ta’lim texnologiyalari",
+    "O‘quvchilarning mantiqiy fikrlashini shakllantirish texnologiyasi",
+    "O‘quvchilarning individual rivojlanishini nazorat qilish",
+    "O‘qish darsining texnologik xaritasini ishlab chiqish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi tasvirda pedagogning kasbiy kompetentligi haqida asoslab bergan tadqiqotchini aniqlang ?",
+   "options": [
+    "V.Y Turgenov",
+    "M.Ushenskiy",
+    "A.Nazarova",
+    "A.K.Markova"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Avtoritar uslubda o‘qituvchi o‘quvchilarga qanday munosabatda bo‘ladi?\nA)\nB) C) D)",
+   "options": [
+    "Qattiq intizom va buyruqbozlik bilan boshqaradi",
+    "Fikr bildirishni rag‘batlantiradi",
+    "Muloqot qilishda do‘stona ohang ishlatadi",
+    "O‘quvchilarning tanqidiy fikrlarini qo‘llab-quvvatlaydi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu ta'riflar qaysi o‘qitish metodiga tegishli?\nmuayyan mavzu yoki muammoga turli nuqtai nazarlar bilan yondoshish va o‘z fikrini himoya qilish usuli.",
+   "options": [
+    "Demonstratsiya",
+    "Debrifing",
+    "Hamkorlikda o‘qitish",
+    "Debat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’quv jarayoni nimalardan iborat?",
+   "options": [
+    "ishchi fazo, yordamchi vositalar paneli",
+    "ta’limning maqsadi va mazmuni,\nbaholash, o’qish-o’qitish.",
+    "harakatlarni, shakllar va chizuvlar.",
+    "matnli belgi, ovozli belgi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zida obyektni his qilish meyor va yondashuvni his qilish, dahldorlikni his qilish kabi sezgirliklarni qamrab olgan qobiliyat bu ?",
+   "options": [
+    "Ijtimoiy metod",
+    "Interaktiv qobiliyat",
+    "Kompetentlik",
+    "Perseptiv qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boshqa fan asolarini puxta o'zlashtirishga imkon beradigan qobiliyat turini aniqlang ?",
+   "options": [
+    "pedagogik hayol",
+    "avtoritar qobiliyat",
+    "akademik qobiliyat",
+    "nutq qobiliyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Musiqa fani o'qituvchisi Muzaffar aka tovush apparati organlarini faol ishlatadi. Bunda u tovushning o'ziga xos xususiyatlaridan qaysi birini amalda qo‘llamoqda ?",
+   "options": [
+    "tovush kuchi",
+    "tovushning past va balandligi",
+    "tovushning ixchamligi va harakatchanligi",
+    "tovush uchuvchanligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat ta’lim standartlari-DTS ta’lim jarayoniga nechanchi yil joriy etildi",
+   "options": [
+    "1999 yil",
+    "2000 yil",
+    "1998 yil",
+    "2005 yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogning o`z ustida ishlash bosqichlari nechta?",
+   "options": [
+    "7ta",
+    "4ta",
+    "6ta",
+    "5ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Farg‘ona yerlari juda hosildor bo‘lib,aholisi dehqonchilik bilan kun kechirgan va nimalar ekkan.",
+   "options": [
+    "Paxta va bug‘doy",
+    "Paxta va sholi",
+    "Sholi va bug‘doy",
+    "Paxta va arpa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Uni ta'lim-tarbiya jarayonida qôllash muammolariga baģishlangan zamonaviy tadqiqotlar,ta'lim rivojini ta'minlashdagi ahamiyatini chuqur anglash,imkoniyatlarni aniqlash va keng kônamli axborot maydonini egallashga yordam beradi.Bu tarif qaysi atama haqida?",
+   "options": [
+    "Pedagogik texnologiya nazaryasi",
+    "Pedagogik texnologiya matritsasi",
+    "Pedagogik texnologiyaning tamoyillari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zarur ko'nikma?",
+   "options": [
+    "Mahalliy hamjamiyatning oʻziga xos xususiyatlarini anglash va oʻquvchilar manfaati uchun hamkorlik",
+    "Oʻzining taʼlim faoliyatini tahlil qilish va baholash, modifikatsiyani talab qiladigan yoʻnalishlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Taʼlimning asosiy nazariyalari va samarali oʻqitish usullari ularni qanday qilib\noʻquvchining shaxsiy, yaxlit rivojlanishi bilan bogʻlash mumkinligi\nTurli xil taʼlimiy ehtiyojlar, iqtidorli oʻquvchilar bilan ishlashdagi oʻziga xos xususiyatlarni.",
+   "options": [
+    "OʻQUV JARAYONINI REJALASHTIRISH",
+    "TAʼLIM SAMARADORLIGINI TAMINLASH",
+    "TARBIYAVIY FAOLIYATNI TASHKIL QILISH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "Pedagogik hamdardlik",
+    "Pedagogik takt",
+    "Pedagogik mahorat",
+    "Pedagogik qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tilning imkoniyatlari to‘g'ri ko'rsatilgan javob variantini belgilang: 1. Til aloqa materiali 2. Tilni xalq yaratadi 3. Til aloqa shakli 4. Ayrim shaxslar ayni zamonda bir nechta tilni bilishi mumkin 5. Til-turg‘un statik hodisa",
+   "options": [
+    "1, 2, 4, 5",
+    "2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ragʻbatlantirish turlari qaysi javobda toʻgʻri koʻrsatilgan?",
+   "options": [
+    "Tanbeh",
+    "Ma'qullash, maqtash, namuna qilib koʻrsatish, mukofotlash",
+    "Maqtash",
+    "Ogohlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muayyan tajriba yoki sinovdan so‘ng hissiy va intellektual fikr almashinuvi.",
+   "options": [
+    "Brainstorming",
+    "Diskussiya",
+    "Debrifing",
+    "Colliqua"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir õquv fani uning uchun \"yadro\"\"ôzak\" sanaluvchi axborotga ega bólib, ushbu ma'lumot shaxs tomonidan fanlar asoslarini órganishi,aniq mutaxasislik bóyicha mustaql bilim olish,bilimlarni kengaytirib borishi.bu pedagogik texnologiyaning qaysi tamoyili",
+   "options": [
+    "Asoslilik(fundamentlik)tamoyili",
+    "Bir butunlik,yaxlitlik tamoyili",
+    "Ta'lim mazmunini insonparvarlashtirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "–pedagogik faoliyatni oqilona\ntashkillashtirish va olib borilishiga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta’minlashda ahamiyatli bo‘lgan pedagogga xos xususiyatlar",
+   "options": [
+    "Pedagogik qobiliyat",
+    "Pedagogik mahorat",
+    "Pedagogik faoliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagog qobiliyatini rivojlantiruvchi shakllar nechta ?",
+   "options": [
+    "6 ta",
+    "5 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– shaxsning ichki dunyosiga kira bilish, psixologik kuzatuvchanlik, talabaning vaqtinchalik psixik holatlari bilan bog‘liq nozik jihatlarini tushuna olish",
+   "options": [
+    "Nutq qobiliyati",
+    "Kommunikativ qobiliyat",
+    "Avtoritar qobiliyat",
+    "Perseptiv qobiliyatlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan mehnat harakati?",
+   "options": [
+    "Oʻquvchilarning ehtiyojlariga javob beradigan aniq koʻrsatmalar berish...",
+    "Maqsadi ishni takomillashtirish va tajriba almashishdan iborat maktabning “uslubiy kengashlari”"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qobiliyatning nechta asosiy turi mavjut ular qaysilar.",
+   "options": [
+    "1 ta. Tashkilotchilik qobiliyati",
+    "3 ta.umumiy qobiliyatlar, tashkilotchilik qobiliyati, mahsus qobiliyatlar",
+    "2 ta. Umumiy qobiliyatlar, Mahsus qobiliyatlar",
+    "4 ta. Umumiy qobiliyatlar, mahsus qobiliyatlar,,tashkilotchilik qobiliyatlar, Muloqot madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi? Ketma-ketlikda berilgan javobni belgilang.\n1.Kreativ\n2Kritik\n3Kombinatorika\n4Kommunikatsiya\n5Kollaboratsiya",
+   "options": [
+    "A) 5, 4, 1, 2",
+    "D) 3, 5, 4, 1",
+    "B) 6, 4, 3, 2",
+    "C) 5, 4, 1, 6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... oʻqituvchi va oʻquvchi oʻrtasida tashkil etiuvchi va aniq maqsadga yoʻnaltirilgan hamkorlik jarayoni",
+   "options": [
+    "Tarbiya nazariyasi",
+    "Tarbiya jarayoni",
+    "Fuqarolik tarbiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Eng qadimgi davrda uluģlangan axloqiy xislatlarda eng birinchi òrinda nima turgan?",
+   "options": [
+    "Xushxulqlik",
+    "Gòzallik",
+    "Ovchilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darsga qo'yiladigan birinchi talabga ko'ra, har bir dars qanday bo'lishi kerak?",
+   "options": [
+    "Faqat amaliy mashg'ulot shaklida",
+    "Ma'lum bir maqsadni amalga oshirishga qaratilgan va puxta rejalashtirilgan",
+    "Faqat nazorat xarakterida",
+    "O'quvchilar tomonidan mustaqil tuziladigan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Interaktiv so’zining lug’aviy ma’nosi qanday?",
+   "options": [
+    "“inter” – metod, “act” – harakat",
+    "“inter” – hamkor, “act” – texnologiya",
+    "“inter” – hamkor, “act” – harakat",
+    "“inter” – nofaol, “act” – faol harakat"
+   ],
+   "answer": 2
+  }
+ ]
+}

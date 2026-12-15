@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 53-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": ".....nutqida nuqsani boʻlgan bolalarni oʻqitish tarbiyalash rivojlantirish oʻrganadi",
+   "options": [
+    "Surdopedagogika",
+    "Pedagogika",
+    "Logopediya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "- oqitish jarayonida egallanadigan bilim, konikma, malakalar, kompetenciya va fikirlash usullari tizimi",
+   "options": [
+    "A.bilim",
+    "C.talim",
+    "B.konikma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tahlilning bu turida mavzuning ilmiyligi va izchilligi, oddiydan murakkabga tomon yoʼnalishi,\nkoʼrgazmaliligi va berilayotgan bilim, yangi axborotlarning hayotiyligi, ularning jonli va ravon tilda\nochib berilishi nazarda tutilad",
+   "options": [
+    "metodologik tahlil",
+    "didaktik tahlil",
+    "uslubiy tahlil",
+    "metodik tahlil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "6.Masofadan o’qitishning afzallik tomonlari?",
+   "options": [
+    "elektron kutubxona, innovatsion o’qitish",
+    "masofadan o’qitish, mulg’timediya o’qitish",
+    "o’qish muddatini o’zibelgilaydi,qisqa muddatichidako’phajmdagiaxborotni uzatish,qabul qilishsharoiti",
+    "testlar, elektron kutubxona, lektor o’qitish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Reja tuzish, ularni bayon etish... Bu yerda gap metod haqida borayaptimi yoki usul\nhaqidami",
+   "options": [
+    "Metod va usul",
+    "Metod",
+    "shakl",
+    "Usul"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi so'z metod tushunchasining mohiyatini ochib beradi",
+   "options": [
+    "Uslubiylik",
+    "Maqsadga erishish usuli",
+    "Birgalikdagi faoliyat",
+    "Tadqiq etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "48. Xalqaro baholash tadqiqotlarining asosiy maqsadi",
+   "options": [
+    "A) Mamlakatlar ta'lim sifatini taqqoslash",
+    "D) Darsliklarni almashtirish",
+    "B) Talabalarning bahosini aniqlash",
+    "C) Dars soatini belgilash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: O‘qituvchi nutq orqali auditoriyani o‘ziga jalb qildi, savollar bilan faol jalb etdi. Bu qaysi qobiliyatning namunasidir?",
+   "options": [
+    "Kommunikativ ta’sir ko‘rsatish",
+    "Emotsional barqarorlik",
+    "Axborot berish qobiliyati",
+    "Imkoniyatlar bilan ishlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Individning yangi gʻoyalarni ishlab chiqarishga tayyorlikni tavsiflovchi\nhamda mustaqil omil sifatida iqtidorlilikning tarkibiga kiruvchi ijodiy\nqobiliyati BU...",
+   "options": [
+    "Ishchanlik",
+    "Kommunikativlik",
+    "Pedagogik mahorat",
+    "Kreativlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya tushunchasi nimani bildiradi?",
+   "options": [
+    "Ijtimoiy siyosatni o‘rganish",
+    "Bilimlarni tizimlashtirish",
+    "Shaxsning jismoniy o‘sishi",
+    "Yosh avlodni har tomonlama o‘stirish jarayoni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogikaning asosiy tarkibiy qismlari qaysilar?",
+   "options": [
+    "Didaktika va tarbiya nazariyasi",
+    "Psixologiya va falsafa",
+    "Matematika va informatika",
+    "Etika va estetika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– o‘quv materiallarini aniq, ravshan,\noson tushuntirish, talabalarda fanlarga qiziqishni uyg‘otish, mustaqil fikrlash ko‘nikmalarini\nshakllantiruvchi qobiliyat",
+   "options": [
+    "Diqqatni taqsimlay olish",
+    "Didaktik qobiliyatlar",
+    "Nutq qobiliyati",
+    "Pedagogik xayol"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu ta'riflar qaysi o‘qitish metodiga tegishli?\nRaqobat yoki o‘yin orqali guruh yoki shaxsning boshqalardan ustunligini anglashga yordam beradi. Kompyuterli o‘yinlar ham keng tarqalgan.",
+   "options": [
+    "Ijodiy fikrlarni to‘plash uchun ishlatiladi. Bunda ishtirokchilar tanqidsiz o‘z fikrlarini bildiradi",
+    "Ta’limiy o‘yinlar yoki raqobatchilik",
+    "talabalar biror voqea yoki vaziyatni tahlil qiladi, unga oid bilim va tushunchalarni qo‘llaydi.",
+    "turli kolleksiya va ekspozitsiyalar orqali o‘quvchilarning qiziqishini oshiradi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Takrorlanadigan ta’lim siklining asosiy qismlari nimalardan iborat?",
+   "options": [
+    "pedagogikada monitoring, o’quv jarayonini uzluksiz, uzok vaqt muttassil kuzatish va uni boshqari....",
+    "umumiy maqsadni oydinlashtirib, o’quv maqsadlariga aylantirish tag’lim natijasini baholash",
+    "pedagogikada monitoring, ukuv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish va uni boshqarish...",
+    "baho shkalasi o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish ..."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "...- narsa, hodisalar va jarayonlarni ularning ramziy ko'rinishlari -chizma, port, rasm, fotosurat, yassi modellar va boshqalar yordamida ko'rsatishni taqozo etadi.",
+   "options": [
+    "Demonstratsiya",
+    "Illyustratsiya",
+    "Amaliy metod",
+    "Hikoya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi qatorda asosiy pedagogik tushunchalar keltirilgan ?",
+   "options": [
+    "Shaxs kamolati, irsiyat, muxit va tarbiya",
+    "Ta'lim, tarbiya, ma'lumot, pedagogik jarayon, pedagogik xodisa",
+    "Ijtimoyi muhit, jamiyat, irsiyat, pedagogik jarayon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darsni yakunlovchi bosqichda o'qituvchi nima ishlarni amalga oshiradi?",
+   "options": [
+    "Faqat yangi mavzuni bayon qiladi",
+    "Faqat sinf jurnaliga baho qo'yadi",
+    "Faqat uyga vazifa beradi",
+    "Eng yaxshi ishlarni rag'batlantiradi va yo'l qo'yilgan xatolarni tahlil qiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogika mahortning komponentlari toʻliq berilgan qator",
+   "options": [
+    "Kasbiy bilimlar kasbiy qobilyat pedagogika etika va pedagogik texnika",
+    "Kasbiy bilim shaxsiy qobilyat",
+    "Kasbiy bilim kasbiy qobilyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... ta'lim oluvchining bilim,ko'nikma va malakalarni aniqlash, o'lchash va baholashni anglatadi?",
+   "options": [
+    "Tekshirish",
+    "Aniqlash",
+    "Nazorat",
+    "Yakuniy tekshirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oʻqituvchi bolalarga 2 ta tarif aytdi\nva ulardan umumiy xulosalar chiqarishni aytdi bu qanday xulosa?",
+   "options": [
+    "Deduksiya",
+    "morfaalogiya",
+    "Analogiya",
+    "Induksiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– muayyan mavzu yoki muammoli vaziyatga turli nuqtai nazarlar bilan yondoshish va o‘z fikrini omma oldida himoya qilishga o‘rgatadi.",
+   "options": [
+    "Debrifing",
+    "Diskussiya",
+    "Debat",
+    "Hamkorlikda o‘qitish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktikaning ilmiy tadqiqot ob'ekti bu",
+   "options": [
+    "Talim tarbiya beruvchi",
+    "Uzluksiz ta'lim va tarbiya jarayoni",
+    "Talim tarbiya oluvchi",
+    "O'qitishning usul va uslublari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Davlat ta’lim standarti va o’quv\ndasturlarining maqsadlariga muvofiq\no’quv rejalarini ishlab chiqish” o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub harakatlar hisoblanadi?",
+   "options": [
+    "Ta’lim samaradorligini ta’minlash",
+    "O’quv jarayonini rejalashtirish",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish.",
+    "Ta’lim va tarbiya jarayonini boshqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XI asrda yashagan Sharq pandnomachisi ?",
+   "options": [
+    "Jaloliddin Rumiy",
+    "Kaykavus"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Axloqi Muhsiniy” asari muallifi kim?",
+   "options": [
+    "Lutfiy;",
+    "A.Jomiy;",
+    "A.Navoiy;",
+    "H. Koshifiy;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekistonda ta'limning nechta turi mavjud?",
+   "options": [
+    "5",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qitishning nimaga qaratilganligi, kuchlarning kelajakda qayerga yo‘naltirilishini bildiruvchi tushuncha.",
+   "options": [
+    "Vosita",
+    "Maqsad",
+    "Natija",
+    "Metod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanlar tizimiga kirmaydigan fan qaysi qatorda keltirilgan?",
+   "options": [
+    "Pedagogik texnologiya",
+    "Falsafa",
+    "Maktabgacha pedagogika",
+    "Pedagogika tarixi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odobus-solih asarining muallifi.",
+   "options": [
+    "Ahmad Yassaviy",
+    "Muhammad Solih Qoshg‘ariy",
+    "Jomiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zarur ko'nikma?",
+   "options": [
+    "Oʻzingizning kasbiy oʻsishi, shu jumladan oʻz-oʻzini rivojlanish yoʻlini aniqlash",
+    "Turli xil muhitda har xil emotsional holatlardagi odamlar bilan aloqa qila bilish"
+   ],
+   "answer": 0
+  }
+ ]
+}

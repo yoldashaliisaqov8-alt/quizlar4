@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 78-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Óqituvchi óquvchilar yuzaga kelgan nizoli vaziyatni tinch yól bilan hal qilish uchun óz xatti-harakatlarini tahlil qilib, janjalsiz yechim topdi.\nUshbu holatda qaysi refleksiya turi qôllanilgan?",
+   "options": [
+    "Kommunikativ refleksiya",
+    "Shaxsiy refleksiya",
+    "Intellektual refleksiya",
+    "Kooperativ refleksiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quv materialini idrok qilish, tushunish, mustahkamlash, hamda amalda qo‘llash qaysi jarayonning bosqichlari?",
+   "options": [
+    "Ta‘lim jarayonining",
+    "Tarbiya jarayonining",
+    "Bilimlarni o‘zlashtirish jarayonining",
+    "Bilish jarayonining"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "6.Ta’lim jarayoni nimalardan iborat?",
+   "options": [
+    "harakatlarni tekshirish",
+    "maqsad, xatoni tuzatish",
+    "maqsad, nazorat, baholash, natija, ta’lim metodlari",
+    "xatoni tuzatish, baholash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘quvchi tomonidan faoliyat davomida amal qilinishi zarur bo‘lgan ijtimoiy xulq me’yorlarini belgilovchi tarbiya metodi qaysi?",
+   "options": [
+    "Topshiriq metodi",
+    "Rag‘batlantirish",
+    "Pedagogik talab",
+    "Tanbeh berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta'limga oid yondashuvlar, fundametal ta'lim ijodkorlik, proffessional va eng zamonaviy 𝐭𝐞𝐱𝐧𝐨𝐥𝐨𝐠𝐢𝐲𝐚𝐥𝐚𝐫 𝐝𝐚𝐧 foydalaniladigan ta'lim turi ?",
+   "options": [
+    "Innovatsion ta'lim",
+    "Inklyuziv ta'lim",
+    "Informal ta'lim",
+    "Interfaol ta'lim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "1,3,4",
+    "1,4,5",
+    "1,3,5",
+    "1,2,3,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "qaysi javob toʻgʻri",
+   "options": [
+    "44 b 45 c",
+    "44 d 45 B",
+    "44 A 45 A",
+    "44 c 45 d"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quvchi olgan bilimlaridan faqat an'anaviy emas, noananaviy holatlardaham foydalana oladi.Ularni 𝐦𝐨𝐝𝐞𝐥, 𝐟𝐨𝐫𝐦𝐮𝐥𝐚, 𝐤𝐨'𝐭𝐬𝐚𝐭𝐦𝐚 asosida to'g'ri qo'llaydi ?",
+   "options": [
+    "Baholash",
+    "Sintezlash",
+    "Qo'llash",
+    "Tahlil qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi zaruriy ko'nikmani aniqlang.",
+   "options": [
+    "Jamoada ishlash",
+    "Maktabning “uslubiy kengashlari”da qatnashish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi ta'lim tamoyili pedagogik jarayonda shaxs qadir qimmatini yuqoriga qo'yish uning xohish istak va qiziqish ehtiyojlarini ehtiyojlarini inobatga olish zarurligini ifodalaydi?",
+   "options": [
+    "Umumiy o'rta taʼlimning majburiyligi",
+    "Bilimli bo'lish va iste'dodni rag'batlantirish",
+    "Ta'lim-tarbiyaning insonparvar xarakterga ega ekanligi",
+    "Ta'lim tizimining dunyoviy xarakterga ega ekanligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Attestatsiyada tushyapti shu savol\nAhamiyat bn ishlang",
+   "options": [
+    "Didaktika ta'lim nazariyasi",
+    "Barcha javoblar to'g'ri",
+    "Didaktika bilim berish nazariyasi",
+    "Pedagogikaning ta'lim bilim berish jarayoni va o'qitish nazariyasini umumiy qonuniyatlarni o'rganuvc"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "oqitishning maqsad va vaziyfalariga erishish (amalga oshirish yoli)",
+   "options": [
+    "B.tashkil etish",
+    "A.talim",
+    "C.metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tug‘ma qobiliyat qanday nomlanadi",
+   "options": [
+    "Iqtidor",
+    "Zehn",
+    "Layoqat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktika atamasini ilk bor kim qo'llagan?",
+   "options": [
+    "Volfgang Ratke",
+    "Komenskiy",
+    "Ushenskiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarbiya jarayonini loyihalash nechta bosqichdan iborat?",
+   "options": [
+    "12",
+    "10",
+    "5",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogning tartiblangan faoliyati orqali o‘qitish maqsadini amalga oshirish.",
+   "options": [
+    "O‘rgatish",
+    "Mazmun",
+    "O‘qitish",
+    "O‘rganish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir o‘quv bo‘limi yakunida albatta umumlashtiruvchi va tizimlashtiruvchi dars va mashg‘ulotlarni tashkil etish qaysi tamoyil talabidir?",
+   "options": [
+    "Tushunarlilik",
+    "Onglilik va faollik",
+    "Ko‘rgazmalilik",
+    "Tizimlilik va muntazamlilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fizika fani o'qituvchisi o'quvchilarni simestr tugaganida baholadi",
+   "options": [
+    "c)summativ",
+    "a)diagnostik",
+    "b)formativ"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "SAVOL\nO'qituvchi mavzuni o'tish jarayonida o‘quv materiali mazmunini turli dalillar bilan isbotlab , tahlil qilib berdi. Yakunida umumlashtirib , o'xshash mavzular bilan taqqoslash asosida bayon qildi. O'qituvchi ushbu jarayonda ta'lim metodlaridan qaysi birini qo'lladi?",
+   "options": [
+    "Maruza",
+    "Tushuntirish",
+    "Suhbat",
+    "Seminar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu fikrlar muallifi kim?",
+   "options": [
+    "A.Jomiy",
+    "A.Koshifiy",
+    "Komil Zaripov",
+    "Rashchenko"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ibtidoiy jamiyatda tarbiya qanday ahamiyatga ega?",
+   "options": [
+    "Tarbiya o'zyo'lida amalga oshirilgan",
+    "Katta yoshdagilar uchun alohida",
+    "Individual xarakterga ega",
+    "Ijtimoiy xarakterga ega bo'lgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "15 yoshli O'quvchilarning o'qish,Matematika, va tabiiy yo'nalishdagi fanlardan xalqaro baholash dasturini belgilang",
+   "options": [
+    "PISA",
+    "PIRLS",
+    "TALIS",
+    "TIMSS"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik tizim nimalardan iborat?",
+   "options": [
+    "gaplarni yozib, saqlab olish, ijodiy yondashuv, bilim berishdan",
+    "tankidiy-ijodiy yondashuv, o’zaro ta’sirlar",
+    "o’quvchilarning bilish faoliyatini rivojlantirish",
+    "pedagogik jarayonning obg’ektlari va sub’ektlari, shakl - usullari, ular o’rtasidagi munosabat ...."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ahloq tushunchasi qanday ma'noni bildiradi",
+   "options": [
+    "Kishilarning bir biriga oilaga jamiyatga bo'lganmunosabati namoyon bo'ladigan harakat",
+    "Ma'naviy axloqiyotini rivojlanganlik darajasi",
+    "Ijtimoiy munosabatlar hamda shaxs harakati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kasbiy faoliyatni tashkil etish jarayonida pedagog tomonidan 𝐨'𝐳𝐥𝐚𝐬𝐡𝐭𝐢𝐫𝐢𝐥𝐠𝐚𝐧, 𝐨𝐭𝐭𝐢𝐫𝐢𝐥𝐠𝐚𝐧 𝐁.𝐊.𝐌 (Bilim, Ko'nikma, Malaka) ni majmui ?",
+   "options": [
+    "Pedagogik bilimdonlik",
+    "Pedagogik mahorat",
+    "Pedagogik tajriba",
+    "Pedagogik texnika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kasbga yo„naltirishning tarkibiy qismlarini aniqlang. 1)kasbiy ta‟lim berish; 2)kasbni\nsevish; 3) kasbiy bilim berish; 4)kasbiy mashq; 5)kasbiy konsultatsiya; 6)kasbga\nmoslashuv",
+   "options": [
+    "1,3,4,5,6",
+    "1,3,4,6",
+    "1,3,5,6",
+    "1,2,4,5,6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "….. - ijtimoiy subyektning yangiligi, ahamiyati va foydaliligi jamiyat yoki muayyan guruh tomonidan tan olingan faoliyati yoki faoliyati natijasi",
+   "options": [
+    "Ijodiy qobiliyat",
+    "Kreativ qobiliyat",
+    "Ijodiy tafakkur",
+    "Ijod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sinfda o‘quvchilarning dars paytidagi faoliyatini va e’tiborini muntazam kuzatib, ularning qaysi mavzularda qiyinchiliklari borligini aniqlaysiz. Bu metod qaysi?",
+   "options": [
+    "Pedagogik tahlil",
+    "Kuzatish",
+    "Suhbat",
+    "Anketa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Dars vaqtida o'quvchi va fan o'qituvchisi o'rtasida nizo kelib chiqdi. Buni bilgan ona maktab direktoriga arz qildi. Direktor muammoni to'g'ri tushunib ularni murosaga keltirdi. Bunday holatda rahbarning qanday qobilyati namoyon bo'ldi?",
+   "options": [
+    "Bilish",
+    "Kommunikativ",
+    "Perseptiv",
+    "Anglash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Diagnostika so’zining lug’aviy ma’nosi?",
+   "options": [
+    "Yunoncha-tekshirish",
+    "Yunoncha-targ'ib",
+    "Grekcha-shakllantirish",
+    "Grekcha-tanib olish"
+   ],
+   "answer": 3
+  }
+ ]
+}

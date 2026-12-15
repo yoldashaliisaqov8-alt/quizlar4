@@ -1,0 +1,301 @@
+{
+ "title": "Pedagogika 2 · 41-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qasi ta'lim turida o'quvchilar ichki imkoniyatlarini oshirish ularni, ro\"yobga chiqarishga yo'naltiriladi ?",
+   "options": [
+    "Dasturiy ta'lim",
+    "Interfaol ta'lim",
+    "Rivojlantiruvchi ta'lim",
+    "O'yin texnologiyalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yu.K.Babanskiy ta‘lim metodlarini nechta katta guruhga bo‘ladi?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Ta'lim metodi\"- bu ta'lim, tarbiya, rivojlanish vazifalarini hal etish bo'yicha o'qituvchi va o'quvchining aloqador faoliyati yo'lidir\" deb ta'kidlaydi.",
+   "options": [
+    "Ushinskiy",
+    "Komenskiy",
+    "Babanskiy",
+    "Disterverg"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... bo’lаjаk dаrsni tаshkil etilishining turli vаriаnlаrini bаhоlаsh vа ulаrdаn qаbul qilingаn mеzоnlаrgа muvоfiq eng mа’qulini tаnlаb оlish’.",
+   "options": [
+    "Bashoratlash",
+    "Loyihalashtirish",
+    "Nazorat qilish",
+    "Rejalashtirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktika talimning qanday tarmog'i",
+   "options": [
+    "Talim tarbiya",
+    "Talim va o'qitish nazaryasi ishlab chiqadigan",
+    "Talim va o'qitish nazaryasi",
+    "O'quvchilar barkamolligi",
+    "Shaxsning uzluksiz kamol topishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "5. Rejalashtirilayotgan chora-tadbirlarni moliyalashtirishga 2022-yilda umumiy qiymati qancha miqdoridagi mablag‘lar ajratilishi rejalashtirilgan.",
+   "options": [
+    "A. 55 trln va 11,7 mld dollar",
+    "B. 50 trln va 11,7 mld dollar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchi ikki xil ilmiy maqolani solishtirib, ularning qaysi biri aniqroq dalillarga asoslanganiga mezonlar orqali baho berdi.\nUshbu vaziyatda Bloom taksonomiyasining qaysi bosqichi kuzatilgan?",
+   "options": [
+    "Tushunish",
+    "Qo‘llash",
+    "Baholash",
+    "Sintez"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatga nisbatan tanqidiy va ijodiy yondoshish o'zining ijodkorlik malakalarini namoyon eta olish ?",
+   "options": [
+    "Kommunikativ kompitentlik",
+    "Kreativ Kompitentlik",
+    "Ijodiy kompitentlik",
+    "Psixologik kompitentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi usul mazmunan axborot berish, dasturlash, algoritmlar boshqaruvchi tizim model yasash singari asosiy nazariyalar tashkil etadi ?",
+   "options": [
+    "Statistika tahlil qilish",
+    "Matematika va kibernetika usullari",
+    "Anketa so'rovnoma",
+    "Test tahlil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "A.V.Xristevs kasbiy pedagogik faoliyatning tashkil etish, o'z -o'zini tahlil qilishning nechta bosqichini ochib bergan ?",
+   "options": [
+    "11ta",
+    "12ta",
+    "6 ta",
+    "7 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bolalar ijodini o'rganishning qanday turlari mavjud?\n1) bilimlar bellashuvi;\n2) fan olimpiadalari;\n3) turli mavzulardagi tanlovlar;\n4) maktab ko‘rgazmalari;\n5) festivallar;\n6) musobaqalar",
+   "options": [
+    "1,2,3",
+    "3,4,5,6",
+    "1,2,3,4,5,6",
+    "2,3,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "X.X.Platev qaysi sharq allomasining ilmiy g’oyalarini umumlashtirib bilish to’g’risidagi nazariyani asoslab bergan?",
+   "options": [
+    "Forobiy",
+    "Ibn Sino",
+    "Beruniy",
+    "Al-Kindiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi olim tarbiya bolaning shaxs sifatida har tomonlama rivojlantirisini taʼminlashning amaliy jarayonining oʻz ichiga olish kk deb yozadi",
+   "options": [
+    "Skinner",
+    "Bryuner",
+    "Herbert spencer"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".........-bu talabalarni yoʻnaltiruvchi axborot beruvchi tarbiyalovchi rivojlantiruvchi yaxlit",
+   "options": [
+    "Ma'ruza",
+    "Amaliy mashg'ulot",
+    "Seminar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "savoli yuqori",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 4
+  },
+  {
+   "q": "Barcha illatlarning kelib chiqishi ilimsizlikdandir bu fikr qaysi faylasufga tegishli",
+   "options": [
+    "Suqrot",
+    "Ushenskiy",
+    "Gegel"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'limni tashkil etishning yordamchi shakllari ...?",
+   "options": [
+    "To'garak, konferentsiya, maslahat (konsultatsiya), fakultativ mashg'ulot, o'quv ekskursiyalari, ...",
+    "Laboratoriya ishini o'tkazish, o'quvchilarni baholash; uy vazifasi",
+    "Tashxislash, bashoratlash, loyihalashtirish va rejalashtirish",
+    "Amaliy ish topshiriqlarini bajarish; o'quvchilarni baholash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2017-yil 30-sentabrdagi PQ-3305-son qarori asosida qaysi vazirlik tashkil topdi?",
+   "options": [
+    "Oliy va o`rta maxsus ta`lim vazirligi",
+    "Xalq ta`lim vazirligi",
+    "Maktabgacha ta`lim vazirligi",
+    "Moliya vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "2,3",
+    "3,4",
+    "1,3",
+    "1,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi o‘quvchilar bilan \"Atrof-muhitning ifloslanishi\" mavzusini o‘tmoqda. O‘quvchilarga muammoning kelib chiqish sabablarini chuqur tahlil qilish, ularning oqibatlarini aniqlash va yakuniy xulosa chiqarish vazifasi yuklatildi. Muammoni tizimli tahlil qilish uchun qaysi metod eng samarali hi",
+   "options": [
+    "Klaster",
+    "Baliq skeleti",
+    "Ven diagrammasi",
+    "Akvarium"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15 yoshli oʻquvchilarning o'qish matematika va tabiiy yo'nalishdagi fanlardan savodxonlik darajasini baholash",
+   "options": [
+    "TALIS",
+    "PISA",
+    "TIMSS",
+    "PIRLS"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bola kompetensiyasi",
+   "options": [
+    "malum bir yosh dav.ga xos bo‘lgan vazif.ni baja.sh ucun bola bililimi ko‘nikmasi malakasi qadri.ri",
+    "Kadrlar maqsadli vasifatli tayyorlash uchun ta‘lim fan ishlab chiqarishning samarali integarsiyasini",
+    "MTgacha yoshdagi bolalarning rivojlanishi ta‘lim tarbiyasi mazmuni va sifati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Obyekt xususiyatining ikki va undan ortiq jihatlarining o‘zaro bog‘liqligini tahlil qilish orqali amalga oshiriladigan o‘lchash usuli qanday nomlanadi?",
+   "options": [
+    "Belgilar bilan o‘lchash",
+    "Bilvosita o‘lchash",
+    "Hosilaviy o‘lchash",
+    "Bevosita o‘lchash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ", ustoz vaqtini qisqartiraylik",
+   "options": [
+    "1,2,3,5",
+    "4,5",
+    "2,4,5",
+    "1,4,5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim jarayoning tarkibiy qismi orasidagi obyektiv mavjud, 𝐛𝐚𝐫𝐪𝐚𝐫𝐨𝐫, 𝐭𝐚𝐤𝐫𝐨𝐫𝐥𝐚𝐧𝐮𝐯𝐜𝐡𝐢 𝐚𝐥𝐨𝐪𝐚𝐝𝐨𝐫𝐥𝐢𝐤 nima ?",
+   "options": [
+    "Ta'lim qonuniyatlari",
+    "Ta'lim majburiyatlari",
+    "Ta'lim qoidalari",
+    "Ta'lim tamoyillari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik jarayon qonuniyatlari asosida uni samarali tashkil qilishga nisbatan muayyan qo'yiladigan muhim talablar ... deb ataladi.",
+   "options": [
+    "Ta'lim mazmuni",
+    "Ta'lim shakllari",
+    "Tamoyillar",
+    "Ta'lim vositalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tug'ma qobiliyatlar qanday ataladi.",
+   "options": [
+    "iqtidor",
+    "zehn",
+    "iste'dod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi metod o'quvchilarning asbpb uskunalar bilan ish ko'rish, o'lchash ishlarini amalga oshiradi va ularning natijalariga ishlov berish kabi ko'nikmalarni tezkor shakllantirib beradi",
+   "options": [
+    "Didaktik o'yin",
+    "Amaliy metod",
+    "Namoyish matodi",
+    "Labaratoriya ishlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Odamlar boodoblilik yordamida hattoki kuch bilan\nerishish mumkin bo’lmagan g‘alabalarga erishishi\nmumkin’’\nFikrlar muallifi kim?",
+   "options": [
+    "A. P. CHexov",
+    "Jon Libbok",
+    "K.D. Ushinskiy",
+    "Rolf Emerson"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir darsning majburiy qismi – bu darsning har bir bosqichiga organik tarzda kiritilgan o‘quvchilar bilimlari, malakalari va ko‘nikmalarini egiluvchan joriy ......",
+   "options": [
+    "rag‘batlantirish",
+    "baholash",
+    "motivatsiyalash",
+    "tekshirish"
+   ],
+   "answer": 3
+  }
+ ]
+}

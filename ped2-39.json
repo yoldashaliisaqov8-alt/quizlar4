@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 39-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kimning fikricha, tarbiyasiz ta’limda vosita bor, lekin maqsad yo‘q, ta’limsiz esa maqsad\nbor, vosita еtishmaydi.",
+   "options": [
+    "K.D.Ushinskiy",
+    ". I.F.Gerbart",
+    "A.Disterveg"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "23-test. Shaxsda o'qish va ta'lim olishga nisbatan ijodiy, texnologik yondashuvni hamda o'z kelajagining yaratuvchisi bo'lishga doir ko'nikmalarni shakllantiruvchi pedagogika sohasi qaysi?",
+   "options": [
+    "Etika",
+    "Kreativ pedagogika",
+    "Hamkorlik pedagogikasi",
+    "Pedagogik innovatika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ". Pedagogik diagnostika darajalarini aniqlang?",
+   "options": [
+    "Komponentlik, tuzilmaviy, tizimli",
+    "Monitoring, normativli",
+    "Mazmunli, normativli, nazorat",
+    "Monitoring, ekspertiza"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya mazmuniga kóra nechta qisimga bólinadi",
+   "options": [
+    "Shakl Metod Usul vosita",
+    "Metod Usul Vosita",
+    "Shakl Usul vosita"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diskussiya-bu..",
+   "options": [
+    "ishtirokchi/ga o‘z munosabati= bildirishga,hamnazariy,hamamaliy masala/yechishgaimkonberuvchidialog",
+    "shaxsiy rivojlanishni,faol fuqaroliknuqtai nazari va ishga joylashishni quvvatlaydigankompetensiya",
+    "o‘quv faoliyatini va o‘quv vazifalarini mustaqil bajarishni ta'minlovchi harakatlar tizimi",
+    "faoliyatli yog‘dashuv"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qitishning jarayonini tashkil etishda bir muncha keng tarqalgan yondoshuvlarni belgilang.",
+   "options": [
+    "Nazariy va amaliy",
+    "Individual, guruhli,fronttal",
+    "Statsionar ,erkin, eksternat",
+    "Izohli tasvirli, texnologik, ijodiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fikrlash jarayonining mustaqilligini yuqori darajada talab etuvchi vaziyat turi.",
+   "options": [
+    "Ko’rsatmali vaziyat",
+    "Muammoli vaziyat",
+    "Tasvirlovchi vaziyat",
+    "Baholash uchun vaziyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktik qiyinchilik nima?",
+   "options": [
+    "O'qituvchining ta'lim jarayonidagi qiyinchiligi bo'lib, uni hal qilish uchun shart-sharoit yo'qligi",
+    "Barcha javoblar to'g'ri",
+    "O'z ishidan qoniqmaganlikning psixologik holati",
+    "Malaka va ko'nikmalarni rivojlantirishni ta'minlaydigan tetiklik holatini yo'qligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsning individual-psixologik xususiyati, muay­yan faoliyat yuzasidan layoqati va ishni muvaffaqiyatli amalga oshirish subyektiv shart-sharoitini ifodalovchi individual psixik sifatlar yig'indisi nima deb ataladi?",
+   "options": [
+    "Pedagogik qobilyat",
+    "Pedagogik hamdardlik",
+    "Pedagogik mahorat",
+    "Pedagogik odob"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsni rivojlanishiga ta’sir qiladigan asosiy omilni ko‘rsating?",
+   "options": [
+    "irsiyat",
+    "tarbiya",
+    "muhit",
+    "faoliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: O‘qituvchining nutq texnikasida quyidagilardan qaysi biri eng muhim vosita hisoblanadi?",
+   "options": [
+    "G‘azablangan ohangda gapirish",
+    "Tabiiy, ravon va ifodali nutq",
+    "Murakkab atamalarni ko‘p ishlatish",
+    "Juda past ovozda gapirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– pedagog tomonidan pedagogik voqea-hodisaning mohiyatini, o‘quvchi xatti-harakatlari mazmunini tasavvur,\nempatiya va orttirilgan tajriba asosida his-tuyg‘u, sezgi yordamida, ziyraklik bilan mantiqiy dalillarsiz bevosita anglash",
+   "options": [
+    "Pedagogik intuitsiya",
+    "Pedagogik dunyoqarash",
+    "Pedagogik bilim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’qituvchining shaxsning ichki dunyosiga kira bilishi, psixologik kuzatuvchanlik, o’qivchining vaqtinchalik psixik holatlari bilan bogʻliq nozik jihatlarini tushuna olishi bu....",
+   "options": [
+    "Shaxsiy qobiliyat",
+    "Akademik qobiliyatlar",
+    "Perseptiv qobiliyatlar",
+    "Didaktik qobiliyatlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Таълим тўғрисида”ги Қонун Ўзбекистон Республикаси Олий мажлисининг IX сессияснда қачон қабул қилинган?",
+   "options": [
+    "1998 йил 28 август.",
+    "1991 йил 1 сентябрь",
+    "1997 йил 29 август.",
+    "1992 йил 25 август."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi tushuncha ehtiyoj, intilish, qiziqish kabi mahnolarni anglatadi?",
+   "options": [
+    "baholash",
+    "Motiv",
+    "maqsad",
+    "mazmun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O`quvchilar bilim darajasini oldindan tashxis ta'lim jarayonining texnologik loyihalashning nechanchi bosqichida amalga oshiriladi?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– raqobat orqali yoki o‘yin orqali qaysi\nguruh yoki alohida olingan shaxsning boshqalardan ustunroq ekanligini anglashga\nyordam beradi.",
+   "options": [
+    "Hamkorlikda ishlash",
+    "Ta’limiy o‘yinlar yoki raqobatchilik",
+    "Case stadi",
+    "Qiziqishlar markazi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchining o'z hatti harakatlarini muvofiqlashtirish qobiliyatini aniqlang.",
+   "options": [
+    "kinestetik qobiliyat",
+    "mantiqiy qobiliyat",
+    "eshitish va hisq qilish qobiliyati",
+    "shaxsning ichi qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoa azolari òrtasida shunday munadabatlarni nazarda tutadiki bunday raxbar òz òzinin namayon qilishi yaratishi zarur keltirilgan jumka boshqaruvning qaysi metodi",
+   "options": [
+    "Iqtisodiy metod",
+    "Tòģri javob yoq",
+    "Ijtimoiy psixolg metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik nizolarni hal qilishning qaysi usulida o'qituvchi vaziyatni o'rganish asosida qaror qabul qiladigan 𝐡𝐚𝐤𝐚𝐦 vazifasini bajaradi ?",
+   "options": [
+    "Mediatsiya",
+    "Suhbat",
+    "Muzokara",
+    "Abritaj"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik texnologiyaning yopiq(gorizontal) tuzilmasi nechta va ular qaysilar",
+   "options": [
+    "4ta Rasmiy-tasvir,Ilmiy, Jarayonli-faoliyatli,makrotexnologiya",
+    "2 ta Rasimli-tasvir,Ilmiy",
+    "3ta.Rasmli-tasvir, Ilmiy, Jarayonli- faoliyatli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsga yo'naltirilgan ta'lim texnologiyalarini nechts asosiy yo'nalishlari mavjud ?",
+   "options": [
+    "16 ta",
+    "15ta",
+    "14 ta",
+    "12 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’lim jarayoni yakunida o‘quvchi tizimlashtirilgan bilimga, shakllangan ko‘nikma va malakalarga hamda muayyan dunyoqarashga ega bo‘ldi.\nBu yakuniy natija qanday ataladi?",
+   "options": [
+    "Tarbiya",
+    "Ma’lumot",
+    "Rivojlanish",
+    "Ta’lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kundalik hayot va ish jarayonida o'z - o'zini rivojlantirish orqali olinadigan norasmiy ta'lim turi ?",
+   "options": [
+    "Modulli ta'lim",
+    "Informal ta'lim",
+    "Rivojlantiruvchi ta'lim",
+    "Integratsiyalangan ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma‟lum bir fanni nazariy o'zlashtirishni aks ettiradigan inson g'oyalari yig'indisi - ... bu",
+   "options": [
+    "malaka",
+    "ko'nikma",
+    "odat",
+    "bilim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ".....Ta'lim muasasasining boshqarish organi",
+   "options": [
+    "Pedagogij kengash",
+    "Maktab",
+    "Vazirlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aniq vaqt doirasida ilmiy jamoatchilikka muammolarni aniqlash va\nularni hal etish modeli sifatida taqdim etiladigan barcha ilmiy yutuqlarga tegishli\ntadqiqot vazifalarini hal etish namunasi sifatida qabul qilingan nazariya deb nimaga aytiladi",
+   "options": [
+    "Pedagogik mahorat",
+    "ta'lim tamaoyillari",
+    "ta'lim paradigmalari",
+    "ta'lim qonunyatlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "(грекча ―\"kines\"– \"ҳаракат\") – ҳис қилиш орқали қабул қилинадиган ахборот (ҳид, таъм).",
+   "options": [
+    "Кинестетик",
+    "Аудил",
+    "Ақлий ҳужум",
+    "Визуал"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi darsda metall natriyning suv bilan reaksiyasini ko‘z oldida bajarib, portlash va gaz ajralishini o‘quvchilarga ko‘rsatdi. U jarayonni birgalikda muhokama qildi.\nQaysi metod ishlatilgan?",
+   "options": [
+    "Namoyish",
+    "Tasvir",
+    "Amaliy",
+    "Tushuntirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Texnologik sub’ekt nima?",
+   "options": [
+    "Ob’ektiv va sub’ektiv munosabatlar o’rnatish darajasida ishlaydi",
+    "Sub’ektiv munosabatlarni o’rnatish darajasida ishlaydi.",
+    "Nazariya va amaliyot o’rtasida oraliq holatni egallaydi",
+    "Ob’ektiv munosabatlarni o’rnatish darajasida ishlaydi"
+   ],
+   "answer": 1
+  }
+ ]
+}

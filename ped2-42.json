@@ -1,0 +1,295 @@
+{
+ "title": "Pedagogika 2 · 42-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "– pedagogik madaniyatning tarkibiy\nelementlaridan biri bo‘lib, u pedagog tomonidan ta’lim jarayoni ishtirokchilarining ichki kechinmalari, his-tuyg‘ulari, o‘y-fikrlarini tushuna olishi, ular bilan samarali muloqotni tashkil etishini bildiradi",
+   "options": [
+    "His etish qobiliyati",
+    "His etish texnikasi",
+    "His etish madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘rganilgan bilim kecha o‘rganilgan bilimni mustahkamlaydi va ertaga o‘rganiladigan bilimga zamin hpzirlaydi .Bu ta‘limning qaysi qqoidasi mos keladi ?",
+   "options": [
+    "Ta‘limning ilmiy bo‘lish qoidasi",
+    "Ta‘lim va tarbiyaning birligi qoidasi",
+    "Ta‘limning tizimli va izchil bo‘lishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’lim metodlari qanday jarayonni ifodalaydi?",
+   "options": [
+    "O‘quvchilarning bilim olish faoliyatini va o‘qituvchining o‘rgatuvchi ishini",
+    "Dars vaqtida o‘quvchilar faoliyatini nazorat qilish tizimini",
+    "O‘qituvchining darsga tayyorgarligi jarayonini",
+    "O‘quvchilarning faqat nazariy bilimlarini oshirish jarayonini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagog biror voqelik, hodisa , jarayonlar bo'yicha ularning mohiyatidan kelib chiqqan holda to'g'ri xulosa chiqarish, oqilona qaror qabul qilish qobiliyatiga egaligi. Bu ?",
+   "options": [
+    "Fikirlash madaniyati",
+    "Baholash madaniyati",
+    "His etish madaniyati",
+    "Pedagogik dunyoqarash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'z o'zini samarali baholashning muhim omillarni ko`rsating ?",
+   "options": [
+    "O'z-o'zini tushunish degani",
+    "O'zini-o'zi nazorat qilish",
+    "Shaxs sifatida o'z qadriyat qimmatini aniqlash",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘rganilgan bilim va shakllangan ko‘nikmalarni notanish vaziyatlarda qo‘llay olish va yangi bilimlar hosil qilish.",
+   "options": [
+    "Malaka",
+    "Kompetensiya",
+    "Ko‘nikma",
+    "Bilim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu tamoyillar qanday ta’lim texnologiyalarining mohiyatini ifodalaydi?",
+   "options": [
+    "loyiha ta’limi texnologiyalarining;",
+    "innovatsion ta’lim texnologiyalarining",
+    "hamkorlik ta’limi texnologiyalarining;",
+    "interfaol ta’lim texnologiyalarining;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Moslashtiring",
+   "options": [
+    "1,2,3",
+    "3,4",
+    "1,2",
+    "1,2,3,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Innovatsiya jarayoni qaysi bosqichlarni qamrab oladi?",
+   "options": [
+    "Yaratilgan yangilikni amalda qo’llay bilish bosqichi",
+    "Ixtiro qilish, yahni yangilik yaratish jarayoni",
+    "Hammasi",
+    "Yangilikni yoyish, uni keng tadbiq etish bosqichi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Professional notiqlik san'ati qaysi hududlarda o'zining uzoq tarixiga ega ?",
+   "options": [
+    "Xitoy, Hindiston, Koreya, Rim, Yunoniston",
+    "Afina, Rim, O'rta Osiyo, Hindiston."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "#attestatsiya_2024\n#vazir_ustamasi\n#tushgan_savollar Blum taksonomiyasi bo'yicha aytish, yozish, yodga olish,yodda tutish, axborot berish kabi fe'llar qaysi mezonga mos keladi?",
+   "options": [
+    "Tushuntirish",
+    "Bilish",
+    "Foydalanish",
+    "Tahlil qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“.... - egallangan bilim, ko’nikma va malakalarni kundalik va kasbiy faoliyatda qo’llay olish qobiliyati”. Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Ta’lim",
+    "Kompetensiya",
+    "Ma’lumot",
+    "Malaka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Tarixda yo yaxshi harbiy sarkarda yo yaxshi notiq bo'lish kerak\" kabi fikrlar muallifi ?",
+   "options": [
+    "Demosfen",
+    "Sitseron"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Forobiy bir necha fanlarni muhim tarbiyaviy fanlar deb ataydi.Ushbu fanlarni o'rgatuvchi o‘qituvchini har tomonlama mukammal bilimga va tajribaga ega bolishi lozimligini ta’kidlaydi.\nQuyidagilardan qaysi fan Forobiy aytib o'tgan fanlar ichida yo'q edi.",
+   "options": [
+    "Falsafa",
+    "Astronomiya",
+    "Musiqa",
+    "Geometriya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maktabdagilogopedo’qituvchisi “r” tovushinichiqaraolmaganbolabilanuningqiziqishi, o’zinitutishidankelibchiqqanholdamashg’ulotlarnitashkilqilmoqda. Buorqalipedagogningqandaymuloqotusulidanfoydalanganinamoyonbo’lmoqda?",
+   "options": [
+    "Либерал",
+    "Авторитар",
+    "Демократик"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ko'pchilik tadqiqotchilarning fikricha, jamoaning shakllanishi nechta bosqichda amalga\noshiriladi ?",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "..... shaxsning oʻzidagi salbiy odatlar harakterdagi zararli siflrani ularni yoʻqotishga qaratilgan ichki faoliyat jarayoni",
+   "options": [
+    "Tarbiyalanganlin",
+    "Oʻz va oʻzgalarni qayta tarbiyalash",
+    "oʻzini oʻzi qayta tarbiyalash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "V.P.Bespalko pedagogik tizimni pedagogik texnologiyaning asosi ekanligini ,uni quyidagi elementlardan iboratdir degan.Bu elementlar qaysi?",
+   "options": [
+    "Ôqituvchi,Talimning maqsadi, Talim mazmuni",
+    "Ôqituvchi,Ta'limning maqsadi,Ta'lim mazmuni,Ôquv jarayon",
+    "Óqituvchi,Talimning maqsadi, Ta'lim mazmuni, Óquv jarayon,Óqituvchi yoki texnik,Talimning tashkiliy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "-o'qitish jarayonida egallanadigan bilin , ko'nikma , malakalar kompetensiya va fikrlash usullar tizimi",
+   "options": [
+    "Mazmun",
+    "Ta'lim",
+    "Tarbiya",
+    "Bilim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qitish jarayoni bu..",
+   "options": [
+    "O‘quv.ga nazariy bilim.r berish asosida ul.da amaliy ko‘nikma mal.ni bilish qob .ni o‘stirish",
+    "O‘z manfaatlanini",
+    "Tizimli tasir ko‘rsatish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim tizimi va turlari \"Ta'lim to'g'risida\"gi qonunning nechanchi moddasida aks etgan?",
+   "options": [
+    "7-modda",
+    "5-modda",
+    "8-modda",
+    "6-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... - kasbiy faoliyat uchun òqish va shaxsiy tajriba vositasida ma'lumotni ózlashtirish natijasi.",
+   "options": [
+    "Mahorat",
+    "Kònikma",
+    "Bilim",
+    "Malaka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Учитель показал 3D-модели строения сердца, лёгких и почек. Ученики поняли расположение и функции этих органов.\nКакой метод использовал учитель в этом случае?\nA) Метод демонстрации\nB) Наглядный метод\nC) Эвристический метод\nD) Самостоятельный метод",
+   "options": [
+    "Д",
+    "А",
+    "В",
+    "С"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Tarbiyachi tashkil etishni, yurishni, hazillashishni, quvnoq, jahldor bo‘lishni\nbilishi lozim”-ushbu g‘oya muallifini aniqlang?\nA) Avloniy B) A.Navoiy C) M.Ulug’bek D) A.S.Makarenko",
+   "options": [
+    "c",
+    "d",
+    "a",
+    "'",
+    "b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarida guruhlarni to'ldirish va bolalarni guruhdan-guruhga o'tkazishni qachon amalga oshiriladi.",
+   "options": [
+    "Har yili o'quv yili oxirida",
+    "Har yili o'quv yili boshida",
+    "Bolaning yoshi yetganda",
+    "Tashkilot ustavi ko'rsatilgan muddatlarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "12. PISA tadqiqoti har necha yilda bir marta o'tkaziladi?",
+   "options": [
+    "A) Har yili",
+    "C) 3yilda",
+    "D) 5 yilda",
+    "B) 2yilda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "18.Diagnostikada sir saqlash nima deb ataldi.?",
+   "options": [
+    "relevantlik",
+    "konfidensiallik",
+    "ishonchlilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savoli yuqorida",
+   "options": [
+    "yakka ta'lim",
+    "individual ta'limi",
+    "hamkorlik ta'limi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Pedagogik mahorat testlari”\nAttestatsiyaga tayyorgarlik ko'ruvchi o‘qituvchilar uchun Pedagogik Mahorat Testlari\n40 ta savol · ⏱ 20 soniya",
+   "options": [
+    "Odamning birgalikdagi faoliyatlari extiyojlaridan kelib chiqadigan turli faolliklari mobaynida ....",
+    "Hamkorlikdagi faoliyat samarasini belgilovchi munosabat jarayoni",
+    "Muloqot o’zaro axbort ayri boshlash jarayoni",
+    "Shaxslararo munasobatlar tizimi."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim tòĝrisidagi Qonunning nechanchi moddasida òqituvchilarning malaka toifasini oshirish haqida aytilgan?",
+   "options": [
+    "43-modda",
+    "50-modda",
+    "13-modda",
+    "23-modda"
+   ],
+   "answer": 2
+  }
+ ]
+}

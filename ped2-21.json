@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 21-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Professional ta'limning muayyan kasb yoki mutaxassisligi bo'yicha o'quv faoliyati turlari, o'quv fanlari va kurslari, malaka amaliyoti tarkibi, ularni o'rganish izchilliklari va tarmoqlarda ish turlari mavsumiyligi soatlari hajmini belgilovchi hujjat ?",
+   "options": [
+    "O'quv grafigi",
+    "O'quv rejasi",
+    "DTS",
+    "O'quv dasturi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“ Til shirinligi- ko’pincha yoqimli, muloyimligi esa foydali. Shirin so’z ko’ngillar uchun asal kabi totlidir “ xush muomalalikning ahamiyati haqida nurxikmat fikr mualifi.",
+   "options": [
+    "Yusuf Xos Xojib",
+    "A.Navoiy",
+    "M. Qoshg’ariy",
+    "Ibn Sino"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik diagnostikada baho turlari",
+   "options": [
+    "Falsafiy, pedagogik, psixalogik",
+    "Ijtimoyi, psixologik",
+    "Umumiy, xususiy, jamoviy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "To‘g‘ri javob",
+   "options": [
+    "2, 4, 6",
+    "2, 3, 6",
+    "1, 4, 5",
+    "1, 3, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi alloma\"Talim faqat so'z va o'rgatish bilangina bo'ladi.Tarbiya esa,amaliy ish tajriba bilan,ya'ni shu xalq shu millatning amaliy-malakalardan iborat bo'lgan ish-harakat,kasb hunarga berilgan bo'lishi o'rganishidir \"-deydi",
+   "options": [
+    "Abu Nasr Farobiy",
+    "Mirzo Ulug'bek",
+    "Abu Rayhon Beruniy",
+    "Abu Ali Ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Beruniyning talum jarayonida kuch ishlatilishi va tarbiya ta'siri to'g'risidagi fikirlari nechinchi yildayoq o'z ifodasini topgan",
+   "options": [
+    "1969 yil",
+    "1974 yil",
+    "1970 yilda",
+    "1870 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "10) Xorijiy tillarni bilishi va nutq madaniyatiga ega bo’lish o’qituvchilar kasbiy kompetensiyasining qaysi mehnat vazifasiga mansub zarur bilimlar hisoblanadi?",
+   "options": [
+    "A. Ta’lim va tarbiya jarayonini boshqarish",
+    "D. Xavfsiz rivojlantiruvchi ta’lim muhitini yaratish va ta’minlash",
+    "B. O’quv jarayonini rejalashtirish",
+    "C. O’z o’zini rivojlantirish va kasbiy o’sish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "muayyan mavzu yoki holatni muhokama qilish, turli fikrlarni taqqoslash jarayoni...",
+   "options": [
+    "Colliqua",
+    "Debrifing",
+    "Debat",
+    "Diskussiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchilarning kasbiy pedagogik tayyorgarligi shartli ravishda necha xil yo'nalishda olib boriladi ?",
+   "options": [
+    "5",
+    "7",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "1,3,5,6",
+    "1,2,3,5",
+    "2,3,4,5",
+    "5,4,1,2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik texnologiyada axborot texnologiyalarni o’rni qanday?",
+   "options": [
+    "boshqarish imkoniyati tug’iladi va u o’qituvchining yaqin ko’makdoshiga aylanadi hamda uning .....",
+    "pedagogikada monitoringda",
+    "ijodiy yondashuvda",
+    "o’zaro ta’sirlarda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim mazmuni deganda nimani tushunasiz",
+   "options": [
+    "Davlat ta'lim standartlari",
+    "O'quv rejasi va dasturlar, darsliklar",
+    "O'quv qo'llanma va tavsiyanomalar."
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".«Oila» kodeksi qachon qabul qilingan",
+   "options": [
+    "1997y 5 may",
+    "1999y 1 aprel",
+    "1998y 30 aprel",
+    "1998y 1 aprel"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talabalar jamoasini uyushtira bilish,jamoani jipslashtira olish,pedagogik faoliyatni to'g'ri tashkillashtirish qobiliyatini ko'rsating ?",
+   "options": [
+    "akademik qobiliyat",
+    "kommunikativ qobiliyat",
+    "perseptiv qobiliyat",
+    "tashkilotchilik qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "7.\"Donishmandlik uyi\" kim tomonidan tashkil etilgan?",
+   "options": [
+    "Arastu",
+    "Forobiy",
+    "Ma'mun",
+    "Suqrot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktika pedagogikaning qanday tarmogʻi?",
+   "options": [
+    "Oʻquvchilar barkamolligi",
+    "Shaxsning uzluksiz kamol topishi",
+    "Taʼlim va tarbiya",
+    "Taʼlim va oʻqitish nazariyasini ishlab chiqadigan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchi tomonidan tashkillashtiriladigan, har qanday ta'lim-tarbiyaviy tadbir mohiyatini og'zaki so'z bln o'quvchilarga yetkazadigan, o'qituvchini ziddiyatli jarayonlardan olib chiqish qudratiga ega bo'lgan faoliyat bu",
+   "options": [
+    "Yozma muloqot",
+    "Munosabat",
+    "Jonli muloqot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi ta'lim turi?",
+   "options": [
+    "Steam",
+    "Muammoli",
+    "Informatsion",
+    "Evristik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "jamiyat tomonidan o‘qituvchi shaxsiga, u\ntomonidan bir qator pedagogik majburiyatlarning\nbajarilishiga nisbatan qo‘yiladigan talab va axloqiy yo‘l-yo‘riq ko‘rsatmalar majmuasi",
+   "options": [
+    "Pedagogik adolat",
+    "Pedagogik muloqot",
+    "Pedagogik majburiyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Texnologiya» so’zining lug’aviy ma’nosi?",
+   "options": [
+    "«texne» - qobiliyat, san’at, «logos» - tushuncha ta’lim",
+    "«texne» - mahorat, san’at, «logos» - tushuncha ta’limot",
+    "«texne» - mehnat, san’at, «logos» - tushuncha bilim",
+    "«texne» - san’at, «logos» – tushuncha o’qitish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorazm soģd baqtriya yozuvlari qaysi alifbo asosida shakllangan",
+   "options": [
+    "Misr",
+    "Fors",
+    "Yunon va oromiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "1,3,4,5,6",
+    "1,2,3,4,5",
+    "1,2,3,5,6",
+    "1,2,4,5,6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Favqulodda vaziyatlarda pedagogik nizolar yuzaga kelganda oqilona qaror qabul qilish, to'g'ri harakatlanish malakasiga egalik ?",
+   "options": [
+    "Pedagogik mahorat",
+    "O'z ustida ishlash",
+    "Shaxsiy Kompitentlik",
+    "Ekstremal Kompitentlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ".... – pedagogik muloqotda o‘qituvchining mutloq ustunligini ifodalovchi uslub",
+   "options": [
+    "Pedagogik muloqotning demokratik uslubi",
+    "Pedagogik muloqotning liberal uslubi",
+    "Pedagogik muloqotning avtoritar uslubi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "o'qituvchining pedagogik jarayonda sog'lom muhitni yarata olishi o'quvchilar va ta'lim jarayonining boshqa ishtirokchilari bilan ijobiy muloqotni tashkil etishi turli ziddiyatlarni oʻz vaqtida anglay olishi va bartaraf etishi qaysi kasbiy kompetensiyada namoyon bo'ladi",
+   "options": [
+    "psixologik",
+    "Ijtimoiy",
+    "maxsus",
+    "metodik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "​\"Ta'lim yakunining mohiyatini qayd etuvchi tushuncha; o'quv jarayonining oqibati; belgilangan maqsadni amalga oshirish darajasi\" qaysi javobda to'g'ri ko'rsatilgan?",
+   "options": [
+    "Ta'lim metodlari",
+    "Ta'lim mazmuni",
+    "Ta'lim natijasi (ta'lim mahsuli)",
+    "Ta'lim tizimi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Ta'lim to'g'risidagi qonun\" necha bo\"lim, nechta moddadan iborat ?",
+   "options": [
+    "6 -bo'lim 128 modda",
+    "5 -bo'lim 34 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu ta’lim jarayonida o’quvchilarni hozirgi zamon fan-texnika taraqqiyoti darajasiga muvofiq keladigan ilmiy bilimlar bilan qurollantirish….",
+   "options": [
+    "Ta'limning tizimlilik tamoili",
+    "Ta'limning ilmiylik tamoili",
+    "Ta'limning izchillik tamoili",
+    "Ta'lim va tarbiyaning birligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“...– shaxsning ongida tushunchalar, umumlashmalar, ma’lum obrazlar ko’rinishida aks etuvchi borliq haqidagi tizimlashtirilgan ilmiy ma’lumotlar majmui”. Nuqtalar o’rniga kerakli so’zni qo’yib, jumlani yakunlang.",
+   "options": [
+    "Ko’nikma.",
+    "Bilim.",
+    "Ma’lumot.",
+    "Ta’lim."
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".... o'qitish jarayonida egallanadigan bilim, ko'nikma, malakalar, kompetensiya va fikrlash usullari tizimi",
+   "options": [
+    "Ta'lim",
+    "Ko'nikma",
+    "Tarbiya",
+    "Bilim"
+   ],
+   "answer": 0
+  }
+ ]
+}

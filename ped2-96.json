@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 96-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "18. PISA tadqiqotida O'zbekiston birinchi marta qachon qatnashgan?",
+   "options": [
+    "C) 2021",
+    "D) 2022",
+    "B) 2018",
+    "A) 2015"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4. Yuqori sinf o‘quvchilari yangi mavzuni tinglash orqali o‘rganadilar, o‘qituvchi uni tartib bilan tushuntirib, asosiy fikrlarni izohlab beradi. O‘quvchilar bu jarayonda konspekt tuzadilar. Bu qaysi metod?",
+   "options": [
+    "Ma’ruza",
+    "Amaliy ish",
+    "Suhbat",
+    "Hikoya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Blum taksonomiyasi to'g'ri ketma - ketlikda berilgan javobni aniqlang.",
+   "options": [
+    "Bilish - Tushunish - Qo'llash - Sintezlash - Tahlil qilish - Baholash",
+    "Bilish - Tushunish - Qo'llash - Tahlil qilish - Sintezlash - Baholash",
+    "Bilish - Tahlil qilish - Qo'llash - Tushunish - Sintezlash - Baholash",
+    "Bilish - Qo'llash - Tushunish - Tahlil qilish Sintezlash - Baholash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talim sohasidagi davlat siyosati tamoyillaridan birini kòrsating",
+   "options": [
+    "Davlat grantlarini miqdorini aniqlash",
+    "Kadrlar tayyorlash sohasidagi xalqaro hamkorlikni rivojlantirish",
+    "Talimning uzluksizligi va izchilligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2.«LEKTOR» qanday tizim?",
+   "options": [
+    "o’quvchilarning bilish faoliyatini rivojlantirish",
+    "o’quv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish va uni boshqarish tushuniladi.",
+    "u auditoriyali o’qitishda zamonaviy komp’yuter texnologiyasidan foydalanishga imkoniyat beradi",
+    "baho shkalasi o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Rahbar hamda pedagog kadrlarning umumiy o'rta ta'lim muassasalarida o'qitish va ta'lim olish muhitini hamda o'qituvchilarning ish sharitini o'rganadigan xalqaro baholash dasturini belgilang",
+   "options": [
+    "TALIS",
+    "PIRLS",
+    "TIMSS",
+    "PISA"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "o'qituvchining ongli faoliyatni bajarishi jarayonida hosil qilingan kasbiy intellektual faoliyatning avtomatlashgan komponentlari yigindisi bu ....",
+   "options": [
+    "bilim",
+    "ko'nikma",
+    "qobiliyat",
+    "malaka"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktikaning predmeti nima?",
+   "options": [
+    "Pedagogning mahoratini oshirish",
+    "Ta’lim natijalarini o‘lchash",
+    "O‘rgatish va o‘rganish jarayoni",
+    "Talabalarni intizomga o‘rgatish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talabaning vaqtinchalik psixik holatlari bilan bog'liq nozik jihatlarni tushuna olish qobiliyatini aniqlang ?",
+   "options": [
+    "perseptiv qobiliyat",
+    "didaktik qobiliyat",
+    "avtoritar qobiliyat",
+    "pedagogik hayol"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilarning qaysi biriga kiradi?",
+   "options": [
+    "Ta’lim tarbiya jarayonini boshqarish",
+    "O’quv jarayonini rejalashtirish",
+    "Xavfsiz rivojlantiruvchi ta’lim muhitini yaratish va ta’minlash",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tа’lim jаrаyonidа o’qituvchining pеdаgоgik mаhоrаtini nаmоyon etuvchi аsоsiy vоsitаlаr?",
+   "options": [
+    "O’quv mаtеriаllаrini nаzаriy vа аmаliy jihаtdаn puхtа o’zlаshtirishi",
+    "Tа’lim bеruvchi vа tа’lim оluvchining o’zаrо fаоliyati",
+    "O’quvchining nаzаriy hаmdа аmаliy fаоliyatidа erishаdigаn yutuqlаri vа ijоbiy nаtijаlаri",
+    "Stаndаrt vа nоstаndаrt mаshg’ulоtlаrni o’tqаzish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bakalavrlik qanday daraja?",
+   "options": [
+    "Mutaxassislik",
+    "Akademik daraja",
+    "Ilmiy unvon",
+    "Ilmiy daraja"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu ma'lumotlar \"Ta'lim va tarbiya jarayonini boshqarish\" kasb standartining qaysi mehnat vazifasiga kiradi?",
+   "options": [
+    "xavfsiz rivojlantiruvchi ta'lim muhitini yaratish",
+    "tarbiyaviy faoliyatni tashkil qilish",
+    "ta'lim samaradorligini ta'minlash",
+    "o‘quv jarayonini rejalashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tabiiy fan o'qituvchisi bugungi mavzu \"Yer shari\" bo'ganligi uchun darsga globus va dunyo xaritasini olib kirdi. Ushbu vaziyatda namoyish quroli darsga faoliyatning qanday turi hisoblanadi?\n.",
+   "options": [
+    "metod",
+    "ko'rgazmali qurol",
+    "subyekt",
+    "obyekt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "– o‘qituvchilar tomonidan pedagogik jarayonda ta’lim ishtirokchilari bilan muloqotni tashkil etishda qo‘llaniladigan usullar majmui",
+   "options": [
+    "Pedagogik muloqot maqsadi",
+    "Pedagogik muloqot tamoyili",
+    "Pedagogik muloqot uslublari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatga nisbatan tanqidiy va ijodiy yondoshish o'zining ijodkorlik malakalariga egaligini namoyish eta olish bu ?",
+   "options": [
+    "Shaxsiy kompetentlik",
+    "Texnologik kompetentlik",
+    "Kreativ kompetentlik",
+    "Ekstremal kompetentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi?\n1.Kollaboratsiya\n2.Komminikatsiya\n3.Kombinaterika\n4.Kreativlik\n5.Kooperatsiya\n6.Kritik",
+   "options": [
+    "1,2,3,4",
+    "1,2,4,6",
+    "1,3,5,6",
+    "1,2,5,6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Óqituvchi tadbirga vatan qahramonini taklif qildi.oldindan tayorlab qôyilgan savollar bn mehmon tanishtirildi.Tadbir davomida mehmon bn savol-javob shaklida suhbat olib borildi.Tadbir sôngida óquvchilar mehmon haqida malumotlarga ega bôlishdi. qaysi metod",
+   "options": [
+    "Suhbat metodi",
+    "Intervyu metodi",
+    "Anketa metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol: Qaysi holat pedagogik ijodkorlikning yangilovchi (innovatsion) tomonini aks ettiradi?",
+   "options": [
+    "O‘quvchilarga mustaqil ish topshirish",
+    "Mavjud metodikani to‘liq o‘zgartirib, yangi yondashuv ishlab chiqish",
+    "Har darsda testlardan foydalanish",
+    "Darslikdan tashqari materiallardan foydalanish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'limning xususiy qonuniyatlarini belgilang.\n1) Gnoseologik, 2) Psixologik, 3) Kibernetik, 4) Sotsiologik, 5) Tashkiliy",
+   "options": [
+    "1 3 4 5",
+    "1 2 3 4",
+    "1 2 3 4 5",
+    "1 2 3 5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Óqituvchi darsda barcha óquvchilarga teng munosabatda bólmadi, ayrimlarni kamsitdi, boshqalarni esa maqtadi. Bu holat sinf muhitiga salbiy ta'sir kórsatdi.\nUshbu jarayonida pedagog qaysi talabga rioya qilinmadi?",
+   "options": [
+    "Pedagogik talab",
+    "Didaktik talab",
+    "Tashkily talab",
+    "Metodik talab"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Uzluksiz talim tizimi necha turdan iborat?",
+   "options": [
+    "7",
+    "8",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "...Dtsitandartlarida belgilab berilgan hamda ma‘ lum sharoitda muayyan fanlar bo'yicha o'zlashtirilishi nazarda tutilgan ilmiy bilimlar shuningdek dunyo qarshi odobiga xalqi ijtimoiy hayoti va mehnatga tayyorlik darajasini shakllantirishni mohiyati.",
+   "options": [
+    "Ta‘lim mazmuni",
+    "Ma'lumot mazmunini",
+    "Tarbiya mazmuni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "31. PIRLS tadqiqotining asosiy maqsadi",
+   "options": [
+    "C) Darsliklarni baholash",
+    "B) Matnni tushunish darajasini aniqlash",
+    "D) O'qituvchilarni attestatsiyadan o'tkazish",
+    "A) O'qish sur`atini aniqlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Psixologik, metodik, informatsion, kreativ, innovatsion va kommunikativ kompitentlik qaysi kompitentlik turiga kiradi ?",
+   "options": [
+    "Psixologik kompitentlik",
+    "Shaxsiy kompitentlik",
+    "Maxsus kompitentlik",
+    "Ijtimoiy kompitentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Ta'lim metodi- bu o'qituvchi qo'lidagi qurol, bu o'qituvchi harakati yo'lidir\" deb qaysi olim ta'rif keltirgan?",
+   "options": [
+    "M. N. Skatkin",
+    "Yu. K. Babanskiy",
+    "M. M. Pistrak",
+    "R. G. Lemberg"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qatorda pedagogik kengashning vazifalari keltirilgan?",
+   "options": [
+    "o`quv jarayonini tashkil qilisli= turli shakl va metod/ini muhokama qilish, amaliyotga tatbiq etish",
+    "ta`lim muassasasi pedagogik jamoasi uchun o`z vakolati doirasida me’yoriy talablami ishlab chiqadi",
+    "ta`lim muassasasi jamoasi oldiga qo`yilgan maqsad va vazifalarining bajarilishini amalga oshirish;",
+    "ta`lim muassasasini rivojlantirish yo`nalishlarini istiqbol rejasini belgilash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanining asosiy tushunchalarii",
+   "options": [
+    "Tarbiya dars malimot",
+    "Taʼlim tarbiya maʼlumot",
+    "Tarbiya taʼlim rivojlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "SHaxs rivojlanishi bu",
+   "options": [
+    "shaxsga tabiiy tasir etadigan tashqi voqealar majmuyi",
+    "Bolaning aqliy rivojlanishi",
+    "shaxs xulq atvori ozgarishi",
+    "SHaxsdagi sifat va miqdor ozgarishlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "47. TALISda kimlar so'rovda qatnashadi?",
+   "options": [
+    "D) Ota-onalar",
+    "A) O'quvchilar",
+    "B) O'qituvchilar va direktorlar",
+    "C) Talabalar"
+   ],
+   "answer": 2
+  }
+ ]
+}

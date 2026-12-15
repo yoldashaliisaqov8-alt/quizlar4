@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 3-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Internet va boshqa aloqa vositalari orqali masofaviy turib bilim olish imkoniyatini yaratuvchi ta'lim turi ?",
+   "options": [
+    "Interfaol ta\"lim",
+    "Integratsiyalashgan ta'lim",
+    "Masofaviy ta'lim",
+    "Muammoli ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bloom taksonomiyasi nechta asosiy sohani o‘z ichiga olishi qayd etilgan?",
+   "options": [
+    "Shaxsiy, ijtimoiy va kasbiy sohalar",
+    "Kognitiv, affektiv va psikomotor ko‘nikmalar",
+    "Bilish, tushunish va qo‘llash sohalari",
+    "Nazariy, amaliy va metodik sohalar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yana oʻquvchi yaxshi oʻqiydi lekin yozuv malakasi yaxshi emas qanday usullardan foydalanishi kerak?",
+   "options": [
+    "Harfli elementlar foydalanish",
+    "Motorika mashqlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim va tarbiya jarayonini ishtirokchilariga axloqiy, meyorlar, ijtimoiy talablarga muvofiq tashkil etish asosida suhbatdoshini tushuna olish ehtiyoji va qobiliyatiga egaligi ?",
+   "options": [
+    "Pedagogik taktika",
+    "Muloqot madaniyati",
+    "People bilimdonlik",
+    "Nutq madaniyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi?\n1.Kreativ 2.Kritik 3.Kombinaterika 4.Komminikatsiya 5.Kooperatsiya 6.Kollaboratsiya",
+   "options": [
+    "1.2.4.6",
+    "2.3.5.6",
+    "1.2.3.4",
+    "2.3.4.5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".....-Shaxsga xos individual xususiyatlarini shunday to'g'ri bo'lib u juda kam sonli shaxslardagina kuzatiladi va koʻpincha uchraydigan psixologik hodisa sanalmaydi",
+   "options": [
+    "Anglash qobiliyati",
+    "Konstruktiv qobiliyat",
+    "Noyob qobiliyat",
+    "Bilish qobiliyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Induktiv metodda o'qitish jarayoni qanday tartibda tashkil etiladi?",
+   "options": [
+    "Tasodifiy tartibda",
+    "Umumiy qoidalardan xususiy holatlarga",
+    "Nazariyadan amaliyotga",
+    "Xususiy dalillardan umumiy xulosaga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "..... Tabiat jamiyat va fikrlashning harakatlanishi hamda rivojlanishi borasidagi ummumiy qonunlarni yorituvchi falsafiy ta'limotga asoslanadi.",
+   "options": [
+    "Sotsiologik yondashuv",
+    "Dialektik yondashuv",
+    "Didaktik yondashuv",
+    "Psixalagik yondashuv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kommunikativ qobiliyatni ko'rsating.",
+   "options": [
+    "shaxsning ichki qobiliyati",
+    "voqealarni oldindan ko'rish",
+    "teri muskul qobiliyati",
+    "muloqot qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Óqituvchi dars jarayonida darsga quloq solmagan óquvchiga jiddiy nazar bn qaradi. Natijada óquvchi tinchlandi. Ushbu vaziyatda óqtuvchi qaysi pedagogik hodisani qôlladi?",
+   "options": [
+    "Pedagogik mahorat",
+    "Pedagogik estetika",
+    "Pedagogik takt",
+    "Pedagogik texnika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars rejasida nimalar belgilanadi?\n1. Dars mavzusi\n2. Darsning umumiy maqsadlari\n3. Oraliq natijalar\n4. Oʻquv resurslari\n5. Dars oʻtkazishning usul va shakllari\n6. Dars tuzilmasi",
+   "options": [
+    "1,2,5,6",
+    "1,2,3,4,5,6",
+    "1,2",
+    "1,2,5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’quv materiallarini aniq, ravshan, oson tushuntirish, talabalarda fanlarga\nqiziqishni uyg’otish, mustaqil fikrlash ko’nikmalarini shakllantiruvchi qobiliyat\nqaysi javobda to’g’ri ko’rsatilgan?",
+   "options": [
+    "nutq qobiliyat",
+    "didaktik qobiliyat",
+    "perseptiv qobiliyat",
+    "akademik qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "..... kishilarning har bir jamiyat ga xuld normalari",
+   "options": [
+    "Tarbiya",
+    "Talim",
+    "Axloq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shundan sông tashlayman ustoz",
+   "options": [
+    "1,4",
+    "1,3",
+    "1,2",
+    "2,3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rag'batlantirish turlari qaysi javobda tug'ri ko'rsatilgan ?",
+   "options": [
+    "Ogohlantirish",
+    "Tanbeh",
+    "Maqtash",
+    "Maqullash,maqtash,namuna qilib kursatish,mukofatlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biologiya o'qituvchisi darsni maktab issiqxonasida o'tdi va bolalarga vazifalarni taqsimlab berdi.Bolalar topshiriqlarni bajarish bilan birga mavzuni tushunishdi. Dars turini aniqlang.",
+   "options": [
+    "Differentsial ta'lim",
+    "Amaliy dars",
+    "Aralash dars",
+    "Ekskursiya darsi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zaruriy bilim?",
+   "options": [
+    "Nutq madaniyati",
+    "Inklyuzivlik tamoyilini amalga oshirish usullari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bolalikning 1-davri necha yoshlarga to‘g‘ri keladi?",
+   "options": [
+    "3-7yosh",
+    "1-10kunlik",
+    "1-2yosh",
+    "10kunlikdan 1yoshgacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Empatiya nima",
+   "options": [
+    "Fuqarolik madaniyatini shaklantirish",
+    "Boshqa odamlarning psixik holatlarini tushunish va ularga hamdardlik qish qoblyati",
+    "Tòģri javob yuq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik texnologiyaning asosiy maqsadi nimalardan iborat?",
+   "options": [
+    "o’quvchiga qo’yib borilgan baholarni predmet bo’yicha umumiy bahoga birlashtirish qoidalaridan",
+    "o’quv jarayonini uzluksiz, uzoq vaqt muttassil kuzatish va uni boshqarishdan",
+    "takomillashtirish yoki o’quvchilarning bilish faoliyatini rivojlantirishdan",
+    "o’quvchilarning bilish faoliyatini rivojlantirishdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yunoncha metados yòl ushbu sòz nomi qaysi qatorda keltirilgan",
+   "options": [
+    "Vosita metod",
+    "Metod",
+    "Tamoil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim to'g'risidagi Qonun va Kadrlar tayyorlash milliy dasturi qachon qabul qilingan?",
+   "options": [
+    "2005",
+    "1992",
+    "1998",
+    "1997"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Interfaol metodlarga asoslangan ta'limiy harakatlar qanday shakllarda namoyon bo'lishini moslashtiring.\n1 Individual shakl,2 guruhli shakl, 3 juftlik shakl, 4 jamoa bilan ishlash shakli, 5 hamkorlik shakli",
+   "options": [
+    "1 2 3",
+    "1 2 3 4",
+    "1 2 3 5",
+    "1 2 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "axborot;\naralash(kombinatsion); trenajyor; bilimlarni nazorat qilish vositalari; audiovizual\nvositalar bular?",
+   "options": [
+    "Ta’ limning texnik vositalari funktsiyalari",
+    "Didaktik vositalar",
+    "Ideal ta’lim vositalari",
+    "Ta’limning texnik vositalarini turlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik nizolarni hal qilishning qanday 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐲𝐚𝐥𝐚𝐫𝐢 mavjud ?\n1.Abritaj 2.Muzokara 3. Mediatsiya 4 Suhbat 5 Tushuntirish",
+   "options": [
+    "1 2 3 4 5",
+    "1 2 3 4",
+    "1 2 3",
+    "1 2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bilimlarni o'zlashtirish jarayoniga kiruvchi komponentlar soni nechta?",
+   "options": [
+    "2 ta",
+    "5 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlar ahamiyati bo'iycha ta'lim metodlarini klassifikatsiya qilgan ?",
+   "options": [
+    "E.YA.Golant, N.M.Verzilin",
+    "M.A.Danilov, M.N.Skatkin",
+    "I.YA.Lerner, M.N.Skatkin",
+    "M.A.Danilov, B.P.Esipov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "…- ta`lim muasasasasining boshqaruv\norgani. Nuqtalar o`rnidagi so`zni toping?",
+   "options": [
+    "Maktab",
+    "Vazirlik",
+    "Xalq ta`lim bo`limi",
+    "Pedagogik Kengash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yosh o’qituvchilammg kasbiy-pedagogik dilkashligini\no’rganish dasturi nechta bosqichdan iborat ?",
+   "options": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".. – pedagog tomonidan pedagogik faoliyatni\noqilona tashkil etilishi va olib borilishini, amaliy vazifalarning samarali bajarilishini ta’minlashda ahamiyatli bo‘lgan xususiyatlar",
+   "options": [
+    "Pedagogik adolat",
+    "Pedagogik qobiliyat",
+    "Pedagogik odob",
+    "Pedagogik ong"
+   ],
+   "answer": 1
+  }
+ ]
+}

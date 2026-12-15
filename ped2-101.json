@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 101-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jarayonda biror tahlil o'tkazmay, ichki sezgi asosida qaror qabul qilish nima deb ataladi?",
+   "options": [
+    "motivatsion yondashuv",
+    "intuitiv yondashuv",
+    "ratsional yondashuv",
+    "intellektual yondashuv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "#attestatsiya_2025\nDavlat taʼlim standartlari va oʻquv dasturlarining maqsadlariga muvofiq oʻquv rejalarini ishlab chiqish o'qituvchi kasbiy kompetentligining qaysi sohasiga kiradi?",
+   "options": [
+    "O'z-o'zini rivojlantirish kasbiy o'sish",
+    "O'quv jarayonini rejalashtirish",
+    "Ta'lim samaradorligini taminlash",
+    "O'zlashtirishni baholash va qayta aloqani taqdim etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Respublika yosh o‘qituvchilar assotsiatsiyasi” nechanchi yilda o'z faoliyatini boshladi?",
+   "options": [
+    "2007",
+    "2010",
+    "2009",
+    "2008"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sifatida o'qituvchilardan namoyon boʻlib ta'lim va tarbiya jarayonlarni pedagogik talablarga muvofiq tashkil eta olish o'quvchilar jamoasini samarali boshqarishni ta'minlovchi individual psixologik xususiyatni aniqlang.",
+   "options": [
+    "Didaktik qobiliyat",
+    "Kommunikativ qobiliyat",
+    "Tashkilotchilik qobiliyati",
+    "Pedagogik intuatsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi metod tushuntirish va suhbatning asta sekin kengayib borishidan vujudga keladi va o'quvchilarni qisqacha yozib olishga o'rgatadi ?",
+   "options": [
+    "Tushuntirish metodi",
+    "Suhbat metodi",
+    "Hikoya metodi",
+    "Ma'ruza metodi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik tizim komponentlari qaysi qatorda to’g’ri ko’rsatilgan?",
+   "options": [
+    "o’qitish metodlari va o’qitishning texnik vositalari",
+    "o’quvchi, maqsad, mazmun, didaktik jarayon, tashkiliy shakllar, pedagog,\nma’ruza va dastur.",
+    "Ta’lim mazmuni, shakllari, metodlari",
+    "Nazariya va amaliyot."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quvchini darsda faollashtirish uchun o‘qituvchi nima qilishi kerak?",
+   "options": [
+    "yuqori baho qo‘yish",
+    "yuklamani oshirish",
+    "mustaqil ish berish",
+    "motivatsiyasini oshirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oila daromadini rejali sarflash kundalik xarajatga zarur buyumlarga pul ajratish uchun mablag yigish oilaning kaysi funktsiyasiga kiradi",
+   "options": [
+    "Komunikativ",
+    "Iqtisodiy",
+    "Reproduktiv",
+    "Tarbiyaviy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1.tashkiliy qism;\n2.nazariy materiallarni mustahkamlash;\n3.laboratoriya ishini o'tkazish ; 4.o'quvchilarni baholash ; 5.uy vazifasi. Bular qaysi darsning tuzilishi ?",
+   "options": [
+    "Aralash dars",
+    "Yangi bilimlarni bayon qilish darsining tuzilishi",
+    "O'rganilganlarni takrorlash va mustahkamlash darsining tuzilishi",
+    "Laboratoriya darsining tuzilishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik nizolarning kelib chiqishiga qanday muayyan omillar ta'sir etadi?\n1. Tarbiya omili.\n2. Munosabat omili.\n3. Axborot omili.\n4. Xulq omili.",
+   "options": [
+    "2,3,4",
+    "1,2,3",
+    "1,2,3,4",
+    "3,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogning talabalar shaxsini tarbiyaviy jihatdan loyihalashtirishda o'z hatti harakatlari natijalarini oldindan ko'ra olishni ta'minlovchi qobiliyatni ko'rsating ?",
+   "options": [
+    "nutq qobiliyati",
+    "avtoritar qobiliyat",
+    "didaktik qobiliyat",
+    "pedagogik hayol"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktik jarayon strukturasi ...",
+   "options": [
+    "o’quvchi va o’qituvchining, birgalikdagi faoliyatidan iborat",
+    "Motiv bosqich, o’quv-bilim faoliyati va boshqaruvdan iborat",
+    "o’quvchining xususiy-o’rganuvchanlik faoliyatidan iborat",
+    "Ta’lim va tarbiya berish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogning jamoaviy faoliyatini muvofiqlashtirishda qaysi refleksiya turi aks etadi?",
+   "options": [
+    "Kommunikativ refleksiya",
+    "Intellektual refleksiya",
+    "Kooperativ refleksiya",
+    "Shaxsiy refleksiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning subyektini aniqlang.",
+   "options": [
+    "O'quvchi",
+    "O'qituvchi",
+    "O'qituvchilar jamoasi, ota - onalar, ota - ona vaaiyligini olgan shaxslar",
+    "B va D javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "6.didaktika bu",
+   "options": [
+    "Didaktika bilim berish nazariyasi",
+    "Barcha javoblar to'g'ri",
+    "Pedagogikaning ta'lim bilim berish jarayoni va o'qitish nazariyasini umumiy qonuniyatlarni o'rganadi",
+    "Didaktika ta'lim nazariyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Komenskiy ozizning Buyuk didaktika asarida maktabda o'qitish tizimini amalga oshirishda quydagi qaysi tamoyillarni birinchi qoyadi",
+   "options": [
+    "Ko'rsatmalilik",
+    "Onglilik va izchillik",
+    "Izchillik va tizimlilik",
+    "Onglilik va faolik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchi o'quvchilarga tevarak-atrofni olgan dunyoning qonuniyatlarini, narsa va hodisalarning oʻzaro aloqadorligini tushuntiradi. Nazariy qoidalarni asoslab, izohlab berishni o'rgatadi. Bunda o'qituvchi didaktik qoidalarning qaysi birini amalga oshiradi?",
+   "options": [
+    "1-c, 2-b",
+    "1-a, 2-b",
+    "1-a, 2-c",
+    "1-c, 2-a"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muayyan hodisa yoki obyektga nisbatan munosabatining gavda, qo'l oyoq harakatlari yordamida ifodalanishi ?",
+   "options": [
+    "Diksiya",
+    "Deduksiya",
+    "Mimika",
+    "Jest"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "AKT dan foydalanadigan har bir mashg‘ulot-bu..",
+   "options": [
+    "o‘quvchilarda raqamli kompetensiyani shakllantirish uchun imkoniyat",
+    "o‘quvchilarda mantiqiy fikrlash uchun imkoniyat",
+    "o‘quvchilarning salohiyati, mustaqiligini oshirish uchun imkoniyat",
+    "o‘quvchilarning tayyorgarlik darajasi uchun imkoniyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Obekt va marshrut bilan oldindan tanishib chiqish rejani ishlab chiqish qanday dara shakli mazmunini ifodalaydi",
+   "options": [
+    "Ekskursiya darslarining",
+    "Seminar darslarining",
+    "Maslahat darslarining"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Korreksion pedagogika fanining qanday tarmoqlarini bilasiz?",
+   "options": [
+    "Oligofrenopedagogika, pedagogika tarixi, nevropatologiya",
+    "Tiflopedagogika, pedagogika, anatomiya, maxsus pedagogik",
+    "Anatomiya, psixopatologiya, pedagogika tarixi, surdopedagogika",
+    "Surdopedagogika, tiflopedagogika, oligofrenopedagogika, logopediya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogikaning obekti bu",
+   "options": [
+    "Rivojlanish.",
+    "Talim",
+    "Yaxlit pedagogik jarayon",
+    "Tarbiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘quvchilar maktab hududidagi joydan tuproq namunasini olib kelib, darsda uning namligini, tarkibini aniqlash bo‘yicha tajriba o‘tkazishdi. Har bir guruh o‘z natijalarini yozib chiqdi.\nBu pedagogik holat qaysi metodga xos?",
+   "options": [
+    "Tushuntirish",
+    "Suhbat",
+    "Mashq",
+    "Amaliy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Faoliyatda nazariy bilimlardan samarali foydalanish, yuqori darajadagi kasbiy malaka, mahorat va iqtidorni namoyon eta olish ?",
+   "options": [
+    "Kompitentlik",
+    "Refleksiya",
+    "Kreativlik",
+    "Deduksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "13.Muayyan harakat, faoliyatni bajarishning avtomatlashtirilgan shakli nima?",
+   "options": [
+    "Ma'lumot",
+    "Bilim",
+    "Malaka",
+    "Ko'nikma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "17.Sotsiometriya faniga Morena asos solgan.",
+   "options": [
+    "Xa",
+    "Yo'q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yondashuvni amalga oshirish \"turdosh\" fanlarning mazmunini birlashtiradigan oʻqituvchilarni hamroxligini talab qilad ?",
+   "options": [
+    "yuqori sinflardan",
+    "boshlangʻich sinflarda",
+    "oʻrta sinflarda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik jarayonni takomillashtirish, ta'lim sifatini yaxshilash , tarbiya jarayonining samaradorligini oshirishga doir yangi g'oyalarni ilgari surish , ularni amaliyotga muvaffaqiyatli ko'rsata olish kompetentligi qaysi?",
+   "options": [
+    "Kreativ",
+    "Innovatsion",
+    "Metodik",
+    "Informatsion"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muayyan ish,xatti-harakat yoki kasbiy faoliyatning ustalik, mohirlik bn san'atkorona tashkil etishiga imkon beradigan bilim,kônikma va malakalar majmuasiga nima deyiladi?",
+   "options": [
+    "Mahorat",
+    "Pedagogik tajriba",
+    "Pedagogik ijod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sharq mamlakatlarida tush tabirini aytuvchi ?",
+   "options": [
+    "Mukkabbir",
+    "Muabbir"
+   ],
+   "answer": 1
+  }
+ ]
+}

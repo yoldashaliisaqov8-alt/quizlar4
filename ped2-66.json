@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 66-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'qituvchi tarbiyaviy jarayonning qanday xususiyatlarini bilishi kerak?\n1) tarbiyaning yaxlitligi;\n2) tarbiyaning tizimliligi; 3) tarbiyaning davriyligi; 4) tarbiyaning texnologiyaviyligi",
+   "options": [
+    "1, 2, 3",
+    "1, 3, 4",
+    "1, 3",
+    "1, 2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bir guruhda ishlash orqali vazifa va muammolarni hal etishga o‘rgatish.",
+   "options": [
+    "Demonstratsiya",
+    "Qiziqishlar markazi",
+    "Brainstorming",
+    "Hamkorlikda o‘qitish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik jarayonda sog'lom psixologik muxitni yarata olish, ta'lim jarayoni ishtirokchilari bn birga ijobiy muloqotni tashkil etish,turli salbiy psixologik ziddiyatlarni o'z vaqtida anglab bartaraf eta olish ?",
+   "options": [
+    "Pedagogik kompitentlik",
+    "Ijtimoiy kompitentlik",
+    "Shaxsiy kompitentlik",
+    "Psixologik kompitentlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasining \"Ta'lim to'g'risida\"gi qonuni qachon qabul qilingan?",
+   "options": [
+    "2021-yil 23-sentyabr",
+    "2022-yil 23-sentyabr",
+    "2020-yil 23-sentyabr",
+    "2021-yil 20-sentyabr"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "10.Axloq tushunchasi qanday ma'noni anglatadi?",
+   "options": [
+    "Ma'naviy axloqiyatning rivojlanganlanganlik darajasi",
+    "Ijtimoiy munosabatlarda ham shaxs hatti harakati",
+    "To'g'ri javob yo'q",
+    "Kishining bir biriga oilaga jamiyatga bo'lgan munosabatlarida namoyon bo'ladigan xatti harakatilar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "‘‘Axloqi Muhsiniy ,, asari muallifi kim.",
+   "options": [
+    "Avloniy",
+    "Koshifiy",
+    "Ibn Sino"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog modeli nimalardan iborat?",
+   "options": [
+    "ta’lim oluvchilarning bilimini xolisona baholay olish, talabchanlik va adolatlilik",
+    "ta’lim berish mahorati, ta’lim oluvchilarning bilimini xolisona baholay olish, ilmiy-tadqiqot ish..",
+    "ilmiy-tadqiqot ishlarini olib borish, o’z bilim va mahoratini doimiy ravishda oshirib borish",
+    "o’z bilim va mahoratini doimiy ravishda oshirib borish, ta’lim oluvchilar= bilimini xolisona bah..."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "Noyob qobiliyat",
+    "Shaxsiy qobiliyat",
+    "Perseptiv qobiliyat",
+    "Kommunikativ qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".... – shaxs yoki mutaxassis tomonidan o‘zini ijtimoiy hamda kasbiy jihatdan rivojlantirish, kamolotga erishish yo‘lida maqsadli, izchil, tizimli harakatlarning tashkil etishi",
+   "options": [
+    "o‘z ustida ishlash",
+    "o‘z ozini baholash",
+    "o‘z o‘zini tekshirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Didaktika” so’zining ma’nosi to’g’ri ko’rsatilgan qatorni toping.",
+   "options": [
+    "Yunoncha didaktikos “tarbiyalovchi”.",
+    "Inglizcha, ta’lim beruvchi.",
+    "Yunoncha didaktikos “o’rgatuvchi”, didasko “o’rganuvchi”, ya’ni ta’lim nazariyasi.",
+    "Tarbiya nazariyasi, grekcha “tarbiyalash”."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "​Ta'lim jarayonida qo'llanilib, uning samarasini ta'minlovchi usullar majmui qaysi pedagogik kategoriya hisoblanadi?",
+   "options": [
+    "Ta'lim vositalari",
+    "Ta'lim mazmuni",
+    "Ta'lim metodlari",
+    "Ta'lim natijasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“... – muayyan, aniq maqsad hamda ijtimoiy-tarixiy tajriba asosida yosh avlodni har tomonlama o’stirish, uning ongi, xulq atvori va dunyo-qarashini tarkib toptirish jarayoni” ?",
+   "options": [
+    "Ko’nikma.",
+    "Tarbiya",
+    "Bilim.",
+    "Ta’lim."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kommunikativ qobiliyatning qaysi yo’nalishi shaxsning psixologik xususiyati bo'lib, o'zi sevgan biror inson\nharakatiga, namunasiga, ibratiga amal qilishidir?",
+   "options": [
+    "O'quvchilar ongiga ta’sir etish;",
+    "O'quvchilarni ishontirish;",
+    "Boshqalarga tanqid qilish;",
+    "O'zgalarga taqlid qilish;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "- qo'yilgan maqsadga erishishga yo'naltirilgan pedagog bilan o'quvchilarning tartiblangan o'zaro harakati ..?",
+   "options": [
+    "O'rganish",
+    "O'rgatish",
+    "O'qitish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi paradigma yunoncha \" Sirli\" \"yashirin\" ma'nolarini bildiradi ?",
+   "options": [
+    "Fenomenologik paradigma",
+    "Ilmiy - texnik paradigma",
+    "Bixevioristik paradigma",
+    "Ezoterik paradigma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Savol. Moslashtiring\n1.Optimist\n2.Pessimist",
+   "options": [
+    "Har narsadan xulosa oladigan inson",
+    "1B 2A",
+    "Voqealarning ijobiy tomonini ko‘radigan inson\nVariantlar\nA) 1A 2B\nB) 1C 2B\nC) 1A 2C",
+    "Tushkunlikka moyil inson"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "21.negizda o'quv va tarbiya jarayoning natijalarini aniq bashorat qilgan holda uni loyihalashtirish va yuqori samaradorlikka erishishning kafolati yotadi. Nuqtalar o'rniga mos so'z qo'ying",
+   "options": [
+    "Talim metodlaring",
+    "Pedagogik texnologiya",
+    "Talim usulining",
+    "Metodning"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta‘lim mazmuni deganda nimani tushunasiz?",
+   "options": [
+    "Davlat Ta‘lim Standartlari",
+    "O‘quv rejasi va dasturlar, darsliklar",
+    "O‘quv qo‘llanma va tavsiyanomalar",
+    "Yuqoridagilarning barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik texnologiyaning bugungi kundagi ahamiyati nimada?",
+   "options": [
+    "ta’limning baholash shkalasida",
+    "sohadagi nazariy va amaliy izlanishlarni birlashtirish doirasidagifaoliyatda",
+    "pedagogikada monitoringda",
+    "o’quv jarayonini uzluksizligida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim va tarbiyaviy faoliyatda yuqori darajaga erishishi va doimiy takomillashtirib birish imkoniyatlarini ta'minlovchi faoliyat bo'lib, har doim o'qituvchi fazilatlarida namoyon bo'lishi ... ?",
+   "options": [
+    "Ta'limning ana'naviy shakli",
+    "Pedagogik mahorat",
+    "Instarktiv mahorat",
+    "Illiyuziv metod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Yangi O'zbekistonning taraqqiyot strategiyasi\" 7 -ustuvor yo\"nalishi belgilang.",
+   "options": [
+    "Mamlakatimiz xavfsizligi va mudofaa salohiyatini kuchaytirish, ochiq pragmatik faol tashqi siyosat",
+    "Mamlakatda qonun ustuvorligi, adolatli ijdimoiy, demokratik davlat barpo etish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi metod, maktab o'qituvchilari va o'quvchilar jamoasi bn, ota - ona va keng jamoatchilik bilan yakka va guruhli tartibda ish olib boriladi ?",
+   "options": [
+    "Monitoring metodi",
+    "Test anketa metodi",
+    "Suhbat metodi",
+    "Kuzatish metodi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "– pedagog va talaba, ota-ona, hamkasblar yoki\nrahbariyat o‘rtasida pedagogik jarayonda yuzaga kelgan manfaatlar to‘qnashuvi, o‘zaro qarama-qarshilik",
+   "options": [
+    "Pedagogik burch",
+    "Pedagogik muloqot",
+    "Pedagogik nizo",
+    "Pedagogik odob"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muayyan holatni o‘rganib, yangi g‘oya yoki yechim ishlab chiqish orqali faoliyat olib borish.",
+   "options": [
+    "Colliqua",
+    "Hamkorlikda o‘qitish",
+    "Debrifing",
+    "Kashfiyot (Tadqiqotchilik)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "-egallangan bilim , ko'nikma va malakalarni kundalik va kasbiy faoliyatda qo'llay olish loyaqati.",
+   "options": [
+    "Ko'nikma",
+    "Malaka",
+    "Kompetensiya",
+    "Shakl"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushinskiyning qaysi asari bir yilda ikki marta nashr qilingan?",
+   "options": [
+    "«Ona tili kitobi»",
+    "«Muallimlar uchun qo'llanma»",
+    "«Kishi tarbiya asoschisi sifatida»"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Óqituvchi maktab faoliyatida óquvchining ota-onasi bilan tortishib qoldi. Mana shu vaziyatda pedagog qanday hodisaga duch keldi.",
+   "options": [
+    "Pedagogik empatiya",
+    "Pedagogik nizo",
+    "Pedagogik muammo",
+    "Pedagogik refleksiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimning fikriga ko'ra o'qituvchi muloqoti hurmat va talabchanlikka asoslangan munosabat shaklida bo'lishi lozim.",
+   "options": [
+    "Leontov",
+    "Makarenko",
+    "Suxomlinskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "[5/10] Darsga psixologik tayyorgarlik.O'zlashtirish darajasi.Hayotiy tajribalarga egaliklari.Hamkorlik qilishga moyilliklari.Talablarga bo'ysininsh xoxishiga egaliklari.O'quvchilarning darsga nibatan ma'sulyatli yondashishlari,burchni anglay olishi ..qanday omil",
+   "options": [
+    "Ikkilamchi omil",
+    "Asosiy omil",
+    "Interfaol suhbatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika fanlari tizimi to‘g‘ri ko'rsatilgan qatorni ko'rsating.",
+   "options": [
+    "Tibbiyot pedagogikasi, harbiy pedagogika, rahbarlik, mehnat pedagogikasi.",
+    "Oila, kasb, qiyosiy, xalq , ijtimoiy pedagogika.",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 2
+  }
+ ]
+}

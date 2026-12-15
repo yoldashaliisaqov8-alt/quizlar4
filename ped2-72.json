@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 72-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Korreksion pedagogika nima bilan shug‘ullanadi?",
+   "options": [
+    "Bolalarni matematika bo‘yicha rivojlantirish",
+    "Falsafiy qarashlarni shakllantirish",
+    "Madaniyatshunoslikni o‘rgatish",
+    "Rivojlanishi cheklangan bolalarni o‘qitish va tarbiyalash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "Nazorat",
+    "Formativ",
+    "Diagnostik",
+    "Summativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Loyiha tizimini kim tomonidan ishlab chiqqan?",
+   "options": [
+    "U.Kilpatrik",
+    "E.Parkxers",
+    "L.Tramk",
+    "B.Lankaster"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umumiy o‘rta ta’limning malaka talablari nechta qismdan iborat?",
+   "options": [
+    "5 ta",
+    "3 ta",
+    "6 ta",
+    "4 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Favqulodda vaziyatlarda , pedagogik nizolar yuzaga kelganda oqilona qaror qabul qilish, to'g'ri harakatlanish malakasiga egalik qaysi kompetentlik asosini tashkil etadi?",
+   "options": [
+    "Ektremal kompetentlik",
+    "Shaxsiy kompetentlik",
+    "Texnologik kompetentlik",
+    "Kommunikativ kompetentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vatanparvarlik va baynalmilalik qaysi tarbiya turii",
+   "options": [
+    "Huquqiy tarbiya",
+    "Iqtisodiy tarbiya",
+    "Fuqarolik tarbiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talim tarbiya berishning suhbat metodiga asos solgan faylasuf.",
+   "options": [
+    "Platon",
+    "Sitseron",
+    "Suqrot",
+    "Demosfen"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Autogen trenirovka\"nima?",
+   "options": [
+    "O'qituvchilarning o'quvchilar yordamida qiyinchiliklarni bartaraf qilishi",
+    "O'qituvchi o'z o'ziga ta'sir o'tkazib kasbiy faoliyatda duch keladigan qiyinchiliklarni yengishi",
+    "O'qituvchilarning bir jamoada ishlab kamchiliklarini bartaraf qilinishi",
+    "O'qituvchiga boshqa shaxs taʼsir etib turgan holda qiyinchiliklarni yengish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ". Moslashtiring\n1. Tembr 2. Artikulyatsiya A) Aniq talaffuz qilish B) Tovushning tovlanishini ifodalovchi xususiyat C) Nutq vazni",
+   "options": [
+    "1.a 2.b",
+    "1.b 2.a",
+    "1.a 2.c",
+    "1.c 2.a"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktikaning predmeti -....",
+   "options": [
+    "O'sib kelayotgan avlodga ijtimoiy tajribalarni, milliy va umuminsoniy madaniyatni tarkib ...",
+    "Predmeti sifatida o'rgatish (o'qituvchi faoliyati) va o'rganish (o'quvchilarning bilish faoliyati)..",
+    "Milliy va umuminsoniy madaniyatni tarkib toptirishga yo'naltirilgan faoliyatning asosiy turi ...",
+    "Sifatida o'rgatish (o'qituvchi faoliyati) va o'rganish (o'quvchilarning bilish faoliyati),...."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nechinchi yilda Amerika talim strategiyasi qabul qilingan",
+   "options": [
+    "1999 yil",
+    "2000 yil",
+    "2001-yilda",
+    "2002-yida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "34. PISAda o'qish savodxonligi testlarining asosiy yo'nalishi",
+   "options": [
+    "D) Qisqartirish",
+    "C) Ijodiy yozish",
+    "B) Tushunish, tahlil qilish, baholash",
+    "A) Matnni yodlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Moslashtiring\nA)o'rgatish\nB)o'rganish C)o'qitish",
+   "options": [
+    "1-b, 2-a, 3-c",
+    "1-a, 2-b,3-c",
+    "1-c, 2-a, 3-b",
+    "1-a, 2-c, 3-b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Isnonning ijodiy faoliyati jarayonida erishadigan qobiliyatlari rivojlanish bosqichlarini to'g'ri belgilang.",
+   "options": [
+    "Iqtidor, Iste'dod, Daholik",
+    "Ijodkorlik, Qobiliyat, Ong",
+    "Intellekt, Farosat, Faxm",
+    "Qobiliyat, Zehn, Tala'nt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Voiz olimning о 'zi avvalo halol ish kо‘ruvchi\nbo'lishini, uning nasihatidan chiqmaslikni” ta’kidlagan\nalloma kim?",
+   "options": [
+    "A.Navoiy",
+    "Shayx Sa’diy",
+    "A. Jomiy",
+    "Lutfiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik tajriba deb nimaga aytiladi?",
+   "options": [
+    "Ôz fikrini nutq yordamida mantiqiy obrazli aniq ifoda etish",
+    "Kasbiy faoliyatni tashkil etish jarayonida ôzlashtirilgan ,ortirilgan bilim,kónikma malakalar",
+    "Pedagogning talim tarbiya jarayonida til vositalaridan foydalanishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "27. PISA testlarida o'quvchilarning nechta kompetensiyasi o'lchanadi?",
+   "options": [
+    "A) 2 ta",
+    "B) 3 ta",
+    "C) 4 ta",
+    "D) 5 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "22.Ta'lim jarayoni nimalardan iborat?",
+   "options": [
+    "maqsad, xato tuzatish",
+    "xato tuzatish, baxolash",
+    "maqsad, nazorat, natija, ta'lim metodlarini baxolash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik takt deganda nimani tushimasiz",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Sotsologiya",
+    "Psexalogiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jismoniy yoki ruhiy rivojlanishida nuqsoni bo'lgan bolalarni tarbiyalash va o'qitish bilan bog'liq muammolarni o'rganadi?",
+   "options": [
+    "Korrektsion (maxsus) pedagogika",
+    "Oila pedagogikasi",
+    "Qiyosiy psixologiya",
+    "Umumiy psixologiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "4 - 8 sinf o'quvchilarining tabiiy, ilmiy yo'nalishlaridagi fanlardan savodxonligini baholash ?",
+   "options": [
+    "PRILS",
+    "PISA",
+    "TIMSS",
+    "TALIS"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mirzo Ulug‘bek \"Ulug‘bek \"deb atalishiga kim sababchi bo‘lgan",
+   "options": [
+    "Otasi",
+    "Ustozlari",
+    "Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Blum taksonomiyasida ta’lim maqsadlarining asosiy tushunchalari nechta?",
+   "options": [
+    "5 ta",
+    "8 ta",
+    "7 ta",
+    "6 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agarki dunyo imoratlarini ichida maktab bòlsa kasblarning ichida eng uluģi òqitivchilikdir ... fikir kimga tegishli",
+   "options": [
+    "A Navoi",
+    "Ushiniski",
+    "I Karimov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi metod nomi fransuzcha \"5 qator\" degan ma'noni anglatadi ?",
+   "options": [
+    "Kokografiya",
+    "Sinkveyn",
+    "Case study",
+    "Brainstorm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "9.Empatiya deganda nimani tushunasiz?",
+   "options": [
+    "Xotira obrazlarini solishtirish",
+    "Kishining ta’lim beraolish qobiliyatidir",
+    "Boshqa odamlarning psixik holatlarini tushunish va ularga hamdardlik qilish",
+    "O’qituvchining o’z ishini rejalashtiraolishidir."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik mahorat nima",
+   "options": [
+    "Tabiiy bioluk vazifasi",
+    "Ta'lim tarbuya berish sanati",
+    "Viziolok"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim mazmunini belgilab beruvchi eng asosiy meyoriy hujjat davlat ta'lim standartiga qaysilar kiradi?",
+   "options": [
+    "Ôquv reja,malaka talablari umumiy tarkibiy qismi",
+    "Ôquv reja,óquv dastur",
+    "Óquv reja ,ôquv dastur,malaka talablari umumiy tarkibiy qismi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’limning aniq va o‘lchanadigan natijalarini, shuningdek ushbu natijalarga erishishda aniq muddatlar uchun vazifalarni aniqlash va ularni rejalarda shakllantirish.\n\"O‘quv jarayonini rejalashtirish\" kompetensiyasining qaysi bo‘limiga kiradi?",
+   "options": [
+    "zarur ko‘nikmalar",
+    "boshqa tavsiflar",
+    "zarur bilimlar",
+    "mehnat harakatlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Indived so'zining ma nosi nima",
+   "options": [
+    "‘‘idivedium‘‘ so'zidan olingan tobelik degan ma'noni anglatadi.",
+    "‘‘ldivedium‘‘ so'zidan olingan. bolinmas ,alohida shaxs,yagona.",
+    "‘‘Idivetus‘‘ so'zidan olingan."
+   ],
+   "answer": 1
+  }
+ ]
+}

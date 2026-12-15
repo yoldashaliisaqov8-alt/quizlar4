@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 16-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kimyo fani o'qituvchisi labaratoriya darsida o'quvchilarga olgan bilimlarini 𝐚𝐦𝐚𝐥𝐢𝐲𝐨𝐭𝐝𝐚 𝐪𝐨'𝐥𝐥𝐚𝐬𝐡 imkoniyatini berdi.Bunda pedagog ta'limning qaysi tamoyilidan foydalangan?",
+   "options": [
+    "Ta'limning tizimliligi, izchilligi tamoyili",
+    "Ta'limning ilmiylik tamoyili",
+    "Ta'lim va tarbiya uyg'unligi tamoyili",
+    "Ta'limning bilim, ko'nikma malakalarni amaliyotda qo'llay olish kompitensiyasi tamoyili"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "8. PIRLS tadqiqoti asosan qaysi konikmaga etibor beradi?",
+   "options": [
+    "A) Oqish va matrni tushunish",
+    "C) Matematika",
+    "B) Yozish malakasi",
+    "D) Tabiy fan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oʻquv dasturining qaysi boʻlimida fanning asosiy mazmuni oʻrganiladigan nazariy va amaliy materiallar hamda hosil qilinadigan koʻnikma va malakalar majmui aks etadi?",
+   "options": [
+    "Uchinchisi boʻlimida",
+    "Kirish va xulosa qismida",
+    "Ikkinchi boʻlimida",
+    "Birinchi boʻlimida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Talim tarbiya jarayonida ikkita ruhiy harakatning oʻzaro bogʻliqlikdagi rivojlanish qonuni",
+   "options": [
+    "intensiv qonuni",
+    "mashq",
+    "O'zaro bog'liqlik qonuni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshqaruvning nechta funksiyasi mavjud?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’qituvchi dars davomida o’quvchilarga o’tilgan mavzular yuzasidan savollar berdi. So’ng\no’quvchilar olgan bilimlarni qo’llash maqsadida kichik guruhlarda amaliy topshiriq bajardilar. Dars\nyakunida o’rganilgan mavzu yuzasidan o’z xulosalarini taqdimot qildilar",
+   "options": [
+    "O'rganganlarni takrorlash va mustahkamlash darsi",
+    "yabgi bilimlarni bayon qilish darsi",
+    "aralash dars",
+    "yakunlovchi dars"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "20.2017 yil. 30.09. P. Q.- 3305- sonli qarori asosida qaysi vazirlik tashkil etilgan?",
+   "options": [
+    "Moliya vazirligi",
+    "Xalq ta'limi",
+    "Maktabgacha taʼlim vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O`qituvchi o`quvchini xotirasini kuchaytirish,bilim va ko`nikmasini oshirishga e'tibor qaratdi. O\"qituvchi ta'limning qaysi qoidasini (Tamoil) bajardi ?",
+   "options": [
+    "Ta’limda bilim ko‘nikma va malakalarni puxta va mustahkam o‘zlashtirish qoidasi",
+    "Ta’limning o‘quvchilarga mos bo‘lish qoidasi",
+    "Ta’limda ko‘rsatmalilik qoidasi",
+    "Ta’limning tushunarliligi qoidasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "9 A sinfdagi Sitora ismli qizning shaxsiy muallifligida juda ajoyib she'rlari dars davomida sinfdoshlari tomonidan o'qildi.Buni tinglagan sinf rahbari uning she'rlarini matbuotga yubordi.Bunda o'qituvchida qaysi qobilyat ustun?",
+   "options": [
+    "Didaktik qobiliyat",
+    "Kommunikativ qobiliyat",
+    "Bilish qobiliyati",
+    "Voqealarni oldindan ko'ra olish qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tahlil turi",
+   "options": [
+    "Pedagogik tahlil",
+    "Psixologik tahlil",
+    "Metodologik tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".... – bu o‘quvchilar o‘qishda duch keladigan qiyinchiliklarni ko‘rishga imkon beruvchi usul",
+   "options": [
+    "Baholash",
+    "Kuzatuv",
+    "Natija",
+    "Test"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Test savoli\nNutqning sofligini buzadigan unsurlar qaysi?",
+   "options": [
+    "Jargon, varvarizm, vulgarizm, konselyarizm",
+    "Jargon, varvarizm, konselyarizm, maqollar",
+    "Jargon, hikmatli so‘zlar, varvarizm, vulgarizm",
+    "Hikmatli so‘zlar, varvarizm, konselyarizm, maqollar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktikaning asosiy kategoryalari topg‘ri ko'rsatilgan qatorni aniqlang",
+   "options": [
+    "Malaka",
+    "Ko'nikma",
+    "Bilim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tizimli va izchil amaliyotda yuzaga chiqadigan, oldindan loyihalashtirilgan tarbiya jarayoniga nima deyiladi",
+   "options": [
+    "Tarbiya texnologiyasi",
+    "Ta'lim texnologiyasi",
+    "Tarbiya turlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ko'nikma deb nimaga aytiladi?",
+   "options": [
+    "O'qivchilarni o'zlashtirgan bilimlarini amalda qo'llash usullarini egallashlariga aytiladi",
+    "O'quvchilarni g talim ishining muayyam tartiblariga odatlanishiga aytiladi.",
+    "O'qivchilarning o'quv sharoitlariga ko'nikib ketish usullariga aytiladi.",
+    "O'qivchilar ta'lim jarayonida o'zlashtirgan bilimlarga aytiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "14.Ixtiro qilmoq, umumlashtirish, birlashtirish, rejalashtirish, ishlab chiqmoq, tizimlashtirmok, birlashtirmoq, tuzmoq, yaratmoq, loyihalashtirmoq qaysi tushunchaga kiradi?",
+   "options": [
+    "qo’llash",
+    "sintez",
+    "baholash",
+    "tushunish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’lim oluvchilarning nutq madaniyati va mantiqiy tafakkurini taraqqiy ettirish, ularning bilish imkoniyatlari bilan bog‘liq usul qanday usul deyiladi?",
+   "options": [
+    "Og‘zaki mashq",
+    "Individual mashq",
+    "O‘yin mashqi",
+    "Yozma mashq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadim zamonlardan mavjud bo„lgan o„qitishning eng qadimgi shakli – bu",
+   "options": [
+    "Ma’ruza-seminar",
+    "Individual",
+    "Sinf-dars",
+    "Laboratoriya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "...... – bu o‘quvchilar bilimlari, malakalari, ko‘nikmalari va kompetentliklarining boshlang‘ich darajasini aniqlash.",
+   "options": [
+    "Ta’lim jarayonida diagnostika",
+    "Kuzatuv",
+    "Diagnostikaning asosiy vositasi",
+    "Loyiha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "IX asrlard Quronni yodlagan kishi qanday atalgan",
+   "options": [
+    "Qori",
+    "So‘fi",
+    "Mulla"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi atama yunoncha \" O'rgatuvchi\" , \"O'rganuvchi\" degan ma'nolarni anglatadi ?",
+   "options": [
+    "Pedagogika",
+    "Didaktika",
+    "Refleksiya",
+    "Kompitensiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tarbiya jarayonining mazmuni, tarbiya turlari, shakl, metod, vosita va usullari uni tashkil etish masalalarini o'rganuvchi jarayon ?",
+   "options": [
+    "Tarbiya nazariyasi",
+    "Didaktika",
+    "Tarbiya metodi",
+    "Ta'lim menejmenti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "QAYSI JAVOB TO'G'RI?",
+   "options": [
+    "AMALIY METOD",
+    "LABARATORIYA",
+    "DIDAKTIK O'YIN",
+    "MASHQ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "3.O'quvchilarning bilish faoliyatni baholashning maqsadi nima",
+   "options": [
+    "Ko'nikma va malakni aniqlash",
+    "O'quvchilarni mehnatga tayyorlash",
+    "Kamchiliklarni aniqlash umumiy rivojlantirishni ta'minlash",
+    "Ota onalar faoliyatini muvofiqlashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O\"qituvchining darsga tayyorgarlik bosqichlarini moslashtiring.\n1 Tashxislash 2 Bashoratlash, 3 Loyihalashtirish 4 Rejalashtirish",
+   "options": [
+    "3 4",
+    "1 3 4",
+    "1 2 3",
+    "1 2 3 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya biz uch yo hayot yo mamot yo halokat yo sadat yo falokatdir kimning fikri",
+   "options": [
+    "Avloniy",
+    "Fitrat",
+    "Chòlpon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "....... aniq maqsadga va ijtimoiy ģoyaga asoskangan va óquvchilarda ma'naviy - axloqiy sifatlarni shakllantirishga yônaltirilgan pedagogik faoliyatning tashkiliy-texnik jihatdan uyushtirilishi. Nuqtalar órnini tóldiring",
+   "options": [
+    "Tarbiya jarayonini texnologiyalashtirish",
+    "Tarbiya texnologiyalarining mohiyati",
+    "Ilmiy konsepsiyaga kóra"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-onaning farzand oldidagi burchlari qaysi javobda to'g'ri ko'rsatilgan",
+   "options": [
+    "Yaxshi nom qo‘yish, uyli-joyli qilish, kiyintirish",
+    "Kasb-hunarli qilish, savodini chiqarish, kiyintirish va boqish",
+    "Yaxshi nom qo‘yish, yaxshi muallim qo‘liga topshirish, savodini chiqarish",
+    "Boshini ikki va uyli-joyli qilish, kiyintirish, ovqatlantirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XX asr boshlarida qaysi ma'rifatparvarlar ona tilimiz muhofazasi va rivoji, sofligi, nafosati, nafis nutq sezgi haqida jiddiy qarashlarni ilgari surgan ?",
+   "options": [
+    "Behbudiy, Avloniy, Fitrat, Zohiriy",
+    "A.Cho'lpon, Avloniy, Gaspiralibiy, Hamza"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "EGRA va EGMA bu .......",
+   "options": [
+    "o‘quvchilarning o‘qish, matematika va tabiiy yo‘nalishdagi fanlardan savodxonlik darajasini baholash",
+    "boshlang‘ich o‘quvchilarining matnni o‘qish va tushunish darajasini baholash;",
+    "boshlang‘ich sinflarda o‘qish hamda matematika bo‘yicha ko‘nikmalariga baho beradi.",
+    "4- va 8-sinf o‘quvchilarining tabiiy-ilmiy yo‘nalishdagi fanlardan savodxonligini baholash"
+   ],
+   "answer": 2
+  }
+ ]
+}

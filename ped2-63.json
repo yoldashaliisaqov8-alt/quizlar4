@@ -1,0 +1,294 @@
+{
+ "title": "Pedagogika 2 · 63-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "..... – bu o‘quvchilar birgalikda, o‘zlarining mustaqil harakatlari bilan u yoki bu muammoni hal etishga urinadigan, natijada ijodiy mahsul yaratilishi mumkin bo‘ladigan o‘qitish usuli.",
+   "options": [
+    "Loyiha",
+    "Loyihalash usuli",
+    "Keys-stadi",
+    "Zamonaviy ta'lkmda eng muhim yondashuv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Individual kompetentlikni koʻrsating",
+   "options": [
+    "Qo'shimcha faoliyatni hamkorlikda yaratish",
+    "O'z-o'zini boshqarish kasbiy rivojlanish va yangiliklar yaratish",
+    "Kasbiy faoliyatni yuqori darajada tashkil etish",
+    "O'z-o'zini rivojlantirish va o'z-o'zini namoyon qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "--shaxsning muayyan faoliyatni tashkil eta olish qobiliyati",
+   "options": [
+    "Malaka",
+    "Mahorat",
+    "Ko‘nikma",
+    "Bilim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan zaruriy bilim?",
+   "options": [
+    "Faoliyatni rejalashtirish uchun AKT",
+    "AKT texnologiyalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "6.Interaktiv metodning lug‘aviy ma'nosi?",
+   "options": [
+    "«Inter» - hamkor, «act» - texnologiya.",
+    "Inter- nofaol, faol-harakat",
+    "«Inter» - hamkor, «act» - harakat",
+    "«Inter» - metod, «act» - harakat."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat tarbiyasi shakllantirishda qaysi mehnat eng maquli sanaladi",
+   "options": [
+    "Amaliy va namuna metodi",
+    "Koʻrgazmali metod",
+    "Jazo metodi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Иитроверт шахсларга хос хислатли инсонлар?",
+   "options": [
+    "Жанжалкаш, маҳмадона кишилар.",
+    "Ўз- ўзини назорат қилишга, ички хавотирга мойил кишилар",
+    "Хушмуомалали, кувноқ, доимо хушчақчақ инсонлар",
+    "Баджахл, менсимайдиган"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kompetensiya ..",
+   "options": [
+    "Bolaning bilim ko‘nikma malaka va qadriyatlari majmuidir",
+    "Mulpqot vositalaridan turli vaziyatlarda foydalana bilish ko‘nikmasi",
+    "Meyorlariga rioya qilgan holda o‘zini tuta olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tushgan testlardan: Biologiya o'qituvchisi dars vaqtida o'quvchilarni maktab issiqxonasiga olib chiqib,mavzu bo'yicha topshiriq berdi. Oʻquvchilar topshiriqni bajarish jarayonida yangi bilimlarni egalladilar. Oʻqituvchi tomonidan qanday usul qo'llandi.",
+   "options": [
+    "Namoyish",
+    "Tushuntirish",
+    "ma'ruza",
+    "Amaliy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– pedagogik madaniyatning tarkibiy\nelementlaridan biri bo‘lib, u pedagog tomonidan ta’lim jarayoni ishtirokchilarining ichki kechinmalari, his-tuyg‘ulari, o‘y-fikrlarini tushuna olishi, ular bilan samarali muloqotni tashkil etishini bildiradi",
+   "options": [
+    "His etish qobiliyati",
+    "His etish madaniyati",
+    "His etish texnikasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat tarbiyasini tashkil etishning pedagogik shart-sharoitlariga quyidagilardan qaysi\nbiri kiradi",
+   "options": [
+    "Ta’lim muasasasidagi an’analar",
+    "Ta’lim muasasasining moddiy bazasi",
+    "Tumanlardagi ishlab chiqarish sharoitar",
+    "Ijtimoiy ahamiyatli mehnatning o‘quvchilarning qiziqishlari bilan birga qo‘shib olib borilishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "............Pedagogik hodisa va dalillarni\ntekshirish maqsadida ta’lim muassasalari faoliyati mazmunini yorituvchi ma’ lumotlarni tekshirish maqsadga muvofiqdir. Quyida qaysi metod ta'rifi berilgan",
+   "options": [
+    "suhbat",
+    "Anketa",
+    "Tajriba",
+    "Ta'lim muassasi hujjatlarini tahlil qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik qobiliyatlarning tayanch xususiyatiga nima kiradi?",
+   "options": [
+    "Hozirjavoblik",
+    "Kuzatuvchanlik",
+    "Ijodiy tassavvur qilish",
+    "Mimika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik muloqot uslublari nechta ?",
+   "options": [
+    "2 -ta",
+    "3 -ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qituvchi o‘quv kursining mavzularini tartibsiz emas, balki modulli tizim asosida bir-biriga zamin yaratadigan va yagona maqsadga xizmat qiladigan qilib joylashtirdi. Bu qaysi tamoyilga kiradi?",
+   "options": [
+    "Haqqoniylik",
+    "Predmetlilik",
+    "Tizimlilik",
+    "Aniqlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "14.Pedagogik texnologiyada axborot texnologiyalarni o’rni qanday?",
+   "options": [
+    "o’zaro ta’sirlarda",
+    "pedagogikada monitoringda",
+    "boshqarish imkoniyati tug’iladi va u o’qituvchining yaqin ko’makdoshiga aylanadi",
+    "ijodiy yondashuvda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshlang'ich sinflarda o'qish hamda Matematika ko'nikmalariga baho beradiga xalqaro baholash dasturini belgilang",
+   "options": [
+    "TALIS",
+    "TIMSS",
+    "EGRA va EGMA",
+    "PIRLS"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning asosiy kategoriyalariga qaysilar kiradi?",
+   "options": [
+    "Shaxs tomonidan g'o'zallikning idrok etilishi, uni yaratishga indivisible, shuningdek, estetik...",
+    "Shaxs, tarbiya, ta'lim bilim, ko'nikma, malaka, kompetensiya, ma'lumot, shakllantirish, rivojlanish",
+    "Shaxs rivojlanishi jarayonining dialektik xususiyatlari, muayyan pedagogik g'oya, qarash hamda...",
+    "Shaxsda ma'naviy-axloqiy, ruhiy-intellektual, hissiy-irodaviy sifatlarni tarkib toptirish uchun..."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Ta'lim to'g'risidagi qonunning\" yangi tahriri qachon qabul qilingan?",
+   "options": [
+    "2020 - yil 23 sentabr",
+    "1997 - yil 29 -avgust"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bola organizimini rivojlantiruvci o‘yin ....",
+   "options": [
+    "Harakatli o‘yin",
+    "Voqeaband o‘yin",
+    "Milliy o‘yin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "…..--бу ўзига хос қоидалар ва тузилишга эга бўлган ижтимоий гуруҳ. Ўқитувчи ўқувчиларнинг самарали ҳамкорлигига эришиш ва энг яхши таълим натижаларига эришиш учун уларни бошқариш мақсадида гуруҳ жараёнларини билиши керак",
+   "options": [
+    "dars",
+    "maktab",
+    "sinf"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsning o'zi-o'zini tahlil qilish orqali o'ziga baho berish nima deyiladi",
+   "options": [
+    "O'z-o'zini baholash",
+    "O'z-o'zini rivojlantirish",
+    "O'z-O'zini tahlil qilish",
+    "O'z-o'zini nazorat qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "PT ta’lim maqsadini aniqlang.",
+   "options": [
+    "Mavzu bo’yicha umumiy belgilashda taqozo etadi",
+    "Rivojlantiruvchi va shakllantiruvchi",
+    "Mikro maqsadlarga aylantirish",
+    "Mavzu bo’yicha tashhislanuvchan tarzda o’rnatishni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "savoli yuqorida",
+   "options": [
+    "1-b, 2-d",
+    "1-d, 2-a",
+    "1-a, 2-c"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nutqida nuqsoni bo'lgan 5-7 yoshli bolalar bilan6 oy davomida olib borilgan korreksion-pedagogik faoliyatdan so'ng bola kim tomonidan tekshirilishi kerak?",
+   "options": [
+    "Tashkilot hamshirasi, tarbiyachi",
+    "Tibbiy birlashmasi logopedi",
+    "Ota-onalar tomonidan",
+    "Tashkilot direktori va metodist"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedogogning shaxs va mutaxassis sifatida muayyan xulq-atvor,odob, muomala,xatti-xarakat, ko'nikma malakalarni o'zlashtirish darajasi nima deyiladi?",
+   "options": [
+    "1,3,4,5,7",
+    "1,2,3,5,6",
+    "2,3,4,5,7",
+    "1,2,3,4,5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Javobini toping.",
+   "options": [
+    "Talab ;",
+    "Istiqbol;",
+    "Jamoatchilik fikri;",
+    "Rag‘batlantirish va jazolash;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Paradigma nima?",
+   "options": [
+    "Aniq vaqt doirasida ilmiy jamoatchilikka muammolarni aniqlash va ularni hal etish modeli sifatida...",
+    "Milliy va umuminsoniy madaniyatni tarkib toptirishga yo'naltirilgan faoliyatning asosiy turi ...",
+    "Predmeti sifatida o'rgatish (o'qituvchi faoliyati) va o'rganish (o'quvchilarning bilish faoliyati)..",
+    "Hamma javoblar to'g'ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– shaxsning o‘zida kasbiy tajriba,\nmalaka va mahoratni takomillashtirish yo‘lida aniq maqsad va puxta o‘ylangan vazifalar asosida mustaqil ravishda amaliy harakatlarni tashkil etishi",
+   "options": [
+    "O‘z-o‘zini rivojlantirish",
+    "O‘z o‘zini tahlil qilish",
+    "O‘z o‘zini baholash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "SAVOLI YUQORIDA",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 0
+  }
+ ]
+}

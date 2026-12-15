@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 44-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kim mudarrislaming axloqli ekanligini birinchi belgisi, uning suxandonligida deb biladi va “Hamma qobiliyatlardan eng yaxshisi nutq\nqobiliyatidir” deydi.",
+   "options": [
+    "Qoshg'ariy",
+    "Yassaviy",
+    "Navoiy",
+    "Kaykovus"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "4.Respublika umumiy o'rta ta'lim maktablarida ta'lim necha tilda olib boriladi?",
+   "options": [
+    "3",
+    "10",
+    "5",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktika nimani o'rganadi",
+   "options": [
+    "Odob qoidalarini",
+    "O'qitish jaroyoninig umumiy qoidalari",
+    "Tarbiya jaroyoninig qoidalari",
+    "Bilish faoliyatini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "An’anaviy ravishda qo‘laniladigan ta’lim vositalariga",
+   "options": [
+    "axborot; aralash(kombinatsion); trenajyor; bilimlarni nazorat qilish vositalari; audiovizual",
+    "o‘quv kinofilmlari; diafilmlar; kompyuterlar; magnitofon tasmalari; radioeshittirish; teleko‘rsatuvl",
+    "darslik, rasmlar, jadvallar, nutq, o‘quv-ustaxonasi jihozlari, laboratoriyalar, axborot vositalari",
+    "ta’limiy, tarbiyaviy va rivojlantiruvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarbiya \"Pedagogiya\" yani bola tarbiyasining fani dwmakdir qaysi pedagog fikri.",
+   "options": [
+    "Farobiy",
+    "A.Navoiy",
+    "Ibn Sino",
+    "A.Avloniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ". Инсон қобилиятига тўгри тавсиф берилган жавоб?",
+   "options": [
+    ". Қобилият - ўқитувчи ўз педагогик фаолиятини мукаммал режалаштира олиши демакдир",
+    ". Қобилият - ўқитувчининг педагогик фаолияти жараёнида пайдо бўладиган маҳоратидир.",
+    "Қобилият - шахснинг лаёқати, индивидуал психик сифатлар йигиндисидир.",
+    "Қобилият - одамларнинг юксак психик ҳолатини тушуниш ва касбий жараёнда муваффақиятларга эришиши."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quydagilardan qaysi biri lotincha\"experimentum–sinov,sinash,tajriba \"degan manoni bildiradi?",
+   "options": [
+    "Pedagogik tajriba metodi",
+    "Intervyu metodi",
+    "Pedagogik kuzatish metodi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchilar faoliyatida pedagogik tajribani hosil qilish qanday jarayonlarda vujudga keladi?\n1) Mustaqil o'qib o'rganish\n2) O'zaro tajriba almashish 3) Hamkorlikda ped tajribalarni olib borish 4) Ilmiy anjumanlarda ishtirok etish",
+   "options": [
+    "1 2",
+    "1 2 3 4",
+    "1 3 4",
+    "1 2 3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuqori malakali mutaxasislarni tayyorlaydi va ulardan foydalaniladi bu tarif kadrlar tayyorlash dasturini qaysi qismi",
+   "options": [
+    "Uzliksiz ta'lim",
+    "Fan",
+    "Davlat va jamiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar kishi qancha оliy nasab va asl bo’lsayu, ammо хunari bo’lmasa , u хalоyiqning izzatidan nоumid bo’lur- bu ibоrani muallifi kim",
+   "options": [
+    "Abu Nasr Farоbiy",
+    "Qayqоvus",
+    "Abu Rayхоn Bеruniy",
+    "Yusuf хоs Хоjib"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Boshlang'ich sinflarda 4 -sinf o'quvchilarining matnni o'qishi va tushunishi darajasini baholash ?",
+   "options": [
+    "PIRLS",
+    "TALIS",
+    "PISA",
+    "TIMSS"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Umumiy o`rta, o`rta maxsus va kasb-hunar ta`limi tizimini tubdan takomillashtirish chora-tadbirlari to`g`risida»gi PF-5313-son Farmoni qachon qabul qilindi?",
+   "options": [
+    "2018-yil 30-yanvar",
+    "2019-yil 25-yanvar",
+    "2018-yil 25-yanvar",
+    "2019-yil 24-yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4- va 8-sinf o‘quvchilarining tabiiy-ilmiy yo‘nalishdagi fanlardan savodxonligini baholash;",
+   "options": [
+    "PISA",
+    "TIMSS",
+    "TALIS",
+    "PIRLS"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog xodimlarning majburiyatlari \"Ta'lim to'g'risida\"gi qonunning nechanchi moddasida aks etgan?",
+   "options": [
+    "46-modda",
+    "47-modda",
+    "44-modda",
+    "45-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Y.A.Komenskiy qaysi tamoyilni didaktikaning\n“oltin qoidasi” deb atagan.",
+   "options": [
+    "Ta’limda ko‘rsatmalilik tamoyili",
+    "Ta’limda onglilik, faollik va mustaqillik tamoyili",
+    "Ta’limning o‘quvchilarga mos bo‘lish tamoyili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik nizo subektlariga kórsatiladigan pedagogik-psixologik yordam turlari qaysilar?",
+   "options": [
+    "Maslahat berish,tashxislash,axborotli yordam kôrsatish,amaliy treninglar uyushtirish",
+    "Maslahat berish,tashxislash",
+    "Maslahat berish,axborotli yordam,amaliy trening uyushtirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim to'g'risidagi qonunning nechanchi moddasida o'qituvchilarning malaka toifasini olish haqida aytilgan?",
+   "options": [
+    "13-moddasida",
+    "43-moddasida",
+    "12-moddasida",
+    "50-moddasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "12.maxsus tayrlik ish tajribasi natijda ma’lum br sohada mehnat faolni amalga oshirish un lozm bo‘lgan nazariy bilimr, amaliy ko‘nikma v malakar majmi egallan, jismiy imkoniyat, aqliy qobiliyat huquqlari ta’minlangan mehnat faoliyati (mashg‘uloti) turi",
+   "options": [
+    "A. Kasb",
+    "Kasbiy kompetensiya",
+    "B. Kasn hunar maktabi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi usul Bolalar yozma daftari, kundaliklari, yozgan xatlari, she'r va hikoyalari, hayotiy rejalari, insholari, yozma hisobotlari orqali ularning ma'naviy dunyosini ochib beradi ?",
+   "options": [
+    "Test metodi",
+    "Bolalat ijodini o'rganish usuli",
+    "Anketa usuli",
+    "Suhbat metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birinchi prezidentimiz I.A.Karimov tavsifi bo’yicha pedagogning asosiy maqsadi nimalardan iborat?",
+   "options": [
+    "mukammal bilim berishdan",
+    "o’z mahoratini uzluksiz oshirib borishdan",
+    "har bir talabaning mustaqil fikrlashini rivojlantirishdan",
+    "bilim va amaliy ko’nikmalarni shakllantirishdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Фалсафий мулоҳазалар юритишни, рақамларни,\nматематикани, мураккаб масалаларни ҳал қилишни севади, сабабият ва\nоқибат натижаларини тушуниш малакасига эга, воқеликда асосийликни иккинчи даражалисидан ажрата олади > Qaysi qobiliyat turi?",
+   "options": [
+    "Мантиқий қобилият",
+    "Кинестетик",
+    "Эшитиш ва ҳис қилиш қобилияти",
+    "Шахснинг ички қобилияти"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogning o'z ustida ishlash bosqichlarining to'g'ri ketma-ketligini aniqlang?",
+   "options": [
+    "1,2,3",
+    "2,1,3",
+    "3,2,1",
+    "1,3,2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aflotun xotin-qizlar tarbiyasida qaysi usulni maqul kòradi?",
+   "options": [
+    "Afina usuli",
+    "Uy bekasi",
+    "Sparta usuli"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tayanch doktarantura, Doktarantura bosqichlaro ta'limning qaysi yo'nalishiga hos?",
+   "options": [
+    "Professional ta'lim",
+    "Oliy ta'lim",
+    "Oliy ta'limdan keyingi ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aqli zaif bolalarni o’qitish, tarbiyalash va rivojlantirishni\nKorrektsion pedagogikaning qaysi sohasi o’rganadi?",
+   "options": [
+    "Oligofrenopedagogika va oligofrenopsixologiya",
+    "Tiflopedagogika va tiflopsixologiya",
+    "Logopediya va nutqiy buzilishlar psixologiyasi",
+    "Surdopedagogika va surdopsixologiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Касбий ривожланиш ва хамкорликka mansub emas qaysi biri?",
+   "options": [
+    "Амалий иш тажрибасига кУйиладиган талаблар",
+    "Уз-узини ривожлантириш ва касбий усиш",
+    "Фаолиятни амалга оширишга рухсат бериш учун махсус талаблар",
+    "Таълим ва укитишга кУйиладиган талаблар"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik kuzatish metodining afzalligi nima?",
+   "options": [
+    "Sotsial tadqiqot",
+    "Falsafiy tahlil",
+    "Natijalarni oldindan prognozlash",
+    "Ta’lim-tarbiya jarayonini tizimli o‘rganish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "–sinfdagilarning qiziqishlaridan kelib chiqib sinfga taklif qilingan mehmonlar o‘z faoliyatlari va kasblari haqida so‘zlab beradilar.",
+   "options": [
+    "Debat",
+    "Colliqua",
+    "Hamkorlikda o‘qitish",
+    "Diskussiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Y.A.Komenskiy tomonidan\nfanga kiritilgan ta'lim tamoyili qaysi",
+   "options": [
+    "Ta’limning tabiat bilan uyg‘unligi tamoyili",
+    "Ta’limning madaniyat bilan uyg‘unlik tamoyili",
+    "Ta’limni insonparvarlashtirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchining juda baland ovozi o‘quvchilarga qanday tasir qiladi",
+   "options": [
+    "Suhbatdoshni chalg‘itadi",
+    "Bilimlarni o‘zlashtirishga yodam beradi",
+    "O‘quvchilarni charchatib qo‘yadi"
+   ],
+   "answer": 2
+  }
+ ]
+}

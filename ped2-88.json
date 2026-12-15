@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 88-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qaysi nazorat turi o'quvchiga o'z fikrini bayon etishning yaxshi amolyotini egallashga yordam beradi",
+   "options": [
+    "Yozma va og'zaki",
+    "Og'zaki",
+    "Tashqi nazorat",
+    "Test"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagog tomonidan pedagogik faoliyatni oqilona tashkil etish va olib borishni amaliy vazifalari samarali bajarilishini ta'minlashda ahamiyatli hususiyatlar bu ?",
+   "options": [
+    "Pedagogik qobiliyat",
+    "Pedagogik yondashuv",
+    "Pedagogik tilsimlik",
+    "Pedagogik mahorat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekistonda nechanchi yil «Oila» yili deb e’lon qilingan",
+   "options": [
+    "1997",
+    "1998",
+    "1996",
+    "2001"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ўқитувчининг ўқувчилар билан коллектив ижодий ишни тайёрлашдаги ташкилотчилиги?",
+   "options": [
+    "Дарсни ранг-баранг, янги услубларда ташкил этиш, дарсгача, дарсдан кейинги ҳолатни ташкил этиш",
+    "Ўтказиладиган тадбирни ўқувчи/ билан режасинитузиш, режаасосида гуруҳларга бўлиш, тадбирни тайёрлаш",
+    "Ўқувчиларда ижодий ишларга нисбатан қизиқиш пайдо қилиш, эркин ҳолда дарс ўтиш.",
+    "Ўрганилаётган ҳар бир мавзуни исботлаш, янгиликлардан хабардор қилиш, мавзуларни тўғри тушунтириш"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Kimki o'z darslarida tarbiyalanuvchilar bilan o'zaro munosabatda yaxshi va yomonni farqlashga , yutuq va kamchiliklarni o'z vaqtida bilishga urinsa, pedagogik faoliyatning yarim muvaffaqiyatiga erishgan bo'ladi\" ushbu fikr muallifini aniqlang ?",
+   "options": [
+    "Polyakova",
+    "Suxomlonskiy",
+    "Zagvayanski",
+    "Kuzmina"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi yangi mavzuni o'tdi shundan so'ng bilimlarni mustahkamlash maqsadida bolalar bilan savol-javob o'tkazdi. Bunday holatda o'qituvchi qaysi an'anaviy ta'lim metodidan foydalandi?",
+   "options": [
+    "tasvir",
+    "tushuntirish",
+    "suhbat",
+    "ma'ruza"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ustoz òzini vahtiga qarab tashlaydilar",
+   "options": [
+    "Ilmiy va uslubiy tajriba",
+    "Tizimlashtirilgan bilim",
+    "Ko'nikma va malaka",
+    "Talim va tarbiya natijasida hosil bo'ladigan natija"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsning faol hayotiy qarashini shakllantirish jamoaning qaysi vazifasiga kiradi?",
+   "options": [
+    "O‘rgatuvchi",
+    "Tashkiliy",
+    "Tarbiyaviy",
+    "Rag‘batlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik tahlil metodi nimani aniqlashga yordam beradi?",
+   "options": [
+    "Ta’lim muassasasi byudjeti",
+    "Pedagogik g‘oyaning nazariy haqqoniyligini",
+    "Fanlar tizimini",
+    "O‘quvchilar yoshini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "An’anaviy yondashuvning asosiy xususiyati nimada?",
+   "options": [
+    "ijodiy yondashuv",
+    "gapirib berish, tushuntirish, talaba esa bu axborotni xotirada saqlaydi",
+    "nazorat turlari (joriy, oraliq, yakuniy)",
+    "o’zaro ta’sirlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muloqot yunon tilida tarjima qilinganda qanday ma‘noni anglatadi",
+   "options": [
+    "Gapirish",
+    "Qo‘shiq aytish",
+    "Suhbatlashuv"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Blum taksanomiyasining qaysi bosqichida o'quvchi mezonlarni ajrata oladi.Ularga rioya qiladi.Mezonlarning xilma - xilligini ko'radi, xulosalarni mavjud ma'lumotlarga mosligini baholaydi.Faktlar va bahlovchi fikrlar orasidagi 𝐟𝐚𝐫𝐪𝐥𝐚𝐫𝐧𝐢 ajratadi ?",
+   "options": [
+    "Baholash",
+    "Tushunish",
+    "Tahlil qilish",
+    "Sintezlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "14.Ontologiya ta'limoti bu..",
+   "options": [
+    "tafakkur usuli xaqidagi ta'limot",
+    "Borliq va uning mohiyati to'g'risidagi ta'limot",
+    "Inson mohiyati to'g'risidagi ta'limot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson faqat o‘zining mavjud bilimlari va tajribasiga (tezaurusiga) mos keladigan ma’lumotlarnigina oson qabul qilishi haqidagi qonuniyat qaysi tamoyilning zaminida yotadi?",
+   "options": [
+    "Tizimlilik va muntazamlilik",
+    "Tushunarlilik",
+    "Mustahkamlik",
+    "Onglilik va faollik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".... tafakkurda\no‘quvchi ijodiy ish\nbajaradi, biror tajriba o‘tkazish rejasini tuzadi, bir nechta sohalardagi bilimlardan foydalanadi. Ayrim materiallar asosida butunning, yaxlitning obrazini, ko‘rinishini yaratadi.",
+   "options": [
+    "Baholash",
+    "Tahlil qilish",
+    "Qo'llash",
+    "Sintez"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qituvchi va bir nechta o'quvchi yoki o'quvchilar jamoasi o'rtasidagi suhbatni ifodalovchi nutq nima deyiladi?",
+   "options": [
+    "Polilog",
+    "Monolog",
+    "O'qituvchi nutqi",
+    "Dialog"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi arab yozuvining lotinlashtirilishi nimani anglatar edi",
+   "options": [
+    "Milliy yozuvni yuksaltirish",
+    "Dinga qarshi tashviqotni",
+    "Aholining savodini chiqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muloqting nechta yo’nalishi mavjud?",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik mahorat tushunchasini izohlang?",
+   "options": [
+    "Oʻqituvchi faoliyatining botiniy mazmuni,zahiriy ifodasining garmonik birligi",
+    "Pantomimika",
+    "Mimika",
+    "Nutq madaniyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Assalomu alaykum hóp ustoz",
+   "options": [
+    "Pedagogikaning ta'lim bilim berish jarayoni va o'qitish nazariyasini umumiy qonuniyatlarni o'rganuvc",
+    "Didaktika bilim berish nazariyasi",
+    "Barcha javoblar to'g'ri",
+    "Didaktika ta'lim nazariyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogikaning umumnazariy masalalari, qonuniyatlari va tamoyillari hamda tasniflashga oid masalalarni o'rganadigan fan bu....",
+   "options": [
+    "Boshlang'ich ta'lim pedagogikasi",
+    "Pedagogika nazariyasi",
+    "Pedagogik mahorat",
+    "Pedagogika tarixi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quv materiali mazmunini isbot, tahlil, umumlashma, taqqoslash asosida bayon qilishdan iborat ta'lim metodi.",
+   "options": [
+    "Tushuntirish",
+    "Suhbat",
+    "Hikoya",
+    "Ma'ruza"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi matematika darsida hajm va yuza mavzusini tushuntirib o'tish mobaynida hajmga ega bo'lgan shakllarning qog'ozdan yasalgan ko'rinishlarini namoyish qildi. O'qituvchi ushbu jarayonda ta'lim metodlaridan qaysi birini qo'lladi?",
+   "options": [
+    "Labaratoriya ishi",
+    "Tasvir (Ilyustratsiya)",
+    "Amaliy metod",
+    "Namoyish(demostratsiya)"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog tomondan kasbiy faoliyatining ustalik, mohirlik bilan san'atkorona tashkil etishini ta'minlovchi bilm, ko'nikma va malakalar majmuyi nima deyiladi?",
+   "options": [
+    "Pedagogik bilmdonlik",
+    "Pedagogik takt",
+    "Pedagogik ijod",
+    "Pedagogik mahorat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya tamoyillari bu.......",
+   "options": [
+    "Tarbiyaning mazmun va mohiyati",
+    "Tarbiyaviy jarayonga qo‘yiladigan talablar qoidala yig‘indisi",
+    "Tarbiyalanuvchi ongiga uning ruhiyatiga ta‘sir etish jarayoni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "11.Qaysi talim— YUNESKO tashkiloti tomonidan qabul\nqilingan Ta’limning xalqaro standart tasniflagichi 3-darajasiga mos keluvchi ta’lim dasturlari;",
+   "options": [
+    "C. Kollej",
+    "A.kasb",
+    "B. Boshlangich professional talim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qitishning yetakchi tamoyillari deganda nimani tushunamiz?",
+   "options": [
+    "Quyidagilarning barchasi to‘g‘ri",
+    "Tarbiyalavchi va kamol toptiruvchi ko‘rsatmalilik, tushunarlilik,puxtalik va mustahkamlik",
+    "Ilmiylik,tizimlilik,izchillik va o‘qitishda individual yondashish",
+    "Onglilik, faollik va amaliyot bilan bog'liqligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktika so‘zining ma‘nosi?",
+   "options": [
+    "Ded.ka grekcha didayko tarbiyalovchi",
+    "Dedaktika grekcha ,,didayko'' o‘qitish o‘rgatish",
+    "Did.ka grekcha didayko.pand nasihat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "24.Pedagogik qobiliyatni rivojlantirish necha bosqichdan iborat?",
+   "options": [
+    "4",
+    "8",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "muayyan jarayon yoki qurilmaning ishlashini namoyish qilish usuli qaysi metod?",
+   "options": [
+    "Case study",
+    "Diskussiya",
+    "Demonstratsiya",
+    "Colliqua"
+   ],
+   "answer": 2
+  }
+ ]
+}

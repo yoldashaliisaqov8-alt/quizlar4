@@ -1,0 +1,296 @@
+{
+ "title": "Pedagogika 2 · 58-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nutqida nuqsoni bo‘lgan bolalarni rivojlantirish va o‘qitish bilan shug‘ullanuvchi soha bu",
+   "options": [
+    "Logopediya",
+    "Oligofrenopedagogika",
+    "Surdopedagogika",
+    "Tiflopedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Eshitish qobiliyati buzilgan bolalar bilan ishlovchi yo‘nalish qaysi?",
+   "options": [
+    "Logopediya",
+    "Oligofrenopedagogika",
+    "Tiflopedagogika",
+    "Surdopedagogika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Умумлаштирилган мехнат вазифалариni topinglar?",
+   "options": [
+    "Таълим ва тарбия жараёнини бошкариш",
+    "Тарбиявий фаолиятни ташкил этиш",
+    "Уз-узини ривожлантириш ва касбий сиш",
+    "Таълим самарадорлигини таъминлаш (таълим дастурини амалга оши иш"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kasbiy faoliyat sohasidagi amaliy tajriba bu ....",
+   "options": [
+    "amaliy ish tajribasiga qo’yiladigan talab",
+    "ta’lim va o’qitishga qo’yiladigan talab",
+    "faoliyatni amalga oshirishga ruxat\nberish uchun maxsus talab",
+    "A va B"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "AKT tehnologiyalari; Xorijiy til; Nutq madaniyati ushbu zaruriy konikmakar qanday mehnat vazizifasiga kiradi?",
+   "options": [
+    "xamkasblar va ta'lim oluvchilarning ota onalari bilan hamkorlik",
+    "o'quv jarayonini rejalashtirish",
+    "o'z-o'zini rivojlantirish va kasbiy o’sish",
+    "tarbiyaviy faoliyatni tashkil etish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi o'quvchilarga tevarak-atrofni olgan dunyoning qonuniyatlarini, narsa va hodisalarning oʻzaro aloqadorligini tushuntiradi. Nazariy qoidalarni asoslab, izohlab berishni o'rgatadi. Bunda o'qituvchi didaktik qoidalarning qaysi birini amalga oshiradi?",
+   "options": [
+    "Ta'limning tarbiyalovchilik xarakteri",
+    "Ta'lim va tarbiyaning birligi qoidasi",
+    "Ta'limning o'quvchiga mos bo'lishi qoidasi",
+    "Ta'limning ilmiy bo'lishi qoidasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsning muayyan faoliyat yuzasidan layoqati va ishni muvafaqqiyatli bajara olishdagi subyektiv shart sharoitini ifodalovchi individual psixik sifatlar yig'indisi?",
+   "options": [
+    "Ta'limiylik",
+    "Ana'naviylik",
+    "Pedagogik mahorat",
+    "Qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ôquv jarayonini optimallashtirish masalasini hal qilish,ta'lim dasturlari va pedagogik ta'sir metodlarini takomillashtirishga yônaltirilgan nazorat va baholash usullarining mohiyatiga nima deyiladi?",
+   "options": [
+    "Pedagogik ijod",
+    "Pedagogik tashxis",
+    "Pedagogik tajriba"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Blum taksonomiyasi to'g'ri ketma - ketlikda berilgan javobni aniqlang.",
+   "options": [
+    "Bilish - Qo'llash - Tushunish - Tahlil qilish Sintezlash - Baholash",
+    "Bilish - Tushunish - Qo'llash - Sintezlash - Tahlil qilish - Baholash",
+    "Bilish - Tahlil qilish - Qo'llash - Tushunish - Sintezlash - Baholash",
+    "Bilish - Tushunish - Qo'llash - Tahlil qilish - Sintezlash - Baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Birinchi navbatda o'zlashtirilgan bilimlar va ko'nikmalar to'g'risidagi ma'lumotlar ?",
+   "options": [
+    "Dars",
+    "Baholash",
+    "Ta'lim",
+    "Bilim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hozirgi kunda o'qituvchining pedagogik mahoratida qanday didaktik qonuniyatlar ta'lim berishning muhim kategoriyalari sifatida e'tirof etilgan?\n1) Bilish\n2) tushunish 3) qo'llash 4) tahlil qilish 5) sintez qilish 6) baholash",
+   "options": [
+    "2, 4, 6",
+    "1, 2, 3, 4",
+    "1, 3, 5",
+    "1, 2, 3, 4, 5, 6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– mohirlik, ustalik, epchillik) – bir ish\nyoki faoliyatni yuksak darajada, hech bir qiyinchiliksiz, o‘ta mohirlik bilan bajarish.",
+   "options": [
+    "Mahorat",
+    "Pedagogik odob",
+    "Pedagogik mahorat",
+    "Pedagogik adolat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi baholash turi baholash kurs yoki dasturining samaradorligini baholashga o'zlashtirishni tekshirishga mo\"ljallangan ?",
+   "options": [
+    "Formativ",
+    "Summativ",
+    "Oraliq",
+    "Diagnosti"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanining asosiy maqsadi shaxsni har tomonlama rivojlantirish unda yuksak ahloqiy sifatlarni tarbiyalashidadir .",
+   "options": [
+    "Noto'g'ri",
+    "To'g'ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Присоединились к нам ?",
+   "options": [
+    "нет",
+    "да"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi zaruriy bilimni aniqlang.",
+   "options": [
+    "Nutq madaniyati",
+    "Samarali ijtimoiy muloqot asoslari",
+    "Oʻzining ish amaliyotida kerakli oʻzgarishlarni amalga oshirish",
+    "Oʻzaro darslarda qatnashish, ularni tahlil qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim jarayonining tarkibiy qismlari orasidagi ob'yektiv, mavjud, barqaror, takrorlanuvchi aloqadorlik ...?",
+   "options": [
+    "Ta'lim metodlari",
+    "Ta'limning sifati",
+    "Ta'limning maqsadi",
+    "Ta'lim qonuniyatlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars mavzusini amaliyot bilan bog'lash bu..",
+   "options": [
+    "Ta’lim va tarbiya jarayonini boshqarish",
+    "O’zlashtirishni baholash va qayta aloqani taqdim etish",
+    "Ta’lim samaradorligini ta’minlash",
+    "O’quv jarayonini rejalashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim jarayoni nimalardan iborat?",
+   "options": [
+    "harakatlarni tekshirish",
+    "xatoni tuzatish, baholash",
+    "maqsad, xatoni tuzatish",
+    "maqsad, nazorat, baholash, natija, ta’lim\nmetodlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchilarda nima orqali ta'limga bo'lgan munosabat yanada faol namoyon bo'ladi?\n*",
+   "options": [
+    "Dunyoqarash orqali",
+    "Qiziqish orqali",
+    "Layoqat orqali",
+    "Qobiliyat orqali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quvchi yangi o‘rganilgan matematik formulani o‘quv mashqlarida hamda kundalik hayotdagi masalalarda to‘g‘ri qo‘lladi.\nUshbu vaziyatda Blum taksonomiyasining qaysi bosqichi ko‘zda tutilgan?",
+   "options": [
+    "Tahlil qilish",
+    "Tushunish",
+    "Sintez",
+    "Qo‘llash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim jarayonini boshqarish bosqichlarini ketma - ketligini to'g'ri belgilang.\n1) Rejalashtirish\n2) Tashkil etish 3) Boshqarish 4) Nazorat 5) Natijalarni baholash va tahlil qilish",
+   "options": [
+    "1 4 2 3 5 4",
+    "1 2 3 4 5",
+    "1 3 2 4 5",
+    "5 4 3 2 1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "(yunoncha «metodos» - yo`l) ushbu so`z nomi qaysi qatorda keltirilgan.",
+   "options": [
+    "Tamoyil",
+    "Metod",
+    "Vosita",
+    "Qonuniyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kasbshunоslikning asоsiy kоntsеptual bоsh tushunchasi bu.....",
+   "options": [
+    "mехnat tushunchasi",
+    "bilim оlish tushunchasi",
+    "kasb tushunchasi",
+    "ta’lim tushunchasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dildora ustoz ótilgan mavzu yuzasidan ôquvchilarga ochiq va yopiq turdagi savollar berdi.Ôqituvchi bu savollar orqali óquvchilarning mavzuni qanday ózlashtirganini va fikirlash darajasini tekshirib oldi.Óqituvchi qaysi metoddan foydalandi?",
+   "options": [
+    "Interviyu metodi",
+    "Anketa metodi",
+    "Suhbat metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zida uyda va maktabda o'z-o'ziga xizmat, maktab kanikuli vaqtida daladagi yozgi\nishlar, maktab qurilishi jamoasidagi ishlar qaysi mehnat turiga taalluqli.",
+   "options": [
+    "Ishlab chiqarish",
+    "Ijtimoiy foydali",
+    "O‘quv",
+    "Kundalik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jismoniy tarbiyaning talimiy vazifasi nimaa",
+   "options": [
+    "Insoni axloqiy sifatlarni tarbiyalash",
+    "Odamlarning jismoniy tarbiyaning nazariyasi va tarixi bn tanishtirish",
+    "Odamlarning sogʻligʻini mustahkamlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demokratik huquqiy davlatning poydivori bòlib hisoblangan tarbiya turi",
+   "options": [
+    "Axloqiy tarbiya",
+    "Aqliy tarbiya",
+    "Huquqiy tarbiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi olim oʻqitish metodlarini tasnifini ishlab ciqqan?",
+   "options": [
+    "Al Xorazmiy",
+    "Faraobiy",
+    "Al kindiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mazkur darajaga tegishli texnologiyalar o‘quv-tarbiya jarayonining ma’lum tarkibiy qismi, alohida shaxs sifatlarini shakllantirish, maxsus o‘quv ko‘nikma va malakalarini tarkib toptirishga xizmat qiladi.",
+   "options": [
+    "Lokal daraja (mikro)",
+    "Umumpedagogik (makro) daraja",
+    "Xususiy-metodik (mezo) daraja"
+   ],
+   "answer": 0
+  }
+ ]
+}

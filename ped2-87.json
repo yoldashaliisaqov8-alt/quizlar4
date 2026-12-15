@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 87-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ma’lum bir yosh davriga xos bo‘lgan vazifalarni maqsadli bajarish uchun yetarli bo‘lgan bolaning bilimi, ko‘nikmasi va malakasi hamda qadriyatlari;",
+   "options": [
+    "“Men” konsepsiyasi",
+    "refleksiv faoliyat",
+    "bola kompetensiyasi",
+    "integratsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ped kengash huquqlarini toping",
+   "options": [
+    "Ta'lim muasasini ped òz vakolati uch talblarini ishlab chiqadi",
+    "Ta'lim muasasalrini rivojlantirish",
+    "Ped jamong malum yònlishdagi faoliyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fransiyada maktablar necta turga boʻlinadi va ular qaysilar",
+   "options": [
+    "3 turga: oraliq, davlat, xususiy maktablar",
+    "3 turga: xususiy, maxsus, davlat maktablari",
+    "2 turga: davlat va xususiy maktablar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "ko’zi ojiz bolalar uchun guruhlarda o’quvchi soni –nechtani tashkil etishi kerak?",
+   "options": [
+    "ko’pi bilan 12nafar",
+    "ko’pi bilan 10 nafar",
+    "ko’pi bilan 18nafar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yangi materialni o‘zlashtirishda o‘qituvchi va o‘quvchilar foydalanadigan predmetli vosita.",
+   "options": [
+    "Vosita",
+    "Mazmun",
+    "Shakl",
+    "Metod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik texnologiyaning asosiy vazifalari nimalardan iborat?",
+   "options": [
+    "o’quv jarayonini mazmunli amalga oshirish",
+    "o’quv jarayonini vaqt doirasida olib borish",
+    "o’quv jarayonini mazmunli rivojlantirish",
+    "o’quv jarayonini mazmunli amalga oshirish va rivojlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir mavzu yoki bo'lim alohida 𝐦𝐨𝐝𝐮𝐥 tarzida beriladigan mustaqil o'zlashtirishga imkon beradigan ta'lim turi ?",
+   "options": [
+    "Modulli ta'lim",
+    "Darsturiy ta'lim",
+    "Aralash ta'lim",
+    "Informatsion ta'lim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xavfsiz va do‘stona muhitni yaratish – bu",
+   "options": [
+    "motivlashtiruvchi o‘quv muhitni yaratishning muhim qismi",
+    "axborot almashinuvi va qayta aloqa taqdim qilish",
+    "qo‘yilgan vazifani yechishga intilish",
+    "Kommunikativ kompetensiyani rivojlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi va o'quvchi o'rtasida faol muloqotga asoslangan ishtirok etish orqali imkon beruvchi ta\"lim ?",
+   "options": [
+    "Androgogika",
+    "Interfaol ta'lim",
+    "Muammoli ta'lim",
+    "Aralash ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qituvchi o‘quvchilardan “interfaol ta’lim” tushunchasini o‘z so‘zlari bilan izohlash, jadvalda berilgan ma’lumotni matnga aylantirish va umumiy xulosa chiqarishni so‘raydi.\nBu topshiriq qaysi taksonomik bosqichni ifodalaydi?",
+   "options": [
+    "Baholash",
+    "Bilish",
+    "Qo‘llash",
+    "Tushunish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik taktika – o‘qituvchining o‘quvchilar, ota-onalar, vasiylar va hamkasblar bilan bo‘ladigan pedagogik munosabatlari\njarayonida ko‘zlangan maqsadga erishish uchun olib boriladigan kurashning muayyan sharoitga mos yo‘l, shakl, metod va vositalari",
+   "options": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarbiya metodlari….",
+   "options": [
+    "Hikoya,ma'ruza, suhbat",
+    "Pedagogik talab, mashqlantirish, rag'batlantirish.",
+    "Ijtimoiy ongni shakllantiruvchi, odatlantiruvchi va mashqlantiruvchi, rag'batlantiruvchi va bosh..",
+    "Pedagogik talab,mashqlantirish,suhbat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’limni insonparvarlashtirish tamoyiliga xos bo'lgan javobni belgilang.",
+   "options": [
+    "ta’lim jarayoni bolaning rivojlanishi, ya’ni tabiati bilan uyg‘un bo‘lishi lozimligi",
+    "bilimlar mazmunining muntazamligi, nazariy va amaliy jihatdan o‘zaro nisbatda bo‘lishni talab etadi",
+    "ta’lim jarayonida barkamol rivojlangan shaxsni shakllantirishni ko‘zda tutadi",
+    "xulq-atvorini haddan tashqari qat’iy belgilash, ularga qattiq ta’sir etishdan vos kechish..."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Idrok etish, o‘rganish, mashq qilish va tajriba orttirish natijasida aniq axborot hamda faoliyat ko‘nikmasi, malakalarining mustahkamlanishi hamda mavjud bilimlarning takomillashib, boyib borishi qaysi didaktik tushunchani ifodalaydi?",
+   "options": [
+    "Ta’lim mazmuni",
+    "Bilim olish",
+    "Ko‘nikma",
+    "Dars"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muloqotning interaktiv jihati",
+   "options": [
+    "Muloqotga kirishuvchilarning axborot ayriboshlash jarayoni",
+    "Muloqotga kirishuvchilarning hatti harakatlari orqali ta’sir o’tkazish jarayoni",
+    "Shaxslar’aro munosabatlarning mehanizmlari.",
+    "Muloqotga kirishuvchilarning o’zaro bir birlarini idrok qilish jarayoni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Adabtatsiya nima",
+   "options": [
+    "Bu talim tizimini moliyalashtirishda mablag' miqdori",
+    "O'qitishning barcha bosqichlarida talim natijalarini sifatini nazorat qilish",
+    "Talim sifati va mazmunining o'zgarishi",
+    "Talim oluvchining turar joy sharoiti moliyaviy ahvoliga mislasha olish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Umuminsoniy tarbiya va qadriyatlarga nimalar kiradi?",
+   "options": [
+    "Butun insoniyatning ta'lim tarbiya sohasidagi tajribalari",
+    "Barcha xalqlar uchun umumiy bo'lgan ilg'or tarbiyaviy g'oyalar, an‘analar",
+    "Barcha millatlarga xos axloqiy normalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik mahorat deganda o'qituvchining pedagogik psixologik bilmlarini,kasbiy malaka ko'nikmlarini mukammal egallash,o'z kasbiga qiziqishi,rivojlangan va pedagogik fikrlashi va intuitsiyasidir\nUshbu fikrlar muallifi kim?",
+   "options": [
+    "A.Desterverg",
+    "P.Rachenko",
+    "A.Makarenko",
+    "Ushenskiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Taʼlim maqsadlariga erishish uchun har xil turdagi rejalarni tayyorlashning\ntuzilishi va tamoyillari\nTaʼlim jarayonini tashkil etishning didaktik tamoyillari Faoliyatni rejalashtirish uchun AKT",
+   "options": [
+    "OʻQUV JARAYONINI REJALASHTIRISH",
+    "TARBIYAVIY FAOLIYATNI TASHKIL QILISH",
+    "TAʼLIM SAMARADORLIGINI TAMINLASH"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktikaning so‘zma-so‘z tarjimasi nima",
+   "options": [
+    "Didaktika grekcha so'z bo'lib «o'rgatuvchi» degan ma'noni anglatadi",
+    "Didaktika grekcha so'z bo'lib «o'qitish» , «o'rgatuvchi» degan ma'nolarni anglatadi",
+    "Didaktika grekcha so'z bo'lib, o'qitish demakdir",
+    "O'qitish nazariyasi demakdir"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "Summativ",
+    "Formativ",
+    "Nazorat",
+    "Diagnostik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1 “Yilning eng yaxshi fan o’qituvchisi’’ tanlovi qachondan o’tkazilishi boshlangan?",
+   "options": [
+    "2006",
+    "2010",
+    "2009",
+    "2011"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "44. PIRLSda nechta topshiriq turi mavjud?",
+   "options": [
+    "C) 3",
+    "A) 1",
+    "D) 4",
+    "B) 2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Test savoli\nQaysi xalqaro dastur 3 yilda bir marta o‘tkazilib, o‘quvchilarning o‘qish, matematika va tabiiy fanlar bo‘yicha bilim sifati 1000 ballik tizimda baholanadi?\nJavob variantini belgilang",
+   "options": [
+    "PIRLS",
+    "TIMSS",
+    "PISA",
+    "TALIS"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "a) PIRLS. b) PISA. c) TIMSS d) TALIS",
+   "options": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-a, 3-d"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O`qituvchi kompetentsiyasi piramidasi nimalardan iborat?",
+   "options": [
+    "Xulq-atvor, bilim,malaka, munosabat, motiv",
+    "Kasbiy mahorat, tajriba, bilim, ko`nikma",
+    "Kasbiy mahorat va malaka"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Taʼlimni tashkil etishning asosiy shaklini ajrating?",
+   "options": [
+    "Sinf dars , toʻgarak",
+    "Sinif-dars, amaliy tajriba",
+    "Nazorat ,maʼruza",
+    "Amaliyot, tajriba"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika qanday fan?",
+   "options": [
+    "Ta‘lim-tarbiyajarayonimohiyati, mazmuniqonuniyatlarimetodlarini o'rganuvchi ijtimoiy umumkasbiy fan",
+    "Tarbiya jarayonining qonuniyatlari, printsiplari, shakl va metodlari haqidagi gumanitar fan",
+    "Tarbiyaning nazariy asoslarini tadqiq etuvchi ijtimoiy-gumanitar fan",
+    "Ta‘lim jarayonining mazmuni, qonuniyatlari ,metodlarini o'rganuvchi ijtimoiy, umumkasbiy fan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘quvchi o‘rgangan bilimlariga asoslanib yangi loyiha yaratdi. U o‘z fikrini yangicha shaklda ifodaladi va ilgari berilmagan yechimni taklif qildi. Bu jarayonda u ijodkorlik ko‘rsatdi. Natijada yangi mahsulot paydo bo‘ldi.",
+   "options": [
+    "Algoritmik",
+    "Boshlang‘ich",
+    "Ijodiy",
+    "Evristik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim mazmuni aks ettiruvchi hujjatlar …..",
+   "options": [
+    "ijodiy bayon, kurs ishi",
+    "konspekt",
+    "Referat, diplom ishi",
+    "DTS va darslik"
+   ],
+   "answer": 3
+  }
+ ]
+}

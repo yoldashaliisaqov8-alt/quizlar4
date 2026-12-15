@@ -1,0 +1,300 @@
+{
+ "title": "Pedagogika 2 · 79-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Oliy ma’lumot – brinchi daraja (bakalavr darajasi) bu ....",
+   "options": [
+    "amaliy ish tajribasiga qo’yiladigan talab",
+    "ta’lim va o’qitishga qo’yiladigan talab",
+    "faoliyatni amalga oshirishga ruxat\nberish uchun maxsus talab",
+    "A va B"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ana'naviy yondashuvda baholash 𝐮𝐳𝐨𝐪 𝐦𝐮𝐝𝐝𝐚𝐭𝐥𝐢 o'qitish siklidan keyin keladigan baholash turi ?",
+   "options": [
+    "Nazorat",
+    "Ana'naviy yondashuvdagi baholash",
+    "Formativ",
+    "Summativ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Testda vaqt kam qo'yilgan",
+   "options": [
+    "Malaka bu-tajribadir",
+    "Malaka bilan bir xil xatti-xarakatlarning ko’p marta takrorlanishi asosida",
+    "Malaka bu to’plangan tajribadir.",
+    "ongli harakatlarning ko’p marta takrorlanishida hosil bo’ladigan avtomatik jarayondir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fikrlash, eslab qolish va bilim olish faolligining xarakteri bo'yicha metodlarga qaysilar kiradi?",
+   "options": [
+    "Og'zaki, ko‘rgazmali va amaliy",
+    "Induktiv, deduktiv",
+    "Reproduktiv, izohli-ko‘rgazmali,muammoli-izlanishli, tadqiqotli",
+    "Ta‘lim metodlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qitish jarayonida egallanadigan bilm, ko'nikma, malaka kompetensiya va fikrlash usullari?",
+   "options": [
+    "Pedagogik hamdardlik",
+    "Pedagogik mahorat",
+    "Pedagogik qobiliyat",
+    "Pedagogik takt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Estetika so'zining ma'nosi nima",
+   "options": [
+    "Estetika yunoncha estezis yani adolat mehribonlik insoniylik",
+    "Estetika inglizcha estezis yani sezish hid bilish",
+    "Estetika yunoncha estezis yani his tuyg'u hissiyot sezish jarayoni",
+    "Estetika grekcha estezis yani yaxshilik bag'rikenglik sofdillik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Paralingvistik tizim (yunon. “pará” – yaqin, nem. “linguistik” – til) – muloqot tarkibida so‘zli, nazariy ma’lumotlarni so‘zsiz vositalar bilan birgalikda uzatilishi anglatuvchi tizim.",
+   "options": [
+    "Noto‘g‘ri",
+    "To‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma‟lum bir fanni nazariy o'zlashtirishni aks ettiradigan inson g'oyalari yig'indisi - ... bu",
+   "options": [
+    "odat",
+    "malaka",
+    "bilim",
+    "ko'nikma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "7-sinf oʻquvchilari orasidan ikki oʻquvchi bir -birlari bilan kelisha olmasdan qattiq tortishib qolishdi. Ular hech kelisha olishmaganini koʻrgan oʻqituvchi ularning har biri bilan alohida gaplashib qoʻyish orqali nizoni hal qildi.",
+   "options": [
+    "Ishontirish",
+    "Talab",
+    "Tanbeh",
+    "Suhbat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsning ichki dunyosiga kira bilish,psixologik kuzatuvchanlik qobiliyatini aniqlang!",
+   "options": [
+    "tashkilotchilik qobiliyati",
+    "vaqtni to'g'ri taqsimlay olish qobiliyati",
+    "kommunikativ qobiliyat",
+    "Perseptiv qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Didaktika ilmiy bilimlar tizimi sifatida birinchi marta chex pedagogi .ning «Buyuk didaktika» (1657-yil) asarida ochib berilgan.",
+   "options": [
+    "K. D. Ushinskiy",
+    "N. F. Bunakov",
+    "P. F. Lesgaft",
+    "Yan Amos Komenskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moslashtiring; a)Voqealami oldindan ko'ra olish qobiliyati. b)Muloqot qilish (kommunikativ) qobiliyati. c)Eshitish va his qilish qobiliyati.",
+   "options": [
+    "1a,2b,3c",
+    "1b,2a,3c",
+    "1c,2a,3b",
+    "1b,2c,3a"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "педагог томонидан касбий фаолиятда\nташкил этаѐтган ўз амалий ҳаракатлари моҳиятининг ўрганилиши бу?",
+   "options": [
+    "Ўз-ўзини ривожлантириш",
+    "Индивидуал ривожланиш дастури",
+    "Ўзини ўзи баҳолаш",
+    "Ўзини ўзи таҳлил қилиш"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "13. TIMSS tadqiqoti nechanchi yilda boshlangan?",
+   "options": [
+    "B) 1995-yil",
+    "A) 1990-yil",
+    "C) 2000-yil",
+    "D) 2003-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tahlil turida ta'lim yo'nalishidagi hukumat qarorlari davlat tili,milliy ruh madaniyatning Go'zal durdonalari shu soha bo'yicha buyuk alloma olimlarning qilgan ishlari,fikrlari,respublikadagi oxirgi o'zgarishlar mashg'ulot davomida foydalanish ASOS qilib olinadi?",
+   "options": [
+    "Didaktik",
+    "Uslubiy tahlil",
+    "Metodologik tahlil",
+    "Psixologik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qitish maqsad va vazifalariga erishish yo‘li.",
+   "options": [
+    "O‘rganish",
+    "Natija",
+    "Metod",
+    "Shakl"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "PISA xalqaro dasturi necha yildan o'tkaziladi?",
+   "options": [
+    "3 yilda 1 marotaba",
+    "5 yilda bir marotaba",
+    "2 yilda 1 marotaba",
+    "2,5 yilda 1 marotaba"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kategoriya nima degani?",
+   "options": [
+    "Samaradorlik",
+    "Fanning mohiyatini ochib beruvchi tushuncha",
+    "Fan yo’nalishi",
+    "Metod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "24.— Xalqaro tasniflagichning 5-darajasigacha mos keluvchi va oliy ta’lim tizimi bilan integratsiyalashgan ta’lim dasturlari asosida kadrlar tayyorlaydigan hamda oliy ta’lim muassasalari huzurida faoliyat yuritadigan ta’lim muassasalari;",
+   "options": [
+    "Kasb hunar maktabi",
+    "Kollej",
+    "A.texnikum"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".Uy vazifasini so’rash, yangi materiallarni bayon qilish, yangi materiallarni\nmustahkamlash, uy vazifalarini tekshirish qaysi dars turiga mansub?",
+   "options": [
+    "Yangi bilimlarni bayon qilish",
+    "Aralash dars",
+    "Bilimlarni mustahkamlash",
+    "Takrorlash-umumlashtirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim jarayonining texnologik loyihalash nechta bosqichdan iborat ?",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta’sir etish va ma’qullash usuli qanday maqsadga xizmat qiladi?",
+   "options": [
+    "O‘quvchilar bilimini baholash va ularning o'zlashtirishi uchun",
+    "O‘quvchilarni jazolash uchun",
+    "O‘quvchilarni tartibga chaqirish uchun",
+    "O‘quvchilarga tarbiyaviy maqsadni ongli ravishda qabul qildirish uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "– bu alohida “mavzu” emas, balki mufassal masaladir.",
+   "options": [
+    "Zamonaviy ta'limda eng muhim yondashuv",
+    "Faollashtirish",
+    "Metakognitiv strategiyalarni shakllantirish",
+    "Shakllantirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxs sifatida o'z qadr qimmatini anglashga mos keladigan javobni aniqlang?",
+   "options": [
+    "O'zi to'g'risida aniq maʼlumotlarga ega bo'lish",
+    "O'zi to'g'risida shaxsiy fikrning boshqalar tomonidan berilayotgan bahoga mos kelishi",
+    "O'zi to'g'risida ijobiy ma'lumotlarni topish",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta’lim jarayonida qo‘llaniladigan ko‘zgazmali qurollar va texnika vositalariga ko‘p darajada bog‘liq bo‘lgaan o‘quv materialini o‘zlashtirish metodi qaysi bandda ko‘rsatilgan",
+   "options": [
+    "Induqtiv, deduktiv",
+    "Ko‘rgazmali",
+    "Og‘zaki, amaliy",
+    "Reproduktiv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "o'qituvchi yangiliklarni dadillik bilan o'rganadi va boshqa ustozlarga ham dadillik bilan targ'ib qila oladi o'qituvchida qanday ijodkorlik sifati shakllangan?",
+   "options": [
+    "Intelekt",
+    "Evristik",
+    "Kreativ",
+    "Mahsuldor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’qituvchi nutqining asosiy shakllarini sanang: 1.manolog 2.dialog 3.polilog",
+   "options": [
+    "2,3",
+    "1,2,3",
+    "1,2",
+    "1,3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ôquv-metodik majmuaga qaysilar kiradi?",
+   "options": [
+    "Ôqituvchi uchun metodik qóllanma,darslik,stem",
+    "Darslik,mashq daftari,ôqituvchi uchun metodik qôllanma,darslikning mutimediali ilovasi majmuasi",
+    "Darslik,tayanch ôquv reja,mashq daftari,stem"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "— bir g'oyadan boshqasiga, shu jumladan, o'zinikiga qarama-qarshi bo'lgan g'oyaga o'ta olish qobiliyati.",
+   "options": [
+    "Mahorat",
+    "Epchillik",
+    "Fikrlash",
+    "Bilim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ruhiy barqarorlik – ruhiy-hissiy holat (ta’sirlanish)larning davomiyligi va barqarorlik darajasi",
+   "options": [
+    "Noto‘g‘ri",
+    "To‘g‘ri"
+   ],
+   "answer": 1
+  }
+ ]
+}

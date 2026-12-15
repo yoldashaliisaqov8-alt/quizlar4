@@ -1,0 +1,288 @@
+{
+ "title": "Pedagogika 2 · 73-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "10.O‘zbekiston Respublikasi Prezidentining «Professional ta’lim tizimini yanada takomillashtirishga doir qo‘shimcha chora-tadbirlar to‘g‘risida» Farmoni qachon qabul qilingan?",
+   "options": [
+    "A.2018 yil 6 sentyabrdagi PF-5813-son",
+    "B. 2019 yil 6 sentyabrdagi PF-5812-son"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol: Pedagogik ijodkorlik o‘z ifodasini eng ko‘p qayerda topadi?",
+   "options": [
+    "Ma’lumotlarni yodlashda",
+    "Yangi usul va yondashuvlar yaratishda",
+    "Qonun-qoidalarni qat’iy bajarishda",
+    "Tarbiyaviy jarayonni standart tarzda olib borishda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tahlil turi",
+   "options": [
+    "Metodologik tahlil",
+    "Pedagogik tahlil",
+    "Uslubiy tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "9.Pedagogik muloqot uslublari togʻri keltirilgan javobni aniqlang.",
+   "options": [
+    "Demokratik, Avtoritar, liberal",
+    "Demokratik, Intelektual",
+    "Demokratik, Trening"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Kreativlik o'zida yangicha yusinda amalga oshirilgan o'zlashtirish to'lqinini yangicha aloqadorlikni aniqlash yangicha munosabatga kirishish yangiliklar ongning yangicha etirozga sababchi faoliyatdir\"- Ushbu fikrlar kimga tegishli?",
+   "options": [
+    "Kyubi",
+    "R. Xameni",
+    "Makkellif",
+    "Rojjers"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’qituvchi o’quvchilar bilan o’zaro to’g’ri muloqotni o’rnatish uchun o’quvchilarda o’ziga nisbatan\nxayrixohlik uyg’otdi. Shu vaziyatda qanday qobilyat bo’ladi",
+   "options": [
+    "Kommunikativ qobilyat.",
+    "Intelektual qobilyat pasayadi.",
+    "persiftik qobiliyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Таҳлилнинг бу турида мавзунинг\nилмийлиги ва изчиллиги, оддийдан мураккабга томон йўналиши,\nкўргазмалилиги ва берилаѐтган билим, янги ахборотларнинг ҳаѐтийлиги, уларнинг жонли ва равон тилда очиб берилиши назарда тутилади.",
+   "options": [
+    "Uslubiy tahlil",
+    "Pedagogik tahlil",
+    "Didaktik tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fransiyada maktablar necta turga boʻlinadi va ular qaysilar",
+   "options": [
+    "2 tur davlat xususiy maktablar",
+    "3 tur oraliq . davlat.xusisiy maktab lar",
+    "3 tur xususiy maxsus davlat maktablari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oģzaki nutqning vazifasi",
+   "options": [
+    "Òqituvchi malumot oladi",
+    "Nutq yordamida òqituvchi òquvchilar ongiga istak va motivlariga òz kamchiliklarini korreksiyalaydi",
+    "Kimgadir malumot berish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "[22/40] 4K modeliga asoslangan innovatsion yondashuv maktablarda qòllash uchun alohida sharoitlar talab etmaydi",
+   "options": [
+    "Tòģri",
+    "Notòģri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qitishning qaysi vazifasi ta’lim jarayonida shaxsning ma’naviy-axloqiy va estetik tasavvurlari, xulq-atvori va dunyoqarashi shakllantirilishida o‘z\nifodasini topadi?",
+   "options": [
+    "rivojlantiruvchi",
+    "tarbiyaviy",
+    "ta'limiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tajriba ishlari asosan ta'lim tarbiya jarayonigs aloqador ilmiy faraz yoki amaliy ishlarning tadbiqi jarayonlarini tekshirish, aniqlash maqsadida o'tkaziladigsn usul.",
+   "options": [
+    "Anketa",
+    "Statistika",
+    "Eksprement",
+    "Test"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Didaktikaning funksiyalari...",
+   "options": [
+    "Talim berish rivojlantirish va sogʻlom qsh",
+    "Taʼlim berish rivojlantirish va tarbiya berish",
+    "Taʼlim berish va tarbiyalash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qitish jarayoning qaysi vazifasi o‘quvchilarda bilim, ko‘nikma, malaka\nva kompetentsiyalarni shakllantirishdan iborat?",
+   "options": [
+    "rivojlantruvchi",
+    "tarbiyaviy",
+    "ta'limiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Affektiv ko‘nikmalar piramidasiga ko‘ra quyidagilardan qaysi biri uning darajalariga kirmaydi?",
+   "options": [
+    "Qabul qilish",
+    "Javob qaytarish",
+    "Tahlil qilish va yaratish",
+    "Qadriyatlarga ko‘ra xarakterlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "21. — ta’lim oluvchilarda ma’lum bir mutaxassislik va\nkasblar bo‘yicha kasbiy kompetensiyalarni shakllantiradigan va rivojlantiradigan uzluksiz ta’lim tizimi;",
+   "options": [
+    "Kollej",
+    "A. Tabaqalashtirilgan talim tizimi",
+    "B.professional talim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi o'quvchilarga \"Ulushlar\" mavzusini tushuntirdi.O'quvchilar olgan bilimlari yuzasidan misollar 𝐚𝐲𝐭𝐢𝐬𝐡𝐝𝐢 ( ahamiyat bering: avval ustoz nimadir o'rgatadi keyin o'quvchi uni ...qo'llab ko'radi) Blum taksanomiyasi qaysi bosqichiga mos?",
+   "options": [
+    "Bilish",
+    "Sintez",
+    "Tahlil",
+    "Qo'llash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "8.Masofadan o’qitishning tashkiliy-iqtisodiy afzalligi nimadan iborat?",
+   "options": [
+    "Kasbiy ahamiyatli madaniyat",
+    "talabalar uchun auditoriyalar, yotoqxonalar zarur emas.",
+    "elektron kutubxona, testlar, mulg’timediya o’qitish",
+    "innovatsion ukitish, lektor o’qitish, testlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kadrlar tayyorlash tizimining bosh subyekti va obyekti qaysi qatorda keltirilgan?",
+   "options": [
+    "Shaxs",
+    "Individ",
+    "Inson",
+    "Odam"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moslashtiring",
+   "options": [
+    "1-A, 2-C",
+    "1-A, 2-B",
+    "1-B, 2-A",
+    "1-B, 2-C"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogning jamoaviy faoliyatini muvofiqlashtirishda qaysi refleksiya turi aks etadi?",
+   "options": [
+    "Kooperativ refleksiya",
+    "Intellektual refleksiya",
+    "Shaxsiy refleksiya",
+    "Kommunikativ refleksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Zamonaviy ta’limda axborotlarni shunchaki mexanik yodlashdan ko‘ra, o‘quvchilarning faol fikr yuritishi va aqliy quvvatini tejashi ustun turishini asoslovchi tamoyil qaysi?",
+   "options": [
+    "Tushunarlilik",
+    "Mustahkamlik",
+    "Nazariya va amaliyot birligi",
+    "Ko‘rgazmalilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ôqituvchi tomonidan talim jarayonini boshqarish nechta bosqichda amalga oshiriladi ular qaysilar?",
+   "options": [
+    "4ta rejalashtirish,tashkil etish ,boshqarish,natijalarni baholash va tahlil qilish",
+    "5ta rejalashtirish,tashkil etish,boshqarish,nazorat,natijalarni baholash va tahlil qilish",
+    "3ta rejalashtirish ,boshqarish,tashkil etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maxsus tayyorlangan kishilar rahbarligida o'tkaziladigan, bilim, ko'nikma, malakalar bn qurollantirilgan bilim qobilyatlarni o'stiradigan, ularning dunyoqarashini tarkib toptiradigan jarayon ?",
+   "options": [
+    "Didaktika",
+    "Metod",
+    "Dars",
+    "Ta'lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik muloqot jarayonida bajariladigan vazifalarni belgilang.\n1) Shaxsni o'rganish\n2) Axborot almashish 3) Faoliyatni tashkil etish 4)Hamdard bo'lish",
+   "options": [
+    "1 2 3",
+    "1 2 3 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "... umumta’lim fanlari bo‘yicha belgilangan\nta’limmazmunini o‘quvchiga еtkazish uchun ajratilgan o‘quv soatlari (davlat ixtiyoridagi va maktab ixtiyoridagi soatlar)ning minimal hajmini belgilaydi.",
+   "options": [
+    "Tayanch o‘quv reja",
+    "Dars",
+    "Baholash tizimi",
+    "Darslik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi o‘quvchining fikrini eshitib, hurmat qilgan holda, o‘z nuqtayi nazarini asoslab, uni savollar bilan mustahkamlaydi.\nBunda o‘qituvchi qanday kommunikativ usuldan foydalangan?",
+   "options": [
+    "Reglamentlangan ta’sir",
+    "Avtoritar ta’sir",
+    "Monologik ta’sir",
+    "Dialogik ta’sir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Ta'lim prinsiplari bor ekan, hamisha tarbiya prinsiplari ham bo'ladi, yoki aksincha\"",
+   "options": [
+    "A. Disterveg",
+    "P. F. Lesgaft",
+    "N. F. Bunakov",
+    "K. D. Ushinskiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "таълим жараѐнининг\nбарча иштирокчилари, жумладан, талабалар билан самимий\nмулоқотда бўлиш, уларни тинглай билиш, уларга ижобий таъсир кўрсата олиш.",
+   "options": [
+    "Shaxsiy komponetentlik",
+    "Ijtimoiy komponetentlik",
+    "Kommunativ komponetentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol.Moslang.\n1. Shaxsiy refleksiya\n2. Kooperativ refleksiya",
+   "options": [
+    "Ziddiyatlardan janjalsiz chiqadi",
+    "Bir-birini tushunib munosabat qiladi.\nA) 1b 2c\nB) 1a 2b\nC) 1a 2c\nD) 1b 2a",
+    "Muammolarni ijobiy hal qiladi",
+    "Jamoa bilan birgalikda harakat"
+   ],
+   "answer": 2
+  }
+ ]
+}

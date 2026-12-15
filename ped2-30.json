@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 30-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogik ta'sir koʻrsatishning asosiy usullari",
+   "options": [
+    "Barcha javoblar to'g'ri",
+    "Rag'batlantirish va jazolash",
+    "Ishontirish va ma'qullash",
+    "Talab, istiqbol rag'batlantirish va jazolash jamoatchilik fikri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxs rivojlanishi bu...",
+   "options": [
+    "Bolaning aqliy rivojlanishi",
+    "Shaxsdagi sifat va miqdor o'zgarishi",
+    "Shaxsga tabiiy ta'sir etadigan tashqi voqealar majmuyi",
+    "Shaxsning xulq atvorini o'zgarishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "‘‘Talim tashkilotlari pedagog xodimlarning huquqiy maqomi‘‘ nechanchi bobda berilgan.",
+   "options": [
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Talabaning aqliy faoliyati xususiyatlari qanday belgilanadi?",
+   "options": [
+    "Bilimlar bilan qurollanish maqsadida",
+    "Muloqot doirasining kengayishida",
+    "Shaxsni hayotga va mehnatga tayyorlashning muhim jihati sifatida",
+    "Intellektual faoliyatga qiziqish uyg’otish sifatida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quvchilar bilimini baholash qanday turlarga ajratiladi ?\n1) Diagnostik, 2).Test, 3).Formativ, 4).Summativ 5).Nazorat",
+   "options": [
+    "1 3 4",
+    "1 2 5",
+    "1 2 3",
+    "1 3 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Anglash, mashq qilish va egallangan tajribalar asosida xulq-atvor va faoliyatning yangi shakllarini egallash jarayoni, oldin egallanganlari o‘zgaradi.",
+   "options": [
+    "Bilim",
+    "Ta’lim",
+    "O‘qitish",
+    "O‘rganish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushenskiyning ta'kidlashicha, o'qituvchi qalbining bolalarga nisbatan mehrini bildiruvchi hislatlaridan biri ?",
+   "options": [
+    "Pedagog ta'limning mayog'i",
+    "Yuksak ped mahorat o'quvchilarni seva olishi",
+    "Ilm nuri bilan yetuklikka intilish o'quvchida vatanga muhabbat ruhini shakllantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tushinchalar manosini aniqlashtirig va bu insoniyatning yarmini adashishdan saqlaydi ushbu fikir muallifi kim?",
+   "options": [
+    "R.Robertson",
+    "Charlz Taz Rassl",
+    "Rene Dekart"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Biologiya darsida o‘qituvchi haqiqiy hayvon skeletini olib kirib, uning qismlarini birma-bir ko‘rsatdi, har bir bo‘g‘imni alohida tahlil qilib tushuntirdi.\nUshbu pedagogik holatda o‘qituvchi qanday metoddan foydalangan?",
+   "options": [
+    "Tushuntirish",
+    "Namoyish",
+    "Hikoya",
+    "Tasvir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".... bu ob'yektiv mavjud bo'lgan, takrorlanadigan, barqaror hodisalar orasidagi ma'lum aloqadorliklar yig'indisi.",
+   "options": [
+    "Pedagogik jarayon qonuniyatlari",
+    "Ta'lim shakllari",
+    "Yaxlit pedagogik jarayon",
+    "Tamoyil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘qituvchi darsda o‘quvchilarni faollashtirish uchun qanday yo‘l tutishi kerak?",
+   "options": [
+    "motivatsiya uyg‘otishi kerak",
+    "musobaqadan foydalanishi kerak",
+    "mustaqil topshiriq berishi kerak",
+    "yuqori baho qo‘yishi kerak"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’quv-bilish faoliyatini tashkil etish va amalga oshirish metodlarini ko’rsating?",
+   "options": [
+    "Ifodali, ko’rgazmali, amaliy",
+    "Induktiv va Deduktiv",
+    "Reproduktiv va muammoli-ijodiy",
+    "(o’qituvchi rahbarligida mustaqil ish metodlari) hammasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kim o'zining \" Fozil odamlar shahri\" asarida insonning fozilligi muhim belgilaridan biri quvvai notiq ( nutq quvvati) deb ataydi.",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Abu Ali Ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kasbiy kompetentlik sifatlarini ko'rsating",
+   "options": [
+    "Psixologik, metodik , ektremal kompetentlik",
+    "Ijtimoiy shaxsiy kompetentlik",
+    "Barcha javoblar to'g'ri",
+    "Maxsus, texnologik kompetentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Blum taksonomiyasining qaysi bosqichi tamoyillar,\naksiomalar, teoremalar,\numumlashma fikrlar, strukturalar va shu kabilarni biladi, eslaydi, takrorlaydi, asar voqea-hodisalarini bayon qila oladi.",
+   "options": [
+    "Anglash",
+    "Qo'lash",
+    "Bilish",
+    "Tushunish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "13...Bu talabalarni yo'naltiruvchi axborot beruvchi tarbiyalovchi va rivojlantiruvchi. Nuqtalar o'rniga mos so'z qo'ying",
+   "options": [
+    "Seminar",
+    "Amaliy mashg'ulot",
+    "Ma'ruza",
+    "Mustaqil ish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi sinfda murvat, ip va yuk yordamida bloklar yordamida kuch yengillashishini ko‘rsatib berdi. U blok harakatini o‘quvchilar oldida ko‘z bilan ko‘rinadigan tarzda namoyish qildi.\nQaysi metoddan foydalangan?",
+   "options": [
+    "Tushuntirish",
+    "Tasvir",
+    "Namoyish",
+    "Amaliy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oʻqituvchi oʻquvchilardan matematika darsidan aksiomalar va teoramalarni soʻradi. Oʻquvchilar savol-javob jarayonida bu maʼlumotlarni eslashdi va takrorlab olishdi.\nQuyida blum taksnomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Takrorlash",
+    "Qoʻllash",
+    "Bilish",
+    "Tushunish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim samaradorligini oshirish uchun o‘qituvchi darsda ko‘rgazmali qurollardan foydalanishni rejalashtirdi. Qo‘l ostida ko’rgazmali va tarqatma materiallar juda ko‘p edi. O‘qituvchi tomonidan to’g’ri tanlangan tarqatma materiallar qatorini belgilang.",
+   "options": [
+    ")Turli yo’nalishlardagi grafik va animatsion taqdimotlar",
+    "o‘quvchilarning faqat qiziqishlariga mos keladigan tarqatma materiallar",
+    "D)Dars mavzusiga mos keladigan namoyish va tarqatma materiallar",
+    "C)Turli mavzularni qamrab oluvchi tarqatma materiallar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dalil keltirmoq, almashtirmoq, oydinlashtirmoq, belgilamoq, tushuntirmoq, o’tkazmoq, aylantirmoq, ko’rsatmoq, sharxlamoq, ochmoq qaysi tushunchaga kiradi?",
+   "options": [
+    "bilish",
+    "tushunish",
+    "analiz",
+    "sintez"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoyi ongni shakillantirsh eng kup ishlatiladigan metod bu",
+   "options": [
+    "Namuna",
+    "Suhbat",
+    "Tushintirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi darsda \"Bilimlarni eslab qolish\" maqsadiga erishish uchun quyidagi usullardan qaysi biridan foydalanishi kerak?",
+   "options": [
+    "O'quvchilardan mavzu bo'yicha tushuntirish so'rash",
+    "Test savollari berish va eslab qolishni tekshirish",
+    "Yangi muammoli vaziyatlar yaratish",
+    "Guruhli ish tashkil etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi o'quvchilardan o'zlarining yangi darslik rejalarini tuzishni so'radi. Bu vaziyat Blum taksonomiyasining qaysi bosqichiga tegishli?",
+   "options": [
+    "Tahlil qilish",
+    "sintez",
+    "Qo'llash",
+    "Baholash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "45. TIMSS va PIRLS o'tkazuvchi tashkilot bir xilmi?",
+   "options": [
+    "C) Bazan",
+    "A)Ha",
+    "D) Belgilanmagan",
+    "B) Yo'q"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "11.Dalil keltirmoq, almashtirmoq, oydinlashtirmoq, belgilamoq, tushuntirmoq, o’tkazmoq, aylantirmoq, ko’rsatmoq, sharxlamoq, ochmoq qaysi tushunchaga kiradi?",
+   "options": [
+    "sintez",
+    "bilish",
+    "analiz",
+    "tushunish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qitishning yurakchitamoyillari deganda nimani tushinasiz",
+   "options": [
+    "Quyidagilarning barchasi to‘g‘ri",
+    "Ilmiylik tizimlilik izchillik va o'qitishda idivedual yondashuv.",
+    "Onglilik faollik va amaliyot bilan bog'liq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "– pedagog tomonidan kasbiy faoliyatning ustalik, mohirlik bilan, san’atkorona tashkil etilishini ta’minlovchi bilim, ko‘nikma va malakalar majmui",
+   "options": [
+    "Pedagogik mahorat",
+    "Pedagogik qobiliyat",
+    "Pedagogik muloqot",
+    "Pedagogik ong"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Direktor o'quv ishlari bo'yicha o'rinbosari o'qituvchining darsiga tahliliga kirdi. Darsda o'qituvchi\nva o'quvchi orasidagi muhit yaxshi ekanligini, o'quvchilar kayfiyati yaxshi ekanligini darsda ijobiy\nmuxit yaratilganligini ko'rdi va darsni baholadi",
+   "options": [
+    "metadalogik tahlil",
+    "didaktik tahlil",
+    "psixologik tahlil",
+    "pedagogik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "12.Imkoniyati cheklangan kar-soqov, ko'r, aqliy jihatdan rivojlanishda ortda qolgan bolalarga ta'lim berish va ularni tarbiyalashning o'ziga xos xususiyatlarini qaysi soha o'rganadi?",
+   "options": [
+    "Korreksion pedagogika",
+    "Dialektal pedagogika",
+    "Ijtimoiy pedagogika",
+    "Neyropedagogika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "9. PIRLS tadqiqoti nechanchi sinf o'quchilari orasida okaziladi?",
+   "options": [
+    "A) 2-sinf",
+    "D) 8-sinf",
+    "B) 4-sinf",
+    "C) 6-sinf"
+   ],
+   "answer": 2
+  }
+ ]
+}

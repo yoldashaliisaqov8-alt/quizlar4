@@ -1,0 +1,294 @@
+{
+ "title": "Pedagogika 2 · 17-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Tahlilda oʻqituvchining tashqi qiyofasi, talabalar bilan til topa olishi,madaniyati ,odobi,umuminsoniy tarbiyaning tarkibiy qismlarini talabalarga bera olishi nutq madaniyati oʻrganildi\nTahlil turi",
+   "options": [
+    "Didaktik tahlil",
+    "Pedagogik tahlil",
+    "Uslubiy tahlil",
+    "Metodologik tahlil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Maxsus dastur asosida o'quvchilarga bilimlarni bosqichma - bosqich o'rgatuvchi ta'lim ?",
+   "options": [
+    "Norasmiy ta'lim",
+    "Metodik ta'lim",
+    "Rasmiy ta'lim",
+    "Dasturlashgan ta'lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Umumiy órta ta'limning malaka talablari quydagilardan tashkil topgan bular qaysilar?",
+   "options": [
+    "Bilim,kónikma, malaka, kompetensiya",
+    "Bilim,kõnikma malaka",
+    "Bilim,malaka, kompetensiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Avtoritar uslubning asosiy kamchiligi nimada?",
+   "options": [
+    "Sinf jamoasi birligini mustahkamlaydi",
+    "O‘qituvchi va o‘quvchilar o‘rtasidagi ishonchni mustahkamlaydi",
+    "O‘quvchilarning ijodiy fikrlashiga to‘sqinlik qiladi",
+    "O‘quvchilarning mustaqil fikrlash qobiliyatini rivojlantiradi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "шахс ѐки мутахассис томонидан ўзини\nижтимоий ҳамда касбий жиҳатдан ривожлантириш,\nкамолотга эришиш йўлида мақсадли, изчил, тизимли ҳаракатларнинг ташкил этиши нима деб аталади?",
+   "options": [
+    "Ўзини ўзи таҳлил қилиш",
+    "Ўз устида ишлаш",
+    "Ўзини ўзи баҳолаш",
+    "Ўз-ўзини ривожлантириш"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanining ob’yekti – bu….\nA. O’quvchi va o’qituvchi hamkorligidagi jarayon.\nB. Ta’lim jarayoni.\nD. Tarbiya jarayoni.\nE. Yaxlit pedagogik jarayon.",
+   "options": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Online ta'limning yuzma - yuz ta'lim bn 𝐮𝐲𝐠'𝐮𝐧𝐥𝐚𝐬𝐡𝐠𝐚𝐧 ana'naviy shakllangan elekron texnologiyalar bn integratsiyalashgan ta'lim turi ?",
+   "options": [
+    "Rasmiy ta'lim",
+    "Aralsh ta'lim",
+    "Noananaviy ta'lim",
+    "An'anaviy ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Estetika so‘zining ma’nosi ...",
+   "options": [
+    "Gozallikni his qilaman",
+    "Donolikni sevaman",
+    "O'qitaman",
+    "Xulq-atvor"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "qaysi javob toʻgʻri?",
+   "options": [
+    "1d, 2e, 3b, 4g, 5f, 6a",
+    "1a, 2d, 3b, 4f, 5g, 6e",
+    "1d,2a, 3b, 4f, 5g, 6e",
+    "1a, 2d, 3g, 4f, 5e, 6b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamkasblar va taʼlim oluvchilarning ota-onalari bilan hamkorlik qilishdagi zaruriy ko'nikmani aniqlang.",
+   "options": [
+    "Kasbiy muammolarni hamkorlikda hal qilish uchun oʻqituvchilar va ota-onalar bilan hamkorlik qilish",
+    "Insoniyatni rivojlantirish, oʻqitish va tarbiyalashning klassik va zamonaviy nazariyalarini",
+    "Mazmunli taʼlim muhitini tashkil qilish va oʻzgartirish",
+    "Bola huquqlari toʻgʻrisidagi xalqaro konvensiyaning nizomlarini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "ижтимоий муносабатларда\nфаоллик кўрсатиш кўникма, малакаларига эгалик, касбий\nфаолиятда субъектлар билан мулоқотга кириша олиш.",
+   "options": [
+    "Maxsus komponetentlik",
+    "Psixologik komponetentlik",
+    "Ijtimoiy komponetentlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... – bu harakatlar majmuasi, ularning bajarish jarayonida o‘quvchilar bilimlar olishadi va o‘z kompetensiyalarini rivojlantiradi.",
+   "options": [
+    "dars",
+    "strategiya",
+    "g‘oya",
+    "loyiha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "\"Komil inson\" nomli kitob muallifi ?",
+   "options": [
+    "Kamolliddin Binoiy",
+    "Aziziddin Nasafiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quvchining yoshi, jinsi, mijozi, sog'ligi, fe'l atvori avtomatik va fiziologik xususiyatlari ?",
+   "options": [
+    "Og'zaki ta'lim",
+    "Individual ta'lim",
+    "Amaliy ta'lim",
+    "Intraktiv ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Didaktika nimani oʻrganadi",
+   "options": [
+    "Oʻqitish jarayonining umumiy qonuniyatlarini",
+    "Bilish faoliyatini",
+    "Odob qoidalarini",
+    "Tarbiya jarayonining qoidalarini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "7.Informatsiyalar almashuvini tahminlovchi magistraldir uning yordamida dunyo bilimlar manbaiga kirish, qisqa vaqt ichida mahlumotlar yig’ish, ishlab chiqish va uning texnik vositalarini masofadan turib nima orqali boshqarish mumkin?",
+   "options": [
+    "internet tarmoqlararo",
+    "innovatsion o’qitish",
+    "masofadan o’qitish",
+    "lektor o’qitish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Yangi O'zbekistonning taraqqiyot strategiyasi\" nechta ustuvor yo'nalishdan iborat ?",
+   "options": [
+    "5 ta",
+    "7 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nazorat turlari uni o‘tkazish tartibi va mezonlari qaysi kengashda muhokama qilinadi..",
+   "options": [
+    "Kafedra kengashi",
+    "OTM kengashda",
+    "Fakulteti kengashda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pantomimika nima?",
+   "options": [
+    "Imo-mshora",
+    "Gavda, qoʻl-oyoq harakati",
+    "Harakatsiz turish",
+    "Yuz harakati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bialogiyao’qituvchisiochiqdarso’tmoqchi. Darsnitashkillashdao’quvchilarfikrigaquloqsolmasdano’zbilanichadarsnitashkillashinie’lonqildi. Buesao’quvchilarnidarsgaqizizmaslikkaolibkelmoqda. Buvaziyatorqalio’qituvchiqandaymuloqotusulidanfoydalangan?",
+   "options": [
+    "Демократик",
+    "Либерал",
+    "Авторитар"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qarab qo’ying didaktika kategoriyalaridan bugun tushyapti",
+   "options": [
+    "Malaka",
+    "Bilim",
+    "Ko'nikma",
+    "Ta'lim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Faqat qaysi sohada yoshlarni huquqiy tarbiyasida muvafaqqiyatga erishish mumkin?",
+   "options": [
+    "Ta’limiy tarbiyaviy",
+    "Huquqiy iktisodiy",
+    "Ta’lim.",
+    "Tarbiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’lim jarayonidagi kamchiliklarni aniqlash maqsadida o‘tkazilgan tadqiqot natijalarini tizimli tahlil qilasiz. Bu qanday metod?",
+   "options": [
+    "Pedagogik tahlil",
+    "Suhbat",
+    "Anketa",
+    "Kuzatish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi nizolarni hal qilishning qaysi usulida o'qituvchi nizo sabablarini tushunishga yordam beradi va o'quvchilarga kelishmovchilikni hal qilish yo'llari bo'yicha 𝐦𝐮𝐬𝐭𝐚𝐪𝐢𝐥 𝐪𝐚𝐫𝐨𝐫 qabul qilish imkonini beradi ?",
+   "options": [
+    "Muzokara",
+    "Tushuntirish",
+    "Abritaj",
+    "Mediatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "𝐀𝐧𝐠𝐥𝐚𝐬𝐡, 𝐦𝐚𝐬𝐡𝐪 𝐪𝐢𝐥𝐢𝐬𝐡, Egallangan tajribalar asosida xulq - atvor va faoliyatning yangi shakllarini egallash jarayoni ?",
+   "options": [
+    "O'rgatish",
+    "O'rganish",
+    "Ta'lim",
+    "Dars"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".. – кўриш орқали қабул қилинадиган ахборот (образлар, расм, фильм)",
+   "options": [
+    "Визуал",
+    "Аудил",
+    "Кинестетик",
+    "Ақлий ҳужум"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Monoton ohangdagi nutq qanday oqibatlarga olib keladi?",
+   "options": [
+    "Òquvchilar uchun oģirlik qiladi",
+    "Bilimlarni òzlashtirishga yordamlashadi",
+    "Òquvchilarni zeriktiradi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "- бевосита жамоа бўлиб \"фикрлар ҳужуми\"ни олиб бориш",
+   "options": [
+    "Брейнсторминг",
+    "Кинестетик",
+    "Ақлий ҳужум",
+    "Визуал"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan mehnat harakati?",
+   "options": [
+    "Seminar va treninglarda, kasbiy rivojlanishni taʼminlashga qaratilgan boshqa tadbirlarda qatnashish",
+    "Kasbiy muammolarni hamkorlikda hal qilish uchun boshqa oʻqituvchilar va oʻquvchilarning ota-onalari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat talim standartlarini bajarish qanday talim muassasalari uchun majburiy hisoblanadi?",
+   "options": [
+    "Barcha talin muassalari uchun",
+    "Xususiy talim muassasalari uchun",
+    "Nodavlat talim muassasalari uchun"
+   ],
+   "answer": 0
+  }
+ ]
+}

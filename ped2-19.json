@@ -1,0 +1,302 @@
+{
+ "title": "Pedagogika 2 · 19-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘qituvchi o‘quvchilarga sun’iy intellektning afzalliklari va kamchiliklarini taqqoslashni, ularni ikki alohida ustunga yozishni topshirdi. Ushbu topshiriqda qaysi metoddan foydalanilgan?",
+   "options": [
+    "BBB metodi",
+    "T-sxema metodi",
+    "Keys-stadi metodi",
+    "Aqliy hujum metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\" Ustod muallim bo'lsa beozor\nGo'dak eli bozorda harsang o'ynar\" bayti muallifi kim?",
+   "options": [
+    "Husayn Voiz Koshifiy",
+    "Abu Nosir Tusiy",
+    "Ibn Sino",
+    "S.Sheroziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Turli xil muhitda xar hil emotsional xolatlardagi odamlar bilan aloqa qila olish qaysi mehnat vazifasi ?",
+   "options": [
+    "tarbiyaviy faoliyatni tashkil etish",
+    "o'z-o'zini rivojlantirish",
+    "xamkasblar va ta'lim oluvchilarning ota onalari bilan hamkorlik",
+    "o'quv jarayonini rejalashtirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik ta'sir ko'rsatish usuli sifatida ishontirish nimalarni talab etadi?",
+   "options": [
+    "Og'zaki tazyiq o'tkazishni, tanqidly solishtirishni, tanqid qilishni;",
+    "Dalillar keltirishni, isbotlashni va mantiqni;",
+    "Dalillarni, tanqidiy solishtirishni va taqlid qilishni;",
+    "Og'zaki ifodalashni, his-tuyg'ularni bildirishni;"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Savol: Refleksiv yondashuvni ta’lim jarayonida qo‘llashdan asosiy maqsad nima?",
+   "options": [
+    "O‘qituvchining dars jarayonidagi xatti-harakatlarini o‘z-o‘ziga baholash",
+    "Dars jadvalini aniq tuzish",
+    "Baholash mezonlarini soddalashtirish",
+    "O‘quvchining bilim darajasini oshirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Individual guruhli , jamoaviy va ommaviy. Tarbiya texnologiyalarining qaysi turiga xos tarif",
+   "options": [
+    "Ob'ektiv turlariga kóra",
+    "Ilmiy konsepsiyaga kóra",
+    "Falsafiy asosiga kóra",
+    "Barchasiga kiradi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "... – nutq hosil qiluvchi organlar faoliyati asosida hosil bo‘lgan tovushning quvvati",
+   "options": [
+    "ritm",
+    "tovush kuchi",
+    "tembr",
+    "jest"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Axborot muhitida zarur , muhim , kerakli, foydali maʼlumotlarni izlash, yig'ish, saralash , qayta tiklash va ularni maqsadli oʻrinli va samarali foydalanish kompotentligi qaysi?",
+   "options": [
+    "Innovatsion",
+    "Shaxsiy",
+    "Informatsion",
+    "Kreativ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning texnologik vazifalaridan biri qaysi?",
+   "options": [
+    "Proeksion, qayta ko‘rish, refleksiv",
+    "Nazorat, hisob-kitob, test",
+    "Savol-javob, suhbatar, intervyu",
+    "Eksperiment, kuzatish, tahlil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Abu Ali Ibn Sinoning ta'lim tarbiya haqidagi qarashlari",
+   "options": [
+    "Tarbiya yagona jarayon",
+    "Olti yoshdan bolani muallimga topshirish",
+    "Bolaga jamoada ta'lim berish afzalligi",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'quv jarayonini predmetli qo'llab - quvvatlanishi, yangi materiallarni o'zlashtirish jarayonida 𝐨'𝐪𝐢𝐭𝐮𝐯𝐜𝐡𝐢 𝐯𝐚 𝐨'𝐪𝐮𝐯𝐜𝐣𝐢 𝐭𝐨𝐦𝐨𝐧𝐢𝐝𝐚𝐧 𝐟𝐨𝐲𝐝𝐚𝐥𝐚𝐧𝐢𝐥𝐚𝐝𝐢𝐠𝐚𝐧 𝐨𝐛𝐲𝐞𝐤𝐭?",
+   "options": [
+    "Metod",
+    "Vosita",
+    "Shakl",
+    "Mazmun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchi subyekti bilan, o'quvchi obyekti o'rtasidagi\nqattiq avtoritar inzom o'zaro muloqot madaniyatiga salbiy\nta’sir etadi. BILDIRLGAN FIKR",
+   "options": [
+    "Noto’g’ri",
+    "To’g’ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Moslashtiring\n1. Induksiya\n2 deduksiya\n3 Anologiya\na) xususiydan umumiygaga qarab turish\nxususiy xulosalardan umumiy xulosalar chiqarish\nb) Umumiydan xususiy xulosalar chiqarish\nc)xususiy xulosalardan xususiy xulosalar chiqarish\n#tushgan",
+   "options": [
+    "1c, 2b, 3a",
+    "1a, 2b, 3c",
+    "1b, 2a, 3c",
+    "1a, 2c, 3b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".. – bu o‘qitish yutuqlari va muammolarini o‘lchashning, qayta aloqani amalga\noshirishning, ta’lim jarayoni ishtirokchilarining ta’limning holati, muammolari va yutuqlari to‘g‘risida ma’lumot berishning asosiy vositasidir.",
+   "options": [
+    "Baholash",
+    "Tashxislash",
+    "Rivojlantirish",
+    "Motivatsiyalash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Innovatsiya so’zining lug’aviy ma’nosi\nayting?",
+   "options": [
+    "inglizcha innovation - yangilik kiritish,\nyangilikdir.",
+    "arabcha nova – yangilik kiritish",
+    "yunoncha innovation – zamonaviy yangilik.",
+    "lotincha innotion – yangilik yaratish."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik texnologiyaning asosiy vazifalari nimalardan iborat?",
+   "options": [
+    "o’quv jarayonini vaqt doirasida olib borish",
+    "o’quv jarayonini mazmunli amalga oshirish",
+    "o’quv jarayonini mazmunli amalga oshirish va rivojlantirish",
+    "o’quv jarayonini mazmunli rivojlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’qituvchi darsga kirdi, bolalar xar xil beodoblik qildi, shunda ham o’qituvchi indamay o’tirib\ne’tibor qilmadi, vaziyatga beparvo bo’ldi.\nUshbu vaziyatda muloqotning qaysi turi namyon bo’lmoqda?",
+   "options": [
+    "Avtoritar",
+    "Demokratik",
+    "Liberal-demokratik",
+    "Liberal"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogik ilmiy-tadqiqot metodlari qaysi jihatga asoslanadi?",
+   "options": [
+    "Statistik tahlil",
+    "Tarixiy izlanish",
+    "Dialektik yondashuv",
+    "Eksperiment"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning asosiy kategoriyalarini ishlab chiqqan olim ?",
+   "options": [
+    "Y.A.Komenskiy",
+    "Ushenskiy",
+    "L.Tolstoy",
+    "Makarenko"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Ta'lim tеxnologiyasi” nazariyasining\nshakllanish bosqichlari necha bosqichdan\niborat ?",
+   "options": [
+    "4 bosqich",
+    "5 bosqich",
+    "2 bosqich",
+    "3 bosqich"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik tarbiyasing maqsadi qaysi javobda tòģri kòrsatilgan?",
+   "options": [
+    "Fuqarolarda òz huquq burchlarini himoya qila olish",
+    "Fuqarolik muazanatlarini tarbiyalash",
+    "Fuqarolikning tushunchasing mohiyatini anglatish yuksak darajadagi fuqarolik madaniyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "...... – bu, birinchi navbatda, o‘zlashtirilgan bilimlar va ko‘nikmalar darajasi to‘g‘risidagi ma’lumot.",
+   "options": [
+    "Dars",
+    "Motivatsiyalash",
+    "Ta'lim",
+    "Baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'limning nazariy jihatlari, ta'limjarayoni mohiyati, 𝐪𝐨𝐧𝐮𝐧𝐢𝐲𝐚𝐭𝐥𝐚𝐫𝐢, 𝐨'𝐪𝐢𝐭𝐮𝐯𝐜𝐡𝐢 - 𝐨'𝐪𝐮𝐯𝐜𝐡𝐢 𝐟𝐚𝐨𝐥𝐢𝐲𝐚𝐭𝐢, ta'limning 𝐦𝐚𝐪𝐬𝐚𝐝𝐢, 𝐦𝐚𝐳𝐦𝐮𝐧𝐢, 𝐬𝐡𝐚𝐤𝐥, 𝐦𝐞𝐭𝐢𝐝, 𝐯𝐨𝐬𝐢𝐭𝐚 natijasi, o'rganuvchi yo'nalish ?",
+   "options": [
+    "Deduksiya",
+    "Didaktika",
+    "Surdopedagogika",
+    "Pedagogika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻqitish metodlarining tasnifni ishlab chiqib ularni amaliy va nazariy metodlarga ajratgan alomma kim?",
+   "options": [
+    "Abu rayhon Beruniy",
+    "Muhammad Xorazmiy",
+    "Abu nasr al Farobiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi tarbiyaning maqsadi o’quvchilarni hayotda o’z o’rnini toppish va kasbni tanlashga qaratilgan?",
+   "options": [
+    "Jismoniy tarbiya",
+    "Mehnat tarbiyasi",
+    "Estetik tarbiya",
+    "Aqliy tarbiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika kim tomonidan fan sifatida asoslangan ?",
+   "options": [
+    "Ushenskiy",
+    "Suxomlenskiy",
+    "Makarenko",
+    "Yan Amon Kamensiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Komponentlik sifatlariga qaysilari kirmaydi",
+   "options": [
+    "Maxsus texnologik",
+    "Ijtimoiy shaxsiy",
+    "Ekstremal",
+    "Majburiy komponetentlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "“Jamoada 40 qobiliyatsiz о 'qituvchi о’rniga 4 ta qobiliyatli tarbiyachi -o‘qituvchi bo'lgani ma’qul” ligi haqida gapirgan kim edi?",
+   "options": [
+    "A.Disterverg;",
+    "A. Avloniy;",
+    "A.S.Makarenko .",
+    "I.P.Rachenko;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "An’anaviy yondashuvning asosiy xususiyati nimada?",
+   "options": [
+    "ijodiy yondashuvda",
+    "gapirib berish tushuntirish",
+    "nazorat turlari ( joriy, oraliq, yakuniy )",
+    "o’zaro ta’sirlarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "STEAM texnologiyasi dastlab qayerda ishlab chiqilgan?",
+   "options": [
+    "Amerika",
+    "Koreya",
+    "Rossiya",
+    "Fransiya"
+   ],
+   "answer": 0
+  }
+ ]
+}

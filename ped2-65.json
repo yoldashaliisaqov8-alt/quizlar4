@@ -1,0 +1,299 @@
+{
+ "title": "Pedagogika 2 · 65-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ta'lim muassasalarida o'qitilishi yo'lga qo'yilgan hamda o'zida muayyan fan sohasi bo'yicha umumiy yoki mutaxassislik bilim asoslarini jamlagan manbaga nima deyiladi?",
+   "options": [
+    "O'quv fani",
+    "Ta'lim vositasi",
+    "Ta'lim tizimi",
+    "Ta'lim mazmuni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darsga qo'yiladigan talablar nechta?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Didaktika ilmiy bilimlar tizimi sifatida birinchi marta chex pedagogi ... ning \"Buyuk didaktika\" (1957-yil) asarida ochib berilgan?",
+   "options": [
+    "P.F.Lesgaft",
+    "K.D.Ushinskiy",
+    "N.F.Bunakov",
+    "Yan Amos Komenskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta’limning texnik vositalarini belgilang\n1. kinofilmlari 2.diafilmlar 3. kompyuterlar; 4. ish reja 5. darslik",
+   "options": [
+    "1.2.4",
+    "1.2.3.4.5",
+    "1.2.3",
+    "1.3.5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Komunikativ qobilyat turini tanlang",
+   "options": [
+    "Talim bera ish talim usularini tòģri tanlay olish",
+    "Uyinlarni tòģri tashkil eta olish",
+    "Tarbiya qonuniyatlarini bila olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik (ta'lim va tarbiya) jarayonni bajaruvchi yoki ma'lum obektga texnik xizmat kórsatuvchi pedagoglarga taqdim etiladigan barcha zarur ma'lumotlar kórsatmalarni óz ichiga olgan hujjatga nima deyiladi?",
+   "options": [
+    "Texnologik xarita",
+    "Texnologik tizim",
+    "Texnologik pasport"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchining pedagogik faol tarkibiy qismlarini belgilang.",
+   "options": [
+    "Pedagogik faoliyat maqsadi",
+    "Pedagogik faol obyekt va subyekt",
+    "Pedagogik faoliyatning vositasi",
+    "Hamma javob to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu daraja o‘zida ma’lum bir o‘quv fanini o‘qitish jarayonini loyihalash va rejalashtirishni o‘zida aks ettiradi. Bu qaysi daraja?",
+   "options": [
+    "Xususiy-metodik (mezo) daraja",
+    "Umumpedagogik (makro) daraja",
+    "Lokal daraja (mikro)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Interovert shaxs qanday xarakterga ega inson?",
+   "options": [
+    "Jiddiy",
+    "Ichki xavotirga moyil,ichki olamiga beriluvchan",
+    "Hazilkash",
+    "Beg'am"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta'lim maqsadlarini shakillantirish andozalarini toping?",
+   "options": [
+    "Óquv mashģulotining umumiy maqsadi, óquv mashģultining xususiy maqsadi",
+    "Óquv mashģulotining umumiy maqsadi, ôquv mashģulotining xususiy maqsadi, taqqoslanilgan óquv maqsadi",
+    "Óquv mashģulotining xususiy maqsadi, taqqoslanilgan ôquv maqsad"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quydagilardan qaysi bir metod Fransuscha\"tekshirish\" degan ma'noni anglatadi?",
+   "options": [
+    "Suhbat metodi",
+    "Intervyu metodi",
+    "Anketa metodi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik kreativlik sifatlarining muhim darajalari qanday bosqichlarga bo'linadi ?",
+   "options": [
+    "Yuqori",
+    "O'rta",
+    "Past",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "16. TIMSS tadqiqotini o'tkazuvchi tashkilot",
+   "options": [
+    "D) UNESCO",
+    "B) IEA",
+    "C) UNICEF",
+    "A) OECD"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Óquv hamda tarbiyaviy maqsadlarni aniq qôyishda ma'lum omillar inobatga olinadi.Bu órinda M.V.Klarin nimalarga etibor qaratish lozimligini aytdi.",
+   "options": [
+    "Óquvchining rivojlanish darajasi,óquvchilar faoliyati",
+    "Óquv materialining mazmuni, pedagogik faoliyat rejasi,óquvchining rivojlanish darajasi,óquvchilar fa",
+    "Óquv materialining mazmuni, pedagogik faoliyat rejasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ta’limninig umumiy qonuniyatlariga quyidagilarning qaysi biri kiradi?",
+   "options": [
+    "ta’limning maqsadi",
+    "ta’limni boshqarish samaradorligi",
+    "ta’limda rag‘batlantirish samaradorligi",
+    "ta’lim metodlari samaradorligi",
+    "barchasi"
+   ],
+   "answer": 4
+  },
+  {
+   "q": "Shaxs kamolotiga qanday omillar ta'sir qiladi?",
+   "options": [
+    "Odamlarning munosabati",
+    "Bola shaxsining rivojlanishiga muhit va tarbiya kabi omillar",
+    "Shaxsning kamol topishida ijtimoiy va biologik omillar ta'sir etadi",
+    "Biologik omil, ijtimoiy omil va tarbiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarbiya va tarbiyalanuvchilar orasidagi munosabatlar turiga qarab qanday turlariga bo`linadi?",
+   "options": [
+    "aqliy, mehnat, jismoniy tarbiya",
+    "avtoritar, demokratik, liberal, erkin tarbiya",
+    "fuqarolik, siyosiy, baynalmilal, axloqiy, estetik, mehnat, jismoniy",
+    "pragmatik, aksiologik, jamoaviy, individual tarbiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy ta'lim necha bosqichni qamrab olgan ?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarbiya metodlari togʻri koʻrsatilgan qatorni top",
+   "options": [
+    "jazolash, odatlantirish, mashq qildirish",
+    "Hamma javoblar to'g'ri",
+    "ijtimoiy ong, ijtimoiy xulq, rag'batlantirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kasbiy faoliyatning ta'lim ma'zmunini belgilovchi o'qituvchining sifatlari nimada namoyon bo'ladi ?",
+   "options": [
+    "O'qituvchining pedagogik mahorati",
+    "O'qituvchi pedagogik tajribasi",
+    "O'qituvchi ijodkorligi",
+    "O'qituvchi pedagogik nazokati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Dars vaqtini oqilona tashkillashtirish, darsning maqsad, shakl va usullarini aniqlash” o'qituvchilar kasbiy kompetensiyasining qaysi mehnatvazifasidagi ko'nikmalariga kiradi?",
+   "options": [
+    "O'quv jarayonini rejalashtrish",
+    "O'quv jarayonini tashkil etish",
+    "O'quv jarayonini boshqarish",
+    "O'quv jarayonini tahlillash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik jarayonda ishtirok etadigan tizim tarkibiy qismlariga nimalar kiradi?",
+   "options": [
+    "O'qituvchi, o'quvchi",
+    "Tarbiyalanuvchilar, tarbiyachilar",
+    "Pedagoglar, tarbiyalanuvchilar, tarbiyaviy shart-sharoitlar",
+    "Tarbiyalanuvchi, o'quvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogikaning boshqa fanlar bilan aloqasi?",
+   "options": [
+    "Psixologiya, huquq, falsafa, dinshunoslik, sotsiologiya, kibernetika",
+    "Falsafa, etika, estetika, iqtisod, sotsiologiya, fiziologiya, gigiyena, psixologiya, tabiiy fanlar",
+    "Psixologiya, tarix, etnografiya, falsafa, fizika, sotsiologiya, kibernetika",
+    "Matematika, fizika, biologiya, geografiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oilada tarbiyalash shakillaru necha",
+   "options": [
+    "10 ta",
+    "8 ta",
+    "7 ta",
+    "9 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "-qo'yilgan maqsadni samarali amalga oshirish uchun unga zaruriy shaklni taqdim etadigan , aniq mezonlar bo'yicha tartiblangan didaktik jarayon.",
+   "options": [
+    "Maqsad",
+    "Tashkil etish",
+    "Natija",
+    "Metod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi baholash turi:Sinfda kundalik ish jarayonida olib boriladigan baholash turi, ta'lim oluvchining 𝐨'𝐳𝐥𝐚𝐬𝐡𝐭𝐢𝐫𝐢𝐬𝐡, joriy ko'rsatkichi hisoblanib o'qitish paytida ta'lim oluvchi va o'qituvchi o'rtasida qayta aloqani ta'minlaydi va ta'lim jarayonini takomillashtiradi ?",
+   "options": [
+    "Summativ",
+    "Formativ",
+    "Nazora",
+    "Diagnostik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "– pedagogning kasbiy faoliyatni\nmavjud ijtimoiy talab, huquqiy me’yor va standartlarga muvofiq tashkil etishga bo‘lgan qobilligi, kasbiy tayyorgarlik darajasi",
+   "options": [
+    "Pedagogik bilimdonlik",
+    "Pedagogik mahorat",
+    "Pedagogik takt",
+    "Pedagogik adolat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol: Qaysi pedagogik paradigma o‘quvchiga tayyor bilimlarni yetkazish va ularni avloddan-avlodga uzatishni asosiy vazifa deb biladi?",
+   "options": [
+    "Gumanistik paradigma",
+    "Texnokratik paradigma",
+    "Ratsionalistik paradigma",
+    "Konservativ paradigma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ped faning predmeti",
+   "options": [
+    "Muayan aniq maqsad",
+    "Yaxlit ped jarayon",
+    "Ta'lim tarbiya mazmuni qonuniyatlari"
+   ],
+   "answer": 2
+  }
+ ]
+}

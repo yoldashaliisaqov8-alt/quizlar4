@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 98-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Pedagogik jarayonning obyekti ?",
+   "options": [
+    "O'qituvchi",
+    "Tarbiyalanuvchi",
+    "Ota -onalar",
+    "Javoblarning barchasi to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ": Kompetentsiyaviy yondashuvda ta’limning an’anaviy tarkibidagi\nuch elementi (triada) - qaysilar kiradi",
+   "options": [
+    "«Bilim - Ko‘nikma - Malaka»",
+    "Bilim - Ko‘nikma - Malaka - Amaliy",
+    "faoliyat - Kompetensiya – Kompetentlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Taksonomiya sôzingi ma'nosini toping?",
+   "options": [
+    "Yun.\"taksonomiya\" qonun",
+    "Yun.\"taxis\"–tartib bn joylashtirish",
+    "Yun. \"taxis\"– tartib bn joylashtirish, \"nomus\"–qonun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi uslubda pedagog o'z faoliyatini tashkil etishda o'quvchilar jamoasi fikriga tayanib ish ko'radi.Har bir o'quvchining fikri inobatga olinadi, o'quvchilar yutuqlari rag'batlantiriladi ?",
+   "options": [
+    "Demokratik uslub",
+    "Avtoritar uslub"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "29. PISA testida o'qish bo'yicha topshiriqlar nimalarga asoslanadi?",
+   "options": [
+    "A) Badiiy va axborot matnlarga",
+    "D) Faqat tarixiy matnlarga",
+    "B) Faqat she'r matnlari",
+    "C) Faqat darsliklarga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogdan pedagogik faoliyatiga ijodiy yondashishni,yangiliklar yetkazishni,qat'iy belgilangan me'yor va talablar doirasidagina emas,balki ijod qilish qobiliyatiga egaligi ni ham bildiruvchi qobiliyati ?",
+   "options": [
+    "Pedagogning loyihalash madaniyati",
+    "Pedagogik bilimdonlik",
+    "Pedagogik ijodkorlik",
+    "Pedagogning baholash madaniyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "-- pedagog tomonidan kasbiy maksadga muvofiq tashkil etiladigan tizimli xarakatlarning muayyan shakli",
+   "options": [
+    "Pedagogik texnika",
+    "Pedagogik faoliyat",
+    "Pedagogik kompetentlik",
+    "Pedagogik muloqot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ". Didaktik vosita va materiallar dars oʻtkazish uchun zarur boʻlgan uskuna va oʻquv qoʻllanmalar nima deb ataladi?",
+   "options": [
+    "darsning umumiy maqsadlari",
+    "dars oʻtkazishning usul va shakllari",
+    "oʻquv resurslar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘quvchi ishonchini qozonish usuli qanday amalga oshiriladi?",
+   "options": [
+    "B) Dalillash va isbotlash orqali",
+    "C) O‘quvchini jazolash orqali",
+    "A) O‘quvchini majburlash orqali",
+    "D) Uning fikrlarini inkor qilish orqali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ustod muallim bo'lsa beozor.\nGo‘dak eli bozorda xarsang o'ynar.\nMazkur bayt muallifini aniqlang",
+   "options": [
+    "Alisher Navoiy",
+    "Lutfiy",
+    "Abdurahmon Jomiy",
+    "Sa'diy Sheroziy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pedagogika fanida jamiyat tomonidan tashkil etilgan, maqsadli ravishda amalga oshiriladigan, o‘zaro bog‘liq ta’lim va tarbiya jarayoni tizim sifatida o‘rganiladi.\nBu ta’rif qaysi tushunchaga tegishli?",
+   "options": [
+    "Vazifa",
+    "Predmet",
+    "Metod",
+    "Obyekt"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'qitish maqsadini amalga oshirish bo'yicha pedogogning tartiblangan faoliyati nima ?",
+   "options": [
+    "O'qitish",
+    "O'rgatish",
+    "Ta'lim",
+    "O'rganish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'quvchilarning 𝐦𝐮𝐬𝐭𝐚𝐪𝐢𝐥 𝐢𝐳𝐥𝐚𝐧𝐢𝐬𝐡𝐢, 𝐊𝐚𝐬𝐡𝐟𝐢𝐲𝐨𝐭𝐥𝐚𝐫𝐢 orqali bilim olishga yo'naltirilgsn ta'lim turi ?",
+   "options": [
+    "Inklyuziv ta'lim",
+    "Interfaol ta'lim",
+    "Evrestik ta'lim",
+    "Masofaviy ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "4-8-sinf O'quvchilarning tabiiy -ilmiy yo'nalishdagi fanlardan xalqaro savodxonligini baholash dasturini belgilang",
+   "options": [
+    "TIMES",
+    "PIRLS",
+    "TALIS",
+    "PISA"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Imkoniyati cheklangan, kar, soqov(.Surdopedagogika) Ko't ( tiflopedagogika) aqliy jihatdan rivojlanishdan ortda qolgan ( oligofremopidagogika) bolalarga ta'lim berish va ularni tarbiyalashni o'ziga hos xususiyatlarini pedagogikaning qaysi yo'nalishi o'rganadi ?",
+   "options": [
+    "Individual pedagogika",
+    "Korreksion pedagogika",
+    "Tiflopedagogika",
+    "Uslubiy pedagogika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Talim mazmuni qanday davlat hujjatlari va rasmiy hujjatlardan uz aksini topadi",
+   "options": [
+    "Uquv dasturi, uquv quroli",
+    "Kundalik, uquv stoli, uquv yuklamada",
+    "Uquv rejasi, uquv dasturi, darslik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat ta'lim standartlari va davlat ta'lim talablari \"Ta'lim to'g'risida\"gi qonunning nechanchi moddasida aks etgan?",
+   "options": [
+    "47-modda",
+    "34-modda",
+    "48-modda",
+    "36-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Tiflopedagogika” so‘zining mazmuni nima?",
+   "options": [
+    "Ovoz chiqarish usullarini o‘rgatish",
+    "Eshitishda nuqsoni bor bolalarni o‘rgatish",
+    "Ko‘rish qobiliyati buzilgan bolalarni o‘qitish va rivojlantirish",
+    "Harakat muammolarini bartaraf etish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "43. PISAda o gish kompetensiyasi nimani anglatadi?",
+   "options": [
+    "D) Matnni yodlash",
+    "A) Tez o'qish",
+    "B) Matndan ma'no chiqarish, tahlil qilish",
+    "C) O'qish jarayonini eslab qolish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi yangi mavzuni o'tdi shundan so'ng bilimlarni mustahkamlash maqsadida bolalar bilan savol-javob o'tkazdi. Bunday holatda o'qituvchi qaysi an'anaviy ta'lim metodidan foydalandi?",
+   "options": [
+    "D) tasvir",
+    "A) suhbat",
+    "C) tushuntirish",
+    "B) ma'ruza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Blum taksonomiyasi mezonlarining ketma ketligini toping.",
+   "options": [
+    "Bilish, Tushunish, Qo’llash, Tahlil, Sintez, Baholash",
+    "Bilish, Qo’llash, Tushunish Tahlil, Sintez, Baholash;",
+    "Tushunish, Qo’llash, Tahlil, Sintez, Baholash, Bilish;",
+    "Bilish, Tushunish, Qo’llash, Sintez, Tahlil, Baholash;"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik jarayonni takomillashtirish, ta'lim sifatini yaxshilash, tarbiya jarayonini samaradorligini oshirishga doir yangi g'oyalarni ilgari surish va ularni amaliyotga qo'llay olish bu ?",
+   "options": [
+    "Informatsion kompitentlik",
+    "Innovatsion kompitentlik",
+    "Metodik kompitentlik",
+    "Kreativ kompitentlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsga yônaltirilgan ta'lim turlari nechta",
+   "options": [
+    "13",
+    "10",
+    "12"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "29.Kompetensiya - lotincha \" tegishli, layoqatli \" degan ma'noni bildiradi.",
+   "options": [
+    "Yo'q",
+    "Xa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogika fanining tarkibiy tuzilishi deganda nimani tushunasiz?",
+   "options": [
+    "Maktabgacha yoshdagi pedagogika va maktab pedagogikasi",
+    "Katta yoshdagilar pedagogikasi, kasbiy va ijtimoiy pedagogika",
+    "Defektologiya (surdipedagogika, tiflopedagogika,ondofrenopedagogika)",
+    "Yuqoridagilarning barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Noverbal nutq turlari to’g’ri keltirilgan qatorni toping?",
+   "options": [
+    "So’z mimika aks sado axborot.",
+    "Og’zaki va yozma nutq.",
+    "Mimika, pantomimika nutq, signifikatsiya, daktilogik nutq, Morze alifbosi",
+    "Mimika, fantomimika, og’zaki nutq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "o‘rganilayotgan obyekt, hodisa va jarayonlarni modellashtirish asosida o‘quvchining bilishga bo‘lgan qiziqishi va faollik darajasini\nrag‘batlantiruvchi o‘quv faoliyati turi.",
+   "options": [
+    "Aqliy hujum",
+    "Mashq",
+    "Didaktik o‘yin",
+    "Amaliy metod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘quvchilarning o‘quv faoliyatini motivlashtirish – bu..",
+   "options": [
+    "o‘quvchilar e'tiborini tortish",
+    "qo‘yilgan vazifani yechishga intilish",
+    "axborotni bir kishidan ikkinchi kishiga uzatish",
+    "o‘quv muhitini yaratishning muhim qismi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning ma' lum faoliyat talablariga javob beruvchi va uning muvaffaqiyatli bajarilishining sharti hisoblanuvchi individual-psixalogik xususiyatlarga nima deyiladi.",
+   "options": [
+    "Talant",
+    "Daholik",
+    "Qobiliyat",
+    "Iste’dod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘qituvchi o‘quvchilarga muammoli savol berdi. O‘quvchilar turli fikrlarni ilgari surdi va mustaqil yechim izlashdi. Ular tayyor formuladan foydalanmadi, balki izlanish orqali javob topdi. Jarayonda faol muhokama bo‘ldi.",
+   "options": [
+    "Boshlang‘ich",
+    "Algoritmik",
+    "Nazorat",
+    "Evristik"
+   ],
+   "answer": 3
+  }
+ ]
+}

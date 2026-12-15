@@ -1,0 +1,298 @@
+{
+ "title": "Pedagogika 2 · 35-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Oliy ta’lim nechta bosqichdan iborat?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol : Bo'lajak o'qituvchi o'z pedagogik faoliyati jarayonida faoliyatning quyidagi tarkibiy qismlarini bilishi lozim?\n1)pedagogik mahoratning maqsadi\n2)pedagogik mahorat haqida\n3)pedagogik faoliyatning obyekti va subyekti\n4)pedagogik ijodkorlik\n5)pedagogik faoliyatning vositasi",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi seminar mashg'ulot o'tmoqchi. Seminarga tayyorgarlik ko'rish uchun o'qituvchi o'quvchilarning qobiliyati, qiziqishi, ijodkorlik va o'zlashtirish darajasiga qarab vazifalarni taqsimlab berdi. Ushbu jarayonda pedagogik muloqotning qaysi shakli namoyon bo'lmoqda?",
+   "options": [
+    "Liberal",
+    "Avtoritar",
+    "Demokratik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Metodologiya- …",
+   "options": [
+    "metodga asoslanmagan o'qitish usullari",
+    "fanlarni o'qitish nazariyasi",
+    "fanlarni o'qitish qoidasi",
+    "metod haqidagi ta'limot yoki metodlar nazariyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchi o‘zlashtirishi bilan o‘quv materialini to‘g‘ri tanlashmaqsadni to‘g‘ri yo‘naltirish mezonidirdeb pedagogik diagnostikaga ta’rif bergan olim kim?",
+   "options": [
+    "D.Fisher",
+    "Pestolotsi",
+    "R.Res",
+    "Macherman"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oʻquvchilar berilgan maʼlumotlar asosidagi chizmani toʻgʻri anglab yetishdi va bu chizma asosida turli xil jadvallar tuzib ularni oʻzgartira olishdi. Quyida Blum taksonomiyasining qaysi bosqichi namoyon boʻlmoqda",
+   "options": [
+    "Sintez",
+    "Tushunish",
+    "Qoʻllash",
+    "Bilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Egallangan bilim kunikma va malakalarni kundalik va kasbiy faoliyatida qullay olish qobilyati bu?",
+   "options": [
+    "Kompetensiya",
+    "Rivojlanish",
+    "Talim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hamkorlikdagi o’qishni tashkil etish usullariga qaysi biri kirmaydi?",
+   "options": [
+    "«Aqliy hujum»",
+    "«O’ylang-Juftlikda ishlang-Fikr almashing»",
+    ".«Arra»",
+    "«Birgalikda o’qiymiz»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Savol - javob shaklidagi dialogik ta'lim metodi bo'lib, u fanga qadimdan ma'lum, undan hatto Suqrot ham mohirona foydalangan?",
+   "options": [
+    "Suhbat metodi",
+    "Ma'ruza metodi",
+    "Tushuntirish metodi",
+    "Hikoya metodi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsiy kompetentlikni koʻrsating",
+   "options": [
+    "Qo'shimcha faoliyatni hamkorlikda tashkil etish",
+    "O'z-o'zini rivojlantirish o'z-o'zini namoyon etish",
+    "Kasbiy faoliyatni yuqori darajada tashkil etish",
+    "O'z-o'zini boshqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Og‘zaki bayon qilish metodlariga qaysi metodlar kiradi?",
+   "options": [
+    "Mustaqil ish, kitob bilan ishlash, tajriba",
+    "Mashq, laboratoriya, amaliy ish, test",
+    "Hikoya, suhbat, tushuntirish, ma'ruza",
+    "Ko‘rgazmali qurol, ekskursiya, namoyish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Buyuk didaktika asarini muallifi kim?",
+   "options": [
+    "Jon Lokk",
+    "Ya.A.Komenskiy",
+    "A.Simon",
+    "Volfgang Ratke"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darsning qanday turlari mavjud?",
+   "options": [
+    "Aralash (kombinatsion ) dars.",
+    "Yangi bilimlarni bayon qilish darsi.",
+    "O'rganilganlarini takrorlash va mustahkamlash darsi.",
+    "O'quvchilarning bilim , ko'nikma va malakalarini nazorat qilish darsi.",
+    "Laboratoriya darslari.",
+    "Amaliy darslar.",
+    "Barchasi to'g'ri."
+   ],
+   "answer": 6
+  },
+  {
+   "q": "Demokratik huquqiy davlatning poydevori hisoblangan tarbiya turi",
+   "options": [
+    "Aqliy",
+    "Axloqiy",
+    "Huquqiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "S.Makarenko",
+    "M.Suxomlinskiy",
+    "D. Ushenskiy",
+    "Y.A. Komenskiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Savol: Pedagogik taktga ega bo‘lgan o‘qituvchi qanday harakat qiladi?",
+   "options": [
+    "Jamoatchilikka muammo haqida darhol e’lon qiladi",
+    "O‘quvchining xatolarini sinf oldida fosh qiladi",
+    "O‘quvchining qadr-qimmatini saqlagan holda, xatosini noziklik bilan tushuntiradi",
+    "O‘quvchini tanbeh qiladi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pedagogik faoliyatini oqilona tashkillashtirish va olib borishga imkon beradigan, amaliy vazifalarning samarali bajarilishini ta'minlashda ahamiyatli bo'lgan pedagogga hos xususiyatlar?",
+   "options": [
+    "PISA",
+    "TALIS",
+    "PRILS",
+    "TIMSS"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘rganilayotgan materialni egallashga qaratilgan didaktik vazifalarni hal etish bo‘yicha o‘qituvchi va o‘quvchining faoliyati usullari yig‘indisi.",
+   "options": [
+    "Mazmun",
+    "Ta’lim metodi",
+    "Tashkil etish",
+    "Baholash tizimi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimning qaysi asarida \" Odobning boshi tildir\" degan maqol uchraydi ?",
+   "options": [
+    "Ahmad Yugnakiy\" Hikmatlar\"",
+    "Mahmud Qoshg'ariy \" Devonu lug'atit turk\" asari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qtuvchining uquvchilar bilimlarini chuqur ongli va mustaqil egallab olishlariga qaratilgan va uquvchilar bilish faoliyatini boshqarishni taminlaydigan faoliyat usullari nima deb yuritiladi?",
+   "options": [
+    "Talim tamoyillari",
+    "Uqitish jarayoni",
+    "Talim metodlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim mazmunini belgilab beruvchi eng asosiy meyoriy hujjat Davlat ta’lim standartidir. O‘quv reja, o‘quv dasturi, malaka talablari umimg tarkibiy qismiga kiradi.",
+   "options": [
+    "Noto‘g‘ri",
+    "To‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagogik texnologiya matritsasining asosiy elementlari nechta?",
+   "options": [
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "13.O’quv-bilish faoliyatini tashkil etish va amalga oshirish metodlarini ko’rsating?",
+   "options": [
+    "Reproduktiv va muammoli-ijodiy",
+    "Induktiv va Deduktiv",
+    "Ifodali, ko’rgazmali, amaliy",
+    "(o’qituvchi rahbarligida mustaqil ish metodlari) hammasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maqdadga qaratilganliginva ģoyaviy yònalganligi bu tarbiyaning...",
+   "options": [
+    "Vosistasi",
+    "Tamoili",
+    "Metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "14.Qaysi metod tizimli savollar asosida respondentlar bilan muloqotni tashkil etishga asoslanadi?",
+   "options": [
+    "Suhbat metodi",
+    "Anketa metodi",
+    "Test metodi",
+    "Intervyu metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu metod O'quvchini aqliy yoki amaliy bilim darajalarini takroriy mashg'ulotlar va qayta - qayta takrorlanishlar jarayonida o'zlashtirish va ko'nikma hosil qilish imkonini beradi.",
+   "options": [
+    "O'z ustida ishlash",
+    "Mashq metodi",
+    "Laboratoriya ishi",
+    "Amaliy metod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "25.Tarbiya xayotning tayanchi, shu boisdan har bir yoshni yaxshi o'qish va yozishga o'rgatish lozim\" ushbu fikr qaysi manbada ko'rsatilgan?",
+   "options": [
+    "\"Maxbub ul qulub\"asarida",
+    "\"Avesto\"",
+    "\"Buyuk didaktika\" asarida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning kasbiy bilim, ko'nikma va mala­kalani qiyinchiliksiz, osonlik bilan mukammal egallashi va biror faoliyat bilan muvaffaqiyatli shug'ullanishiga qanday nomlanadi.",
+   "options": [
+    "iqtidor",
+    "bilimdonlik",
+    "daholik",
+    "qobiliyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qo'yilgan maqsadga erishishga yo'naltirilgan pedagog bilan talabalarning tartiblangan\no'zaro harakati nima deb ataladi?",
+   "options": [
+    "metod",
+    "natija",
+    "o'qitish",
+    "maqsad"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'qituvchi o'quvchilardan avvalgi darsda o'rgangan atamalarni eslashni so'radi. U quyidagi usullardan qaysi biridan foydalanishi mumkin?",
+   "options": [
+    "Atamalarni tahlil qilish",
+    "\"Kim tezroq?\" o'yini orqali atamalarni eslatish",
+    "Atamalarga oid yangi misollar keltirish",
+    "Atamalarni tushuntirish"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "title": "Pedagogika 2 · 90-test",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagilardan qaysi biri \"Oʻz-oʻzini rivojlantirish va kasbiy oʻsish\" bilan bog'liq bo'lgan mehnat harakati?",
+   "options": [
+    "Oʻquvchilarning ota-onalarini (ularning oʻrnini bosuvchi shaxslarni) taʼlim jarayoniga jalb qilish",
+    "Muntazam malaka oshirish kurslaridan oʻtish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insert usulida o’qitish",
+   "options": [
+    "Boblarga bulib o’qitish",
+    "Bo’limlarga bulib o’qitish",
+    "Belgi qo’yib o’qitish",
+    "Turkumlab o’qitish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tanqidiy – ijodiy yondashuv mohiyatini ko’rsating?",
+   "options": [
+    "mustaqil o’zlashtirish, xarakatning yangi usullarini topish, shaxsan tashabbus ko’rsatishni .....",
+    "shakllar va chizuvlar, matnli belgi, ovozli belgi",
+    "harakatning yangi usullarini topish, gaplarni yozib, saqlab olish",
+    "harakatlar, ovozlar va gaplarni yozib, saqlab olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Matnga ko'ra darsga qo'yiladigan talablar jami nechta bandda beriladi?",
+   "options": [
+    "4 ta",
+    "7 ta",
+    "5 ta",
+    "6 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dars vaqtidan oqilona foydalanish uchun o‘qituvchi darsning qanday darajada samarali rejasini tuzishi kerak?\n1) egiluvchan 2) mantiqiy 3) maksimal",
+   "options": [
+    "2,3",
+    "1,2,3",
+    "1,3",
+    "1,2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oʻquvchilar bilish faoliyatini baholashning maqsadi nima?",
+   "options": [
+    "O'quvchilarni mehnatga tayyorlash",
+    "Ko'nikma va malakalarni aniqlash",
+    "Ota-onalar faoliyatini muvofiqlashtirish",
+    "Kamchiliklarni aniqlash, umumiy rivojlanishini ta'minlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Shaxsga yo’naltirilgan ta’lim» texnologiyasi muallifi?",
+   "options": [
+    "Saidaxmedov N.S",
+    "Bespalg’iko C.P",
+    "Nazarova T.S",
+    "Lerner I.Ya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2.Qaysi tamoyilni Komenskiy \"Didaktikaning oltin qoidasi \" deb atagan?",
+   "options": [
+    "Tajriba",
+    "Ko'rsatmalilik",
+    "Tashxislash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15.Shaxsga atrofdagilarning yurish-turish, muomala, tartib-intizom qoidalariga rioya qilish, kundalik faoliyatni tashkil etishda o'rnak , ibrat bo'la olishlarini ifodalovchi metod qaysi?",
+   "options": [
+    "Hikoya metodi",
+    "Namuna metodi",
+    "Suhbat metodi",
+    "Test metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "11.Pedagogika fani qanday fanlar turkumiga kiradi?",
+   "options": [
+    "Gumanitar fanlar",
+    "Falsafiy fanlar",
+    "Aniq fanlar",
+    "Ijtimoiy fanlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Informatsiyalar almashuvini tahminlovchi magistraldir uning yordamida dunyo bilimlar manbaiga kirish, qisqa vaqt ichida mahlumotlar yig’ish, ishlab chiqish va uning texnik vositalarini masofadan turib nima orqali boshqarish mumkin?",
+   "options": [
+    "internet tarmoqlararo",
+    "innovatsion o’qitish",
+    "masofadan o’qitish",
+    "lektor o’qitish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogika fanining predmeti?",
+   "options": [
+    "Yaxlit pedagogik jarayon",
+    "Rivojlanish",
+    "Ta'lim-tarbiya jarayoni, mazmuni, qonuniyatlari, tamoyillari, shakl, metod va vositalari",
+    "Ta'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi metod orqali savollarga javoblar ko'p hollarda yozma ravishda olinib, savollar ikki turda: Ochiq va yopiq turda olinishi ham mumkin ?",
+   "options": [
+    "Intrvyu metodi",
+    "Anketa metodi",
+    "Test metodi",
+    "Suhbat metodi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedagog modeli nimalardan iborat?",
+   "options": [
+    "ta’lim berish mahorati, ta’lim oluvchilarni xolisona baholay olish,o’z bilimni doimiy oshirib borish",
+    "ta’lim oluvchilarning bilimlarini holisona baholay olish, talabchanlik va adolatlilik",
+    "o’z bilim va mahoratini doimiy oshirib borish, ta’lim oluvchilar= bilimini xolisona baholay olish",
+    "ilmiy-tadqiqot ishlarini olib borish, u bilim va mahoratini doimiy ravishda oshirib borish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Estetika tushunchasini fanga kim kiritgan?",
+   "options": [
+    "Baumgarten;",
+    "V. Suxomlinskiy;",
+    "Forobiy;",
+    "K.D. Ushinskiy;"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quvchilarni darsdagi faoliyatini rag'batlantirish yoki jazolashning o'quvchilarga ta'sirini munosib baholash qobiliyati ?",
+   "options": [
+    "Anglash qobiliyati",
+    "Bilish qobiliyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pedagogik muhit nima?",
+   "options": [
+    "Pedagogik maqsadlarga muvofiq ravishda maxsus tuzilgan shaxslararo munosabatlar sistemasidair",
+    "Inson shaxsini shakllantiruvchi tabiat, ijtimoiy munosabatlarning sistemasidir",
+    "Bir butun o‘quv- jarayonni tashkil etishning asosiy shaklidir"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi yuz ifodalari bilan o'quvchilarga ta'sir etishi nima deyiladi?",
+   "options": [
+    "Mimika",
+    "Pantomimika",
+    "Jest",
+    "Diksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muammoli vaziyatning bosqichlarini belgilang",
+   "options": [
+    "Farazlarni ilgari surish yechimlarini tekshirish",
+    "Vaziyatni tahlil qilish",
+    "Vaziyatni tahlil asosida muammoni qòyish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta‘lim metodlari deganda nimani tushunasiz?",
+   "options": [
+    "Tushuntirish (muammoli bayon xususiy qidirish yoki evristik hamda tadqiqot)",
+    "Og'zaki metodlar:hikoya, ma‘ruza, suhbat",
+    "Ta‘limda qiziqishni rag'batlantirish",
+    "Yuqoridagilarning barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boshlang‘ich sinflarda o‘qish hamda matematika bo‘yicha ko‘nikmalariga baho beradi. Baholash natijalariga ko‘ra yangi o‘quv\ndasturlari, o‘qitish uslubi va yondashuvlar O‘zbekiston yoshlarining yaxshi natija\nko‘rsatishi uchun moslashtiriladi",
+   "options": [
+    "EGRA va EGMA",
+    "PIRLS",
+    "TIMSS",
+    "PISA"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'qituvchi darsda o'quvchilarni guruhlarga ajratib raqobatli muhitni tashkil qildi. Guruhlardan alohida sardorlarni saylab oldi va ular o'rtasida musobaqa o'tkazdi. O'qituvchi ushbu jarayonda ta'lim metodlaridan qaysi birini qo'lladi?",
+   "options": [
+    "Case stady",
+    "Ta’limiy o’yinlar yoki raqobatchilik.",
+    "Brainstroing",
+    "Colliqua"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "... – shaxsning osonlik bilan biron faoliyatni egallay olishini ta’minlaydigan individual psixologik xususiyat",
+   "options": [
+    "mahorat",
+    "faoliyat",
+    "qobiliyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "– бу атама инглизча сўз бўлиб, икки тушунчадан иборат: brain – мия, storming – ҳужум, бўрон, қаттиқ ҳаяжон.",
+   "options": [
+    "Аудил",
+    "Брейнсторминг",
+    "Кинестетик",
+    "Ақлий ҳужум"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-onalar va tarbiyalovchi ustozlar farzandlari tanballigini oldini olish uchun qanday tarbiya bermoqdalar?",
+   "options": [
+    "Estetik tarbiya",
+    "Jismoniy tarbiya",
+    "mehnat tarbiyasi",
+    "Aqliy tarbiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pedogogning shaxs va mutaxassis sifatida muayyan xulq-atvor,odob, muomala,xatti-xarakat, ko'nikma malakalarni o'zlashtirish darajasi nima deyiladi?",
+   "options": [
+    "Pedagogik mahorat",
+    "Pedagogik tajriba",
+    "Pedagogik madaniyat",
+    "Pedagogik texnika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Deduksiya\n2)Induksiya\n3)Analogiya\na.Umumiy qoidalardan, xususiy qoidalarga o'tuvchi xulosa.\nb.Xususiy qoidadan, umumiy qoidalarga o'tuvchi xulosa.\nc.Xususiy qoidalardan, xususiy qoidalarga qarab o'tuvchi xulosa.\n15.04.2025 Tushgan",
+   "options": [
+    "1 c, 2 a, 3 b",
+    "1 b ,2 a, 3 c",
+    "1 a, 2 c, 3 b",
+    "1 a, 2 b, 3 c,"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Avtokompetentlik nima ?",
+   "options": [
+    "Kutilmagan vaziyatlarda ishlay olish",
+    "Kasbiy vaziyatni yuqori daraja tashkil etish",
+    "O'zini ijtimoiy kasbiy rivojlantira olish",
+    "Kasbiy faoliyatni hamkorlikda tashkil etish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Anglash, mashq qilish, va egallangan tajribalar asosida xulq-atvor va\nfaoliyatning yangi shakllarini egallash jarayoni, oldin egallanganlari o‘zgaradigan jarayon qanday nomlanadi?",
+   "options": [
+    "O'rganish",
+    "O'rgatish",
+    "O'qitish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Talab, istiqbol,rag’batlantirish va jazolash va jamoatchilik fikri bular nimalar?",
+   "options": [
+    "Ishontirish usuli",
+    "O'quvchi ongiga ta'sir etish usullari",
+    "Pedagogik ta'sir ko'rsatish usullari",
+    "Taqlid qilish usullari"
+   ],
+   "answer": 2
+  }
+ ]
+}
