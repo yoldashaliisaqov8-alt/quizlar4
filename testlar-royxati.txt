@@ -3487,3 +3487,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz tushxa-1  —  Tarix tushishi mumkin · Xorazmning Amir Temur davlatiga qo‘shilishi · 1-variant (33 ta)
 /quiz tushxa-2  —  Tarix tushishi mumkin · Xorazmning Amir Temur davlatiga qo‘shilishi · 2-variant (33 ta)
 /quiz tushxa-3  —  Tarix tushishi mumkin · Xorazmning Amir Temur davlatiga qo‘shilishi · 3-variant (33 ta)
+/quiz tushsq-1  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 1-variant (34 ta)
+/quiz tushsq-2  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 2-variant (33 ta)
+/quiz tushsq-3  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 3-variant (33 ta)
