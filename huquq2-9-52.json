@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · Umumiy · 10-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Necha yoshgacha bo‘lgan (voyaga yetmagan) fuqarolar kattalarning hamrohligisiz xorijga chiqishlari mumkin?",
+   "options": [
+    "14 dan - 17 yoshgacha",
+    "14 dan - 19 yoshgacha",
+    "15 dan - 18 yoshgacha",
+    "16 dan - 18 yoshgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar insonga havola etiladigan barcha siyosiy huquqlardan qaysilarini amalga oshira olmaydilar?",
+   "options": [
+    "Vakillik organlariga saylanish",
+    "Saylovlarda qatnashish",
+    "Mamlakatning qurolli kuchlarida xizmat qilish",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolikni tasdiqlovchi hujjatlar qaysilar hisoblanadi?",
+   "options": [
+    "Biometrik passport",
+    "Tug‘ilganlik to‘g‘risidagi guvohnoma",
+    "Haydovchilik guvohnomasi",
+    "A va B javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarosining fuqaroligini va shaxsini tasdiqlovchi hujjati qaysi?",
+   "options": [
+    "Harbiy guvohnoma",
+    "Biometrik chip",
+    "Biometrik pasport",
+    "Haydovchilik guvohnomasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O‘zbekiston Respublikasining butun hududida yagona fuqarolik o‘rnatiladi deb yozib qo‘yilgan?",
+   "options": [
+    "28-moddasi",
+    "3-moddasi",
+    "24-moddasi",
+    "22-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biometrik parametrlariga ega elektron axborot tashuvchi hujjat nima?",
+   "options": [
+    "Harbiy guvohnoma",
+    "Biometrik chip",
+    "Haydovchilik guvohnomasi",
+    "Biometrik pasport"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida O‘zbekiston Respublikasi hududidagi chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquq va erkinliklari xalqaro huquq normalariga muvofiq ta’minlanishi ko‘rsatib o‘tilgan?",
+   "options": [
+    "3-moddasi",
+    "22-moddasi",
+    "28-moddasi",
+    "24-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi qonunga ko’ra xorijiy davlat fuqarosi ekanligini tasdiqlovchi asosga ega bo‘lmagan shaxslar fuqaroligi bo‘lmagan shaxslar hisoblanishi aytib o‘tilgan?",
+   "options": [
+    "\"Ombudsman to’g’risidagi\" Qonun",
+    "\"Apatridlar to’g’risidagi\" Qonun",
+    "\"Chet ellik fuqarolar to’g’risidagi\" Qonun",
+    "\"Fuqarolik to’g’risidagi\" Qonun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqaro saylab qo‘yiladigan organlariga o‘z vakillarini saylash idan tashqari o‘zi ham ana shu organga saylanishi mumkinmi?",
+   "options": [
+    "Faqat vakillik o’rganiga",
+    "O’zini o’zi boshqarish o’rganiga",
+    "Ha",
+    "Yo’q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqaroligi to’g’risidagi ishlarni idora qiluvchi davlat organlari qaysilar?",
+   "options": [
+    "O‘zbekiston Respublikasi ichki ishlar vazirligi",
+    "Prezident huzuridagi fuqarolik masalalari bo‘yicha komissiya",
+    "O‘zbekiston Respublikasi tashqi ishlar vazirligi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Turmushdoshlardan birining fuqaroligini o‘zgartirilishi boshqa turmushdoshlarning fuqaroligiga ta’sir qiladimi?",
+   "options": [
+    "Faqat erkak",
+    "Faqat ayol",
+    "Yo’q",
+    "Ha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi millatga mansubligiga, jinsiga, diniy va siyosiy e’tiqodiga ko‘ra ma’lum bir guruhdagi fuqarolar huquqlarini noma’lum tarzda cheklash yoki mahrum qilish nima deyiladi?",
+   "options": [
+    "Promulgatsiya",
+    "Nulifikatsiya",
+    "Ratifikatsiya",
+    "Diskriminatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqaroga necha yoshga to‘lgandan so’ng pasport beriladi?",
+   "options": [
+    "18 yoshga",
+    "15 yoshga",
+    "16 yoshga",
+    "14 yoshga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-onasi noma’lum hisoblangan ajnabiy fuqaro yoki fuqaroligi bo‘lmagan shaxs hisoblangan bola qanday holatda O‘zbekiston Respublikasi fuqarosiga aylanadi?",
+   "options": [
+    "Chet davlat fuqarosi bo’lsa",
+    "Farzandlikka olingan taqdirda",
+    "Har qanday hollatda",
+    "Ota Onasi ruxsat bersa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chet-ellik erkak yoki ayol bilan nikoh tuzish turmushdoshlarning fuqaroligini o‘zgarishiga sabab bo‘ladimi?",
+   "options": [
+    "Qonunda belgilangan hollarda",
+    "Ha",
+    "Har qaday holatda",
+    "Yo’q"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqaroligiga ega bo‘lish qanday asoslari mavjud?",
+   "options": [
+    "Tug’ilgan zahoti",
+    "Oliy unvonga sazovor bo’lganlar",
+    "Qabul qilish to‘g‘risidagi ariza",
+    "A va C javob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolikka qabul qilish to’g’risidagi qaror kim tomonidan qabul qilinadi?",
+   "options": [
+    "Ombudsman raisi",
+    "Ichki ishlar vaziri",
+    "Bosh vazir",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Insonning aniq bir davlat bilan huquqiy va siyosiy aloqadorligi qanday nomlanadi?",
+   "options": [
+    "Legitimlik",
+    "Fuqarolik",
+    "Paritet",
+    "Demokratik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqaroligi bo‘lmagan shaxslarning O‘zbekiston hududida tug’ilgan bolasi O’zbekiston Respublikasi fuqarosi bo’la oladimi?",
+   "options": [
+    "Yo’q",
+    "Agar ota onasi fuqaro bo’lsa",
+    "Chet davlat fuqarosi bo’lsa",
+    "Ha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar qanday huquqiy hujjatlardan foydalanishadi?",
+   "options": [
+    "Xalqaro-huquqiy hujjatlar va insonga havola etadigan barcha siyosiy huquqlardan",
+    "Xalqaro huquq tomonidan insonga berilgan barcha siyosiy huquqlar",
+    "Qonun bilan cheklangan xalqaro hujjatlar",
+    "Insonga havola etilgan barcha siyosiy va ijtimoy huquqiy hujjatlardan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar O‘zbekiston Respublikasi xalqaro shartnomasi bilan \"O‘zbekiston Respublikasi fuqaroligi to‘g‘risidagi\" Qonun o’rtasida farqli qoidalar paydo bo‘lsa qaysi biri qo‘llaniladi?",
+   "options": [
+    "\"Fuqarolik to‘g‘risidagi\" Qonun",
+    "Konstitutsiya",
+    "Xalqaro shartnmalar qoidalari",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qachondan boshlab “stikerlar” ya’ni chet elga chiqish uchun chiqish vizasi berilishi to‘xtatildi?",
+   "options": [
+    "2018-yil, 1-apreldan",
+    "2017-yil, 1-noyabrdan",
+    "2021-yil, 1-yanvardan",
+    "2019-yil, 1-yanvardan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qoraqalpogiston respublikasida pasport qaysi tillarda to‘ldiriladi?",
+   "options": [
+    "Ingliz, Tojik, O’zbek",
+    "Qoraqalpoq, O’zbek, Ingliz",
+    "O’zbek, Tojik, Qoraqalpoq",
+    "Qirg’iz, Tojik, Qoraqalpoq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston fuqaroligi berilishi \"O‘zbekiston respublikasi fuqaroligi to‘g‘risida\"gi qonunning nechanchi moddasida belgilab qo‘yilgan",
+   "options": [
+    "12-modda",
+    "14-modda",
+    "11-modda",
+    "13-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston respublikasi uchun pasport belgilangan namunada qaysi tillarida personallashiriladi?",
+   "options": [
+    "O‘zbek, qoraqalpoq va ingliz tillarida",
+    "O‘zbek, rus va ingliz tillarida",
+    "O‘zbek va ingliz tillarida",
+    "O‘zbek va rus tillarida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qoraqalpog‘iston respublikasi uchun pasport belgilangan namunada qaysi tillarida personallashiriladi?",
+   "options": [
+    "O‘zbek va ingliz tillarida",
+    "O‘zbek, rus va qoraqalpoq tilida",
+    "O‘zbek, ingliz va qoraqalpoq tilida",
+    "O‘zbek va rus tillarida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston respublikasi fuqarosining fuqaroligini va shaxsini tasdiqlovchi, pasport egasining personal biografik ma’lumotlari va biometrik parameterlariga ega elektron axborot (chip) tashuvchi hujjat nima deb ataladi?",
+   "options": [
+    "Fuqarolik pasporti",
+    "Biografik pasport",
+    "Biometrik pasport",
+    "ID karta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston respublikasi konstitutsiyasining nechanchi moddasida: \"har bir odam mulkdor bo‘lish huquqiga ega ekanligi\" haqida sóz yuritiladi?",
+   "options": [
+    "41-modda",
+    "38-modda",
+    "39-modda",
+    "42-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmaganlarga yana qanday hollarda ishlash taqiqlanadi",
+   "options": [
+    "Tungi ishlarda",
+    "Qo‘shimcha ishlarda",
+    "Dam olish kunlaridagi ishlarga",
+    "A, B, C"
+   ],
+   "answer": 3
+  }
+ ]
+}

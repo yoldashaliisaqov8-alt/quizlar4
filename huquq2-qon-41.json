@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 41-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Agar ota-ona turli familiyalarda bo‘lsa, bolaga kimning familiyasi berilishi mumkin?",
+   "options": [
+    "Faqat otasining familiyasi berilishi mumkin",
+    "T.J.Y",
+    "Bunday holatda yaqin qarindoshlarining familiyasi berilishi mumkin",
+    "Ota ona kelishuviga binoan bolaga otasining yoki onasining familiyasi berilishi mumkin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan bolaning hayoti yoki sog`lig‘iga xavf tug‘ilganligidan, uning huquqi va qonuniy manfaatlari buzilganligidan xabardor bo‘lgan shaxslar kimlarga ma'lum qilishi shart.",
+   "options": [
+    "Bola ayni paytda yashab turgan joydagi vasiylik organiga",
+    "Bola ayni paytda yashab turgan joydagi prokratura organiga",
+    "A C",
+    "Bola ayni paytda yashab turgan joydagi homiylik organiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kimlar bolalarining qonuniy vakillari hisoblanadilar?",
+   "options": [
+    "Ota onasi",
+    "O‘qituvchilari",
+    "Do‘stlari",
+    "Yaqin qarindoshlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-onalar o‘z farzandlarini voyaga yetgunlariga qadar boqish va tarbiyalashga majburdirlar» deb konstitutsiyaning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "78- modda",
+    "79- modda",
+    "76- modda",
+    "77- modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘n sakkiz yoshga tolgan shaxslar mehnatga oid huquqiy munosabatlarda katta yoshdagi xodimlar bilan teng huquqda boladilar» deb qaysi qonunda belgilab qo`yilgan?",
+   "options": [
+    "Konstitutsiyada 37- modda",
+    "Fuqarolik kodeksida 15- modda",
+    "Mehnat kodeksida 413- modda",
+    "Oila kodeksida 30- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Voyaga yetgan, mehnatga layoqatli farzandlar о‘z ota-onalari haqida g‘amxo‘rlik qilishga majburdirlar» deb konstitutsiyaning nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "78- modda",
+    "77- modda",
+    "80- modda",
+    "79- moddq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odatda, bolaning familiyasi nimaga qarab belgilanadi?",
+   "options": [
+    "Ota onaning familiyasiga qarab belgilanadi",
+    "Buvisining familiyasiga qarab belgilanadi",
+    "Bobosining familiyasiga qarab belgilanadi",
+    "FXDYO organi tomonidan belgilanadi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Ishga qabul qilish uchun eng kickik yosh togrisida»gi Konvensiya qachon va qayerda qabul qilingan?",
+   "options": [
+    "Jeneva 1973 yil 26- iyun",
+    "London 1998- yil 15- Avgust",
+    "Parij 1966 yil 17- Mart",
+    "Jeneva 1999- yil 17- iyun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oilada voyaga yetmagan bolaning manfaatiariga taalluqli har qanday masala hal qilinayotganda bola nimalarga haqli?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "O‘z fikrini ifoda qilishga",
+    "Har qanday sud muhokamasida so‘zlash",
+    "Mamuriy muhokama davrida so‘zlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umumta’lim maktablarida oqiyotgan bolalar haftasiga olti kun ishlasa, ularga oquv yili davomida necha ish kuni miqdorida ta’til berilishi kerak bo'ladi",
+   "options": [
+    "Kamida yigirma to‘rt ish kuni",
+    "Kamida o‘n sakkiz ish kuni",
+    "Kamida o‘ttiz olti ish kuni",
+    "Kamida o‘ttiz ish kuni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respubiikasi Mehnat kodeksining 118-moddasiga binoan, ishga qabul qilishga necha yoshdan ruxsat beriladi?",
+   "options": [
+    "14",
+    "18",
+    "15",
+    "16"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mehnat qonunchiligiga ko‘ra ish vaqti 16 yoshdan 18 yoshgacha bo`lgan bolalarga haftasiga necha soat qilib beigilangan?",
+   "options": [
+    "48- soat",
+    "19- soat",
+    "36- soat",
+    "18- soat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat qonunchiligiga ko‘ra isb vaqti 15 yoshdan 16 yoshgacha bo‘lgan bolalarga haftasiga necha soat qilib belgilangan?",
+   "options": [
+    "36- soat",
+    "48- soat",
+    "24- soat",
+    "18- soat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Necha yoshga to‘lguncha, voyaga yetmagan bolaning familiyasi ma’lum maqsadda ota onasi birgalikda qabul qilgan qarori bilan o‘zgarishi mumkin?",
+   "options": [
+    "16 yosh",
+    "15 yosh",
+    "17 yosh",
+    "14 yosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-ona hayotligida bolalar ularning molmulkiga nisbatan mulkdor bo‘lish huquqiga ega emas». Ushbu ma’lumot to‘g‘rimi?",
+   "options": [
+    "To‘g‘ri javob yo‘q",
+    "Qisman",
+    "Ha",
+    "Yo‘q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oltin va kumushi bo‘lmagan odam kambag‘al emas, balki es-hushi va kasb-hunari bo‘lmagan kishi kambag‘aldir». Ushbu so‘zlarning muallifini aniqlang.",
+   "options": [
+    "Amir Temur",
+    "MAJIDDIN XAVOFIY",
+    "ABU BAKR XORAZMIY",
+    "SITSERON MARK TULLIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi sharq o‘rta asr mutafakkirlaridan biri davlat, davlat boshqarish shakllari, davlatning vazifalari kabi tushunchalarga ta’rif bergan?",
+   "options": [
+    "Imom al-Buxoriy",
+    "Ibn Sino",
+    "Abu Nasr al-Farobiy",
+    "Al-Beruniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aholining hokimiyatga nisbatan xulq-atvori nimalarga asoslanadi?",
+   "options": [
+    "Jazo tahlikasidan qo‘rqish",
+    "Ijtimoiy tartibga amal qilish odati",
+    "Shaxsiy manfaatlar",
+    "Hokimiyatning xatti-harakatlariga ishonadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunlar va Oliy Majlis qarorlari imzolangandan so‘ng qancha muddatdan kechiktirmasdan e’lon qilinishi lozim?",
+   "options": [
+    "1 haftadan kechiktirmay",
+    "1 oy ichida",
+    "1 yil ichida",
+    "15 kundan kechiktirmasdan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - Oliy Majlisi oliy vakillik organi hisoblanib qonun chiqaruvchi hokimiyatni amalga oshirishi ko‘rsatib o‘tilgan?",
+   "options": [
+    "91-moddasi",
+    "94-moddasi",
+    "93-moddasi",
+    "95-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokimiyat qanday tabiatga ega hisoblanadi?",
+   "options": [
+    "Faqat talofatga olib keluvchi",
+    "Konstruktiv va talofatga olib keluvchi",
+    "Faqat yaratuvchi",
+    "Tabiiy jarayon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tarixan qaysi davlatlar misolida ularning hokimiyati bo‘lmagani va hokimiyat uchun kurash ostida u davlat nobud bo‘lganini ko‘rishimiz mumkin?",
+   "options": [
+    "Qadimgi Yunoniston",
+    "Qadimgi Misr",
+    "O‘rta asr Angliya",
+    "Buyuk Karl va Qadimgi Rim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaga muvofiq, O‘zbekiston Respublikasida davlat hokimiyati qaysi organlari orqali amalga oshiriladi?",
+   "options": [
+    "Prezident va Sud hokimiyati orqali",
+    "Faqat Oliy Majlis va Vazirlar Mahkamasi orqali",
+    "Mahalliy boshqaruv orqali",
+    "Oliy Majlis, Prezident, Vazirlar Mahkamasi, Sud hokimiyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Federativ davlatlarga misol keltiring",
+   "options": [
+    "Avstriya, Belgiya",
+    "Buyuk Britaniya",
+    "O‘zbekiston",
+    "AQSh, Kanada, Braziliya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nima sababdan davlat hokimiyati vakolatlarining ma’lum qismi mahalliy hokimiyat organlariga taqsimlangan?",
+   "options": [
+    "Faqatgina iqtisodiy muammolarni hal qilish uchun",
+    "Markaziy hokimiyat organlari hal qilinishi mushkul bo‘lgan kundalik muammolarni hal qilish uchun",
+    "O‘zbekiston iqtisodiyotini mustahkamlash uchun",
+    "Mahalliy hukumatlarni yo‘q qilish uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday jamiyatda qonun zamirida ish ko‘ruvchi hokimiyat obro‘si baland bo‘ladi?",
+   "options": [
+    "Monarxiya jamiyatida",
+    "Ijtimoiy jamiyatda",
+    "Yangi jamiyatda",
+    "Demokratik jamiyatda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik protsessining birinchi bosqichi qanday jarayonlarni o‘z ichiga oladi?",
+   "options": [
+    "Qonun loyihasining ko‘rib chiqilishi",
+    "Taklif etilgan qonun loyihasining takomillashtirilishi",
+    "Qonun imzolanishi",
+    "Qonunchilik tashabbusi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining federativ davlat tuzilishi ayrim alomatlari qaysilari xato berilgan?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasida o'zining ma'muriy masalalarini o'zi hal qilishi",
+    "O'zbekiston Respublikasi referendumi bilan aajralib chiqish",
+    "O‘zbekiston Respublikasi tarkibida suveren Qoraqalpog‘iston Respublikasining mavjudligi",
+    "O‘zbekiston va Qoraqalpog'iston Respublikalari Konstitutsiyasi mavjudligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi ko‘rsatilgan?",
+   "options": [
+    "81-moddasi",
+    "84-moddasi",
+    "83-moddasi",
+    "82-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonunlarning - ularning qo‘llanishini majburiy sharti nima?",
+   "options": [
+    "1 haftadan kechiktirmay",
+    "Qonunlarni ommaviy axborot vositalarida e’lon qilinishi",
+    "Prezidentga imzolashiga yuborilishi",
+    "Qonunda boshqa sana ko‘rsatilmagan bo‘lsa"
+   ],
+   "answer": 1
+  }
+ ]
+}

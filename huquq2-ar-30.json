@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 30-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yaqin qarindoshlar o‘rtasidagi nikohda taqiqning asoslari qaysi javobda xato berilgan?",
+   "options": [
+    "FHDYO qoidalariga",
+    "Biologik nuqtai nazarga",
+    "Tibbiy xulosalarga",
+    "Axloqiy va tibbiy qoidalarga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh tuzishga monelik qiladigan holatlardan biri nima?",
+   "options": [
+    "Bir tomonning kasalliklari",
+    "Nikoh yoshi yetmaganlik",
+    "Bir tomonning nikohga rozilik bermasligi",
+    "Tug‘ishgan aka-uka va opa-singillar orasida nikoh tuzish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar hamda tashkilotlarning suddagi qonuniy manfaatlarini himoya qiluvchi organlar qaysilar?",
+   "options": [
+    "Adliya vazirligi",
+    "Prokuratura organlari",
+    "Oliy sud",
+    "Ichki ishlar vazirligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuror qonun buzilganligi aniqlasa qanday turdagi choralar ko‘riladi?",
+   "options": [
+    "Qaror",
+    "Protest",
+    "Taqdimnoma",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror tomonidan qonun buzilishiga yo‘l qo‘yib bo‘lmasligi to‘g‘risidagi yozma shaklda mansabdor shaxslarga va fuqarolarga ma’lum qilinadi va qonun buzilganligi uchun javobgar ekanligi murojaati qanday nomlanadi?",
+   "options": [
+    "Ogohlantirish",
+    "Taqdimnoma",
+    "Qaror",
+    "Protest"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonunga zid hujjat qabul qilingan organ yoki mansabdor shaxsga prokuror tomonidan nima kiritiladi?",
+   "options": [
+    "Ariza",
+    "Qaror",
+    "Taqdimnoma",
+    "Protest"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mansabdor shaxs yoki fuqaro tomonidan qonun buzilishi kelib chiqqanda prokuror tomonidan jinoiy ish qo‘zg‘atish yoki ma’muriy javobgarlik qo‘llash to‘g‘risida qanday hujjati chiqadi?",
+   "options": [
+    "Protest",
+    "Ariza",
+    "Taqdimnoma",
+    "Qaror"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezidentning Bosh Prokurorni lavozimga tayinlash va lavozimdan ozod qilish to‘g‘risidagi farmoni kim tomonidan tasdiqlanadi?",
+   "options": [
+    "Bosh prokuror",
+    "Oliy Majlis Senati",
+    "Prezidentning maxsus qo’mitasi",
+    "Oliy Majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaharlar, tumanlar va viloyatlar prokurorlari kim tomonidan tayinlanadi?",
+   "options": [
+    "Oliy Majlis",
+    "Bosh prokuror",
+    "O‘zbekiston Respublikasi Bosh prokurori",
+    "Prezident"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuratura organlarining asosiy vazifalari nimadan iborat?",
+   "options": [
+    "Fuqarolar huquqiy erkinliklarini himoya qilish",
+    "Qonun ustunligi ta’minlanishi",
+    "O‘zbekiston Respublikasi Konstitutsiyaviy tuzumini himoya qilish",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bosh Prokurorni kim lavozimga tayinlab, lavozimdan ozod qiladi?",
+   "options": [
+    "Prezident",
+    "Bosh prokuror",
+    "Oliy sud",
+    "Oliy Majlis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud qarori kuchga kirgandan so‘ng kim mahkumlarni huquqlarini buzilmasligi ustidan nazorat qiladi?",
+   "options": [
+    "Sudya",
+    "Oliy sud",
+    "Prezident",
+    "Prokuror"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Protest kelib tushgach necha kundan kechiktirmagan muddatda ko‘rib chiqilishi shart?",
+   "options": [
+    "Yetti kunlik",
+    "Uch kunlik",
+    "O’n kunlik",
+    "Besh kunlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bosh prokuratura huzurida tashkil etilgan organ qaysi?",
+   "options": [
+    "Tergov departamenti",
+    "Iqtisodiyotga oid jinoyatlarga qarshi kurashish Departamenti",
+    "Davlat xavfsizligi xizmati",
+    "Ichki ishlar vazirligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuror tomonidan qonun buzilishiga yo‘l qo‘yilmasligini ta’minlash uchun nima amalga oshiriladi?",
+   "options": [
+    "Ommaviy axborot vositalariga murojaat",
+    "Protest",
+    "Qaror",
+    "Ogohlantirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘t o‘chirish xizmati ishonch telefoni raqami nechi?",
+   "options": [
+    "1050",
+    "101",
+    "103",
+    "104"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Protest ko‘rib chiqilganligi haqidagi natija necha kun ichida prokurorga taqdim etilishi shart?",
+   "options": [
+    "O’n kun",
+    "Besh kun",
+    "Yetti kun",
+    "Uch kun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Militsiya xizmati ishonch telefon raqamini nechi?",
+   "options": [
+    "102",
+    "104",
+    "1050",
+    "103"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prokuratura organlarining markazlashgan yagona tizimiga kim rahbarlik qiladi?",
+   "options": [
+    "Prezident",
+    "Bosh prokuror",
+    "Oliy sud raisi",
+    "Ichki ishlar vaziri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi prokurori kimlar oldida javobgar hisoblanadi?",
+   "options": [
+    "Bosh prokuror",
+    "Oliy Majlis Senati",
+    "Qoraqalpog’iston Respublikasi Jo’qorg’i Kengesi",
+    "A va C javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror - fuqarolar, yuridik shaxslar va davlatning huquqlari hamda qonuniy manfaatlarini himoya qilish uchun qanday hujjat bilan sudga murojaat qiladi?",
+   "options": [
+    "Taqdimnoma",
+    "Ogohlantirish",
+    "Protest",
+    "Ariza"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida - Qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni prokurorlar olib borishi ko‘rsatilgan?",
+   "options": [
+    "145-moddasi",
+    "144-moddasi",
+    "142-moddasi",
+    "143-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi prokuratura organlarining markazlashgan tizimiga qaysilar kiradi?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi prokuraturasi",
+    "Harbiy prokuratura",
+    "Toshkent shahar prokuraturasi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror so‘zi fransuz tilidan qanday ma’noni anglatadi?",
+   "options": [
+    "“Qoralovchi",
+    "“Nazorat qiluvchi",
+    "“Himoyachi",
+    "“G‘amxo‘rlik qiluvchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida prokuratura organlarini markazlashgan yagona tizimi ko‘rsatilgan?",
+   "options": [
+    "143-modda",
+    "144-modda",
+    "145-modda",
+    "142-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun buzilishini bartaraf etish uning sabablari va yo‘l qo‘yilishiga sababchi sharoitlar to‘g‘risidagi qanday hujjat qabul qilinadi?",
+   "options": [
+    "Ariza",
+    "Qaror",
+    "Protest",
+    "Taqdimnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gaz xizmati ishonch telefon raqami nechi?",
+   "options": [
+    "104",
+    "103",
+    "102",
+    "101"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qutqaruv xizmati ishonch telefon raqami nechi?",
+   "options": [
+    "103",
+    "1050",
+    "102",
+    "101"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi prokuraturasiga kim tomonidan tayinlangan prokuror rahbarlik qiladi?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi prezidenti",
+    "Jo'qo'rg'ri kengesi raisi",
+    "O‘zbekiston Respublikasi Bosh Prokurori",
+    "Oliy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuror iborasining tarjimalari qaysi tillardan olingan?",
+   "options": [
+    "Arab, O’zbek",
+    "Nemis, Xitoy",
+    "Rus, Ingliz",
+    "Lotin, Fransuz"
+   ],
+   "answer": 3
+  }
+ ]
+}

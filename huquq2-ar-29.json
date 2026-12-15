@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 29-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nikoh ahdining mas’uliyat yuklanishining sababi nima?",
+   "options": [
+    "Nikoh shartnomasi imzolanishi uchun",
+    "Diniy qoidalarni bajarish uchun",
+    "Er va xotinning o‘z vazifalarini bajarishi uchun",
+    "Faqat huquqiy majburiyatlar uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh tuzish nimani yuzaga keltiradi?",
+   "options": [
+    "Erkak va ayol ittifoqini",
+    "Huquqiy hujjatni",
+    "Yakka nikohlik tamoyilini",
+    "Yuridik faktni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikohdan o‘tgan fuqaroga to‘liq muomala layoqati berilishi qaysi holatda yuz beradi?",
+   "options": [
+    "Yoshi 18 dan kichik bo‘lsa ham",
+    "Nikoh sud tomonidan ruxsat etilsa",
+    "Nikoh davlat organlarida qayd etilsa",
+    "Nikoh diniy asosda tuzilgan bo‘lsa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh yoshi haqidagi qonun hujjatlarini buzgan shaxslar ma’muriy javobgarlik to‘g‘risidagi kodeksning nechanchi moddasiga binoan javobgarlikka tortiladi?",
+   "options": [
+    "125¹-modda",
+    "51-modda",
+    "126-modda",
+    "47³-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh tuzishda ayol qanday qobiliyatga ega bo‘lishi kerak?",
+   "options": [
+    "Moliyaviy qobiliyat",
+    "Jismoniy kuch",
+    "Tibbiy qobiliyat",
+    "O‘z roziligini erkin ifoda etish qobiliyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh yoshi to‘g‘risidagi qonun hujjatlarini buzgan aybdor shaxslar jinoyat kodeksining nechanchi moddasiga binoan javobgarlikka tortiladi?",
+   "options": [
+    "126-modda",
+    "43³-modda",
+    "125¹-modda",
+    "51-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh nima maqsadda FHDYO organlarida qayd etiladi?",
+   "options": [
+    "Oilani moliyaviy himoya qilish uchun",
+    "Faqat hujjatlashtirish uchun",
+    "Shaxsiy va mulkiy huquqlarni himoya qilish uchun",
+    "Yuridik tartibni saqlash uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yaqin qarindoshlar kimlar hisoblanadi?",
+   "options": [
+    "Biri boshqasidan yoki umumiy ajdoddan kelgan shaxslar",
+    "FHDYOda qayd etilganlar",
+    "Ota tomondan qarindoshlar",
+    "Umumiy ota-onaga ega bo‘lganlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yakka nikohlik tamoyilining buzilishi nimaga asos bo‘lishi mumkin?",
+   "options": [
+    "Nikohning bekor qilinishiga",
+    "Huquqiy cheklovlarga",
+    "Nikohni haqiqiy emas deb topilishiga",
+    "Moliyaviy javobgarlikka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yaqin qarindoshlar o‘rtasidagi nikoh qanday oqibatlarga olib kelishi mumkin?",
+   "options": [
+    "Sog‘lom va baquvvat farzandlar tug‘ilishi",
+    "Jamiyatda ijtimoiy muammolar yuzaga kelishi",
+    "Jismonan nosog‘lom bolalar tug‘ilishi",
+    "Huquqiy majburiyatning yo‘qolishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonunlarda qanday qarindosh tushunchalari mavjud?",
+   "options": [
+    "FHDYO tartibidagi qarindoshlar",
+    "Yon shajara va yaqin qarindoshlar",
+    "Yaqin, to‘g‘ri, yon shajara, yot aralashmagan va yot aralashgan",
+    "Nasl, ota-ona va farzandlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikohga monelik qiladigan holatlar qanday?",
+   "options": [
+    "Nikoh yoshi yetmaganlik",
+    "Ruhiy kasalliklar va aqli zaiflik tufayli muomalaga layoqatsiz deb topilgan shaxslar",
+    "Ota-onaning qarindoshlar bilan nikoh tuzishi",
+    "Uzoq shajara bo‘yicha qarindoshlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday nikoh yuridik nikoh deb hisoblanadi?",
+   "options": [
+    "Ro‘yxatdan o‘tgan nikoh",
+    "Rasmiylashtirilmagan nikoh",
+    "An’anaviy nikoh",
+    "Diniy rasm-rusumlar bilan tuzilgan nikoh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yakka nikohlik tamoyili jamiyatda qanday qoidalardan kelib chiqadi?",
+   "options": [
+    "Moliyaviy qoidalardan",
+    "Diniy qoidalardan",
+    "Fuqarolik qoidalaridan",
+    "Yuksak axloqiy qoidalardan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh tuzishdan ko’zlangan asosiy maqsadi nima?",
+   "options": [
+    "O’zaro xizmat ko‘rsatish",
+    "Mulkiy manfaatlarni himoyalash",
+    "Sud qarorini bajarish",
+    "Jamiyat va davlat manfaatlarini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonun bo‘yicha nikoh yoshi erkaklar va ayollar uchun qancha?",
+   "options": [
+    "16 yosh",
+    "18 yosh",
+    "19 yosh",
+    "17 yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oila kodeksining qaysi moddasida nikoh yoshiga to‘lmagan shaxs bilan tuzilgan nikoh haqiqiy emas deb topilishi mumkinligi belgilangan?",
+   "options": [
+    "15-modda",
+    "43³-modda",
+    "51-modda",
+    "125¹-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh yoshiga yetmasdan g‘ayriqonuniy nikoh tuzish qanday oqibatlarga olib keladi?",
+   "options": [
+    "Nikohga ruxsat beriladi",
+    "Huquqiy majburiyatlarni kuchaytiradi",
+    "Yuridik himoyani kuchaytiradi",
+    "Shaxsiy va mulkiy huquqiy oqibatlarni keltirib chiqarmaydi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi qonunga muvofiq, voyaga yetmagan fuqaro qonuniy nikohdan o‘tsa to‘la muomala layoqatiga ega deb hisoblanadi?",
+   "options": [
+    "Oilaviy kodeks",
+    "Fuqarolik kodeksi",
+    "Jinoyat kodeksi",
+    "Fuqarolik protsessual kodeksi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh tuzishda guvohlarning soni qancha bo‘lishi kerak?",
+   "options": [
+    "Ikki kishidan kam bo‘lmasligi kerak",
+    "Uch kishidan kam bo‘lmasligi kerak",
+    "Bitta guvoh yetarli",
+    "Hech qanday guvoh shart emas"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh yoshi necha yilga kamaytirilishi mumkin?",
+   "options": [
+    "Uch yilga",
+    "Ikki yilga",
+    "Bir yilga",
+    "To‘rt yilga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikohning qayd etilishi nimaga xizmat qiladi?",
+   "options": [
+    "Oilaviy byudjetni tartibga solish uchun",
+    "Rasmiy maqomga erishish uchun",
+    "Er-xotin va bolalarni katta qilish uchun",
+    "Jamiyat manfaatlarini himoya qilish uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonuniy nikohdan o‘tgan fuqaro qanday muomala layoqatiga ega?",
+   "options": [
+    "To‘liq muomala layoqatiga",
+    "Erkin muomala layoqatiga",
+    "Cheklangan muomala layoqatiga",
+    "Qisman muomala layoqatiga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikohga kirish uchun yoshi kamaytirilishi kimlar tomonidan amalga oshirilishi mumkin?",
+   "options": [
+    "Prezident",
+    "Bosh prokuratura",
+    "Oila kodeksi",
+    "Tuman hokimi yoki sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yon shajara bo‘yicha qarindoshlar kimlar?",
+   "options": [
+    "Tog‘avachcha, amakivachcha, xolavachchalar",
+    "Biri boshqasidan kelgan shaxslar",
+    "Aka-uka, opa-singillar",
+    "Ota-ona va farzandlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oila kodeksining nechanchi moddasida voyaga yetmagan shaxsning to‘liq muomala layoqatiga ega bo‘lishi haqida belgilangan?",
+   "options": [
+    "15-modda",
+    "51-modda",
+    "47³-modda",
+    "125¹-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Respublika fuqarolarining nikoh holati qanday belgilangan?",
+   "options": [
+    "Bir tomondan yakka nikohlik",
+    "Ko‘p nikohlik",
+    "Ikki tomonlama nikohlik",
+    "Yakka nikohlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh qayd etish muddatigacha qaysi holat monelik qilishi mumkin?",
+   "options": [
+    "FHDYO organlariga murojaat qilish",
+    "Shaxsning moliyaviy qiyinchiliklari",
+    "Ruhiy kasallik yoki aqli zaiflik tufayli muomalaga layoqatsiz deb topilishi",
+    "Nikoh guvohlarining yo‘qligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday holatlarda nikoh yuridik kuchga ega bo‘lmaydi?",
+   "options": [
+    "Nikoh faqat diniy rasm-rusumlar asosida tuzilgan bo‘lsa",
+    "Nikoh yoshi 16 yosh bo‘lsa",
+    "Nikoh guvohsiz tuzilgan bo‘lsa",
+    "Nikoh organlarda qayd etilsa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diniy rasm-rusumlar bilan tuzilgan nikohning huquqiy ahamiyati qanday?",
+   "options": [
+    "Yuridik ahamiyatga ega emas",
+    "Faqat davlat rasmiylashtirgan holda yuridik kuchga ega",
+    "To‘la huquqiy ahamiyatga ega",
+    "Cheklangan yuridik ahamiyatga ega"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · 19-53-moddalar · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "So‘z va etiqod erkinligi nechinchi modda",
+   "options": [
+    "19",
+    "33",
+    "23",
+    "42"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson huquq va erkinliklri har kimga Qachondan boshlab tegishli bo‘ladi",
+   "options": [
+    "16 yoshga to‘lgan bo‘lsa",
+    "18 yoshga to‘lgaidan",
+    "Muomila layoqatga ega bo‘lsa",
+    "Farzandli bo‘lsa",
+    "Tug‘ilganidan"
+   ],
+   "answer": 4
+  },
+  {
+   "q": "Mehntga haq to‘lashning eng kam miqdori qancha taminlash zarurati hisobga olimgan holda belgilanadi",
+   "options": [
+    "Uni Vazirlar mahkasi belgilaydi",
+    "Insoning mumosib turmush darajasiga qarab",
+    "Insonni uzi belgiladi",
+    "Fari yu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2 bo‘lim nima deb nomlanadi",
+   "options": [
+    "Tashqi siyosat",
+    "Asosiy prinsiplar",
+    "Inson va fuqarollarning asosiy huquqlari , erkinliklari va burchlari",
+    "Xalq xokimiytachiligi",
+    "Jamiya va shaxs"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat organlarining faoliyati ustidan jamoatchilik nazoratini amalga oshirish tartibi qonun bilan belgilanadi nechinchi modda",
+   "options": [
+    "23",
+    "36",
+    "24",
+    "27",
+    "25"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat fuqarolarning kasbiy tayyorgarligini va qayta tayyorlanishini tashkil etadi hamda rag‘batlantiradi nechinchi modda",
+   "options": [
+    "42",
+    "43",
+    "27",
+    "39"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ayblanuvchiga o‘zini himoya qilish uchun barcha imkoniyatlar taminlanadi nechinchi modda",
+   "options": [
+    "28",
+    "29",
+    "26",
+    "27"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolari kasaba uyushmalariga siyosiy partiyalarga va boshqa jamoat birlashmalariga uyishish ommaviy harakatlarda ishtirok etish huquqiga egadirlar nechinchi modda",
+   "options": [
+    "152",
+    "52",
+    "134",
+    "39"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "VIII bob nima deb nomlandi",
+   "options": [
+    "Jamiyat va shaxs",
+    "Shaxsiy huquqlar",
+    "Siyosiy huquqlar",
+    "Umumiy qoidalar",
+    "Iqtisodiy va ijtimoiy huquqlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kim uy joyli bo‘lish huquqiga ega bu qaysi huquqa kiradi",
+   "options": [
+    "Hamma javob xato",
+    "Iqtisodiy ijtimoiy madaniy va ekologik huquqlar",
+    "Siyosiy huquqlar",
+    "Shaxsiy huquqlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi hududidagi chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning huquq va erkinliklarini xalqaro huquq normalariga muvofiq taminlanadi nechinchi modda",
+   "options": [
+    "24",
+    "42",
+    "53",
+    "31"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasida o‘lim jazosi taqiqlandi nechinchi modda",
+   "options": [
+    "25",
+    "17",
+    "12",
+    "52"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy ta’lim tashkilotlari qonunga muvofiq akademik erkinlik o‘zini o‘zi boshqarish tadqiqotlar o‘tkazish va o‘qitish erkinligi huquqiga ega nechinchi modda",
+   "options": [
+    "29",
+    "51",
+    "50",
+    "41"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ózbekiston fuqarosi O‘zbekistondan tashqariga majburiy chiqarib yuborilishi yoki boshqa qavlatga berib yuborilishi mumkinmi",
+   "options": [
+    "Bilmayman",
+    "Ha",
+    "Yo‘q",
+    "Bazida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson Konstitutsiyasi va qonunlarga mustahkamlab qo‘yilgan huquq va erkinliklari daxlsizdir hamda ulardan sud qarorisiz mahrum etishga yoki ularni cheklab qo‘yishga hech kim haqli emas nechinchi modda",
+   "options": [
+    "20",
+    "29",
+    "27",
+    "28"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunni buzgan holda olingan dalillardan odil sudlovni amalga oshirish chog‘ida foydalnishga yo‘l qo‘yilmyadi nechinchi modda",
+   "options": [
+    "29",
+    "112",
+    "119",
+    "42"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy tasir choralari __ prinsipga asoslanishi va qonjnlarda nazarda tutilgan maqsadlarga erishish uchun yetarli bo‘lishi kerak",
+   "options": [
+    "Tenglilik",
+    "Holis bo‘lish",
+    "Adolatli",
+    "Mutanosiblik",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarollar o‘zining ijtimoiy faolliklarini O‘zbekiston Respublikasi qonunlariga muvofiq___ shaklida amalga oshirish huquqiga ega",
+   "options": [
+    "Mitinglar",
+    "Namoyishlar",
+    "Hamma javob to‘g‘ri",
+    "Yig‘ilishlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat organlari va tashkilotlari fuqarolarning o‘zini o‘zi boshqarish organlari ularning mansabdor shaxslari har kimga o‘z huquqlari hamda qonuniy manfaatlarig daxldor bo‘lgan hujjatlar qarorlar materiallar bilan tanishish imkoniytaini taminlashi shart",
+   "options": [
+    "42-modda",
+    "37-modda",
+    "34-modda",
+    "65-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoya kodeksi necha moddadan iborat",
+   "options": [
+    "306",
+    "302",
+    "238",
+    "248"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birinchi bo‘lim nima deb nomlanadi",
+   "options": [
+    "Asosiy prinsiplar",
+    "Kodekisning vazifalari",
+    "Umumiy qoidalar",
+    "Demokratizm prinsipi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat kodeksining vazifalari va prinsiplari nechinchi bob",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "26"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi jinoyat to‘g‘risidagi qonun xujjatalari qaysilar",
+   "options": [
+    "Konstitutsiya",
+    "Xalqaro huquqning umume’tirof etilgan normalariga asoslangan bo‘lishi",
+    "Ushbu kodeksdan iborat",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  }
+ ]
+}

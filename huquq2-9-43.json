@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · Umumiy · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Har kim fikrlash so‘z va e’tiqod erkinligi huquqiga ega",
+   "options": [
+    "32 modda",
+    "34 modda",
+    "31 modda",
+    "33 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quvchilar necha yoshdan boshlab ishga qabul qilish mehnat kodeksining nechanchi moddasi",
+   "options": [
+    "118 modda",
+    "127 modda",
+    "77 modda",
+    "116 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘lim jazosini bekor qilish to‘g‘risidagi qaror",
+   "options": [
+    "2005 yil 5 avgust",
+    "2005 yil 1 avgust",
+    "2008 yil 1 yanvar",
+    "2008 yil 7 yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Barcha fuqarolar Konstitutsiyada belgilab qo‘yilgan burchlarni bajaradilar",
+   "options": [
+    "58 modda",
+    "59 modda",
+    "60 modda",
+    "57 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oila jamiyatning asosiy bo‘g‘inidir hamda u jamiyat va davlat muhofazasidadir",
+   "options": [
+    "77 modda",
+    "78 modda",
+    "76 modda",
+    "75 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senzuraga yo‘l qo‘yilmaydi",
+   "options": [
+    "83 modda",
+    "84 modda",
+    "81 modda",
+    "82 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ishga kirayotgan odamning avvalo qanday ma’lumot so‘raladi",
+   "options": [
+    "Ta’lim muassasasi",
+    "Yoshi haqida",
+    "Ota onasining roziligi",
+    "Yashash haqida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qachondan chet elga chiqish vizasi berilishi to‘xtatildi",
+   "options": [
+    "2017 yil 1 aprel",
+    "2019 yil 1 avgust",
+    "2020 yil 25 avgust",
+    "2019 yil 1 yanvar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mehnat kodeksiga muvofiq necha yoshdan boshlab ishga qabul qilishga haqli",
+   "options": [
+    "15 yosh",
+    "16 yosh",
+    "18 yosh",
+    "14 yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning 20 bobi",
+   "options": [
+    "Prokuratura",
+    "Vazirlar mahkamasi",
+    "Oliy majlis",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har kim ta’lim olish huquqiga ega",
+   "options": [
+    "49 modda",
+    "51 modda",
+    "50 modda",
+    "52 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamma uchun vijdon erkinligi kafolatlanadi",
+   "options": [
+    "36 modda",
+    "34 modda",
+    "33 modda",
+    "35 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmaganlar kimning roziligi bilan ishga joylashtirishi mumkin",
+   "options": [
+    "Maktab ma’muriyati",
+    "Ota onasi",
+    "Voyaga yetmaganlarning nazorat komissiyasi",
+    "Mahalla raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning 15 bobi",
+   "options": [
+    "Ma’muriy hududiy tuzilishi",
+    "Ommaviy axborot vositalari",
+    "Oila",
+    "Fuqarolik jamiyati institutlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning 8 bobi",
+   "options": [
+    "Siyosiy huquqlar",
+    "Iqtisodiy va ijtimoiy huquqlar",
+    "Fuqarolik",
+    "Shaxsiy huquqlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’lum bir shaxslar va tashkilotlarning xatti harakatlari ijtimoiy siyosiy voqealarga nisbatan munosabati oshkora ifodalash maqsadidagi fuqarolarning tinch yig‘ini",
+   "options": [
+    "Namoyish",
+    "Miting",
+    "Majlis",
+    "Yig‘ilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har kim uyli joyli bo‘lish huquqiga ega",
+   "options": [
+    "47 modda",
+    "48 modda",
+    "46 modda",
+    "49 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasining fuqarolari davlat xizmatiga kirishda teng huquqqa egadirlar",
+   "options": [
+    "38 modda",
+    "35 modda",
+    "36 modda",
+    "37 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Olim jazosini bekor qilingandan so‘ng uning o‘rniga qanday jazo belgilanadi",
+   "options": [
+    "D A va C",
+    "A umrbod qamoq",
+    "C uzoq muddatga ozodlikdan mahrum etish",
+    "B Umrbod axloq tuzatish ishlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolikka qabul qilish to‘g‘risidagi qaror kim tomonidan qabul qilinadi",
+   "options": [
+    "Ichki ishlar",
+    "O‘zbekiston respublikasi prezidenti",
+    "Vazirlar mahkamasi",
+    "Oliy majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yangi biometrik pasport necha yilga beriladi",
+   "options": [
+    "5 yil",
+    "7 yil",
+    "10 yil",
+    "15 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamoatchilik masalasini jamoa bo‘lib birgalikda muhokama qilish uchun fuqarolar ishtiroki",
+   "options": [
+    "Majlis",
+    "Namoyish",
+    "Miting",
+    "Yig‘ilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kim dam olish huquqiga ega",
+   "options": [
+    "45 modda",
+    "46 modda",
+    "47 modda",
+    "48 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maktab ishlari....... nazoratidadir",
+   "options": [
+    "Mahalla",
+    "Jamiyat",
+    "Davlat",
+    "Xalq ta’limi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kimga malakali yuridik yordam olish xuquqi kafolatlanadi",
+   "options": [
+    "28 modda",
+    "27 modda",
+    "31 modda",
+    "29 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Apatiridlar deb kimlarga aytiladi",
+   "options": [
+    "To‘g‘ri javob yo‘q",
+    "Ikki davlat fuqarolari",
+    "Xorijiy fuqarolar",
+    "Fuqaroligi bo‘lmagan shaxslar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy davlatda sud kimga boysunadi",
+   "options": [
+    "Oliy majlisga",
+    "Vazirlar mahkamasiga",
+    "Prezidentga",
+    "Qonunga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har bir shaxs mulkdor bo‘lishga haqli",
+   "options": [
+    "42 modda",
+    "38 modda",
+    "41 moda",
+    "36 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘lim jazosini bekor qilish to‘g‘risidagi farmoni",
+   "options": [
+    "2005 yil 1 avgust",
+    "2006 yil 1 aprel",
+    "2008 yil 1 yanvar",
+    "2007 yil 1 yanvar"
+   ],
+   "answer": 0
+  }
+ ]
+}

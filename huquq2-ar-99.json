@@ -1,0 +1,292 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 99-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Mehnat shartnomasi yozma shaklda tuziladi",
+   "options": [
+    "Mehnat kodeksi 106",
+    "Mehnat kodeksi 60",
+    "Mehnat kodeksi 80"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konsga ozgartirish kiritish tartibi qaysi moddalar",
+   "options": [
+    "155",
+    "154 155",
+    "152 153"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òzbekiston Respublikasida Oliy yuridik kuchga ega bòlgan qonun?",
+   "options": [
+    "Kodekslar",
+    "Konstitutsiyaviy qonun",
+    "Konstitutsiya",
+    "Xalqaro shartnomalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyatni ogirlashtiruvchi holatlar JKning qaysi moddasi",
+   "options": [
+    "55",
+    "57",
+    "56"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sinov muddati necha oy",
+   "options": [
+    "2",
+    "5",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqoro chet elda necha yil uzrli konsullik hisobida turmagan bulsa fuqorolik yo‘qotiladi",
+   "options": [
+    "6",
+    "7",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquq funksiyalari nechta",
+   "options": [
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat intizomini buzganda jazo turlari nechinichi moddasi",
+   "options": [
+    "181",
+    "312",
+    "109"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "1bolim qanday ataladi",
+   "options": [
+    "Asosiy prinsiplar",
+    "Xalq hokimiyatchiligi",
+    "Tashqi siyosat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yetsrli darajada qurolli kuchlarga egaligi qaysi modda",
+   "options": [
+    "154",
+    "152",
+    "153"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamoatchilik ongining bir sohasi bo‘lib unda bilimlar mulohaza odamning huquqqa munosabati shakllanadi",
+   "options": [
+    "Konstitutsiya",
+    "Huquqiy ong",
+    "Huquqiy madaniyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquqning necha manbai mavjud",
+   "options": [
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vaxrni \"essiz\" \"qaniydi\" koshkiydi\"lar bilan o'kazgan kishining umri eng qisqa umur eka. Muallifi Kim",
+   "options": [
+    "Ibn Sino",
+    "Kubro",
+    "Xavofiy",
+    "A. Navoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tabiatda qushlarnini nechchi turi yoqolib ketgan",
+   "options": [
+    "11",
+    "26",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "3bolimga qaysi moddala kiradi",
+   "options": [
+    "65 82",
+    "59 82",
+    "65 88"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson huquqlari va erkinliklari himoyas qilish Yevropa konvensiya qachon",
+   "options": [
+    "1988",
+    "1950",
+    "1948"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolik ishini sudda ko‘rish boshqichlari nechta",
+   "options": [
+    "10",
+    "15",
+    "20"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Uy joyga ega bolish huquqi nechanchi modda",
+   "options": [
+    "46",
+    "47",
+    "30",
+    "31"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prizidentning vakolatlari nechinchi modda",
+   "options": [
+    "109",
+    "93",
+    "100",
+    "96",
+    "107"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiya va qonunning ustunligi. 2. Siyosiy huquqlar.3.shaxsiy huquqlar. 4.Tashqi siyosat. A)3-bob. B)8-BOB C)7-BOB. D)4-BOB",
+   "options": [
+    "1c,2d,3b,4a",
+    "1a, 2b, 3c, 4d",
+    "1b,2a,3d,4c",
+    "1d,2c,3b,4a"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Demokratik huquq va erkintiklar Konstitutsiya va qonunlar bilan himoya qilinadi» deb konstitutsiyaning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "17- modda",
+    "15- modda",
+    "13- modda",
+    "14- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublikalar qanday turlarga bo‘linadi?",
+   "options": [
+    "Mutlaq va cheklanmagan",
+    "Prezidentlik va Parlamentar",
+    "Konstitutsiyaviy va parlamentar",
+    "Demokratik va parlamentar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mamlakatdagi siyosiy vaziyat, ya’ni jamiyatdagi siyosiy erkinlik darajasini aynan nima belgilaydi?",
+   "options": [
+    "Davlat mexanizmi",
+    "Davlat organlari",
+    "Davlat funksiyalari",
+    "Siyosiy tartibot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Unitar» so‘zining lug‘aviy ma’nosi nima?",
+   "options": [
+    "Murakkab ittifoqdosh",
+    "Oddiy umumiy",
+    "Ittifoq uyushma",
+    "Oddiy yagona"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bir necha davlatlarning birlashimdan hosil bo‘lgan murakkab, ittifoqdosh davtat nima deb ataladi?",
+   "options": [
+    "Totalitar",
+    "Unitar",
+    "Konferentsiya",
+    "Federativ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat tuzilish shakliga ko‘ra turlari to‘g‘ri berilgan javobni aniqlang. 1) unitar; 2) totalitar; 3) federativ; parlamentar; 5) konfederativ",
+   "options": [
+    "1.2.3.",
+    "2.3.5",
+    "1.2.3.4.5",
+    "1.3.5."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Federatsiya va uning subyektlari o'rtasidagi munosabatlar hardoim ham ijobiy bolavermaydi Bunga qaysi davlatlar misol bola oladi?",
+   "options": [
+    "Sovet",
+    "Buyuk Britaniya",
+    "German ittifoqi Yugoslaviya",
+    "Sovet Ittifoqi, Yugoslaviya, Chexoslovakiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi belgilardan qaysi biri federativ davlat belgisi emas?",
+   "options": [
+    "Federatsiya hududi uning subyektlari hududi yeg‘indisidan iborat bo‘ladi",
+    "Umumiy konstitutsiyasi va uning subyektlari va o‘zi o‘rtadidagi huquqiy munosabatlarni belgilaydi",
+    "Federatsiya oliy qonun chiqaruvchi idorasi odatda bir palatali bo‘ladi",
+    "Oliy QONUN CHIQARUVCHI ijro etuvchi va Sud hokimiyati federal idoralarga tegishli bo‘ladi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Suvereniteti va mustaqilligini saqlab qolgan holda biror-bir maqsadga erishish uchun birlashgan davlatlar ittifoqi nima deb ataladi?",
+   "options": [
+    "Konfederatsiya",
+    "Unitar",
+    "Totalitar",
+    "Federativ"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar hokimiyat atrofida adolat hukm surmasa, inqirozga yuz tutadi» ushbu fikr kimga tegishli?",
+   "options": [
+    "SITSERON MARK TULLIY",
+    "ABU BAKR XORAZMIY",
+    "AMIR TEMUR",
+    "MAJIDDIN XAVOFIY"
+   ],
+   "answer": 1
+  }
+ ]
+}

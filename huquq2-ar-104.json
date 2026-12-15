@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 104-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ijro etuvchi hokimiyatni qaysi davlat organi amalga oshiradi?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Prezident",
+    "Oliy Majlis",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "117-moddaga muvofiq kim Xaqaro munosabatlarda Vazirlar Mahkamasi nomidan ish olib boradi?",
+   "options": [
+    "Prezident",
+    "Bosh Vazir",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozbekiston Respublikasi Preridenti Senat bilan maslahatlashuvidan keyin qaysi organni lavozimiga sayladi?",
+   "options": [
+    "Konstitusiyaviy sud raisi",
+    "Oliy sud raislarini",
+    "Davlat xavfsizlik Xizmati raisi",
+    "Bosh vazirni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasining iste'foga chiqarilishi sabablari nechanchi modda?",
+   "options": [
+    "117",
+    "119",
+    "113",
+    "112"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozbekiston Respublikasi fuqaroligiga siyosiy boshpana berish masalalarni hal etadi. Ushbu vazifa kimni vakolatiga sirasiga kiradi?",
+   "options": [
+    "Oliy Majlis birgalikdagi",
+    "Qonunchilik",
+    "Prezident",
+    "Senat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ijro etuvchi hokimiyatni Vazirlar Mahkamasi amalga oshirishi qaysi moddada togri korsatilgan?",
+   "options": [
+    "116",
+    "115",
+    "114",
+    "119"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning nechanchi moddasida Oliy Majlisning qonunchilik palatasi va Senat azolari tarqatilishi haqida berilgan?",
+   "options": [
+    "112",
+    "113",
+    "110",
+    "111"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti vakolatlari qachondan boshlanadi?",
+   "options": [
+    "Qasamyod qilingan kundan boshlab",
+    "Saylov natijalari e’lon qilingan kundan boshlab",
+    "O‘zbekiston Respublikasi Markaziy saylov komissiyasi tomonidan tasdiqlangandan keyin",
+    "Hukumat qarori bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekiston Respublikasi Prezdenti oz vazifalarini bajarayotganda qaysidir davlat organiga hisob berishga majburmi?",
+   "options": [
+    "Ozbekistob xalqiga hisob beradi",
+    "Majbur emas",
+    "Hisob beradi",
+    "Togri javob yoq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezident vakolatlari muddati davomida qanday huquqdan mahrum qilinadi?",
+   "options": [
+    "Sud tizimiga aralashish huquqidan",
+    "Oliy Majlisni tarqatish huquqidan",
+    "Saylovda qatnashish huquqidan",
+    "Tijorat faoliyati bilan shug‘ullanish huquqidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezidentlik muddati nechchi yilni tashkil qiladi",
+   "options": [
+    "4yil",
+    "6yil",
+    "5yil",
+    "7yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar Mahkamasi vafolatlari qaysi moddada oz aksini topgan?",
+   "options": [
+    "116",
+    "114",
+    "109",
+    "115"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar Mahkamasini faoliyatini tashkil etish va vakolat doirasi qonun bilan belgilanadi. Qaysi moddada keltirilgan?",
+   "options": [
+    "116",
+    "117",
+    "118",
+    "115"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozbekiston Respublikasining Bosh Vazirini kim saylaydi?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Parlament",
+    "Oliy Majlis deputatlari",
+    "Prezident"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "116-moddaga muvofiq Vazirlar Mahkamasi qanday qonunlar chiqadi?",
+   "options": [
+    "barcha organlar, muassasa, korxona, tashkilotlar tomonidan bajarilishi kerak bolgan qarorlar",
+    "farmoyishlar",
+    "Fuqarolar tomonidan bajarilishi kerak bolgan qarorlar",
+    "Barcha javob togri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezident tomonidan Vazirlar Mahkamasi qanday shakllantiriladi",
+   "options": [
+    "Togridan-togri saylanadi",
+    "Saylov orqali",
+    "Oliy Majlis tasdigi bilan",
+    "Sud qarori bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy Majlis qonunchalik palatasi va Senat taqratib yuborilgandan song yangil saylov qancha muddatdan keyin otkaziladi?",
+   "options": [
+    "1yil",
+    "2oy",
+    "3oy",
+    "5oy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozbekiston Respublikasi Prezidenti oz vakolatlarini bajara olmaydigan holatlarda uning vazifasi va vakolatlari vatinchalik kimga yuklatiladi?",
+   "options": [
+    "Oliy Majlis qonunchilik palatasi",
+    "Bosh Vazir",
+    "Oliy Majlis Senati",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasi kimlar oldida javobgar hisoblanadi?",
+   "options": [
+    "Prezident va Oliy Majlis",
+    "Hech kimga",
+    "Bosh vazir va Oliy Majlis",
+    "Parlementni oziga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezident vazifalarini bajarishdan ozod etilsa, uning vakolatlarini kim bajaradi?",
+   "options": [
+    "Senat a'zosi",
+    "Qonunchilik palatasi spikeri",
+    "Bosh vazir",
+    "Konstitutsiyaviy sud raisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar Mahkamasi oz faoliyati davomida Ozb Res Prezidenti va Oliy Majlis oldida javobgar. Bu nechanchi moddada oz aksini topgan?",
+   "options": [
+    "111modda",
+    "112modda",
+    "116modda",
+    "115modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xavfsizlik kengashi kimni huzurida tashkil qilingan?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Oliy Majlis",
+    "Parlament",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti qanday tartibda saylanadi?",
+   "options": [
+    "Parlament tomonidan",
+    "Konstitutsiyaviy sud tomonidan",
+    "Fuqarolar tomonidan umumiy, teng va to‘g‘ridan-to‘g‘ri yashirin ovoz berish yo‘li bilan",
+    "Hukumat tomonidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prezident qasamyodini kimga beradi?",
+   "options": [
+    "Xalqqa",
+    "Oliy Majlisga",
+    "Konstitutsiyaviy sudga",
+    "Parlamentga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mamlakat ichkarisida va xalqaro munosabatlarda Ozbekiston Respublikasi nomidan ish olib boradi",
+   "options": [
+    "Parlament",
+    "Oliy Majlis",
+    "Oliy Sud",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezident davlat organlari faoliyatini qanday nazorat qiladi?",
+   "options": [
+    "Oz vakolatlariga binoan",
+    "Oliy Majlis yordamida",
+    "Vazirlar Mahkamasi orqali",
+    "Sud qarorlari orqali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekiston Respublikasi Prezidenti Konstitutsiyaga va qonunlarga asoslanib hamda ularni ijro etish yuzasidan respublikaning butun hududida majburiy kuchga ega bolgan qaror, farmon,farmoyishlar chiqaradi. Qaysi moddada keltirilgan?",
+   "options": [
+    "110",
+    "119",
+    "111",
+    "109"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyani 118-moddasiga muvofiq O'zbekiston Respublikasi Prezidenti kimlarni iste'foga chiqarishga haqli?",
+   "options": [
+    "Oliy Majlis qonunchalik palatasi a'zolari",
+    "Senat a'zolari",
+    "Bosh vazir va Vazirlar Mahkamasi a'zolari",
+    "Faqat Bosh Vazirni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir alohida odam nima deb yuritiladi?",
+   "options": [
+    "Jamoa",
+    "Shaxs",
+    "Inson",
+    "Indvid"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaviy sudning asosiy vazifasi nima?",
+   "options": [
+    "Konstitutsiyaga zid bo'lgan qonunlarni bekor qilish",
+    "Sudyalarni tayinlash",
+    "Jinoyatchilarni jazolash",
+    "Prezident farmonlarini yozish"
+   ],
+   "answer": 0
+  }
+ ]
+}

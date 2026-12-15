@@ -1,0 +1,308 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 15-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston Respublikasi Oliy majlisining qonunchilik palatasi va Senati Favqulotda holat amal qilish davrida tarqatib yuborilishi mumkinmi",
+   "options": [
+    "Bilmayman",
+    "Mumkin emas",
+    "Ha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘z Res amladagu Prezident o‘ vazifalarini bajara olmaydigan holatlarda uning vazifa va vakolatlari vaqtincha Oliy majlisning Senati Raisining zimmasiga yuklatiladi bunda qancha voht ichida qonunga to‘liq muvofiq holda Prezident saylovi o‘tkaziladi",
+   "options": [
+    "1 oy",
+    "3 oy",
+    "6 oy",
+    "15 kun",
+    "1 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vakolati tugashi bilan iste’foga chiqqan O‘zbekiston Respublikasi prezidenti umrbod Oliy Majlisning senat azosi lavozimini egalaydi Konstitutsiyaning nechanchi moddasi",
+   "options": [
+    "113",
+    "111",
+    "99",
+    "100",
+    "112",
+    "105"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengash a’zolari necha yil muddatga tayinlanadi",
+   "options": [
+    "7 yil",
+    "3 yil",
+    "10 yil",
+    "5 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kengashning sudyalar orasidan tasdiqlangan va o‘z faoliyatini doimiy asosda amalga oshiruvchi a’zolari soni nechta",
+   "options": [
+    "11 nafar",
+    "9 nafar",
+    "7 nafar",
+    "5 nafar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengash raisining o‘rinbosari kim tomonidan tayinlanadi",
+   "options": [
+    "Kengash a’zolarining yashirin ovoz berishi orqali",
+    "O‘zbekiston Respublikasi Prezidenti tomonidan",
+    "Oliy Majlis Qonunchilik palatasi tomonidan",
+    "Senat tomonidan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash raisi kim tomonidan tayinlanadi",
+   "options": [
+    "O‘zbekiston Respublikasi Prezidenti tomonidan bevosita",
+    "O‘zbekiston Respublikasi Prezidentining taqdimiga binoan Senat tomonidan",
+    "Oliy sud raisi tomonidan",
+    "Sudyalar oliy malaka hay’ati tomonidan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash necha kishidan iborat tarkibda shakllantiriladi",
+   "options": [
+    "25 nafar",
+    "21 nafar",
+    "19 nafar",
+    "15 nafar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash majlisi o‘z a’zolarining kamida necha foizi (yoki qismi) ishtirok etgan taqdirda vakolatli hisoblanadi",
+   "options": [
+    "Barcha a’zolari",
+    "To‘rtdan uch qismi",
+    "Yarmidan ko‘pi",
+    "Uchdan ikki qismi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kengash faoliyatining asosiy prinsiplari qaysilar qatorida to‘g‘ri ko‘rsatilgan",
+   "options": [
+    "Qonuniylik, mustaqillik, kollegiallik, xolislik, o‘z a’zolarining teng huquqliligi ochiqlik",
+    "Oshkoralik, partiyaviylik, yakka boshchilik, qat’iylik",
+    "Bjt",
+    "Hisobdorlik, yopiqlik, markazlashuv"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Birinchi marta tayinlanadigan sudyalarni tanlashning asosiy mezonlari qaysilar",
+   "options": [
+    "Faqatgina yuridik stajning mavjudligi",
+    "Benuqson obro‘-e’tibor, halollilik, layoqatlilik, yetarli hayotiy tajribaga egalik",
+    "Chet tillarini mukammal bilish va ilmiy daraja",
+    "Faqat sud organlarida ishlagan tajriba"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyalik lavozimiga nomzodda odil sudlovni amalga oshirishga to‘sqinlik qiladigan kasalliklar yoki jismoniy nuqsonlar yo‘qligini tasdiqlash uchun kimlar qo‘shma qarori bilan ro‘yxat tasdiqlanadi",
+   "options": [
+    "Oliy sud va Adliya vazirligining",
+    "Bosh prokuratura va Sog‘liqni saqlash vazirligining",
+    "Faqat Sog‘liqni saqlash vazirligining",
+    "Kengash va Sog‘liqni saqlash vazirligining"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudyalik lavozimiga nomunosibligi tufayli rad etilgan nomzod bo‘sh sudyalik lavozimini to‘ldirish uchun e’lon qilingan tanlovda qancha vaqtdan keyin takroran murojaat qilishi mumkin",
+   "options": [
+    "6 oy o‘tgach",
+    "2 oy o‘tgach",
+    "3 yil o‘tgach",
+    "1 yil o‘tgach"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yangi vakolat muddatiga o‘z nomzodini ko‘rsatish istagini bildirgan sudya arizani vakolatlari muddati tugashiga qancha qolganda berishi kerak",
+   "options": [
+    "Kamida bir oy qolganda",
+    "Kamida uch oy qolganda",
+    "Kamida olti oy qolganda",
+    "Bir yil qolganda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kengashning qarori qanday tartibda qabul qilinadi",
+   "options": [
+    "Kengash raisining bir o‘zi tomonidan",
+    "Faqat yopiq ovoz berish orqali",
+    "Ochiq ovoz berish orqali majlis ishtirokchilarining oddiy ko‘pchilik ovozi bilan",
+    "Uchdan ikki qism ovoz bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kengash majlisida ovozlar teng bo‘lib qolgan taqdirda kimning ovozi hal qiluvchi hisoblanadi",
+   "options": [
+    "Kengash raisining o‘rinbosari",
+    "Kengash kotibining",
+    "Tjy",
+    "Raislik qiluvchining ovozi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudya huquqbuzarlik sodir etganlikda gumon qilinib ushlab turilgan taqdirda, necha soatdan kechiktirmasdan Kengashga xabar qilinishi shart",
+   "options": [
+    "24 soatdan",
+    "3 soatdan",
+    "6 soatdan",
+    "1 soatdan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash a’zosiga nisbatan jinoyat ishini faqat kim qo‘zg‘atishi mumkin",
+   "options": [
+    "O‘zbekiston Respublikasi Bosh prokurori",
+    "Toshkent shahar prokurori",
+    "Oliy sud raisi",
+    "O‘zbekiston Respublikasi Prezidenti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengash a’zosi qaysi holatda majlisda ishtirok etishi mumkin emas va u rad etilishi kerak",
+   "options": [
+    "Majlisga kechikib kelsa",
+    "Boshqa viloyatda yashasa",
+    "Nomzodning yaqin qarindoshi bo‘lsa yoki manfaatdor bo‘lsa",
+    "Tjy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kengash majlislarining maslahatlashuvi qanday tartibda o‘tkaziladi",
+   "options": [
+    "Kengash xodimlari ishtirokida",
+    "Onlayn translyatsiya qilingan holda",
+    "Yopiq majlisda boshqa shaxslar ishtirokisiz",
+    "Ommaviy axborot vositalari ishtirokida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sudyalik lavozimiga birinchi marta tayinlanadigan nomzodlarni ko‘rib chiqish qaysi asosda amalga oshiriladi",
+   "options": [
+    "Imtihonsiz tayinlash asosida",
+    "Tanlov va muqobillik asosida",
+    "Navbatma-navbat tartibda",
+    "Faqat tavsiyanoma asosida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash raisining o‘rinbosari qaysi tuzilmaning faoliyatiga rahbarlik qiladi",
+   "options": [
+    "Sudyalar oliy malaka hay’atining",
+    "Oliy sud devonining",
+    "Sudlar faoliyatini ta’minlash departamentining",
+    "Sudyalar daxlsizligini ta’minlash va korrupsiyaning oldini olish bo‘yicha sud inspeksiyasining"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kengashning o‘z vakolatlari doirasida qabul qilinadigan qarorlari kimlar uchun majburiydir",
+   "options": [
+    "Faqat huquqni muhofaza qiluvchi organlar uchun",
+    "Davlat organlari va boshqa tashkilotlar uchun",
+    "Faqat fuqarolar uchun",
+    "Faqat sud organlari uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash a’zosining vakolatlari qaysi holatda muddatidan ilgari tugatiladi",
+   "options": [
+    "Vakolatini zimmasidan soqit qilish haqida ariza berganda",
+    "Ilmiy unvon olganda",
+    "Boshqa shaharga dam olishga borganda",
+    "Chet tilini o‘rganishni boshlaganda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengashning o‘z faoliyatini doimiy asosda amalga oshiruvchi a’zosining ish haqi nimalardan iborat",
+   "options": [
+    "Faqat lavozim maoshidan",
+    "Lavozim maoshi malaka darajasi ko‘p yillik xizmati uchun ustamalar boshqa to‘lovlardan",
+    "Bazaviy hisoblash miqdorining 10 baravari miqdoridan",
+    "Faqat mukofot pullaridan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqni muhofaza qiluvchi organlar Kengashning so‘rovi olingan kundan e’tiboran qancha muddatda tegishli xulosani taqdim etishi kerak",
+   "options": [
+    "1 oy ichida",
+    "10 kun ichida",
+    "2 oy ichida",
+    "15 kun ichida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengash a’zosi o‘zini o‘zi rad etish majburiyatiga qachon ega bo‘ladi",
+   "options": [
+    "Ta’tilga chiqqanda",
+    "Manfaatlar to‘qnashuvi yoki qonunda ko‘rsatilgan boshqa rad etish asoslari yuzaga kelganda",
+    "Xorijiy safarga ketganda",
+    "Boshqa ishga o‘tganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kengash faoliyatini moddiy-texnika va moliyaviy jihatdan ta’minlash qayerning mablag‘lari hisobidan amalga oshiriladi",
+   "options": [
+    "Faqat xalqaro grantlar hisobidan",
+    "Mahalliy budjet mablag‘lari hisobidan",
+    "Sudyalarning o‘z mablag‘lari hisobidan",
+    "Davlat budjeti va qonunchilikda taqiqlanmagan boshqa manbalar hisobidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kengash o‘z ishini qaysi hujjatga muvofiq tashkil etadi",
+   "options": [
+    "O‘zi tasdiqlaydigan Reglamentga",
+    "Vazirlar Mahkamasi qaroriga",
+    "Adliya Vazirligi qaroriga",
+    "Oliy sud Plenumi qaroriga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kengash raisi va uning o‘rinbosariga guvohnoma kim tomonidan beriladi",
+   "options": [
+    "Oliy Majlis Senati raisi tomonidan",
+    "O‘zbekiston Respublikasi Prezidenti tomonidan",
+    "Kengashning o‘zi tomonidan",
+    "Oliy sud raisi tomonidan"
+   ],
+   "answer": 1
+  }
+ ]
+}

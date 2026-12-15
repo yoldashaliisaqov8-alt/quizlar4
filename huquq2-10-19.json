@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 13-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ravshan do’kondan umumiy daftar va rangli qalam sotib olmoqchi” bu holatda huquqiy munosabatning subyekti qaysi?",
+   "options": [
+    "Do’kon",
+    "Rangli daftar",
+    "Daftar",
+    "Ravshan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalqaro huquqning ikki yoki bundan ortiq subyektlar o’rtasida qabul qilgan bitimi qanday nomlanadi?",
+   "options": [
+    "Xalqaro shartnoma",
+    "Konstitutsiya",
+    "Kodeks",
+    "Diplomatik bitim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamiyatdagi mavjud huquq normalarining bir-butun voqealik sifatida harakatlanishi, huquq normalari va sohalarini muayyan izchillikda, o‘zaro uzviy aloqadorlikda joylanishi nima deb nomlanadi?",
+   "options": [
+    "Kodifikatsiya",
+    "Huquqiy munoosabatlar",
+    "Huquq tizimi",
+    "Dispozitsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq atamasi qanday ma’noda qo‘llaniladi?",
+   "options": [
+    "Obyektiv va Subyektiv",
+    "Qonuniy va Majburlov",
+    "Formal va Normal",
+    "Siyosiy va Iqtisodiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kattalar voyaga yetmaganlarni jinoyat sodir etishga jalb qilsa necha yilgacha ozodlikdan mahrum qilish jazosi belgilangan?",
+   "options": [
+    "5 yildan 15 yilgacha",
+    "5 yildan 10 yilgacha",
+    "3 yildan 5 yilgacha",
+    "3 yilgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqiy munosabatlarning yuzaga kelishi uchun nimalar zarur?",
+   "options": [
+    "Hodisa (tug’ilish, o’lish, nikoh)",
+    "Harakat (huquqbuzarlik)",
+    "Qonunchilik tashabusi (qaror chiqarish)",
+    "A va B javobar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqbuzarlikning belgilangan qaysi turida, huquqbuzarlik sodir etgan shaxsning vakolatli davlat organi tomonidan javobgarlikka tortilishi, jazo esa ma’lum huquq va erkinliklari mahrum qilishdan iborat majburlov chorasi hisoblanadi?",
+   "options": [
+    "Huquqqa zidlik",
+    "Ijtimoiy xavflilik",
+    "Xavflilik",
+    "Jazoga loyiqlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqning qaysi turi sudlarning faoliyatini tartibga soladi?",
+   "options": [
+    "Prosesual huquqlar",
+    "Ma’muriy huquqlar",
+    "Konstitutsiyaviy huquqlar",
+    "Barcha huquqlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozod bo‘lish uchun qonunlarning quliga aylanishga to’g’ri keladi” Yuqoridagi so’zlar kimga tegishli?",
+   "options": [
+    "Sitseron Mark Tulliy",
+    "Jaloliddin Rumiy",
+    "Abu Bakr Xorazimiy",
+    "Otto fon Birsmark"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy normalarning qaysi birida huquq normalari bajarilmaganini uchun davlat tomonidan qo’llaniladigan majburlov chorasi bayon etilgan?",
+   "options": [
+    "Sanksiya",
+    "Muqobil",
+    "Gipoteza",
+    "Dispozitsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquq funksiyasining qaysi turi jamiyatdagi ijtimoiy munosabatlarni va alohida shaxs xulq-atvorini kerakli yonalishga solishga qaratilgan?",
+   "options": [
+    "Tarbiyalash",
+    "Tartibga solish",
+    "Qiyoslash",
+    "Qo’riqlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Protsessual huquqlarining qaysi turida xo’jaliklararo mulkiy nizolarni hal qilish nazarda tutilgan?",
+   "options": [
+    "Jinoyat protsesual",
+    "Iqtisodiy protsesual",
+    "Fuqarolik protsesual",
+    "Ma’muriy protsesual"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston Respublikasidagi barcha shaxslar (jismoniy va yuridik) ni mulkka oid va oid bo‘lmagan munosabatlarni tartibga soluvchi huquqiy normalarni o‘zida jamlagan soha qaysi?",
+   "options": [
+    "Iqtisodiy huquq",
+    "Ma’muriy huquq",
+    "Fuqarolik huquqi",
+    "Jinoiy huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kishilarning jamiyatdagi xulq-atvorini tartibga soluvchi talab va qoidalar yig‘indisi qanday nomlanadi?",
+   "options": [
+    "Huquq",
+    "Qoida",
+    "Axloq",
+    "Qonun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "16 yoshga to‘lgan voyaga yetmaganlarga jarima qanday miqdorda tayinlanadi?",
+   "options": [
+    "Eng kam oylik ish haqining 20 baravaridan - 100 baravarigacha",
+    "Bazaviy hisoblash miqdorining 10 baravaridan - 20 baravarigacha",
+    "Eng kam oylik ish haqining 1 baravaridan - 20 baravarigacha",
+    "Eng kam oylik ish haqining 2 baravaridan - 20 baravarigacha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suv havzalaridan foydalanish shartlarini buzish” huquq normasining qaysi turidagi vazifasiga misol bo’ladi?",
+   "options": [
+    "Sanksiya",
+    "Hech qaysi",
+    "Gipoteza",
+    "Dispozitsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hozirgi paytda qaysi davlatda huquqiy odat qonun shakli mavjud?",
+   "options": [
+    "Indoneziya",
+    "Buyuk Britaniya",
+    "Braziliya",
+    "Rassiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Intizomiy javobgarlik O‘zbekiston Respublikasi Mehnat kodeksining nechanchi moddasiga ko’ra haysam, jarima solish, mehnat shartnomasini bekor qilish kabi turlardan iborat hisoblanadi?",
+   "options": [
+    "M.K- 181",
+    "M.K- 117",
+    "M.K- 110",
+    "M.K- 96"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "18 yoshga to’lmagan ayollarga ozodlikdan mahrum qilish jazosini otash tartibi qanday amalga oshiriladi?",
+   "options": [
+    "Umumiy yoki kuchaytirilgan tartibli tarbiya koloniyalarida",
+    "Umumiy tartibli tarbiya koloniyalarida",
+    "Kuchaytirilgan tarbiya koloniyalarida",
+    "Kuchaytirilmagan umumiy tarbiya koloniyalarida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolik kodeksining nechinchi moddasida fuqarolarning o‘z harakatlari bilan fuqarolik huquqlariga ega bo‘lish va ularni amalga oshira olishIning to’liq yoshi 18 ekanligi aytib o‘tilgan?",
+   "options": [
+    "21-moddasida",
+    "29-moddasida",
+    "20-moddasida",
+    "22-moddasida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq funksiyasining qaysi turi huquqiy muhofaza va yuridik mas’uliyat choralarini ularni qo‘llash tartibini o‘rnatishga qaratilgan?",
+   "options": [
+    "Tartibga solish",
+    "Tarbiyalash",
+    "Qo’riqlash",
+    "Qiyoslash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqning qaysi sohasi orqali korxonalar, tashkilotlar va ularning xodimlari o‘rtasidagi mehnat munosabatlari tartibga solinadi?",
+   "options": [
+    "Fuqarolik huquqi sohasi",
+    "Oila huquqi sohasi",
+    "Mehnat huquqoi sohasi",
+    "Jinoyat huquqi sohasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarlik odatda nechta guruhga bolinadi?",
+   "options": [
+    "4 ta",
+    "6 ta",
+    "5 ta",
+    "3 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Bojxona kodeksiga qachon o‘zgatirish va qo’shimchalar kiritilgan?",
+   "options": [
+    "2016-yil, 20-yanvar",
+    "1993-yil, 18-avgust",
+    "2000-yil, 25-may",
+    "2016-yil, 15-dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "M. J. t. K-ning nechinchi moddasida shaxsga, fuqarolarning huquqlariga va erkinliklariga, mulkchilikka, davlat va jamoat tartibiga tabiiy muhitga tajovuz qiluvchi qonuniy aybli qilmishlar nazarda tutilgan?",
+   "options": [
+    "10-moddasida",
+    "20-moddasida",
+    "31-moddasida",
+    "8-moddasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining nechinchi moddasida “Ushbu kodeks bilan taqiqlangan aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tartibi bilan jinoyat deb topilishi” aytib otilgan?",
+   "options": [
+    "12-moddasida",
+    "15-moddasida",
+    "18-moddasida",
+    "14-moddasida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqshunoslik fanida huquq manbalarining nechta shakli e’tirof etilgan?",
+   "options": [
+    "To’rtta",
+    "O’nta",
+    "Beshta",
+    "Ikkita"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonun yo‘li bilan tashkil etiluvchi, o’z tuzilishiga, ijtimoiy hayotda qonuniylik va huquqiy tartibotni ta’minlash bo‘yicha aniq belgilangan vakolatga ega bo‘lgan davlat organlari umumiy ma’noda qanday nomlanadi?",
+   "options": [
+    "Qonun ijodkorligi davlat organlari",
+    "Huquq ustuvorligini ta’minlovchi davlat o’rganlari",
+    "Huquqni muhofaza qiluvchi davlat organlar",
+    "Diplomatik aloqalar amalga oshiruvchi organlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida 18 yoshdan - 30 yoshgacha bo’lgan yoshlar vazifalari ko’rsatilgan?",
+   "options": [
+    "4-bosqich",
+    "1-bosqich",
+    "3-bosqich",
+    "2-bosqich"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasining qonunlariga binoan to‘liq muomala layoqati nechi yoshdan so‘ng boshlanadi?",
+   "options": [
+    "18 yoshga to’lgach",
+    "20 yoshga to’lgach",
+    "16 yoshga to’lgach",
+    "15 yoshga to’lgach"
+   ],
+   "answer": 0
+  }
+ ]
+}

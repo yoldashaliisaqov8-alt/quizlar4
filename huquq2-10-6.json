@@ -1,0 +1,186 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Atamalar",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jamiyatda yurish turish qoidalarini buzish va mensimaslik nima deyiladi ?",
+   "options": [
+    "Axloqsizlik",
+    "Bezorilik",
+    "Tovlamachilik",
+    "Odobsizlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bajarilishi majburiy bo‘lgan bir kishi tomondan chiqarilgan huquqiy hujjat nima deyiladi?",
+   "options": [
+    "Qaror",
+    "Farmon",
+    "Buyruq",
+    "Farmoyish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat ixtiyorida bo‘lgan va davlat hokimiyati organlari tomonidan uni tasarruf etiladigan mulk nima deyiladi?",
+   "options": [
+    "Umumiy mulk",
+    "Davlat mulki",
+    "Respublika mulki",
+    "Xususiy mulk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birovning ishonchiga kirib,aldab mol- mulkini o‘zlashtirib olish nima deyiladi?",
+   "options": [
+    "G‘arazgo‘ylik",
+    "Tovlamachilik",
+    "Firibgarlik",
+    "Bosqinchilik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolari, chet el fuqarolar va fuqaroligi bo‘lmagan shaxslar kimlar ?",
+   "options": [
+    "Jismoniy shaxs",
+    "Yuridik shaxs",
+    "Apatrid",
+    "Fuqaroligi bo‘lmagan shaxslar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuridik faktlarni tasdiqlovchi hujjat nima deyiladi?",
+   "options": [
+    "Litsenziya",
+    "Tovar cheki",
+    "Guvohnoma",
+    "Pasport"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Turmushning turli sohalarida ishlatiladigan munosabatlar nima deyiladi?",
+   "options": [
+    "Ijtimoiy munosabatlar",
+    "Iqtisodiy munosabatlar",
+    "Shaxslar o‘rtasidagi munosabatlar",
+    "Oilaviy munosabatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jahondagi mavjud davlatlarning hozir insoniyat oldida turgan global muommolarni hamkorlikda hal qilishda , umumiy maqsad yo‘lida faoliyat ko‘rsatishda birligini anglatuvchi tushuncha nima deyiladi?",
+   "options": [
+    "Jahon hamjamiyati",
+    "Xalqaro shartnoma",
+    "Xalqaro Huquq",
+    "Inson huquq umumjahon deklaratsiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Turli xil afzalliklar,yengilliklar berish nima deyiladi?",
+   "options": [
+    "Ozodlik",
+    "Imtiyoz",
+    "Yengillik",
+    "Islohot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mulkini o‘zlashtirishning xususiy usuliga asoslangan shakli nima deyiladi?",
+   "options": [
+    "Davlat mulki",
+    "Xususiy mulk",
+    "Shaxsiy mulk",
+    "Umumiy mulk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror-bir masalani hal etish uchun tashkil etiladigan majlis,yig‘ilish nima deyiladi?",
+   "options": [
+    "Konferensiya",
+    "Miting",
+    "Islohot",
+    "Sessiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro muloqotdagi davlatlararo va boshqa qatnashuvchilar o‘rtasidagi munosabatlar tartibga soluvchi ommaviy yuridik prinsiplar va normalar majmui nima deyiladi?",
+   "options": [
+    "Xalqaro shartnoma",
+    "Xalqaro aloqalar",
+    "Xalqaro munosabat",
+    "Xalqaro huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuratura organlarining ma’sul mansabdor shaxsi kim ?",
+   "options": [
+    "Prezident",
+    "Advokat",
+    "Bosh vazir",
+    "Prokuror"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat tomonidan untirladigan va budjetga o‘tkaziladigan majburiy to‘lov nima deyiladi?",
+   "options": [
+    "Tovar cheki",
+    "Soliq",
+    "Kassa cheki",
+    "Jarima"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror mol-mulki kimgadir sotish yoki sotib olish nima deyiladi?",
+   "options": [
+    "Hadya",
+    "Oldi-sotdi",
+    "Meros",
+    "Shartnoma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat oliy vakillik organining yuqori kuchga ega bo‘lgan hujjat nima deyiladi?",
+   "options": [
+    "Farmon",
+    "Qaror",
+    "Farmoyish",
+    "Qonun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aholining moddiy taminlash shakllaridan biri nima deyiladi ?",
+   "options": [
+    "Nafaqa",
+    "Pensiya",
+    "Imtiyoz",
+    "Litsenziya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqaroning vafot etgan taqdirda o‘ziga tegishli bo‘lgan mol-mulkini tasarruf etish xususidagi xohish-irodasi nima deyiladi?",
+   "options": [
+    "Vorislik",
+    "Vasiyat",
+    "Vasiyatnoma",
+    "Meros"
+   ],
+   "answer": 1
+  }
+ ]
+}

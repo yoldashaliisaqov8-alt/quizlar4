@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 55-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Madhiya nechi xil holatlarda ijro etiladi?",
+   "options": [
+    "11",
+    "13",
+    "9",
+    "15"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston fuqarolari va O'zbekistonda turuvchi shaxslar ushbu qonunni hurmat qilishi shart?",
+   "options": [
+    "12",
+    "13",
+    "hurmat qilishga majbur emas",
+    "10"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat madhiyasining nechi xil tasdiqlanishi keltirilgan?",
+   "options": [
+    "Tasdiqlanishi mumkin emas",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Madhiya davlat suverentitining ramzidir nechinchi modda?",
+   "options": [
+    "5",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Madhiya tog'risidagi qonun Oliy Kengashning nechinchi sessiyasida qabul qilingan?",
+   "options": [
+    "6",
+    "10",
+    "7",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi madhiyasi qachon qabul qilingan?",
+   "options": [
+    "10.11.1990",
+    "10.11.1992",
+    "10.12.1992",
+    "10.12.1991"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Madhiya soat nechida qo'yiladi?",
+   "options": [
+    "06:00 00:00",
+    "08:00 24:00",
+    "06:00 23:00",
+    "06:00 20:00"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Madhiyaning matni va musiqaviy tahriri tasdiqlansin nechinchi modda?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu qonunchilikni buzganlik Jinoyat kodeksining nechinchi moddasj bilan javobgarlikka tortiladi?",
+   "options": [
+    "223",
+    "217",
+    "215",
+    "220"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Referendum paytida Madhiya nechida ijro etiladi?",
+   "options": [
+    "08:00",
+    "A va B",
+    "09:00",
+    "06:00"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sport musobaqalarini o'tkazish vaqtida ijro etilishini kim ta'minlaydi?",
+   "options": [
+    "Sport Vazirligi",
+    "Tashqi Ishlar Vazirligi",
+    "Bosh Vazir",
+    "Ichki Ishlar Vazirligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat madhiyasini tog'risidagi qonunchiliknu buzganlikda aybdor qanday javobgarlikka tortiladi?",
+   "options": [
+    "Fuqaroviy",
+    "Ma'muriy",
+    "Jinoiy",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamiyatning eskirgan axloq normasiga misol keltiring.",
+   "options": [
+    "Salom berish",
+    "Xun olish",
+    "Ta’lim olish",
+    "Hurmat qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq funksiyalari nechta?",
+   "options": [
+    "Ikkita",
+    "Beshta",
+    "To’rtta",
+    "Uchta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq axloqning qanday tushunchalari asosida shakllanadi?",
+   "options": [
+    "Ezgulik va yomonlik",
+    "Demokratik va Nodemokratik",
+    "Etatik va huquqiy",
+    "Katta va kichik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqqa misol kelmaydiganini aniqlang.",
+   "options": [
+    "Malakali tibbiy xizmatdan foydalanish",
+    "Kattalarga joy berish",
+    "Soliqlarni o’z vaqtida to’lash",
+    "Ta’lim olish, tabiyatni asrash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyatning eskirgan axloq normalaridan xalos bo‘lishga ko‘maklashadigan omil qaysi?",
+   "options": [
+    "Axloq",
+    "Oila",
+    "Jamiyat",
+    "Huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq nimaning yig‘indisidan tashkil topgan?",
+   "options": [
+    "Xulq-atvor normalari",
+    "Konstitutsiyaviy huquq",
+    "Bir shaxsning talab va ehtiyojidan",
+    "Qonun va Farmonlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquq dastlab nimaning negizida vujudga keladi?",
+   "options": [
+    "Axloqiy qarashlar",
+    "Majburlov choralar",
+    "Qadriyatlar",
+    "A va C javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Axloqqa misol kelmaydiganini aniqlang.",
+   "options": [
+    "Saylovlarda qatnashish",
+    "Kichiklarni izzat, kattalarga hurmat keltirish",
+    "Salom berish, alik olish",
+    "Kattalarga joy berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Axloq va huquq o‘rtasida asosiy farq qaysilar?",
+   "options": [
+    "Axloq davlat tomonidan belgilangan bo’ladi",
+    "Huquq davlat tomonidan belgilangan bo’ladi",
+    "Axloq davlatning yordamisiz o’z o’zidan shakillanadi",
+    "B va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq nimaning yoki kimning irodasini ifodalaydi?",
+   "options": [
+    "Yakka shaxs",
+    "Mansabdor shaxslar",
+    "Idoralar",
+    "Davlat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’lum bir shaxs yoki guruhga tegishli bo‘lgan huquq nima deb nomlanadi?",
+   "options": [
+    "Narmativ huquq",
+    "Subyektiv huquq",
+    "Obyektiv huquq",
+    "Oddiy huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq funksiyalari qaysilar?",
+   "options": [
+    "Tartibga solish",
+    "Qo’riqlash",
+    "Tarbiyalash",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq normalarining yig’indisi nima deb nomlanadi?",
+   "options": [
+    "Asosiy norma",
+    "Obyektiv huquq",
+    "Tashkiliy huquq",
+    "Subyektiv huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Subyektiv huquq nimasiz mavjud bo’lmaydi?",
+   "options": [
+    "Sharoitsiz",
+    "Majburlov chorasisiz",
+    "Obyektiv huquqsiz",
+    "Amaliy topshiriqsiz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq qanday vaqtda paydo bo’ladi?",
+   "options": [
+    "Davlat konstitutsiyasi qabul qilinganda",
+    "Fuqarolik qabul qilinganda",
+    "Davlat paydo bo’lganda",
+    "To’g’ri javob yo’q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik va siyosiy huquqlar to‘grisidagi xalqaro Pakt",
+   "options": [
+    "1966",
+    "1953",
+    "1989",
+    "1995"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmagan shaxslarni so‘roq qilish vaqti qancha muddat",
+   "options": [
+    "6 soat",
+    "12 soat",
+    "1 kun",
+    "8 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Soroq vaqti qancha muddatdan oshmasligi kerak",
+   "options": [
+    "12 soat",
+    "1 kun",
+    "8 soat",
+    "6 soat"
+   ],
+   "answer": 2
+  }
+ ]
+}

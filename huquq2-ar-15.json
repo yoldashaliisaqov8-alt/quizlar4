@@ -1,0 +1,303 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 15-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Demokratik davlatning eng muhim konstitutsiyaviy ptinsiplaridan biri bu-",
+   "options": [
+    "Hokimiyatning 5 ta prinsipidir",
+    "Tashqi aloqalar prinsipi",
+    "Hokimiyatning bo'linish prinsipidir",
+    "Davlat idoralari prinsipi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq hokimiyatchiligi bu tushuncha ilk marotaba qayerda vujudga kelgan",
+   "options": [
+    "Qadimgi Sharqda",
+    "Qadimgi Yunonistonda",
+    "Qadimgi Misrda",
+    "Qadimgi Rimda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatimizda xususiy mulk kimning himoyasida",
+   "options": [
+    "Davlatni",
+    "Mulk egasini",
+    "Yuridik shaxslar",
+    "Fuqarolarni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning vazifasi nima",
+   "options": [
+    "Har bir insonning huquq va erkinliklarini ta'minlash",
+    "Huquqlar joriy etish",
+    "TJY",
+    "A va B"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoa hokimiyati (ibtidoiy demokratiya) o'rnida alohida nima paydo bo'ldi",
+   "options": [
+    "Jamiyat payod bo'ldi",
+    "Davlat paydo bo'ldi",
+    "Alohida odamlar hokimiyati paydo bo'ldi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning tashkil topishi",
+   "options": [
+    "Fuqarolikni paydo bo'lishi",
+    "Jamiyatni yo'q bo'lishi",
+    "Insoniyatning ibtidoiy jamoa tuzumidan sivilisatsiya tomon burilishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarlik natijasi",
+   "options": [
+    "Jinoyat va yomon xulq",
+    "Tarbiyasizlik va nojo'ya harakat",
+    "Jinoyat va nojo'ya harakat",
+    "Ahloqsizlik va nojo'ya harakat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "So'z erkinligi - bu....",
+   "options": [
+    "Matbuotda va tasviriy san'at asarlarida ifodalash",
+    "O'z g'oyalari va qarashlarini og'zaki tarzda ifodalash",
+    "Badiiy adabiyotda ifodalash",
+    "Hammasi to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Xorazm qadimgi Baqtriya davlatlari uyushmasi ittifoqi hududiga qaysi hududlar kirgan",
+   "options": [
+    "Sirdaryodan o'rta Afg'onistongacha",
+    "Sirdaryodan quyi Afg'onistongacha",
+    "Amudaryodan o'rta Afg'onistongacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".Fuqarolik kodeksining 1 qismi qachon qabul qilingan?",
+   "options": [
+    "1995 yil 1 yanvar",
+    "1996 yil 30 avgust",
+    "1996 yil 31 avgust",
+    "1995 yil 21 dekabr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining butun hududida yagona fuqarolik o‘rnatiladi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "21",
+    "24",
+    "22",
+    "23"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokat, uning sha’ni, qadr-qimmati va kasbiy faoliyati davlat himoyasida bo‘ladi va qonun bilan muhofaza qilinadi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "141",
+    "144",
+    "142",
+    "143"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Senati o‘zini o‘zi tarqatib yuborish to‘g‘risida senatorlar umumiy sonining kamida qancha iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin?",
+   "options": [
+    "4/2",
+    "3/2",
+    "3/1",
+    "4/1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Soliq kodeksi qachon qabul qilingan?",
+   "options": [
+    "1992 yil",
+    "1996 yil",
+    "1997 yil",
+    "1995 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "So‘m O‘zbekiston Respublikasining butun hududida yagona cheklanmagan qonuniy to‘lov vositasidir deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "154",
+    "150",
+    "151",
+    "132"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amaldagi Vazirlar Mahkamasi yangi saylangan O‘zbekiston Respublikasi Oliy Majlisi oldida o‘z vakolatlarini zimmasidan soqit qiladi deb Konstitusiyasiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "113",
+    "117",
+    "114",
+    "116"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Palatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval quyidagilardan qaysi biri tomonidan ko'rib chiqiladi?",
+   "options": [
+    "Sud",
+    "Qonunchilik palatasi",
+    "Prezident",
+    "Senat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi bob 2ta moddadan ibora?",
+   "options": [
+    "19",
+    "18",
+    "16",
+    "17"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nechanchi bob Fuqarolik jamiyati institutlari deb nomlangan?",
+   "options": [
+    "13",
+    "12",
+    "11",
+    "10"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "ISH VAQTI—5 kunlik ish haftasida — kuniga necha soat;",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud hokimiyatining hujjatlari barcha davlat organlari va boshqa tashkilotlar, mansabdor shaxslar hamda fuqarolar uchun majburiydir deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "138",
+    "136",
+    "137",
+    "139"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Viloyat va Toshkent shahar hokimi O‘zbekiston Respublikasi Prezidenti tomonidan qonunga muvofiq tayinlanadi va lavozimidan ozod etiladi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "125",
+    "126",
+    "123",
+    "124"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaviy sudning qarori qat’iy va uning ustidan shikoyat qilinishi mumkin emas deb Konstitusiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "121",
+    "143",
+    "133",
+    "134"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "15 yoshdan yengil mehnatni bajarish uchun (bir vaqtning o‘zida nech kg dan ko‘p bo‘lmagan yuklarni tashish);",
+   "options": [
+    "7 kg",
+    "4.1 kg",
+    "6 kg",
+    "7.6 kg"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning sha’ni va qadr-qimmati daxlsizdir deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "25",
+    "26",
+    "27",
+    "30"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMTning davlatlar o‘rtasidagi nizolarni ko‘rib chiqadi, shuningdek xalqaro muammolar bo‘yicha konsultativ xulosalar beradigan Xalqaro sudda necha sudyadan iborat?",
+   "options": [
+    "15",
+    "8",
+    "5",
+    "10"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Markaziy banki o‘z vazifalarini bajarishda mustaqildir deb Konstitusiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "151",
+    "153",
+    "152",
+    "150"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasida barcha mulk shakllarining teng huquqliligi va huquqiy jihatdan himoya qilinishi ta’minlanadi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "65",
+    "66",
+    "67",
+    "68"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dam olish vaqti: kundalik dam olish vaqti? Kamida",
+   "options": [
+    "9",
+    "12",
+    "4",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".. ishonchnomaga, qonunga, sud qaroriga yoki vakil qilingan davlat organining hujjatiga asoslangan vakolat bilan bir shaxs (vakil) tomonidan boshqa shaxs (vakolat beruvchi) nomidan tuzilgan bitimdir.",
+   "options": [
+    "Vakillik",
+    "Shartnoma",
+    "Viza",
+    "Bitim"
+   ],
+   "answer": 0
+  }
+ ]
+}

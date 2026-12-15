@@ -1,0 +1,304 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 111-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yurtimizda bilvosita demokratiyani belgilari nechanchi moddada ko'zga tashlanadi?",
+   "options": [
+    "13-modda",
+    "11-modda",
+    "12-modda",
+    "10-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hech bir mafkura davlat mafkurasi bo'lishi mumkin emas. Tagiga chizilgan so'z huquq normasini qaysi elementiga xos?",
+   "options": [
+    "Gipoteza",
+    "Dispozitsoya",
+    "Sanksiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday hokimiyatlarni tuzish qonunga xilof hisoblanadi?",
+   "options": [
+    "Qo‘shimcha hokimiyatlar",
+    "Yordamchi hokimiyatlar",
+    "Parallel hokimiyat",
+    "Paralel yoki muvoziy hokimiyatlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi o‘zining qanday tuzilishini belgilaydi?",
+   "options": [
+    "Ma’muriy-hududiy, milliy-hududiy",
+    "Milliy-hududiy",
+    "Ma’muriy-hududiy, milliy-davlat",
+    "Ma’muriy-hududiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat kim(kimlar)ning irodasini ifoda etadi?",
+   "options": [
+    "Jamoatchilik guruhlari",
+    "Hokimiyat",
+    "Mansabdor shaxslar",
+    "Xalq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xato ma’lumotni aniqlang. Manba: O‘RK. 4-moddasi",
+   "options": [
+    "Urf-odatlarni hurmat qilish",
+    "Millatlar va elatlar tillarini himoya qiladi",
+    "Urf-odat an’analarning rivojlanishi uchun sharoit yaratadi",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatimizda nimalar oliy qadriyat hisoblanadi?",
+   "options": [
+    "Milliy an’analar",
+    "Insonni sha'ni",
+    "Tarixiy meros",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Deputat bo'lish uchun qo'yilgan talablar xato ko'rsatilgan javobni belgilang",
+   "options": [
+    "5 yil davlat hududida yashagan bo'lishi kerak",
+    "Millati o'zbek bo'lishi kerak",
+    "25 yoshdan kichik bo'lmasligi kerak",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi organ mahalliy vakillik organlari faoliyatiga ko'maklashadi",
+   "options": [
+    "Senat",
+    "Bosh vazir",
+    "Qonunchilik palatasi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlisining majlislarida ishtirok eta oladigan subyektlar xato berilgan javobni belgilang",
+   "options": [
+    "Bosh prokuror",
+    "Oliy sud a'zosi",
+    "Adliya vaziri",
+    "Bosh vazir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlisining yig'ilishlarida ularning qancha qismi qatnashsa vakolatli hisoblanadi",
+   "options": [
+    "2/3 qismi",
+    "Ko'pchilik qismi",
+    "Yarmi",
+    "1/2 qismidan ko'pi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Bosh vaziri qonunchilik tashabbusiga ega. Ushbu jumla huquq normasini qaysi elementiga xos?",
+   "options": [
+    "Sanksiya",
+    "Gipoteza",
+    "Dispozitsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Soliqlar joriy etish Oliy Majlisining qaysi sohadagi vakolati?",
+   "options": [
+    "Ichki siyosat",
+    "Qonunchilik",
+    "Tashqi siyosat",
+    "Davlat boshqaruvi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Senat raisi qanday normativ huquqiy hujjat chiqaradi?",
+   "options": [
+    "Buyruq",
+    "Farmoyish",
+    "Farmon",
+    "Qaror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlisining birinchi majlislari qaysi organ tomonidan chaqiriladi?",
+   "options": [
+    "Prezident",
+    "Bosh Vazir",
+    "Bosh Prokuror",
+    "Markaziy saylov komissiyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Normativ huquqiy hujjatlarni qo'llanishining majburiy sharti nimada?",
+   "options": [
+    "Konstitutsiyaga muvofiqligi da.",
+    "Aniq ishlab chiqilishida",
+    "Prezident tomonidan ma'qullanishida",
+    "Matbuotda e'lon qilinishida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy Majlisda faoliyat ko'rsatayotgan qaysi toifa boshqa ish bn shug'ullana oladi?",
+   "options": [
+    "A'zolar boshqa faoliyat bilan shug'ullana olishmaydi (pedagogik faoliyat mustasno)",
+    "Doimiy asosda ishlamaydi Gan Senatorlar",
+    "Qonunchilik palatasi deputatlari",
+    "Doimiy asosda ishlovchi Senatorlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlis a'zolarini komissiya shakllantirish huquqi O'RKning nechanchi moddasida belgilangan?",
+   "options": [
+    "103-modda",
+    "102-modda",
+    "97-modda",
+    "98-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Senat o'ziga kelib tushgan qonun loyihasini necha kunda ko'rib chiqishi kerak?",
+   "options": [
+    "2 oyda",
+    "10 kunda",
+    "1 oyda",
+    "14 kunda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlisining birgalikdagi vakolatlari O'RKning nechanchi moddasida belgilangan?",
+   "options": [
+    "101-modda",
+    "96-modda",
+    "93-modda",
+    "92-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bojxona, valyuta va kredit ishlarini qaysi organ tartibga soladi?",
+   "options": [
+    "Markaziy Bank",
+    "Prezident",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasida qaysi organ qarori qat'iy va uni ustidan shikoyat qilib bo'lmaydi?",
+   "options": [
+    "Harbiy Sud",
+    "Prezident",
+    "Konstitutsiyaviy Sud",
+    "DXX qo'mondoni qarorlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuqorida keltirilgan kazusga huquqiy baho bering.",
+   "options": [
+    "123-modda",
+    "109-modda",
+    "Keltirilgan holat O'RKning hech bir normasiga zid emas.",
+    "121-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuqoridagi jadvalda Konstitutsiya moddalari va undagi normalar to’g’ri tartibda berilgan qatorni aniqlang",
+   "options": [
+    "2, 3, 5",
+    "2, 5, 6",
+    "1, 3, 4",
+    "1, 4, 6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuqoridagi jadvalda Konstitutsiya moddalari va undagi normalar to’g’ri tartibda berilgan qatorni aniqlang",
+   "options": [
+    "4, 5",
+    "1, 4, 5",
+    "1, 4",
+    "2, 3, 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "VIII-IX boblar tarkibida nechta modda mavjud",
+   "options": [
+    "21 ta",
+    "15 ta",
+    "53 ta",
+    "18 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi normalar qaysi moddalarda belgilab qo’yilgan ekanligini belgilang a) Har kim ta’lim olish huquqiga ega, b) Har kim sog’lig’ini saqlash va malakali tibbiy xizmatdan foydalanish huquqiga ega 1) 48-modda 2) 49-modda, 3) 50-modda 4) 51-modda",
+   "options": [
+    "a-3, b-1",
+    "a-1, b-4",
+    "a-2, b-3",
+    "a-3, b-4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O/zbekistonda kimlar mulkdor bo’lish huquqiga ega?",
+   "options": [
+    "har bir shaxs",
+    "o’zbek millatli kishilar",
+    "har qanday voyaga yetgan kishilar",
+    "O’zbekiston fuqarolari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasi o’qituvchilarning maqomi, kasbiy sha’ni, qadr-qimmatiga bag’ishlanadi?",
+   "options": [
+    "53-modda",
+    "51-modda",
+    "50-modda",
+    "52-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasi ta’lim olish huquqiga bag’ishlanadi?",
+   "options": [
+    "50-51-moddalar",
+    "48-50-moddalar",
+    "50-53-moddalar",
+    "49-53-moddalar"
+   ],
+   "answer": 0
+  }
+ ]
+}

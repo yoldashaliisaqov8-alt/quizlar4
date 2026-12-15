@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Umumiy · 13-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ta’lim faqat so‘z va o‘rgatish bilan bo‘ladi.Tarbiya esa amaliy ish , tajriba bilan bo‘ladi ushbu gap muallifi kim",
+   "options": [
+    "Umar Hayyom",
+    "Amir Temur",
+    "Alisher Navoiy",
+    "Konfutsiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat organlariga murojaat qilishi bilan bog‘liq munosabatlar. Turli jamoat birlashmalari bilan bog‘liq munosabatlar qaysi toifaga mansub",
+   "options": [
+    "Moliyaviy",
+    "Siyosiy",
+    "Huquqiy",
+    "Ijtimoiy -iqtisodiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jismoniy shaxslarga qaysi biri mansub",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Xorijiy davlatlarning fuqarolari",
+    "Fuqaroligi bo‘lmagan shaxslar",
+    "O‘zbekiston respublikasi fuqarolari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat munosabatlari , mulkiy munosabatlar qaysi toifaga mansub",
+   "options": [
+    "Ma’naviy",
+    "Huquqiy",
+    "Ijtimoiy -iqtisodiy",
+    "Siyosiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Foyda olishni o‘z faoliyatining asosiy maqsadi qilib olgan korxona va tashkilotlarga qaysilar kiradi",
+   "options": [
+    "Ulgurji savdo do‘konlari",
+    "Quruvchi tashkilotlar",
+    "Hamma javob to‘g‘ri",
+    "Sotuv bo‘limlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bilim olishga oid munosabatlar tarixiy meros ilmiy v atexnikaviy yutuqlardan foydalanish munosabatlari qaysi toifaga mansub",
+   "options": [
+    "Siyosiy",
+    "Manaviy",
+    "Ijtimoiy -iqtisodiy",
+    "Huquqiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqiy munosabatlarning alohida ishtirokchisi bo‘lib inson tushunchasining yuksak ko‘rinishidir",
+   "options": [
+    "Odam",
+    "Shaxs",
+    "Inson",
+    "Individ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyat qaysi so‘zdan olingan",
+   "options": [
+    "Yunoncha",
+    "Inglizcha",
+    "Arabcha",
+    "Lotincha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Notijorat tashkilotlariga qaysilar mansub",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Maktablar",
+    "Xayriya jamg‘armalar",
+    "Shifohonalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson o‘z shaxsiy talablari jihatdan boshqalardan ajralgan holda yashay olmaydi chunki u insonlarining boshqa vakillari bilan munosabatlaridagina ehtiyojlarini qondira olishi mumkin ushbu fikr mualifi",
+   "options": [
+    "Abu Ali ibn Sino",
+    "Alisher Navoiy",
+    "Fitrat",
+    "Umar Hayyom"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suvereniteti va mustaqilligini saqlab qolgan holda biror bir maqsadga erishish uchun birlashgan davlatlar ittifoqi nima deb ataladi ?",
+   "options": [
+    "Federativ",
+    "Konfederativ",
+    "Totalitar",
+    "Unitar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolik jamiyatida davlat kimning nazoratida bo'lishi kerak ?",
+   "options": [
+    "Prezidentning",
+    "Oliy sudning",
+    "Oliy majlisning",
+    "Jamiyatning"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yashash joyidagi milliy o'zini o'zi boshqarishning o'ziga xos modeli nima deb ataladi ?",
+   "options": [
+    "Jamiyat",
+    "Maktab",
+    "Mahalla",
+    "Davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiyasi \" qaysi tashkilot tomonidan qabul qilingan?",
+   "options": [
+    "YUNESKO",
+    "AYSESKO",
+    "BMT",
+    "NATO"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizda O'zbekiston Respublikasi Prezidentining vakolat muddati necha yil etib belgilangan ?",
+   "options": [
+    "7 yil",
+    "5 yil",
+    "4 yil",
+    "6 yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT tomonidan qabul qilingan \"Inson huquqlari umumjahon Deklaratsiyasi\"ning tarixiy ahamiyati nimadan iborat ?",
+   "options": [
+    "Huquqiy muammolarni hal qilishda davlatlar o'rtasida munosabat yanada rivojlantirildi",
+    "Ikkinchi jahon urushining tugashiga sabab bo'ldi",
+    "Insonlar huquqi davlat darajasidan keyin ikkinchi daraja deb tan olindi",
+    "Ilk marotaba jahon hamjamiyati inson huquqlarini himoya qilishni xalqaro muammo darajasiga chiqardi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur yashagan yillari to'g'ri ko'rsatilgan javobni toping .",
+   "options": [
+    "1331-1406",
+    "1336-1405",
+    "1394-1449",
+    "1334-1407"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Federativ davlat subyektlari to'g'ri ko'rsatilgan javobni toping .",
+   "options": [
+    "Shtat ,o'lka",
+    "Amirlik , respublika",
+    "Qishloq , ovul",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Siyosiy partiyalar tuzish va ularning ishida ishtirok etish fuqarolarning qanday huquqi hisoblanadi ?",
+   "options": [
+    "Iqtisodiy huquqlari",
+    "Ijtimoiy huquqlari",
+    "Siyosiy huquqlar",
+    "Shaxsiy huquqlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ibtidoiy demokratiya nima ?",
+   "options": [
+    "Qabila boshqaruvi",
+    "Davlat uyushmasi",
+    "Xalq hokimiyatchiligining ilk sodda ko'rinishi",
+    "Davlatning belgilaridan biri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Norvegiya va Daniya davlatlari qanday boshqaruv shakliga mansub ?",
+   "options": [
+    "Cheklangan monarxiya",
+    "Mutloq monarxiya",
+    "Parlamentar respublikasi",
+    "Prezidentlik respublikasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat qachon jahon hamjamiyati tomonidan tan olinishi mumkin ?",
+   "options": [
+    "Diplomatik,savdo-sotiq aloqalarini yo'lga qo'yganda",
+    "Madaniy, harbiy aloqalarni yo'lga qo'yganda",
+    "Moliyaviy , ijtimoiy aloqalarni yo'lga qo'yganda",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Monarxiya so'zining lug'aviy ma'nosi nima?",
+   "options": [
+    "Podsho",
+    "Umumiy ish",
+    "Taraqqiyot",
+    "Yakka hokimlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jahonga \"Shayx ur-rais \" nomi bilan mashhur bo'lgan shaxsni toping ?",
+   "options": [
+    "Abu Ali ibn Sino",
+    "Abu Rayhon Beruniy",
+    "Abu Nasr Farobiy",
+    "Al-Xorazmiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasida hokimiyatning birdan bir manbayi nima ekanligini aniqlang.",
+   "options": [
+    "Prezident",
+    "Xalq",
+    "Davlat",
+    "Jamiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat ishlarining to'qqiz ulushi kengash, tadbir va mashvarat ,qolgan bir ulushi esa qilich bilan bajo keltirilishini angladim\" ushbu so'zlar kimga tegishli?",
+   "options": [
+    "Amir Temur",
+    "Abdulloh Muqni",
+    "Abu Nasr Farobiy",
+    "Abu Bakr Xorazmiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bitta shaxs bir paytning o'zida O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati a'zosi bo'lishi mumkin emas\" degan ta'kid to'g'rimi ?",
+   "options": [
+    "Ha",
+    "Aslo",
+    "Yo'q",
+    "Qisman"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pluralizm qanday ma'noni bildiradi ?",
+   "options": [
+    "Tenglik, ozodlik",
+    "Majlis , kengash",
+    "Fikrlar xilma xilligi",
+    "Burch , majburiyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyat arabcha so'zdan olingan bo'lib qanday ma'noni bildiradi ?",
+   "options": [
+    "Jamlangan",
+    "Jamoa",
+    "Birlashgan",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  }
+ ]
+}

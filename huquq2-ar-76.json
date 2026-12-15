@@ -1,0 +1,311 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 76-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Moslashtiring: 1)Ichki ishlar xodimini buyrug‘ini bajarmaslik 2)yo‘l harakati qoidalarini buzish 3)O‘g‘rilik 4)Ov qilish qoidalarini buzish A)Jinoiy B) Ma’muriy",
+   "options": [
+    "2;3; B)1;4",
+    "1;3; B)2;4;",
+    "3; B)1;2;4;",
+    "1;3;5; B)4;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bojxona organlari tarkibiga kirmaydiganini belgilang. 📊Kanal:",
+   "options": [
+    "Bojxona postlari",
+    "Bojxona boshqarmasi",
+    "Bojxona komplekslari",
+    "Bojxona bo‘limlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarius bo‘lish uchun qo‘yilgan talablar xato berilgan javobni belgilang. 📊Kanal:",
+   "options": [
+    "60yoshdan katta bo‘lmasligi kerak",
+    "1 yil stajirovkachi bo‘lib ishlagan bo‘lish kerak",
+    "25 yoshdan kichik bo‘lmaslik kerak",
+    "3 yillik yuridik stajiga ega bo‘lish kerak"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik huquqi dastlab qayerda vujudga keldi? 📊Kanal:",
+   "options": [
+    "Qadimgi rimda",
+    "Markaziy osiyoda",
+    "Yevropada",
+    "Yunonistonda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Milliy pul valyutalarini sohtalashtirish uchun jinoiy javobgarlik JKning nechanchi moddasida belgilangan? 📊Kanal:",
+   "options": [
+    "167-modda",
+    "178-modda",
+    "176-modda",
+    "187-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bola necha yoshga to‘lganda uni ismi yoki familiyasi o'zgartirilayotganda uni roziligi talab etiladi? Manba: Oila kodeksi 70-modda",
+   "options": [
+    "18 yoshga 30224030",
+    "14 yoshga",
+    "16 yoshga",
+    "10 yoshga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarius qonun buzilishini aniqlasa qasi organga xabar beradi?",
+   "options": [
+    "Prokuratura",
+    "Sud",
+    "DXX",
+    "IIV"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’muriy javobgarlik turlari MJTKning nechinchi moddasida belgilangan?",
+   "options": [
+    "18-modda",
+    "128-modda",
+    "25-modda",
+    "23-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Intizomiy javobgarlik turlari MKning nechanchi moddasida belgilangan?",
+   "options": [
+    "181-modda",
+    "118-modda",
+    "312-modda",
+    "77-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyatda huquqiy ong va madaniyatni rivojlantirish qaysi subyektning vazifasi? 📊Kanal:",
+   "options": [
+    "Maktabgacha va maktab ta’lim vazirligining vazifasi",
+    "Prokuraturaning vazifasi",
+    "Umumxalq vazifaai",
+    "Adliya vazirligining vazifasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar umumta’lim maktablarida o'qiyotgan bolalar haftasiga olti kun ishlasalar ularga o'quv yili davomida kamida qancha miqdorda ta'til berilishi kerak?",
+   "options": [
+    "36 kalendar kuni",
+    "36 ish kuni",
+    "21 ish kuni",
+    "30 kalendar kuni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2017-2018-yilning oktyabr oyi oralig‘ida Toshkent shahrida qancha qonun talablarini buzish holatlari qayd etilgan? 📊Kanal:",
+   "options": [
+    "17443",
+    "17433",
+    "14773",
+    "14733"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmaganlar ishlari bilan shug‘ullanadigan komissiyalar qaysi organ tarkibida tashkil etilmagan?",
+   "options": [
+    "Viloyat tuman shahar hokimliklari 30",
+    "Viloyat tuman shahar vakillik organlari",
+    "Qoraqalpog‘iston respublikasi vazirlar kengashi",
+    "Vazirlar mahkamasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "MJTK 128-moddasidagi huquqbuzarliklarni bir yil davomida 3-marotaba sodir etish qanday javobgarlikka sabab bo‘ladi?",
+   "options": [
+    "1 yilgacha transport vositalarini boshqarish huquqidan mahrum qilish",
+    "6 oygacha qamoq",
+    "2 oygacha axloq tuzatish ishlari",
+    "BHM 4 baravarigacha jarima"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan shaxs bolalar muassasasida tarbiyalanayotgan bo'lsa tarbiyasi kimni qaroviga beriladi?",
+   "options": [
+    "Muassasa rahbariyatining",
+    "Muassasa rahbarining",
+    "Yaqin qarindoshlariga",
+    "Vasiylik va homiylik organlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqbuzarlik shakllariga ko‘ra qanday turlarga bo‘linadi?",
+   "options": [
+    "Fuqarolik Intizomiy Jinoiy Ma’muriy",
+    "Jinoiy Ma’muriy",
+    "Jinoyat nojo‘ya xatti-harakat intizomni buzish",
+    "A va B javoblar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zlashtirish yoki rastratsiya yo‘li bilan talon taroj qilish nechinchi modda",
+   "options": [
+    "178",
+    "167",
+    "176",
+    "164"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qasddan odam o‘ldirish nechinchi modda",
+   "options": [
+    "19",
+    "17",
+    "97",
+    "56"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushbu kodeks bilan qo‘riqlanadigan ...... Zarar yetkazadigan yoki shunday zarar yetkazish real xavfini keltirib chiqaradigan qilmish ijtimoiy xafli qilmish deb topiladi",
+   "options": [
+    "Yuridik huquqlar",
+    "Jismoniy shaxslarga",
+    "Subyektlar",
+    "Obyektlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ota onani moddiy ta’minlashdan bo‘yin tovlashi nechinchi modda",
+   "options": [
+    "122",
+    "123",
+    "125",
+    "127"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Faoliyat bilan litsenziyasiz shug‘ullanish nechinchi modda",
+   "options": [
+    "190",
+    "183",
+    "187",
+    "189"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jazoni yengillashtiruvchi holatlar jk ning nechanchi moddasi",
+   "options": [
+    "12",
+    "17",
+    "55",
+    "56",
+    "34"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlashi nechinchi modda",
+   "options": [
+    "122",
+    "127",
+    "123",
+    "121"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Suv yoki suv havzalaridan foydalanish shartlarini buzish nechinchi modda",
+   "options": [
+    "127",
+    "133",
+    "132",
+    "203",
+    ",122"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh yoshiga yetmagan shaxs bilan haqiqatda nikoh munosabatlariga kirishish shunday qilmish uchun mamuriy jazo qo‘llanilganidan keyin sodir etilgan bo‘lsa eng kam oylik ish haqining necha baravaridan necha baravarigacha jarima qo‘llaniladi",
+   "options": [
+    "50 DAN 70 baravargacha",
+    "20 dan 30 baravargacha",
+    "20 dan 50 baravargacha",
+    "30 baravardan oshmagan holda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ko‘p xotinli bo‘lish jk ning nechanchi moddasi",
+   "options": [
+    "125",
+    "126",
+    "129",
+    "123"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Suv yoki xavzalaridan foydalanish shartlarini buzish og‘ir oqibatlariga sabab bo‘lsa eng kam oylik ish haqining necha baravaridan necha baravarigacha jarima qo‘llaniladi",
+   "options": [
+    "30 dan 50 baravargacha",
+    "20 dan 50 baravargacha",
+    "50 DAN oshmagan holda",
+    "50 DAN 100 baravariga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ko‘p xotinli bo‘lish yani umumiy ro‘zg‘or asosida ikki yoki undan ortiq xotin bilan er va xotin bo‘lib yashash necha yilgacha axloq tuzatish ishlari belgilanadi",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmaganlarni g‘ayri ijtimoiy hati harakatga jalb qilish jk ning nechanchi moddasi",
+   "options": [
+    "167",
+    "213",
+    "127",
+    "122",
+    "123",
+    "112"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat kodeksining vazifalari shaxsni uning huquq va erkinliklarini jamiyat va davlat manfaatlarini mulkni tabiy muhitni tinchlik insoniyat xavfsizligini jinoiy tajovuzlardan qo‘riqlash jk ning nechanchi moddasi",
+   "options": [
+    "16",
+    "2",
+    "23",
+    "14",
+    "17"
+   ],
+   "answer": 1
+  }
+ ]
+}

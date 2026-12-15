@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 48-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "DAVLAT FUQAROLARNI BANDLIGINI TA’MINLASH ULARNI ISHSIZLIKDAN HIMOYA QILISH SHUNINGDEK KAMBAG‘ALLIKNI QISQARTIRISH CHORALARINI KO‘RADI",
+   "options": [
+    "46- modda",
+    "43- modda",
+    "45- modda",
+    "48- modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "FUQAROLAR O‘Z IJTIMOIY FAOLLIKLARINI O‘ZBEKISTON RESPUBLIKASI QONUNLARIGA MUOFIQ MITINGLAR YIG‘ILISHLAR VA NAMOYISH SHAKLIDA AMALGA OSHIRISH HUQUQUQIGA EGA",
+   "options": [
+    "36- modda",
+    "35- modda",
+    "38- modda",
+    "37- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "INSON HUQUQLARI BO‘YICHA MILLIY INSTITUTLAR INSON XUQUQLARI VA ERKINLIKLARINI HIMOYA QILISHNING MAVJUD SHAKLLARI HAMDA VOSITALARINI TO‘LDIRADI",
+   "options": [
+    "56- modda",
+    "57- modda",
+    "59- modda",
+    "58- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘ZBEKISTON RESPUBLIKASIDA O‘QITUVCHINING MEHNATI JAMIYAT VA DAVLATNI RIVOJLANTIRISH SOG‘LOM BARKAMOL AVLODNI SHAKLLANTIRISH XAMDA TARBIYALASH XALQNING MANAVIY VA MADANIY BOYITISHNI NG ASOSI SIFATIDA ETIROF ETILADI",
+   "options": [
+    "52- modda",
+    "56- modda",
+    "53- modda",
+    "55- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "HAR KIM QARIGANDA MEHNAT QOBILYATINI YO‘QOTGANDA ISHSIZLIKDA SHUNINGDEK BOQUVCHISINI YO‘QOTGAN DA VA QONUNDA NAZARDA TUTILGAN BOSHQA HOLLARDA IJTIMOIY TAMINOT HUQUQIGA EGA",
+   "options": [
+    "47- modda",
+    "48- modda",
+    "45- modda",
+    "46- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "QONUNIY ASOSLARDA O‘ZBEKISTON RESPUBLIKASI HUDUDIDA BO‘LIB TURGAN XARKIM MAMLAKAT BO‘YLAB ERKIN XARAKATLANISH TURAR VA YASHASH JOYINI TANLASH HUQUQIGA EGA BUNDAN QONUNDA BELGILANGAN CHEKLOVLAR MUSTASNO",
+   "options": [
+    "32- modda",
+    "30- modda",
+    "31- modda",
+    "35- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining 17-moddasida necha yoshdan jinoyat subyekti bo‘lishi mumkinligi belgilab qo‘yilgan",
+   "options": [
+    "16 yosh",
+    "14 yosh",
+    "18 yosh",
+    "15 yosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasidagi barcha shaxslar (jismoniy va yuridik) mulkka oid va oid bo‘bmagan munosabatlarini hamda tovarpul munosabatlarini tartibga solib turuvchi huquqiy nomlarini o‘zida jamlagan soha nima deb ataladi",
+   "options": [
+    "Fuqarolik huquqi",
+    "Mamuriy huquq",
+    "Iqtisodiy huquq",
+    "Ijtimoiy huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik huquq va burchlari vujudga kelishi xato ko`rsatilgan javobni aniqlang",
+   "options": [
+    "Asosiz boyib ketish natijasida",
+    "Fuqarolar va yuridik shaxslarning boshqa harakatlari natijasida",
+    "Boshqa shaxsga zarar yetkazish natijasida",
+    "Prokuroraturaning fuqarolik huquq va burchlarini belgilagan qarori natijasida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlarga qo‘shimcha jazolar tayinlanishi mumkin emas?",
+   "options": [
+    "50 yoshdan o‘tkan erkaklarga",
+    "Chet el fuqarolarga",
+    "Ayollarga",
+    "Voyaga yetmaganlarga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qanday hollarda voyaga yetmaganlarga muomala layoqati huquqi berilishi mumkin?",
+   "options": [
+    "Voyaga yetgunga qadar qonuniy asosda nikohdan o‘tgan bo‘lsa",
+    "Barcha javoblar to‘g‘ri",
+    "Qonunda ko‘rsatilgan shartlar asosida ishlayotgan bo‘lsa",
+    "Tadbirkorlik faoliyati bilan shug‘ullanayotgan bo‘lsa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat qonuni bilan qo‘riqlanadigan obyektlar Jinoyat ko`deksining nechanchi moddasida ko‘rsatilgan?",
+   "options": [
+    "4- modda",
+    "3- modda",
+    "2- modda",
+    "1- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarliklar ichida bir-biriga nisbatan o‘xshashroq bolgan turlarini aniqlang",
+   "options": [
+    "Jinoiy va intizomiy",
+    "Mamuriy va intizomiy",
+    "Jinoiy va ma’muriy",
+    "Intizomiy va fuqarolik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat qilgan insondan davlat hisobiga pul undirish nima deb ataladi?",
+   "options": [
+    "Majburiy jamoat ishlari",
+    "Ozodlikni cheklash",
+    "Axloq tuzatish ishlari",
+    "Jarima"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Fuqarolik kodeksiga binoan, insonning muomala layoqati qachondan to‘la hajmda vujudga keladi?",
+   "options": [
+    "Harbiy hizmatni o‘tab qaytgach",
+    "O‘n sakkiz yoshga to‘lgach",
+    "Pasport olgach",
+    "O‘n olti yoshga to‘lgach"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetmaganlarga axloq tuzatish ishlari jazosi qancha muddatga tayinlanadi?",
+   "options": [
+    "2 oydan 2 yilgacha",
+    "6 oydan 3 yilgacha",
+    "1 oydan 1 yilgacha",
+    "60 soatdan 240 soatgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsga, fuqarolarning huquqlariga va erkiniiklariga, mulkchilikka, davlat va jamoat tartibiga, tabiiy muhitga tajovuz qiluvchi qonuniy aybli qilmishlari Ma’muriy javobgarlik to‘g‘risidagi kodeksning nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "17- modda",
+    "10- modda",
+    "55- modda",
+    "8- modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Emansipatsiya” so`zi qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Lotin",
+    "Yunon",
+    "Nemis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Davlat organlarining kипdalik faoliyatida inson huquq va erkinliklari ustuvorligiga oid konstitutsiyaviy tamoyil so‘zsiz ta’minlanishi shart». Ushbu fikrlarning muallilini aniqlang",
+   "options": [
+    "Shavkat Mirziyoyev",
+    "Amir Temur",
+    "Islom Karimov",
+    "Alisher Navoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksida voyaga yetmaganlarning jinoyat sodir etishi jazoning yengillashtiruvchi holati nechanchi moddada belgilab qo‘yilgan?",
+   "options": [
+    "57- modda",
+    "55- modda",
+    "51- modda",
+    "54- modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetmagan gumon qilinuvchini, ayblanuvchini so`roq qilishga ketgan umumiy vaqt, qanchadan oshmasligi kerak?",
+   "options": [
+    "2 soat",
+    "8 soat",
+    "4 soat",
+    "6 soat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Jinoyat kodeksida o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga qanday asosiy jazolar qollanilishi mumkin?",
+   "options": [
+    "Jarima",
+    "Barcha javoblar to‘g‘ri",
+    "Axloq tuzatish ishlari",
+    "Ozodlikdan mahrum qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning to‘la hajmdagi muomala layoqati qaysi qonunda belgilab qo‘yilgan",
+   "options": [
+    "O‘zbekiston Respublikasi KONSTITUTSIYA 22- modda",
+    "O‘zbekiston Respublikasi oila kodeksi 18- modda",
+    "O‘zbekiston Respublikasi FUQAROLIK kodeksi 22- modda",
+    "O‘zbekiston Respublikasi mehnat kodeksi 16- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik huquqi dastlab qayerda vujudga kelgan?",
+   "options": [
+    "Qadimgi Xitoyda",
+    "Qadimgi Yunoniston",
+    "Qadimgi Rimda",
+    "Qadimgi Misrda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqaroning tug‘ilishi bilan vujudga keladigan va vafot etisbi bilan tugaydigan faoliyat jarayoniga nima deyiladi?",
+   "options": [
+    "Huquq layoqati",
+    "Yuridik majburiyat",
+    "Muomila layoqati",
+    "Huquqiy munosabat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Faqat mehnatga layoqatli voyaga yetmaganlarga nisbatan muddatli jazo chorasi nima deb ataladi?",
+   "options": [
+    "Majburiy jamoat ishlari",
+    "Jarima",
+    "Ozodlikni cheklash",
+    "Axloq tuzatish ishlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oldi-sotdi shartnomalarining ayrim turlari to‘g‘risidagi qoidalar, shuningdek, ayrim turdagi tovarlarni (ishlarni, xizmatlarni) realizatsiya qilish qoidalari O‘zbekiston Respublikasi organi tomonidan tasdiqlanadi. IHHTQ 9-moddasi",
+   "options": [
+    "Hukumat",
+    "Prezident",
+    "Oliy Majlis",
+    "Iste'molchilar huquqlari to'g'risidagi maxsus tashkilot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste’molchilar o‘z huquqlari va manfaatlarini himoya qilish maqsadida ixtiyoriy ravishda iste’molchilar birlashmalarini tuzishlari mumkin Ushbu norma Iste’molchilar huquqlarini himoya qilish to‘g‘risidagi qonuning nechanchi moddasi",
+   "options": [
+    "31",
+    "29",
+    "28",
+    "30"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Bosh prakurori Oliy Majlisi va Prezidentga prokuratura organlari amalga oshirgan ishlar to‘g‘risida — har qancha muddatda axborot taqdim etadi.",
+   "options": [
+    "5 oy",
+    "3 oy",
+    "4 oy",
+    "6 oy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bosh prakuratura huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish bo'yicha departamenti rahbarini qanday lavozimga tayinlanadi",
+   "options": [
+    "Senat taqdimiga binoan Prezident tomonidan",
+    "Bosh vazir taqdimiga binoan Senat tomonidan",
+    "Bosh prakuror taqdimiga binoan Senat tomonidan",
+    "Bosh prakuror taqdimiga binoan Prezident tomonidan"
+   ],
+   "answer": 3
+  }
+ ]
+}

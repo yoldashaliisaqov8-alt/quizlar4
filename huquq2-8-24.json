@@ -1,0 +1,286 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Atamalar · 5-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Oila kodeksi qachon kuchga kirgan sanani belgilang.",
+   "options": [
+    "1998-yil 1-sentyabr",
+    "1997-yil 1-sentyabr",
+    "1996-yil 20-aprel",
+    "1998-yil 30-aprel"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi organ \"Xalqaro oil kuni\" ni nidhonlashda tashabbuskor hisoblanadi?",
+   "options": [
+    "UNICEF",
+    "BMT",
+    "UNESKO",
+    "AYSESKO"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oila kodeksi tarkibi berilgan javobni belgilang.",
+   "options": [
+    "8 bo'lim 238 modda",
+    "7 bo'lim 3 qism 1147 modda",
+    "6 bo'lim 359 modda",
+    "6 bo'lim 27 bob 1199 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yangi O'zbekistonning taraqqiyotlar strategiyasi nechanchi yillarga mo'ljallangan?",
+   "options": [
+    "2021-2027-yillar",
+    "2019-2025-yillar",
+    "2022-2026-yillar",
+    "2017-2021-yillar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Necha nafar farzandi bor oilalar ko'p bolali oila hisoblanadi?",
+   "options": [
+    "4 nafar",
+    "3 nafar",
+    "2 nafar",
+    "5 nafar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oila haqida konstitutsiyani nechanchi bobida ma'lumot keltirilgan?",
+   "options": [
+    "XI bob",
+    "XV bob",
+    "XIII bob",
+    "XIV bob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi me'yoriy-huquqiy hujjatda xotin-qizlarning tadbirkorlik faoliyati bilan shug'ullanish uchun imkoniyatlar bayon etilgan?",
+   "options": [
+    "Xotin qizlarning mehnat erkinligi to'g'risidagi qonun",
+    "xotin-qizlarni qo'llab quvvatlash to'g'risidagi prezident farmoni",
+    "Xotin-qizlarning huquq va manfaatlarini himoya qilish to'g'risidagi prezident farmoni",
+    "Oila kodeksi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oilani mustahkamlash maqsadida qaysi g'oya asosida islohotlar amalga oshirilmoqda?",
+   "options": [
+    "Sog'lom avlod yurt kelajagi",
+    "Sog'lom oila-sog'lom jamiyat",
+    "Oila- jamaiyatning bo'g'inidir",
+    "Oila jamiyatning tayanch tuzilmasidir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokat so‘zi qaysi tildan olingan bo‘lib ayblanuvchining himoyasi va sudda biror ishni olib borib huquqiy maslahat beradigan yurist ma’nosi tushiniladi ?",
+   "options": [
+    "Lotin",
+    "Nemis",
+    "Arab",
+    "Yunon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnatga yaroqsiz bo‘lib alohida ro'zg‘or yuritadigan oila a’zolariga yaqin kishilar tomonidan to‘lab beriladigan nafaqa nima ?",
+   "options": [
+    "Nafaqa puli",
+    "Aliment",
+    "Yordam puli",
+    "To'g‘ri javob yo‘q"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi so‘z shikoyat qilish, norozilik bildirish ma’nosida qo‘llaniladi ?",
+   "options": [
+    "Eksternat",
+    "Auditor",
+    "Apellyatsiya",
+    "Dekloratsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamoat tartib-qoidalariga qasddan hurmatsizlik bildirib urush do'pposlandi va badanga shikast yetkazish nima deyiladi ?",
+   "options": [
+    "Ayb",
+    "Bosqinchilik",
+    "Jinoiy javobgarlik",
+    "Bezorilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Daromadi va boyliklari haqida soliq to‘lashga tortilgan shaxsning arizasi, bayonoti nima ?",
+   "options": [
+    "Arznoma",
+    "Dekloratsiya",
+    "Tilxat",
+    "Dalolatnoma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jabr zulmidan, qaramlikdan, xurofat dan qutilish, teng huquqlikka erishish, ozodlikka chiqish ?",
+   "options": [
+    "Eksternat",
+    "Farz",
+    "Dekloratsiya",
+    "Emansipatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat boshlig‘i tomonidan chiqarilgan hujjat ?",
+   "options": [
+    "Qaror",
+    "Hukm",
+    "Farmoish",
+    "Farmon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aldash va boshqa yo‘llar bilan o‘zgalar mulkini g‘arazgo'ylik maqsadida egallash ?",
+   "options": [
+    "Ayb",
+    "Bezorilik",
+    "Bosqinchillik",
+    "Firibgarlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Taraflari o‘rtasidagi kelishmovchiliklarni sudsiz bartaraf etuvchi, kelishtiruvchi xolis vositachi ?",
+   "options": [
+    "Qonun",
+    "Sudya",
+    "Hakam",
+    "Paritet"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ayblanuvchiga javob berish yoki uni oqlash to'g‘risidagi chiqarilgan sud qarori ?",
+   "options": [
+    "Qaror",
+    "Farmon",
+    "Hukm",
+    "Huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ishtirokchilarning huquq va burchlarini belgilaydigan, qonun normalari bilan tartibga solinadigan ijtimoiy munosabat ?",
+   "options": [
+    "Kodeks",
+    "Huquqiy munosabat",
+    "Qaror",
+    "Farmon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nojo‘ya harakati uchun javob berish talab qilinadigan holat ?",
+   "options": [
+    "Ayb",
+    "Konvensiya",
+    "Jarima",
+    "Javobgarlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ont ichish biror narsani bajarishga rasmiy yoki tantanali ravishda va'da berish, sadoqatli bo'lish ?",
+   "options": [
+    "Va'da berishlik",
+    "Harbiy vatanparvarlik",
+    "Qasamyod",
+    "Barchasi to'g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aybning shakllaridan biri bunday jinoyatchi o‘z qilmishining ijtimoiy xavfli ekanligini anglaydi zararli oqibatlarini ko‘radi va unga ongli ravishda qo‘l uradi ?",
+   "options": [
+    "Qasd",
+    "Bezorilik",
+    "Jinoyat",
+    "Firibgarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tergov surishtiruv organi va ichki ishlar organlari tomonidan yashirinib yurgan aybdorni, jazodan qochgan mahbusni, bedarak yo‘qolgan shaxsni topishga qaratilgan tadbirlar majmuasi ?",
+   "options": [
+    "Eksternat",
+    "Auditor",
+    "Kontrabanda",
+    "Qidiruv"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat hokimiyati oliy organi tomonidan belgilangan tartibda qabul qilinadigan normativ akt ?",
+   "options": [
+    "Konvensiya",
+    "Huquqiy munosabat",
+    "Qonun",
+    "Farmon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarlarga nisbatan davlat tomonidan qo‘llaniladigan ehtiyot chorasi ?",
+   "options": [
+    "Replika",
+    "Sessiya",
+    "Paritet",
+    "Sanksiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Majlis, kengash, vakolatli organlarining tashkiliy-huquqiy faoliyat shakli ?",
+   "options": [
+    "Polshina",
+    "Sessiya",
+    "Obligatsiya",
+    "Paritet"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqshunos, korxona va muassasalarda yuridik masalalar yuzasidan konsultant sifatida ishlaydigan mutaxasis, yurist ?",
+   "options": [
+    "Advokatura",
+    "Prokuratura",
+    "Notarial idora",
+    "Yuristkonsult"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Replika, Yuristkonsult, Sessiya, Eksternat, Deklaratsiyasi, Advokat, Konstitutsiya, Konvensiya, Kodeks, Litsenziya, Subsidiya, Paritet. Yuqoridagi so‘zlar qaysi tildan olingan ?",
+   "options": [
+    ",,Yunoncha\" tilidan",
+    ",,Lotin\" tilidan",
+    ",,Arab\" tilidan",
+    ",,Fransuz\" tilidan"
+   ],
+   "answer": 1
+  }
+ ]
+}

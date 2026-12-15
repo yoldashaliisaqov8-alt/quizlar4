@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 26-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagi qaysi atamalar lotinchadan olingan? 1) unitar; 2) standart; 3) senzura; 4) prolongatsiya; 5) referendum; 6) preambula;",
+   "options": [
+    "1-3-4",
+    "2-3-4",
+    "2-4-5",
+    "1-3-5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Arizalar, takliflar va shikoyatlar qonunda belgilangan tartibda va muddatlarda ko‘rib chiqilishi shart. Ushbu jumla qaysi moddaga tegishli?",
+   "options": [
+    "40-modda",
+    "38-modda",
+    "39-modda",
+    "37-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-ona voyaga yetgan mehnatga layoqatsiz,yordamga muhtoj bolalariga ta’minot berishi shartdir... O‘zbekiston Respublikasining Oila kodeksi, qaysi moddasida keltirilgan?",
+   "options": [
+    "97",
+    "93",
+    "103",
+    "100"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri nomuvofiq?",
+   "options": [
+    "Davlatning boshqaruv shakli – 2 xil;",
+    "Davlatning tuzilish shakli – 3 xil;",
+    "Davlatning respublika boshqaruv shakli – 2 xil;",
+    "Davlatning siyosiy tartiboti – 2 xil;"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Agar davlat qonunlarga tayanmasa, u o‘zining shon-shuhrati va buyukligini uzoq vaqt saqlay olmaydi» - ushbu so’zlar muallifini aniqlang.",
+   "options": [
+    "Alisher Navoiy",
+    "Amir Temur",
+    "Ibn Sino",
+    "Abu Nasr Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy ta’lim tashkilotlari qonunga muvofiq akademik erkinlik, o‘zini o‘zi boshqarish, tadqiqotlar o‘tkazish va o‘qitish erkinligi huquqiga ega. Nechanchi modda, bob va bo'lim ?",
+   "options": [
+    "49-modda IX bob II bo'lim",
+    "51-modda IX bob III bo'lim",
+    "51-modda XI bob II bo'lim",
+    "51-modda IX bob II bo'lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pora faqat nohaqlig-u zolimlarga yordam beruvchidir. Ushbu so‘z kimga tegishli?",
+   "options": [
+    "Aflotun",
+    "Mahmud Zamaxshariy",
+    "Ibn Sino",
+    "Yusuf Xos Hojib"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston Respublikasining Inson huquqlari bo’yicha Vakillik instituti",
+   "options": [
+    "Sud hokimyati huzurida tashkil etilgan;",
+    "Vazirlar Mahkamasi huzurida tashkil etilgan;",
+    "Prezident administratsiyasi huzurida tashkil etilgan;",
+    "Oliy Majlis huzurida tashkil etilgan;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik – bu ……?",
+   "options": [
+    "davlat va jamiyatni tartibga soluvchi mexanizm;",
+    "to’la huquqlarga egalik qilish va uning yuksalishini ta’minlash;",
+    "insonning aniq bir davlat bilan huquqiy va siyosiy aloqalaridir;",
+    "shaxs va jamiyat o’rtasidagi munosabatlarni tartibga soluvchi vositalar yig’indisi;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan o‘tkaziladi. Nechanchi modda, bob va bo'lim?",
+   "options": [
+    "49-modda X bob II bo'lim",
+    "48-modda IX bob II bo'lim",
+    "49-modda IX bob II bo'lim",
+    "49-modda IX bob III bo'lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston xalqi nomidan faqat u saylagan O‘zbekiston Respublikasi ..... va ... ish olib borishi mumkin. Nuqtalar o'rniga to‘gri javobni aniqlang va moddani toping!",
+   "options": [
+    "Vazirlar Mahkamasi va Prezident 10-modda",
+    "Oliy Majlisi va Prezident 10-modda",
+    "Oliy Majlisi va Prezident 11-modda",
+    "Qonunchilik palatasini o‘zi va Prezident 9-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonunda belgilangan pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari rasman belgilangan eng kam iste’mol xarajatlaridan oz bo‘lishi mumkin emas.",
+   "options": [
+    "46-modda",
+    "47-modda",
+    "45-modda",
+    "44-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Abu Ali ibn Sino quyidagi qaysi sohaga oid qimmatli fikrlar bildirmagan ?",
+   "options": [
+    "fuqarolik",
+    "jamiyat",
+    "davlat boshqaruvi",
+    "sud tizimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi qaysi atamaning ma’nosi «rozilik, birdamlik» ma’nolarini anglatadi?",
+   "options": [
+    "Konvensiya",
+    "Konsessus",
+    "Kompensatsiya",
+    "Korrupsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuqorida keltirilgan moddalar sonini to'g'ri moslashtiring!",
+   "options": [
+    "1)33 2)29 3)19",
+    "1)33 2)28 3)19",
+    "1)33 2)29 3)18",
+    "1)32 2)27 3)19"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi partiyalardan qaysi biri boshqalariga nisbatan oldinroq tashkil topmagan?",
+   "options": [
+    "«Milliy tiklanish» demokratik partiyasi;",
+    "«Adolat» sotsial-demokratik partiyasi;",
+    "O‘zbekiston liberal-demokratik (O‘zLiDeP) partiyasi",
+    "O‘zbekiston Xalq demokratik partiyasi (XDP);"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat funksiyalarining moliyaviy vazifasini aniqlang.",
+   "options": [
+    "-aholini ijtimoiy ne’matlar bilan ta’minlash;",
+    "-mulk daxlsizligini ta’minlash;",
+    "-fuqarolarning huquq va erkinliklarini himoya qilish;",
+    "-pul aylanmasi ustidan nazorat;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi qaysi qatordago davlatlar Davlat tuzilish shaklining federativ shakliga misol bo’la olmaydi?",
+   "options": [
+    "AQSH, Kanada, Braziliya",
+    "Portugaliya, Shvetsiya, Yaponiya",
+    "Pokiston, Argentina, Rossiya",
+    "Meksika, Avstriya, Belgiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-onasi nikohining bekor qilinishi yoki haqiqiy emas deb topilishi bolaning huquqlariga ta’sir qiladimi?",
+   "options": [
+    "Ha, ta’sir qiladi",
+    "Yo‘q",
+    "FHDYo organi qarori bilan ta’sir qiladi",
+    "Faqat sud ruxsati bilan ta’sir qiladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh sud tomonidan ajratilgandan so‘ng taraflar nikohdan oldingi familiyasiga qaytishlari mumkinmi?",
+   "options": [
+    "Yo‘q, mumkin emas",
+    "Ha, mumkin",
+    "FHDYo organlari ruxsati bilan",
+    "Farzandlariga qarab hal qilinadi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh yoshi Rossiya Federatsiyasida har ikki jins vakillari uchun qancha?",
+   "options": [
+    "18 yosh",
+    "17 yosh",
+    "16 yosh",
+    "19 yosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir bola oilada qanday huquqlarga ega hisoblanadi?",
+   "options": [
+    "Boshqa qarindoshlari bilan yashash huq",
+    "Oilada yashash, tarbiyalanish, o‘z bilish, ularning g‘amxo‘rligidan, ular bilan birga yashash",
+    "Faqat tarbiya olish huquqi",
+    "Oilada yashash va o’qish huquqi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-ona qanday holatlarda ota-onalik huquqidan mahrum etiladi?",
+   "options": [
+    "Voyaga yetgan farzandlarga nisbatan beparvo bo'ladi",
+    "Bolaning tarbiyasiga yoki manfaatlariga salbiy ta’sir qiladigan harakatlar bajarsalar",
+    "Ularning yoshiga bog‘liq holda",
+    "Nikohdan ajratilgan taqdirda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolar qachondan boshlab er-xotin hisoblanadilar va ular o‘rtasida er-xotinlik huquq va majburiyatlari vujudga keladi?",
+   "options": [
+    "Nikoh tugatilgan kundan boshlab",
+    "Sud qarori chiqarilgan kundan boshlab",
+    "Nikohdan oldin yashay boshlagan kundan boshlab",
+    "FHDYo organlarida ro‘yxatga olingan paytidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oilaviy huquqiy munosabatlarda qanday munosabatlar shaxsiy munosabatlar hisoblanadi?",
+   "options": [
+    "Jamoat ishlariga qatnashish",
+    "Familiya tanlash huquqi, bolalar tarbiyasi, kasb va turar joy tanlash huquqlari",
+    "Faqat iqtisodiy masalalar",
+    "Oilaviy mulkka oid masalalar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh asosida vujudga keladigan munosabatlar qaysilar?",
+   "options": [
+    "Tadbirkorlik va huquqiy munosabatlar",
+    "Do‘stona va qarindoshlik munosabatlari",
+    "Shaxsiy va mulkiy munosabatlar",
+    "Shaxsiy va ijtimoiy munosabatlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar oilaviy munosabatlardan kelib chiqadigan huquqlarini o‘z xohishlariga ko‘ra tasarruf etishlari shart ekanligi Oila kodeksining nechanchi moddasida belgilangan?",
+   "options": [
+    "12-moddasi",
+    "15-moddasi",
+    "10-moddasi",
+    "20-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh asosida nechi xil munosabat kelib chiqadi?",
+   "options": [
+    "Bir xil",
+    "Ikki xil",
+    "Uch xil",
+    "To‘rt xil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday hollarda bolaning oilada tarbiyalanishi huquqiy vasiylik va homiylik organi tomonidan ta’minlanadi?",
+   "options": [
+    "Ota-onasi voyaga yetmaganda",
+    "Ota-onasi bo‘lmaganda",
+    "Bola maktabga bormaganda",
+    "Oila sud qarori bilan ajratilganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "FHDYo organlarida ro‘yxatga olingandan so‘ng ular o‘rtasidagi munosabatlar nimalar bilan tartibga solinadi?",
+   "options": [
+    "Mahalliy an’analar bilan",
+    "Qonunlar va huquqiy qoidalari bilan",
+    "Sud tomonidan berilgan tavsiyalar bilan",
+    "Oilaviy nizolar bilan"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · 5-mavzu · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jinoyat kodeksi nechanchi yil qabul qilingan",
+   "options": [
+    "1996 yil 22 sentabr",
+    "1995 yil 1 aprel",
+    "1994 yil 22 sentabr",
+    "1995 yil 1 yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oila kodeksining nechanchi moddasida nikoh shartnomasini haqiqiy emasligi haqida gap ketgan",
+   "options": [
+    "56 modda",
+    "30 modda",
+    "31 modda",
+    "47 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aybsizlik prezumpsiyasining necha jihati mavjud",
+   "options": [
+    "2 ta",
+    "4 ta",
+    "3 ta",
+    "1 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyatga nechanchi yil Rossiya qonunshunoslari ta'rif bergan",
+   "options": [
+    "1989 yil",
+    "1919 yil",
+    "1971 yil",
+    "1791 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh shartnomasi faqat qanday tuzilishi mumkin bo‘lgan bitim",
+   "options": [
+    "Vakillar orqali",
+    "BJT",
+    "Shaxsan tuzilishi",
+    "Notarial orqali"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Er xotinning yarashib ketishi uchun imkoniyat yaratish maqsadida qancha muddat berilsdi",
+   "options": [
+    "2 oy",
+    "7 oy",
+    "3 oy",
+    "6 oy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat kodeksining 43 moddasiga muvofiq necha holatda bir tarafning roziligi bilan nikoh bekor qilinadi",
+   "options": [
+    "3 ta",
+    "2 ta",
+    "4 ta",
+    "Bunday holat yo'q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XVIII asrning oxiri XIX asr boshlarida qayerlarda nikohdan oldingi kelishuvlar keng tarqalgan",
+   "options": [
+    "Fransiya Germaniya Angliya Avstriya",
+    "AQSh Fransiya Germaniya Angliya",
+    "Fransiya Angliya Germaniya",
+    "Avstraliya Fransiya Germaniya Angliya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XVI-XIX asrlarda aholi o'rtasida qayerlarda nikohdan oldingi kelishuv keng tarqalgan",
+   "options": [
+    "Yevrosiyo",
+    "Avstraliya Germaniya Angliya",
+    "Sharqiy va g'arbiy Yevropa",
+    "Fransiya Germaniya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikohdan ajratishning qanday tartibi bor",
+   "options": [
+    "Sud va fuqaroviy",
+    "Sud va oilaviy",
+    "Sud",
+    "Sud va ma'muriy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat qonunida necha turdagi ishtirokchilar farqlanadi",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikohlanuvchi shaxslarning yoki er-xotinning milliy huquqlari hamda majburiyatlarini belgilovchi kelishuv",
+   "options": [
+    "Nikoh shartnomasi",
+    "Shartnoma",
+    "Nikoh",
+    "Nikoh hujjati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nechanchi yilda birinchi marotaba jinoyat tushunchasi uchraydi",
+   "options": [
+    "1791 yil",
+    "1971 yil",
+    "1917 yil",
+    "1987 yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining vazifalari JKning nechanchi moddasida o‘z aksini topadi",
+   "options": [
+    "5 modda",
+    "7 modda",
+    "2 modda",
+    "1 mooda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat kodeksi qachon kuchga kirgan",
+   "options": [
+    "1995 yil 1 aprelda",
+    "1994 yil 22 sentabrda",
+    "1995 yil 1 yanvarda",
+    "1996 yil 22 sentabrda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat tushunchasi ilk marotaba qayrda ichragan",
+   "options": [
+    "Osiyo",
+    "Yevrosiyo",
+    "G'arbiy Yevropa",
+    "Shimoliy Yevropa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat tarkibining necha elementi mavjud",
+   "options": [
+    "7 ta",
+    "2 ta",
+    "4 ta",
+    "3 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat sodir etishga qiziqtiruvchi shaxs nima deb ataladi",
+   "options": [
+    "Ishtirokchi",
+    "Boshqaruvchi",
+    "Yordamchi",
+    "Dalolatchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikohdan oldingi kelishuvlar nechanchi asrlarda keng tarqalgan",
+   "options": [
+    "XVI-XIX asr",
+    "XIX asr",
+    "VII asr oxiri XIX asr boshlari",
+    "VIII asr"
+   ],
+   "answer": 0
+  }
+ ]
+}

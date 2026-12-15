@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · Umumiy · 7-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'zbekiston Respublikasi mustaqil davlat sifatida qanday nechta huquqlarga ega?",
+   "options": [
+    "14 ta",
+    "12 ta",
+    "13 ta",
+    "15 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Harakatlar strategiyasi nechanchi yillarga mo'ljalangan?",
+   "options": [
+    "2018-2022 yil",
+    "2017-2022 yil",
+    "2018-2021 yil",
+    "2017-2021 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Respublika nima?",
+   "options": [
+    "umrbod boshqaruv",
+    "to‘g‘ri javob yo‘q",
+    "umumiy ish",
+    "yakka hokimlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "komil fuqarolarda yana uzviy bogliqlik da bo‘lgan hamda axloqiy huquqiy va siyosiy madaniyatga ega odamlardan iborat jamiyat nima deyiladi",
+   "options": [
+    "davlat",
+    "jamiyat",
+    "fuqarolik jamiyati",
+    "togri javob yoq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi qatorda prezdentlik davlat bor?",
+   "options": [
+    "Meksika",
+    "Gretsiya",
+    "Irlandiya",
+    "Germaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Er va xotinning shaxsiy foydalanishdagi buyumlar\" Oila kodeksini nechanchi moddasi?",
+   "options": [
+    "73-moddasi",
+    "26-moddasi",
+    "23-moddasi",
+    "17-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "demokratiyani nechta belgisi mavjud",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "boshqaruv shakliga ko‘ra davlatlar necha xil boladi",
+   "options": [
+    "5 xil",
+    "4 xil",
+    "3 xil",
+    "2 xil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh asosida necha xil munosabat kelib chiqadi?",
+   "options": [
+    "4 xil",
+    "2 xil",
+    "5 xil",
+    "3 xil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning urug'chilik jamiyatidan ajraladigan nechta belgisi bor?",
+   "options": [
+    "3 ta",
+    "5 ta",
+    "6 ta",
+    "7 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "hozirda jahonda nechtadan ortiq federativ davlat bor",
+   "options": [
+    "30 ta",
+    "20 ta",
+    "15 ta",
+    "25 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mamlakatimizda 2012-yil qanday nomlangan?",
+   "options": [
+    "Mustahkam oila yili",
+    "Barkamol avlod yili",
+    "Sog'lom avlod yili",
+    "Amir Temur yili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tuzilish jihatdan necha xil bo'ladi?",
+   "options": [
+    "2 xil",
+    "3 xil",
+    "4 xil",
+    "5 xil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "respublika qaysi so‘zdan olingan",
+   "options": [
+    "lotincha",
+    "ingilizcha",
+    "yunoncha",
+    "arabcha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston respublikasining iste'molchilar huquqlarini himoya qilish to'g'risidagi qonun qaysi hukumat tomonidan qabul qilingan?",
+   "options": [
+    "Oliy majlis",
+    "Prezident",
+    "Vazirlar mahkamasi",
+    "Sud"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqi normasi necha xil",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moliyaviy huquqiy munosabatlar har doim nima sababdan vujudga keladi?",
+   "options": [
+    "Qonun",
+    "Davlat",
+    "Jamiyat",
+    "Pul"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qurolli kuchlarning nechta belgisini bilishimiz kerak?",
+   "options": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat daftarchasi ish boshlangandan keyin qancha muddatda tuldirilishi kerak",
+   "options": [
+    "5 kun",
+    "3 kun",
+    "1 hafta",
+    "10 kun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qachon Majburiy Ijro byurosi tashkil etilgan?",
+   "options": [
+    "2018 yil 29-iyun",
+    "2019 yil 29-iyul",
+    "2019 yil 29-iyun",
+    "2019 yil 29-may"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yaponiya uzluksz turģunlikni boshdan kechirdi qachon",
+   "options": [
+    "1990-yil",
+    "1994-yil",
+    "1995-yil",
+    "1993-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tomonidan belgilanadigan kafolatlanadi gan va muhofaza qilinadigan barcha uchun majburiy xulq-atvor qoidasi nima?",
+   "options": [
+    "Huquq normasi",
+    "Gipoteza",
+    "Huquq",
+    "Axloq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekistonda muomala layoqati necha yoshdan so‘ng boshlanadi",
+   "options": [
+    "17 yoshdan",
+    "16 yoshdan",
+    "15 yoshdan",
+    "18 yoshdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezident so'zi qaysi tildan olingan?",
+   "options": [
+    "arabcha",
+    "ingilizcha",
+    "lotincha",
+    "yunoncha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qoida namuna degan ma’noni nima anglatadi?",
+   "options": [
+    "Dispozitya",
+    "Sanksiya",
+    "Gipoteza",
+    "Norma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moliya huquqidan an’anaviy ravishda moliya huquqiy subyektlarining nechta guruhi bor?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy munosabat tuzilishiga ko‘ra nechta elementini o‘z ichiga oladi?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunlar va oliy majlis qarorlari imzolangandan so‘ng qancha vaqtdan kechiktirilmasdan e’lon qilinishi lozim",
+   "options": [
+    "1 oy",
+    "3 kun",
+    "1 hafta",
+    "2 hafta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuridik javobgarlikni necha turi farqlanadi?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1
+  }
+ ]
+}

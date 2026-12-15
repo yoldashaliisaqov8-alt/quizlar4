@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 18-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O’zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi mutlaq vakolatlari neshta?",
+   "options": [
+    "18",
+    "12",
+    "21",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaviy sudning vakolatlari neshta?",
+   "options": [
+    "18",
+    "8",
+    "12",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bosh Vazir vakolatlari neshta?",
+   "options": [
+    "12",
+    "8",
+    "4",
+    "18"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat siri bilan bog‘liq joylarda bu sirlarning saqlanishi maxsus aloqa hamda axborot xavfsizligini ta’minlash ustidan nazoratni amalga oshirish kimning vazifasi?",
+   "options": [
+    "Prokuratura",
+    "DXX",
+    "Adliya",
+    "Soliq Qo‘mitasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Viloyat tumanlar shaharlar hokimlarining vakolatlari neshta?",
+   "options": [
+    "12",
+    "4",
+    "25",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hududlarni ijtimoiy-iqtisodiy rivojlantirish va aholini ijtimoiy himoya qilish dasturlarini tasdiqlash kimning vakolati?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Viloyat tumanlar shaharlar hokimlari",
+    "Xalq deputatlari kengashi",
+    "Spiker"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasi faoliyatini tashkil etadi va unga rahbarlik qiladi uning samarali ishlashi uchun shaxsan javobgar bo’ladi kimning vakolati?",
+   "options": [
+    "Senat raisi",
+    "Prezident",
+    "Spiker",
+    "Bosh Vazir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hududlarni iqtisodiy ijtimoiy madaniy va ekologik jihatdan rivojlantirishni ta'minlashga qaratilgan chora-tadbirlarni amalga oshirishning vakolati?",
+   "options": [
+    "Xalq deputatlari kengashi",
+    "Adliya",
+    "Viloyat tumanlar shaharlar hokimlari",
+    "Bosh Vazir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Soliq solinadigan bazani kengaytirish soliqlarning yig'iluvchangligini oshirish soliq sohasidagi huquqbuzarliklarga qarshi kurashish bo'yicha chora-tadbirlarni amalga oshirish kimning vazifasi?",
+   "options": [
+    "Qo‘shma vakolat",
+    "Vazirlar Mahkamasi",
+    "Senat",
+    "Soliq Qo‘mitasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’muriy jazo qo‘llanish to‘g‘risidagi qaror chiqargan organ qanday hollarda uning ijrosini tugatadi?",
+   "options": [
+    "Amnistiya akti e’lon qilib, u ma’muriy jazo chorasini yo’q qilsa",
+    "Ma’muriy javobgarlikni belgilovchi normativ hujjat bekor qilingan bo’lsa",
+    "Ustidan qaror chiqarilgan shaxs vafot etgan bo’lsa",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risidagi iltimosnoma (a)... yozma shakilda beriladi va (b)... organ rahbari yoki uning o‘rinbosari tomonidan imzolanadi?",
+   "options": [
+    "(a) Prokuratura () IIV",
+    "Tjy",
+    "(a) Sud (b) IIV",
+    "(a) Sud (b) Prokuratura"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "MJKning 288 moddasi nima haqida?",
+   "options": [
+    "Shaxsni ko‘rikdan o’tkazish va ashyolarni ko’zdan kechirish",
+    "Ma’muriy yo’l bilan ushlab turish muddatlari",
+    "Ashyolar va hujjatlarni olib qo‘yish",
+    "Ma’muriy yo‘l bilan ushlab turish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "MJKning XXX bobi qanday nomlanadi?",
+   "options": [
+    "Maxsus huquqdan mahrum etish to‘g‘risidagi qarorni ijro etish bo’yicha ish yuritish",
+    "Ma’muriy qamoqqa olish to‘g‘risidagi qarorni ijro etish bo’yicha ish yuritish",
+    "T.j.y",
+    "Qarorning mulkiy zararni undirib olish xususidagi qismi ijro etish bo’yicha ish yuritish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "MJKning 115 moddasi nima haqida?",
+   "options": [
+    "Uchish xavfsizligi qoidalarini buzish",
+    "Metropolitendan foydalanish qoidalarini buzish",
+    "Havo kemasida yurish-turish qoidalarini buzish",
+    "Temir yo’l transporti vositalaridan foydalanish qoidalarini buzish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kassatsiya tartibida birinchi instansiya sudining ma’muriy huquqbuzarliklar to‘g‘risidagi ishlar bo’yicha qarorlari, agar ular apellyatsiya tartibida ko’rilmagan bo’lsa, ko’rilishi mumkin.",
+   "options": [
+    "324³",
+    "324¹²",
+    "325",
+    "324"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriy qamoqqa olingan shaxslar ichki ishlar organlari belgilab qo’yilgan joylarda qamoqda saqlanadilar.",
+   "options": [
+    "346¹",
+    "343",
+    "246",
+    "348"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xulosa berish uchun zarur fan texnika san’at yoki hunar sohasidagi maxsus bilimlarga ega bo’lgan jismoniy shaxs",
+   "options": [
+    "Guvoh",
+    "Tarjimon",
+    "Mutaxassis",
+    "Ekspert"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’muriy huquqbuzarlik yo’li bilan ma’naviy jismoniy yoki mulkiy zarar yetkazilgan shaxs",
+   "options": [
+    "Ayblanuvchi",
+    "T.j.y",
+    "Advokat",
+    "Jabrlanuvchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’muriy huquqbuzarlik sodir etish quroli yoki bevosita shunday ashyo bo’lgan narsani musodara etish to‘g‘risidagi qaror qaysi organ tomonidan ijro etiladi?",
+   "options": [
+    "IIV",
+    "MIB",
+    "Prokuratura",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jarima huquqbuzar tomonidan unga jarima solish to‘g‘risidagi qaror topshirilgan kundan boshlab necha kun ichida kechiktirmay to‘lanishi lozim?",
+   "options": [
+    "10",
+    "60",
+    "30",
+    "15"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kassatsiya shikoyati (protesti) birinchi instansiya sudining qarori chiqarilgan kundan e'tiboran necha oy ichida berilishi mumkin?",
+   "options": [
+    "2",
+    "1",
+    "6",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hayvonlarga nisbatan shafqatsiz munosabatda bo’lish ya’ni g’arazli yoki boshqa niyatlarda qiynoqqa solish yoki ularga azob berish BHMning qancha miqdorida jarima solishga sabab bo'ladi?",
+   "options": [
+    "5 baravaridan 10 baravargacha",
+    "10 baravardan 15 baravargacha",
+    "3 baravaridan 5 baravargacha",
+    "1 baravaridan 3 baravarigacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muayyan yashash joyiga ega bo‘lmagan shaxsni reabilitatsiya markaziga joylashtirish to‘g‘risidagi iltimosnoma taqdim etgan paytdan e’tiboran qancha vaqt ichida sudya tomonidan yopiq sud majlisida yakka tartibda ko’rib chiqiladi.",
+   "options": [
+    "3 oy ichida",
+    "1 oy ichida",
+    "24 soat ichida",
+    "3 kun ichida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kichik hajimli kemalarni boshqarish huquqini beruvchi guvohnomalarni olib qo‘yish tartibi qaysi organ tomonidan belgilanadi?",
+   "options": [
+    "Prokuratura",
+    "IIV mansabdor shaxslari tomonidan",
+    "Sud",
+    "FVVning kichik hajimli kemalar inspeksiyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Transport vositalarini boshqarish huquqidan mahrum etish to‘g‘risidagi qaror qaysi organ tomonidan ijro etiladi?",
+   "options": [
+    "IIV",
+    "Tuman (Shahar) sudi",
+    "Sud",
+    "Prokuratura"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson madaniyati hech qaysi millatga begona bo'lmaydi. Ushbu fikr muallifini aniqlang?",
+   "options": [
+    "Lev Tolstoy",
+    "Neilson Mandela",
+    "Kofi Annan",
+    "Shavkat Mirziyoyev"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquq-erkinliklari guruhiga kirmaydiganini belgilang.",
+   "options": [
+    "Siyosiy huquqlar",
+    "Ekologik huquqlar",
+    "Madaniy huquqlar",
+    "Milliy huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "So'z erkinligi qanday huquqlar toifasiga kiradi?",
+   "options": [
+    "Madaniy huquqlar",
+    "Ijtimoiy huquqlar",
+    "Siyosiy huquqlar",
+    "Shaxsiy huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xato berilgan qatorni belgilang.",
+   "options": [
+    "Bola huquqlari konventsiyasi | 1989",
+    "Nogironlar huquqlari to'g'risidagi konvensiya | 2006",
+    "Irqiy kamsitishlarni barcha shakllariga barham berish to'g'risidagi xalqaro konvensiya | 1984",
+    "Fuqarolik va siyosiy huquqlar to'g'risidagi xalqaro pakt | 1966"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi inson huquqlarini himoya qilish bo'yicha BMTning nechta fakulteti protokoliga qo'shilgan?",
+   "options": [
+    "18 ta",
+    "7 ta",
+    "13 ta",
+    "4 ta"
+   ],
+   "answer": 3
+  }
+ ]
+}

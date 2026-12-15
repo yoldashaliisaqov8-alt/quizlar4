@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 96-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Xalqaro munosabatlarda Vazirlar mahkamasi nomidan ish ko'radi kimning vakolati",
+   "options": [
+    "Bosh vazir",
+    "Bosh prokuror",
+    "Hech kim",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezident huzuridagi maslahat kengash organlarini va boshqa organlarini shakllantiradi kimning vakolati",
+   "options": [
+    "Senat",
+    "Hech kim",
+    "Prezident",
+    "Oliy majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar mahkamasi majlislarida raislik qiladi kimning vakolati",
+   "options": [
+    "Senat",
+    "Prezident",
+    "Mani vakolatim",
+    "Bosh vazir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat manfaatlari va xavfsizligiga xavf tug'dirishi mumkin bo'lgan korrupsiyaga qarshi kurash olib borish kimning vazifasi",
+   "options": [
+    "Prokuror",
+    "DXX",
+    "Oliy majlis",
+    "Soliq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Senat qarorlarini imzolash kimning vakolati",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Senat",
+    "Bosh vazir",
+    "Hech kimniki"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hujjatlarni to'g'ri tarjima qilinganligini shahodatlash kimning vazifasi",
+   "options": [
+    "Notarial idoralarni",
+    "DXX",
+    "Adliya",
+    "Soliqni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalq deputatlari kenngashi vakolatlari nechta",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaviy sudning vakolati nechta",
+   "options": [
+    "9",
+    "7",
+    "8",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hududlarni iqsodiy ijtimoiy madaniy va ekologik jihatdan rivojlantirishni taminlashga qaratilgan chora tadbirlarini amalga oshiradi kimning vakolati",
+   "options": [
+    "Toshkent shaxar hokimini",
+    "Xalq deputatlar kengashining",
+    "Viloyat hokimlarini",
+    "Viloyat tuman shahar hokimlarini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Paelament tekshiruvini o'tkazish kimning vakolati",
+   "options": [
+    "Hokim",
+    "Qonunchilik palatasi va senat",
+    "Senat",
+    "Spiker"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar mahkamasi azolarining o'z faoliyati masalalari yuzasidan hisobatlarini eshitish kimning vakolati",
+   "options": [
+    "Qonunchilik palatasi",
+    "Qo'shma vakolati",
+    "Prezident",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Adliya organlarini g vazifalari nechta",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Siyosiy partiyalarni ro'yxatga olish kimning vazifasi",
+   "options": [
+    "Natarius",
+    "Soliq",
+    "Adliya",
+    "Prokuratura"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Notarial idoralarning vazifalari nechta",
+   "options": [
+    "9",
+    "7",
+    "8",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senat qarorlarining ijrosi ustidan nazoratni tashkil etish kimning vakolati",
+   "options": [
+    "Prezident",
+    "Bosh vazir",
+    "Senat",
+    "Spiker"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bosh vazir vakolati nechta",
+   "options": [
+    "Vakolati yoq",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika monopoliyaga qarshi organing raxbarini saylash kimning vakolati",
+   "options": [
+    "Prezident",
+    "Senat",
+    "Bosh rokuror",
+    "Vazirlar mahkamasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy majlisming senati boshqa davlat organlari chet davlatlar xalqaro va boshqa tashkilotlar bilan o'zaro munosabatlarda qonunchilik palatasi nomidan ish ko'rish kim vakolati",
+   "options": [
+    "Spikir",
+    "Prezident",
+    "Senat",
+    "Prokuror"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning strategik dasturlarini qabul qilish kimning vakolati",
+   "options": [
+    "Qo'shma vakolat",
+    "Senat",
+    "Qonunchilik palatasi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "xar Kim qariganida ijtimoiy taminot olishga xaqli nechinchi modda",
+   "options": [
+    "56",
+    "54",
+    "46",
+    "26"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson xamda fuqoroning xuquq Va erkinliklari kafolatlari nechinchi bob",
+   "options": [
+    "11",
+    "10",
+    "15",
+    "20"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "©️ intellectual mulk qonun bulan muhafaza qilinadi nechinchi modda",
+   "options": [
+    "32",
+    "55",
+    "23",
+    "53"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️|•xar kim uy-joy bulish xuquqiga ega Nechinchi modda",
+   "options": [
+    "23",
+    "8",
+    "32",
+    "47"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "xar Kim ilmiz texnikaviy Va badiy etkinliği madaniyat yutuqlaridan foydalanish xuquqi kafolatlanadi Nechinchi modda",
+   "options": [
+    "58",
+    "55",
+    "53",
+    "57"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "intellectual mulk nma bilan muxofaza qilinadi",
+   "options": [
+    "Qonun",
+    "Konstitutsiya",
+    "Javobgarlik",
+    "Kodeks"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "|•⚖️|•10bob. Inson hamda ........ xuquq Va erkinliklari kafolatlari",
+   "options": [
+    "Jamiyat",
+    "Fuqoro",
+    "Jamoa",
+    "Davlat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xar kim kasb tanlash Va faoliyat türünü Erkin tanlash nechinchi modda",
+   "options": [
+    "52",
+    "55",
+    "56",
+    "42"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️|•Har kim dam olish xuquqiga ega Nechinchi modda",
+   "options": [
+    "33",
+    "55",
+    "45",
+    "76"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqorolar Davlat talim tashkilotlarida tanlov asosida Davlat xisobidan oliy malumot olishga xaqli",
+   "options": [
+    "51",
+    "28",
+    "41",
+    "55"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mexnatga layoqatsiz Va yolğiz keksalar nogironligi bulsam shaxsalr davlat ximoyasidadir",
+   "options": [
+    "57",
+    "51",
+    "58",
+    "56"
+   ],
+   "answer": 0
+  }
+ ]
+}

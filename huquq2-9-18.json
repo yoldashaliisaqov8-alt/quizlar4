@@ -1,0 +1,286 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 11-15-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Inson huquqlari himoyasi qaysi organlar tomonidan amalga oshiriladi?",
+   "options": [
+    "Sud, IIV organlari",
+    "Prokuratura organlari, advokatura",
+    "Jamoat birlashmalari, kasaba uyushmalari",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson huquqlari bo'yicha vakillik instituti Ombudsman qachon va qaysi organ huzurida tashkil qilingan?",
+   "options": [
+    "1995 yili Vazirlar mahkamasi",
+    "1996 yili Adliya vazirligi",
+    "1995 yili Oliy Majlis",
+    "1996 yili Ijroiya hokimiyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat organlari tomonidan inson huquqlari rioya etilishi ustidan parlament nazoratni amalga oshiradi?",
+   "options": [
+    "Adliya Vazirligi",
+    "Ombudsman",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson huquqlari bo'yicha o'zbekiston respublikasi milliy markazi qachon tashkil qilingan?",
+   "options": [
+    "1995",
+    "1997",
+    "1994",
+    "1996"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson huquqlari bo’yicha Milliy Markazning asosiy vazifalari neshta?",
+   "options": [
+    "6",
+    "8",
+    "5",
+    "9"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasi Konstitutsiyasining XI bobi nima deb ataladi?",
+   "options": [
+    "Inson hamda fuqaroning huquq va erkinliklari kafolatlari",
+    "Iqtisodiy ijtimoiy-madaniy va ekologik huquqlar",
+    "Fuqarolarning burchlari",
+    "Siyosiy huquqlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Barcha fuqarolar konstitutsiyada belgilab qo'yilgan burchilarni bajaradilar deb konstitutsiyasining nechanchi moddasida berilgan?",
+   "options": [
+    "59",
+    "60",
+    "58",
+    "61"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vatan himoyachilar kuni qachon e'lon qilingan?",
+   "options": [
+    "1991 yil 14 yanvar",
+    "1992 yil 14 yanvar",
+    "1994 yil 14 yanvar",
+    "1993 yil 14 yanvar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma'muriy javobgarlik necha yoshdan belgilanadi?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston respublikasining himoya qilish o'zbekiston respublikasi har bir fuqarosining burchidir nechanchi modda?",
+   "options": [
+    "62",
+    "63",
+    "61",
+    "64"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat kodeksini 83-moddasi nima haqida?",
+   "options": [
+    "Axloq tuzatish ishlari",
+    "Jarima",
+    "Jazo tizimi",
+    "Ozodlikdan mahrum qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mushtarak manfaat asosida fuqarolarning ixtiyoriy belgilashlarini natijasida vujudga kelgan tuzilma",
+   "options": [
+    "Jamoat birlashmalari",
+    "T.j.y",
+    "Jamiyat",
+    "Fuqarolik jamiyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoat birlashmalarni tashkil qilish va faoliyat yuritish prinsiplari qanday?",
+   "options": [
+    "Qonuniylik, oshkoralik",
+    "Teng huquqlilik, ko’ngillilik",
+    "O'zini o‘zi boshqarish",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamoat birlashmalari qanday shakllarda bo'ladi?",
+   "options": [
+    "Jamoat tashkilotlari",
+    "Ommaviy harakatlar",
+    "Jamoat jamg‘armalari",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mafkuraviy jihatdan zararli hisoblangan maqolalarni taqiqlash maqsadida gazetalar jurnallar va boshqa nashrlarning chop etish oldidan ko'zdan kechirilishi nima deyiladi?",
+   "options": [
+    "Senzura",
+    "Ixtiyoriylik",
+    "T.j.y",
+    "Axborot olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ommaviy axborot vositalari erkindir va qonunga muvofiq ish olib boradilar. Davlat ommaviy axborot vositalari faoliyatining erkinligi, ularning axborotni izlash, olish undan foydalanish va uni tarqatishga bo'lgan huquqlari amalga oshirishini kafolatlaydi.",
+   "options": [
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senzuraga yo'l qo'yilmaydi. Ommaviy axborot vositalarining faoliyatiga to'sqinlik qilish yoki aralashish qonunga muvofiq javobgarlikka sabab bo’ladi. Nechinchi modda?",
+   "options": [
+    "80",
+    "83",
+    "82",
+    "81"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston respublikasi Oliy Majlis Qonunchilik palatasida nechta siyosiy partiya bor?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Siyosiy partiyalar turli ijtimoiy tabaqa va guruhlarning siyosiy irodasini ifodalaydilar va o‘zlarining demokratik yo'l bilan saylab qo'yilgan vakillari orqali davlat hokimiyatini tuzishda ishtirok etadilar. Nechinchi modda?",
+   "options": [
+    "74",
+    "72",
+    "73",
+    "71"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston \"Milliy Tiklanish\" demokratik partiyasining qachon tashkil qilingan?",
+   "options": [
+    "1993 18-fevral",
+    "1991 15-noyabr",
+    "2003 15-noyabr",
+    "1995 3-iyun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ijtimoiy adolat mamlakat taraqqiyoti va ma'naviy yangilanishini ta'minlash qaysi partiyani maqsadi?",
+   "options": [
+    "XDP",
+    "Ekologik partiya",
+    "Adolat sotsial-demokratik partiyasi",
+    "O‘zLiDeP"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Siyosiy partiyalar o'z faoliyatilarini O'zbekiston Respublikasi Konstitutsiyasiga, ushbu Qonunga, boshqa qonun hujjatlariga muvofiq, shuningdek o’z ustavlari asosida amalga oshiradilar. Siyosiy partiyalar to'g'risidagi qonunning nechinchi moddasi?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-onalar va ularning o`rnini bosuvchi shaxslar o'z farzandlarini voyaga yetgunga qadar boqishi ularning tarbiyasi ta'lim olishi sog'lom to'laqonli va har tomonlama kamol topishi xususida g’amxo'rlik qilishga majbudirlar. Nechinchi modda?",
+   "options": [
+    "76",
+    "77",
+    "78",
+    "79"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sog'lom avlod uchun ordeni qachon ta'sis etilgan?",
+   "options": [
+    "1994 7-may",
+    "1993 7-may",
+    "1995 30-avgust",
+    "1994 5-may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMTning Bola huquqlari to'g'risidagi Konvensiyasi qachon qabul qilingan?",
+   "options": [
+    "1993 20-noyabr",
+    "2008 7-yanvar",
+    "1989 20-yanvar",
+    "1994 15-may"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Onalik va bolalikni muhofaza qilishda, sog'lom avlod kamol topishi uchun moddiy shart-sharoitlar va ma'naviy muhitni ta'minlashda alohida xizmat ko'rsatgan shaxslar qanday orden bilan taqdirlanadi?",
+   "options": [
+    "T.j.y",
+    "Shuhrat medali",
+    "Mehnat shuhrati ordeni",
+    "Sog‘lom avlod uchun ordeni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi \"Bola huquqlari kafolatlari to'g'risidagi\" qonun qachon qabul qilingan?",
+   "options": [
+    "2008 7-yanvar",
+    "1995 5-may",
+    "1989 20-yanvar",
+    "1993 20-noyabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston liberal-demokratik partiyasi qachon tashkil qilingan?",
+   "options": [
+    "1995 18-fevral",
+    "1995 3-iyun",
+    "2019 22-yanvar",
+    "2003 15-noyabr"
+   ],
+   "answer": 3
+  }
+ ]
+}

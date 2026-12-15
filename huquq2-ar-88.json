@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 88-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Xalq davlat idoralariga emas, davlat idoralari xalqimizga xizmat qilishi kerak.Ushbu gap kimga tegishli?",
+   "options": [
+    "Abu Bakr Xorazmiy",
+    "Shavkat Mirziyoyev",
+    "Islom Karimov",
+    "Amir Temur"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muammolar aqlli insonlarni chora ko‘rishga,nodonlarni esa tushkunlikka tushushga ungaydi. Ushbu gap kimga tegishli?",
+   "options": [
+    "Jaloliddin Rumiy",
+    "Konfutsiy",
+    "Amir Temur",
+    "Yuliy Sezar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buyuklik yo‘lida mashaqqatlarni yengishda donolikdan foydalaning.Jamiki buyuk narsalar oddiy.Ushbu gap kimga tegishli?",
+   "options": [
+    "Benjamin Franklin",
+    "Mahatma Gandi",
+    "Maykl Dell",
+    "Uinston Cherchill"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oilada ota onalar o‘z farzandlaring haqiqiy inson bo‘lib kamol topishiga alohida e'tibor berishlari lozim.Ushbu gap kimga tegishli?",
+   "options": [
+    "Tohir Malik",
+    "Mirzo Ulug‘bek",
+    "Alisher Navoiy",
+    "Mahatma Gandi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Adolat oxiratda najot, dunyoda saodat boshi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Abu Bakr Xorazmiy",
+    "Abu Tolib",
+    "Manteyisko",
+    "Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatu saltanat uch narsa bilan:mulk xazina lashkar bilan tirikdir.Ushbu gap kimga tegishli?",
+   "options": [
+    "Amir Temur",
+    "Abdulloh Muqni",
+    "Shavkat Mirziyoyev",
+    "Ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar keraksiz narsani sotib olsangiz,tez orada kerakli narsani sotasiz.Ushbu gap kimga tegishli?",
+   "options": [
+    "Mahatma Gandi",
+    "Jaloliddin Rumiy",
+    "Maykl Dell",
+    "Bejamin Franklin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har bir insonga ikkita sovg‘a beriladi: miya va vaqt .Ularni qanday maqsadda ishlatish esa o‘z qo‘lingizda! Ushbu gap kimga tegishli?",
+   "options": [
+    "Robert Kiyosaki",
+    "Tohir Malik",
+    "Ibn Sino",
+    "Teador Ruzvelt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bizning faoliyatimiz eng muhim konistitutsiyaviy qoidaga ijtimoiy adolat tamoyiliga asoslanishi shart. Ushu gap kimga tegishli?",
+   "options": [
+    "Xorazmiy",
+    "Shavkat Mirziyoyev",
+    "Farobiy",
+    "Mantiyesko"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar hokimiyat atrofida adolat hukm surmasa u inqirozga yuz tutadi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Alisher Navoiy",
+    "Abu Bakr Xorazmiy",
+    "Ibn Sino",
+    "Amir Temur"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar oilaning baxtini boylik belgilaganda edi,bironta boy xonadonda oilaviy janjal ko‘tarilmas edi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Abdurauf Fitrat",
+    "Teador Ruzvelt",
+    "Tohir Malik",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "G‘oyalar arzon mahsulotdir.G‘oyalardan ko‘ra ularni ro‘yobga chiqarish qimmatlidir.Ushbu gap kimga tegishli?",
+   "options": [
+    "Mahadma Gandi",
+    "Amir Temur",
+    "Maykl Dell",
+    "Benjamin Franklin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bu dunyoda abadiy qolmoq mumkin emas,biroq yaxshi nom qoldirmoq katta saodatdir? Ushbu gap kimga tegishli?",
+   "options": [
+    "Muhammad Kamol Pilav",
+    "Ibn Sino",
+    "Farobiy",
+    "Alisher Navoiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aqil tarozisida tortib ko‘rilmagan har qanday bilim asossizdir. Ushbu gap kimga tegishli?",
+   "options": [
+    "Kofi Annan",
+    "Farobiy",
+    "Teador Ruzvelt",
+    "Ibn Sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Haqiqat havoga o‘xshaydi.Rangini ko‘rmaysiz.Ovozini eshitmaysiz. Hidini bilmaysiz... Ammo bir lahza havosiz qolsangiz, ɓo‘g‘ilib ketasiz. Ushbu gap kimga tegishli?",
+   "options": [
+    "Yuliy Sezar",
+    "Ibn Sino",
+    "Robert Kiyosaki",
+    "Jaloliddin Rumiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hayotning yagona mazmuni insoniyatga xizmat qilishdir.Ushbu gap kimga tegishli?",
+   "options": [
+    "Tohir Malik",
+    "Lev Tolstoy",
+    "Xavofiy",
+    "Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oltin va kumushi bo‘lmagan odam kambag‘al emas,balki es-- xushi va kasb --hunari bo‘lmagan kishi kambag‘aldir.Ushbu gap kimga tegishli?",
+   "options": [
+    "Alisher Navoiy",
+    "Xavofiy",
+    "Farobiy",
+    "Amir Temur"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yolg‘izlik halokatga olib keladi.Insono‘z shaxsiy talablari jihatidan boshqalardan ajralgan holda yashay olmaydi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Jaloliddin Rumiy",
+    "Lev Tolstoy",
+    "Ibn Sino",
+    "Maykl Dell"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar biz butun dunyoda tinchlik o‘rnatishni istasak, ishni bolalarni tarbiyasidan boshlashimiz kerak. Ushbu gap kimga tegishli?",
+   "options": [
+    "Alisher Navoiy",
+    "Uinston Cherchill",
+    "Mahatma Gandi",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshsiz mamlakat jonsiz tanaga o‘xshaydi.Bejon tananing ahvoli vayronalikka yaqindir.Ushbu gap kimga tegishli?",
+   "options": [
+    "Farobiy",
+    "Islom Karimov",
+    "Ibn Sino",
+    "Amir Temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dunyo har qanday insonning ehtiyojlarini qondirish uchun yetarlicha katta,lekin insonning ochko‘zligini qondirish uchun juda kichik.Ushbu gap kimga tegishli?",
+   "options": [
+    "Mahatma Gandi",
+    "Montiysko",
+    "Alisher Navoiy",
+    "Konfutsiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson tarbiyasining darajasi boshqalarning huquqlarini hurmat qilish bilan belgilanadi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Ibn Sino",
+    "Abu Bakr Xorazmiy",
+    "Muhammad Kamol Pilav",
+    "Alisher Navoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qattiq jazo choralarini qo‘llab,jinoyat uchun o‘zaro javobgarlik tizimi joriy etilganida odamlar o‘zlarida qonun kuchini sinab ko‘rishga jur'at qila olishmaydi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Farobiy",
+    "Setsiron Mark Tulliy",
+    "Shan Yan",
+    "Mantiyisko"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Podshoh o‘zini adolat bilan bezatishlari kerak, xalq bunday podshohga ehtirom ko‘rsatishi zarur.Ushbu gap kimga tegishli?",
+   "options": [
+    "Ibn Sino",
+    "Abdulloh Muqni",
+    "Farobiy",
+    "Abu Bakr Xorazmiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar sud hokimyati ijro hokimyati bilan birlashsa , u holda sud hakami sitamgarga aylanishiga imkoniyat tug‘uladi.Ushbu gap kimga tegishli?",
+   "options": [
+    "Amir Temur",
+    "Manteskiyo",
+    "Setsiron Mark Tulliy",
+    "Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ish haqining tuzilishi (248-modda)",
+   "options": [
+    "A va B",
+    "Asosiy va qo'shimcha",
+    "Bazaviy va o’zgaruchan",
+    "Ishbay va vaqtbay"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "MKning I bo’limi nechta bob va moddadan iborat?",
+   "options": [
+    "2 bob 19 modda",
+    "3 bob 33 modda",
+    "3 bob 23 modda",
+    "6 bob 60 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Respublika darajasida xodimlar va ish beruvchilarning teng sonli vakillaridan ijtimoiy mehnat muassasalari bo'yicha uch tomonlama komissiya tuziladi.",
+   "options": [
+    "53",
+    "50",
+    "52",
+    "51"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "II bo’lim qanday nomlanadi?",
+   "options": [
+    "Ishga joylashtirish",
+    "Umumiy qoidalar",
+    "Yakka tartibdagi mehnatga oid munosabatlar",
+    "Mehnat sohasidagi ijtimoiy sheriklik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ishga qabul qilish chog‘ida talab etiladigan hujjatlar",
+   "options": [
+    "126",
+    "127",
+    "124",
+    "125"
+   ],
+   "answer": 2
+  }
+ ]
+}

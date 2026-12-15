@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · Umumiy · 4-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining nechanchi moddasida Vazirlar Mahkamasining tarkibi va shakllantirilishi ko‘rsatilgan?",
+   "options": [
+    "1-moddasi",
+    "2-moddasi",
+    "3-moddasi",
+    "4-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar Mahkamasi kimlarning qaror, farmon, farmoyishlarini va boshqa qonun hujatlarning ijrosini ta’minlaydi?",
+   "options": [
+    "O‘zbekiston Respublikasi Qonunlari",
+    "Oliy Majlis qarorlari",
+    "Prezident qarorlari, farmonlari va farmoyishlari",
+    "BARCHA JAVOBLAR TO'G'RI"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar Mahkamasining tarkibi kimlardan tashkil etilgan?",
+   "options": [
+    "Bosh vazir",
+    "Vazirlar va o’rinbosarlari",
+    "Bosh vazir kotibiyati",
+    "Barcha javobalar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi hukumati va ijroiya organi qaysi?",
+   "options": [
+    "Oliy Majlis",
+    "Vazirlar Mahkasi",
+    "Prezident",
+    "Mahalliy hokimiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasining tarkibidagi (yangi) vazirliklar qaysi?",
+   "options": [
+    "Tashqi ishlar vazirligi",
+    "Ichki ishlar vazirligi",
+    "Sog‘liqni saqlash vazirligi",
+    "Kambag‘allikni qisqartirish va bandlik vazirligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nima maqsadda Oliy Majlisda O‘zbekiston Respublikasi Vazirlar Mahkamasi Vakili lavozimi ta’sis etilgan?",
+   "options": [
+    "xalqaro aloqalarni mustahkamlash",
+    "davlat siyosatining amalga oshirilishi",
+    "qonun loyihalarini tayyorlashda yaqin hamkorlik",
+    "iqtisodiy rivojlanishni ta’minlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning nechinchi moddasida Bosh vazir vakolatlari ko‘rsatilgan?",
+   "options": [
+    "117-moddasi",
+    "119-moddasi",
+    "115-moddasi",
+    "114-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar Mahkamasi o‘z faoliyatida respublikada istiqomat qiluvchi barcha millatlar va xalqlarning manfaatlaridan kelib chiqqan holda qaysi prinsiplarga tayanib faoliyat yuritmaydi?",
+   "options": [
+    "Qonuniylik",
+    "Ochiqlik",
+    "Demokratiya",
+    "Kollegiyallik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasining vakolatlari qaysilari xato?",
+   "options": [
+    "Oliy Majlis farmonlari ijrosini ta’minlash",
+    "Ijtimoiy-iqtisodiy rivojlantirish",
+    "Ijro etuvchi hokimiyat organlarining faoliyatini nazorat qilish",
+    "Kambag‘allikni qisqartirish va ijtimoiy himoya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy norma qanday belgilarga ega?",
+   "options": [
+    "Davlat tomonidan belgilangan va bajarilishi majburiy",
+    "Ixtiyoriy qoida",
+    "Shaxsiy fikrlar yig'indisidan iborat",
+    "Tavsiyaviy xarakterga ega"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasiga o'zgartirish kiritish tartibi kim tomonidan belgilanadi?",
+   "options": [
+    "Prezident farmoni bilan",
+    "Vazirlar Mahkamasi",
+    "Konstitutsiyaviy sud",
+    "Oliy Majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud hokimiyati qanday mustaqillik prinsiplari asosida faoliyat yuritadi?",
+   "options": [
+    "Qonuniylik, mustaqillik, ochiqlik va oshkoralik",
+    "Faqat xalq vakillarining nazorati ostida",
+    "Parlament nazorati ostida",
+    "Prezident farmonlari asosida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyatning subyekti kim bo'lishi mumkin?",
+   "options": [
+    "16 yoshga to'lgan va aqliy holati",
+    "Faqat voyaga yetgan shaxslar",
+    "Har qanday shaxs",
+    "Har qanday shaxs, hatto huquqiy shaxslar ham"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat hokimiyati qanday tamoyil asosida tashkil etiladi?",
+   "options": [
+    "Uch hokimiyat bo'linishi prinsipi",
+    "Bir kishining mutlaq boshqaruvi",
+    "Faqat prezident qarorlari asosida",
+    "Diniy qarashlar asosida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsning daxlsizligi huquqi nimani anglatadi?",
+   "options": [
+    "Hech kim qonun bilan javobgarlikka tortilmaydi",
+    "Shaxs o'z xohishiga ko'ra qonunni tanlashi mumkin",
+    "Hech kim qiynoqqa solinmasligi, g'ayriqonuniy ushlab turilmasligi kerak",
+    "Faqat davlat mansabdorlari daxlsizlik huquqiga ega"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Normativ-huquqiy hujjatlarning yuridik kuchi bo'yicha to'g'ri ketma-ketlikni tanlang:",
+   "options": [
+    "Farmon → Konstitutsiya → Qonun → Qaror",
+    "Qaror → Qonun → Konstitutsiya → Farmon",
+    "Qonun → Konstitutsiya → Farmon → Qaror",
+    "Konstitutsiya Qonun → Farmon → Qaror"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud tomonidan oqlangan shaxs qanday huquqqa ega?",
+   "options": [
+    "Sud jarayoniga qayta jalb etilishga",
+    "Sud hukmi ustidan shikoyat qilishga majbur",
+    "Qayta sudlanish huquqiga",
+    "O'z sha'ni va obro'sini tiklashga hamda yetkazilgan zararni qoplatishga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mehnat shartnomasini bekor qilish uchun asos bo'ladigan holat qaysi?",
+   "options": [
+    "Xodimning kasallikka chalinishi",
+    "Ishchilarning norozilik bildirishi",
+    "Ish beruvchining shaxsiy istagi",
+    "Xodimning mehnat majburiyatlarini bajarmasligi yoki intizom buzishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar fuqaroga noqonuniy tarzda zarar yetkazilgan bo'lsa, u qanday huquqqa ega?",
+   "options": [
+    "Jinoyat sodir etgan shaxs bilan kelishib olishga",
+    "Faqat politsiyaga murojaat qilishga",
+    "Qonunbuzarlikni e'tiborsiz qoldirishga",
+    "Sudga murojaat qilish huquqiga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi hujjat O'zbekiston Respublikasining oliy huquqiy kuchga ega asosiy qonuni hisoblanadi?",
+   "options": [
+    "Oliy Majlis qarori",
+    "Konstitutsiya",
+    "Vazirlar Mahkamasining nizomi",
+    "Prezident farmoni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti qanday tartibda saylanadi?",
+   "options": [
+    "Hukumat tomonidan saylanadi",
+    "Xalq tomonidan umumiy, teng va to'g'ridan-to'g'ri ovoz berish yo'li bilan",
+    "Parlament tomonidan tayinlanadi",
+    "Sud tomonidan tasdiqlanadi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti vakolatlari qanday tugatilishi mumkin?",
+   "options": [
+    "Faqat vafot etganda",
+    "Parlament qarori bilan istalgan vaqtda",
+    "O'zi iste'fo berganda yoki impichment e'lon qilinganda",
+    "Hukumat tomonidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaga muvofiq, O'zbekiston Respublikasining davlat hokimiyati nechta tarmoqdan iborat?",
+   "options": [
+    "Besh",
+    "Ikki",
+    "Uch",
+    "To'rt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, Prezident saylovida g'alaba qozonish uchun nomzod necha foiz ovoz olishi kerak?",
+   "options": [
+    "30%",
+    "75%",
+    "66%",
+    "50%"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasida favqulodda holat e'lon qilish vakolati kimga tegishli?",
+   "options": [
+    "Bosh prokuror",
+    "Oliy Majlis",
+    "Prezident",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasida qonun qabul qilinishi uchun parlamentning qaysi palatasi uni tasdiqlashi shart?",
+   "options": [
+    "Faqat Oliy Majlis Qonunchilik palatasi",
+    "Faqat Senat",
+    "Avval Qonunchilik palatasi, keyin Senat",
+    "Faqat Konstitutsiyaviy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, sud hokimiyatining mustaqilligi qanday ta'minlanadi?",
+   "options": [
+    "Sudyalar tayinlanishi va o'rnidan olinishi belgilangan tartibda amalga oshirilishi bilan",
+    "Prezident nazorati bilan",
+    "Hech qanday yo'l bilan",
+    "Sudlar hukumatga bo'ysunishi bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi qonunlariga ko'ra, qanday hollarda shaxs fuqaroliksiz qoldirilishi mumkin?",
+   "options": [
+    "Sud qarori bilan maxsus asoslarda",
+    "Prezident xohishiga ko'ra",
+    "Fuqarolik o'z-o'zidan bekor bo'ladi",
+    "Uch yil davomida O'zbekistonda yashamasa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qachon qonun ortga qaytib kuchga ega bo'ladi?",
+   "options": [
+    "Agar u shaxsga yengillik bersa",
+    "Hech qachon",
+    "Faqat sud qarori bilan",
+    "Har doim"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 13-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nikoh shartnoma shartlari O‘zbekiston Respublikasi Oila kodeksining qaysi moddasi talablariga zid bo‘lgan taqdirda, sud er-xotindan birining talabi bo‘yicha nikoh shartnomasini to‘liq yoki qisman haqiqiy emas, deb e’tirof qilishi mumkin.",
+   "options": [
+    "31",
+    "15",
+    "5",
+    "73"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oilaviy huquqiy munosabatlarda qanday elementlar mavjud? 1 subyekt 2 obyekt 3 subyektiv huquq 4 obyektiv huquq 5 majburiyatlar 6 huquqlar",
+   "options": [
+    "1 3 5",
+    "2 4 6",
+    "1 3 6",
+    "2 4 5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh kontrakti institutining shakllanishi XVIII asr ning oxiri–XIX asr ning boshlarida qaysi davlatlarda boshlangan 1 Fransiya 2 Angliya 3 Germaniya 4 Avstriya 5 Venetsiya 6 Florensiya",
+   "options": [
+    "2 4 6",
+    "1 2 3 4",
+    "1 2 4 5",
+    "1 3 5 6",
+    "2 3 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oila to‘g‘risidagi qonun hujjatlari nikoh tuzish, nikohning tugatilishi (tugashi) va uni haqiqiy emas deb …fuqarolik holati dalolatnomalarini qayd etish tartibini belgilaydi.O‘zbekiston Respublikasining Oila kodeksi nechanchi moddasi",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "31"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh asosida necha xil munosabat kelib chiqadi",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ombudsman instuti birinchi marta nechanchi yil Shvetsiyada tashkil etilgan",
+   "options": [
+    "1890-yil",
+    "1905-yil",
+    "1991-yil",
+    "1809-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar qonunda belgilangan tartibda harbiy yoki muqobil xizmatni o‘tashga majburdirlar. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "64",
+    "42",
+    "58",
+    "62"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsman so‘zining manosi",
+   "options": [
+    "Ergashtiruvchi",
+    "Boshqaruvchi",
+    "Manfatchi",
+    "Vositachi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Burchingni ado etishga harakat qil shunda darxol o‘zingning kimligingni bilib olasan. Ushbu fikr muallifi kim",
+   "options": [
+    "Gyote",
+    "Amir Temur",
+    "Lev Tolstoy",
+    "Konfutsiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquq va erkinliklarini taminlash davlatning oliy maqsadidir. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "54",
+    "33",
+    "76",
+    "45"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... Deganda belgilangan, O‘zbekiston Respublikasining Davlat budjetiga yoki davlat maqsadi jamg‘armasiga to‘lanadigan majburiy beg‘araz to‘lov hisoblanadi",
+   "options": [
+    "Soliq",
+    "Patent",
+    "Penya",
+    "Yig‘im"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "..... Sudlarning shaxslarning buzilgan huquq va erkinliklari tiklashga qaratilgan protsessual qonunlarda belgilangan tartibda amalga oshiradigan faoliyatdir",
+   "options": [
+    "Sud orqali himoya qilish",
+    "Ommaviy ’harakatlar",
+    "Huquqiy tizimlar",
+    "Sud qonuni va ijro organlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "... Deganda byudjet tizimiga qonun hujatlarida belgilangan majburiy to‘lov tushiniladi",
+   "options": [
+    "Obligatsiya",
+    "Paritet",
+    "Yig‘im",
+    "Penya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kim buzilgan huquq va erkinliklarini tiklash uchun uning ishi qonunda belgilangan muddatlarda vakolatli, mustaqil hamda xolis sud tomonidan ko‘rib chiqilishi huquqi kafolatlanadi. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "46",
+    "54",
+    "55",
+    "52"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muddatli harbiy xizmat kalendar xisobida necha oy etib belgilanadi",
+   "options": [
+    "Cheksiz",
+    "2 yil",
+    "12 oy",
+    "6 oy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiaton hududidagi to‘rt qadimiy shahar qaysi",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Samarqand va Buxoro",
+    "Xiva",
+    "Shahrisabz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekistonda inson huquqlari bo‘yicha milliy institutlar tizimi tarkibiga qaysilar kiradi",
+   "options": [
+    "Biznes ombudsmani",
+    "Bolalar ombudsmani",
+    "Inson huquqlari bo‘yicha vakili ( ombudsman)",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqorolar o‘zbekiston xalqining tarixiy manaviy, madaniy ilmiy va tabiiy merosini asrab avaylashi shart. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "57",
+    "61",
+    "52",
+    "60"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT tizimidagi inson hquqlarini himoya qiluvchi xalqaro organlar qaysilar",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Bola huquqlari bo‘yicha qo‘mita",
+    "Inson huquqlari bo‘yicha kengash",
+    "Inson huquqlari bo‘yicha qo‘mita"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Barcha fuqarolar konstutsiyada belgilab qo‘yilgan burchlarni bajaradilar. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "42",
+    "89",
+    "59",
+    "55"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Madaniy meros obyektlari qaysilar",
+   "options": [
+    "Baddiy urf odatlar",
+    "Moddiy va nomoddiy madaniy meros obyektlari",
+    "Tarixiy obyektlar",
+    "Ilmiy obyektlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat inson huquqlari bo‘yicha milliy instutslar faoliyatini tashkil etish uchun shart sharoitlar yaratadi. Konstutsiyaning nechinchi moddasi",
+   "options": [
+    "54",
+    "43",
+    "65",
+    "56"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "........ Shaxs huquq va erkinliklarini amalga oshirishni taminlashga qaratilgan huquqiy vositalar yuridik usullar va shart sharoitlar majmuyidir",
+   "options": [
+    "Inson huquq va erkinliklari fafolatlari",
+    "Insoning shani",
+    "Huquqiy bilim asoslari",
+    "Talim tarbiya yuriqlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar kimda kim barcha qonunlarni o‘rganishni xohlasa, uning qonunlarini buzishga vaqti bo‘lmaydi. Ushbu fikr muallifi kim",
+   "options": [
+    "Gyote",
+    "Abdulla Avloniy",
+    "Alisher Navoiy",
+    "Konfutsiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson huquqlarini kimlar himoya qiladi",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Prezident, sud",
+    "Ombudsman, advakatura, kasaba uyishmalari",
+    "Prakuratura, adliya organlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hozirda mamlakatimizda (a)... nodavlat notijorat tashkilotlari, (b)... mahallalar faoliyat yuritadi",
+   "options": [
+    "(a) 10 000 (b) 9000",
+    "(a) 9 800 (b) 10 000",
+    "(a) 9000 (b) 1000",
+    "(a) 9 487 (b) 1000"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston fuqaroligiga doir tamoyillar neshta",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "... - bu faqatgina bir davlatning fuqaroligiga ega bo‘lish hisoblanib, bugungi kunda ko‘plab davlatlar aynan yagona fuqarolik tamoyiliga amal qiladilar.",
+   "options": [
+    "Ikki fuqarolik",
+    "Ko'p fuqarolik",
+    "Tjy",
+    "Yagona fuqarolik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Uch fuqarolikka qaysi davlatlarda ruxsat beriladi",
+   "options": [
+    "Norvegiya Isroil",
+    "AQSh Fransiya",
+    "Malta va Karib dengizi",
+    "Ispaniya Portugaliya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hech kim hech qachon unutmasligi kerak: qanchalik qiyin bo‘lmasin, qancha mablag‘ va imkoniyat talab etilmasin, O‘zbekistonning bironta fuqarosi o‘z holiga tashlab qo‘yilmaydi",
+   "options": [
+    "Islom Karimov",
+    "O.T.Husanov",
+    "Behbudiy",
+    "Shavkat Mirziyoyev"
+   ],
+   "answer": 3
+  }
+ ]
+}

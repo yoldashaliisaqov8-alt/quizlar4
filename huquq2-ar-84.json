@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 84-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Taraflar o‘rtasidagi kelishmovchiliklarni sudsiz bartaraf etuvchi kelishturuvchi xolis vositachi",
+   "options": [
+    "SUDYA",
+    "HAKAM",
+    "RAIS",
+    "DO‘ST"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shikoyat qilish, norozilik bildirish-",
+   "options": [
+    "KASSATSIYA",
+    "Amnistiya",
+    "APELATSIYA",
+    "DAVO"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat ishi uchun ahamiyatga molik narsa va hujjatlarning kimda va qayerda ekanligi ma’lum bo’lib ularni qidirishning hojati bo‘lmasa (a)... (b)...(c)... ularni olib qo‘yishga haqlidir.",
+   "options": [
+    "(a) tergovchi (b) prokuror (c)sud",
+    "(a) surishtiruvchi (b) tergovchi (c)sud",
+    "(a)iiv xodimlari (b)prokuror (c)sud",
+    "(a) surishtiruvchi (b) tergovchi (c)prokuror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror hodisani idrok qilish muayyan harakatlarni bajarish biror hodisaning yuz berish va izlarning qolish yo’sinlarini aniqlash uchun o‘tkaziladi.",
+   "options": [
+    "Surishtiruv",
+    "Eksperiment",
+    "So’roq",
+    "Tergov"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyaning murdani eksgumatsiya qilish to‘g‘risidagi yoki murdani eksgumatsiya qilishni rad etish haqidagi ajrimi ustidan u chiqarilgan kundan e’tiboran qancha vaqt ichida apellyatsiya tartibida shikoyat berishi protest bildirishi mumkin?",
+   "options": [
+    "72",
+    "48",
+    "36",
+    "24"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Guvoh va jabrlanuvchi tariqasida so'roq qilinishi mumkin bo'lmagan shaxslar",
+   "options": [
+    "Sudya",
+    "Himoyachi",
+    "Xalq maslahatchisi",
+    "Barchasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gumon qilinuvchini va ayblanuvchini so'roq qilish tartibi nechanchi moddada keltirilgan?",
+   "options": [
+    "111",
+    "110",
+    "109",
+    "108"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Telefonlar va boshqa telekommunikatsiya qurilmalari orqali olib boriladigan so’zlashuvlarni eshitib turish ular orqali uzatilgan axborotni olish tartibi",
+   "options": [
+    "168",
+    "171",
+    "169",
+    "170"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ekspertiza tayinlash va o‘tkazishning shartligi",
+   "options": [
+    "Giyohvandlik vositalari ularning analoglari yoki psixotrop moddalar va ularning mavjudligini",
+    "Barchasi",
+    "O’limning sababini yetkazilgan tan jarohatlarining xususiyati va og’irlik darajasini",
+    "Pul belgilari qimmatli qog‘ozlar va boshqa hujjatlar qalbakilashtirilganini aniqlash zarur bo’lganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ish uchun ahamiyatga molik holatlarni turli ilm sohalaridan foydalangan holda bir necha ekspert tekshiruvini o‘tkazish yo‘li bilangina aniqlash mumkin bo’lgan hollarda tayinlanadi.",
+   "options": [
+    "Ekspertiza",
+    "Kompleks ekspertiza",
+    "Komissiyaviy ekspertiza",
+    "Eksperiment"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Murda eksgumatsiya qilinganidan so‘ng ko’zdan kechirish tanib olish yoki ekspert tekshiruvi uchun namunalar olish amalga oshirilgan bo’lsa mazkur tergov harakatlari tog’risida .... tuziladi.",
+   "options": [
+    "Sud ekspertiza xulosasi",
+    "Tjy",
+    "Mutaxassis xulosasi",
+    "Bayonnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XVIII bob qanday nomlanadi",
+   "options": [
+    "Murdani eksgumatsiya qilish",
+    "Guvohlantirish",
+    "Ko’zdan kechirish",
+    "Eksperiment"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diplomatiya vakolatxonalarining binolarida va diplomatiya vakollaridan olib qo’yish yoki ularda tintuv o’tkazish",
+   "options": [
+    "155",
+    "158",
+    "159",
+    "156"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "122 modda nima haqida",
+   "options": [
+    "Yuzlashtirish uchun asoslar",
+    "Tjy",
+    "Yuzlashtirish chog‘ida ilgari ko'rsatuvlarni o'qib eshittirish",
+    "Yuzlashtirish o’tkazishning tartibi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tergov olib borilayotgan joyda yoki sudda bo'lgan guvoh yoki jabrlanuvchi ko'rsatuv berishga xohish bildirsa ular qoida tariqasida o'sha kunning o'zida yoki keyingi kundan kechiktirmay so'roq qilinishi kerak.",
+   "options": [
+    "121",
+    "120",
+    "118",
+    "119"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "158 modda",
+   "options": [
+    "Olib qo’yish yoki tintuv o’tkazish to‘g‘risidagi qaror yoki ajrim",
+    "Olib qo’yish uchun asoslar",
+    "Olib qo’yish yoki tintuv o’tkazish tartibi",
+    "Tintuv o’tkazish uchun asoslar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Guvohlantiriladigan shaxslar",
+   "options": [
+    "Sudlanuvchi va jabrlanuvchi",
+    "Ayblanuvchi",
+    "Barchasi",
+    "Gumon qilinuvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aybini bo‘yniga olish to'g'risidagi arzga JPKning nechanchi moddasida ta’rif berilgan?",
+   "options": [
+    "114",
+    "117",
+    "113",
+    "116"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "141 modda nima haqida",
+   "options": [
+    "Ko’zdan kechirish bayonnomasi",
+    "Narsa va hujjatlarni ko'zdan kechirish",
+    "Murdani ko‘zdan kechirish",
+    "Tevarak atrof va binolarni ko’zdan kechirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ko‘chmas obyektni tanib olish uchun ko‘rsatish tartibi",
+   "options": [
+    "128",
+    "127",
+    "129",
+    "126"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Eksperiment bayonnomasi",
+   "options": [
+    "156",
+    "155",
+    "154",
+    "157"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aybini bo‘yniga olish to'g'risidagi arz kimlar tomonidan baholanadi?",
+   "options": [
+    "Barchasi",
+    "Surishtiruvchi",
+    "Prokuror va sud",
+    "Tergovchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Surishtiruvchi yoki tergovchi murdaning tashqi ko’rinishini u topilgan joyda xolislar va sud-tibbiyot sohasidagi mutaxassis shifokor ishtirokida ko’zdan kechiradi.",
+   "options": [
+    "138",
+    "140",
+    "141",
+    "139"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Guvohlantirish bayonnomasi nechanchi modda",
+   "options": [
+    "148",
+    "147",
+    "149",
+    "150"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ko’rsatuvlarni hodisa sodir bo'lgan joyda tekshirish uchun asoslar",
+   "options": [
+    "134",
+    "135",
+    "133",
+    "132"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "12¹ bob qanday nomlanadi?",
+   "options": [
+    "Tanib olish uchun ko‘rsatish",
+    "Ko’rsatuvlarni oldindan mustahkamlab qo’yish",
+    "Yuzlashtirish",
+    "Guvoh va jabrlanuvchini so’roq qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ko’rsatuvlarni oldindan mustahkamlab qo’yish uchun asoslar",
+   "options": [
+    "121²",
+    "121",
+    "121¹",
+    "121³"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zni qo‘ying ... barcha qonunosti va huquqni qo‘llash hujjatlari qonunga muvofiq bo‘lishi va unga zid bo‘lmasligi nazarda tutiladi.",
+   "options": [
+    "legitimlik",
+    "huquq ustuvorligi",
+    "qonun ustuvorligi",
+    "huquq normalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakat taraqqiyoti va aholi farovonligining muhim kafolatlaridan biri TO‘G‘RI ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "hokimiyat vakolatlarining taqsimlanganligi",
+    "jamiyatda huquq ustuvorligining ta’minlangani",
+    "fuqarlik jamiyati institutlarining shakllanganligi",
+    "sud organlarining mustaqilligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zni qo‘ying ... barcha normativ-huquqiy va davlat hokimiyatining barcha faoliyati inson huquqlari, uning qadr-qimmati va erkinliklarini himoya qilishga qaratilgan bo‘lishi lozim.",
+   "options": [
+    "huquqiy savodxonlik",
+    "huquqiy madaniyat",
+    "qonun ustuvorligi",
+    "huquq ustuvorligi"
+   ],
+   "answer": 3
+  }
+ ]
+}

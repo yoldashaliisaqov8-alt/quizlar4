@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 63-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Konfederatsiya so‘zining ma‘nosi",
+   "options": [
+    "Uyushma",
+    "T.j.y",
+    "Ittifoq",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konfederatsiya qaysi tildan olingan",
+   "options": [
+    "Yunoncha",
+    "Lotincha",
+    "Arabcha",
+    "Fransuzcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hozirda qancha federativ davlat mavjud",
+   "options": [
+    "19",
+    "20",
+    "15",
+    "25"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Testimiz ma‘qul kelyaptimi",
+   "options": [
+    "Ha",
+    "Yo‘q",
+    "Yaxshi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston tuzilish shakliga ko‘ra",
+   "options": [
+    "Federativ",
+    "Unitar",
+    "Konfederativ",
+    "Respublika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat tuzilishiga ko‘ra nechi turga bo‘linadi",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxs uchun muhim bo‘lgan qadriyatlar orasiga kirmaydigani qaysi?",
+   "options": [
+    "Uyi-oilasi",
+    "Mamlakat-vatani",
+    "O‘quv dargohi-sinfdoshlari",
+    "Barchasi shaxs qadriyatlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida 7 yoshdan - 16 yoshgacha bo‘lgan bolalar vazifalari korsatilgan?",
+   "options": [
+    "4-bosqich",
+    "2-bosqich",
+    "1-bosqich",
+    "3-bosqich"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vatan tushunchasining qanday ma’no turida – “bir xalq vakillari jamoasi yashab turgan, ularning ajdodlari azaldan istiqomat qilgan hudud” nazarda tutiladi?",
+   "options": [
+    "Keng",
+    "Birxil",
+    "Tor",
+    "To’g’ri javob yo’q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunchilikda mustahkamlangan, tuzilishi va vazifasiga ega bo‘lgan davlat tashkiloti qaysi?",
+   "options": [
+    "Qurolli Kuchlar",
+    "Adliya organlari",
+    "Milliy gvardiya",
+    "Vazirlar Kahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Qurolli Kuchlari tarkibiga qaysilar kiradi?",
+   "options": [
+    "Adliya vazirligi, Mudofaa vazirligi, Ichki ishlar vazirligi",
+    "Ozbekiston Respublikasi Mudofaa vazirligi, Ichki ishlar vazirligi Favqulodda vaziyatlar vazirligi",
+    "Davlat xavfsizlik xizmati, qo‘shin, harbiy tuzilmalar, milliy gvardiya",
+    "B va C javobla to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi tanlovlarda qatnashib vatanparvarlik ruhini oshirish, fidoiy, botir va hushyor bo‘lish mumkin?",
+   "options": [
+    "Umid nihollari",
+    "Universiada",
+    "Barkamol avlod",
+    "Yosh kitobxon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida “O’zbekiston Respublikasini himoya qilish - O‘zbekiston Respublikasi har bir fuqarosining burchi” ekanligi aytib o‘tilgan?",
+   "options": [
+    "49-moddasida",
+    "53-moddasida",
+    "50-moddasida",
+    "52-moddasida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Qurolli Kuchlari nima maqsadda tashkil etilib ushlab turiladi?",
+   "options": [
+    "Urushlar va qurolli mojarolarning oldini olish, zarur bo’lganda qaytarish",
+    "Davlat suvereniteti, hududiy yaxlitligini, aholining tinch hayoti va xavfsizligini himoya qilish",
+    "Odil Sudlovni amalga oshirish va fuqarolarning huquq va erkinliklarini ta’minlash",
+    "A va B javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qurolli kuchlarning qomondonlarini vazifasiga tayinlaydigan va vazifasidan ozod qiladigan shaxs kim?",
+   "options": [
+    "Bosh Vazir",
+    "Bosh Prokuror",
+    "Mudofaa vaziri",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasiga binoan O‘zbekiston Respublikasi Prezidenti lavozimiga nomzod bo’lgan shaxsga qo‘yiladigan talablar qatoriga kirmaydigani qaysi?",
+   "options": [
+    "Davlat tilini yaxshi bilishi",
+    "35 yoshdan kichik bo‘lmasligi",
+    "Saylovgacha kamida 10 yil O‘zbekiston hududida muhim yashashi",
+    "Oliy Majlis Senati Raisi bo‘lishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti Konstitutsiya va qonunlarga asoslanib hamda ularni ijro etish yuzasidan respublikaning butun hududida majburiy kuchga ega bo‘lgan hujjatlari qatoriga kirmaydigani qaysi?",
+   "options": [
+    "Farmonlar",
+    "Qarorlar",
+    "Farmoyishlar",
+    "Kodekslar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti nechi yil muddatga saylanadi?",
+   "options": [
+    "10 yil",
+    "5 yil",
+    "7 yil",
+    "4 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasida davlat boshlig‘i kim hisoblanadi?",
+   "options": [
+    "Parlament",
+    "Bosh Vazir",
+    "Senat Raisi",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi birida O‘zbekiston Respublikasi Prezidenti vakolati xato ko‘rsatilgan?",
+   "options": [
+    "Respublika nomidan mamlakat ichkarisida va xalqaro miqyosda muzokaralar olib borish",
+    "Bosh prokuror va uning o‘rinbosarlarini lavozimiga qoladi va lavozimidan ozod qiladi",
+    "Bosh Vazir nomzodini Konstitutsiyaviy Sudga tasdiqlash uchun taqdim qiladi",
+    "Fuqarolar huquq va erkinligini ta’minlash, qonunchilikning kafilligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qudratimizga shak-shubhangiz bo‘lsa, biz qurgan binolarga boqing\" Yuqoridagi so‘zlar kimga tegishli?",
+   "options": [
+    "Alisher Navoiy",
+    "Jaloliddin Manguberdi",
+    "Muhammad Rahimxon",
+    "Amir Temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat o‘z faoliyatini inson va jamiyat farovonligini ko‘zlab qanday prinsiplar asosida amalga oshirishi lozim?",
+   "options": [
+    "Ijtimoiy adolat va qonuniylik",
+    "Siyosiy va diplomatik prinsip",
+    "Xalqaro huquq prinsiplari",
+    "Davlat tartiboti va Xalqaro prinsip"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy majlisning yuqori palatasi qanday nomlanadi?",
+   "options": [
+    "Prokuratura",
+    "Senat",
+    "Sud",
+    "Qonunchilik palatasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlisining quyi palatasi qanday nomlanadi?",
+   "options": [
+    "Senat",
+    "Vazirlik",
+    "Qonunchilik palatasi",
+    "Hokimlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qayerda davlat hokimiyati oliy organlarining tuzilishi, hokimiyatlar bo‘linishi prinsipi asoslab berilgan?",
+   "options": [
+    "Mustaqillik Deklaratsiyasida",
+    "Konstitutsiyada",
+    "Oliy Majlis vakolatlarida",
+    "Kodekslarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning yana biri demokratik jihati nimada o‘z aksini topgan?",
+   "options": [
+    "Xalq muhokamasiga qo‘yilishi",
+    "Umumiy ovozga qo‘yilishi",
+    "Referendumga qo‘yilishi",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasining Konstitutsiyasi qachon tasdiqlangan?",
+   "options": [
+    "1992-yil 8-dekabr",
+    "1991-yil 16-dekabr",
+    "1992-yil 2-iyulda",
+    "1995-yil 18-noyabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekiston Respublikasi Konstitutsiyasi inson huquqlari va erkinliklariga oid bo’lgan qaysi xalqaro hujjat tamoyillariga ham mos tushadi?",
+   "options": [
+    "Jahon yadroviy urushlarga qarshi tashkiloti",
+    "Shimoliy Atlantika shartnomasi",
+    "Inson huquqlari umumjahon deklaratsiyasi",
+    "Inson huquqlari bo‘yicha konvensiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy davlatning eng muhim belgilaridan biri nima?",
+   "options": [
+    "Xorijiy valyutaga bo‘lish",
+    "Xalqaro maydonda yetakchi mavqega ega bo‘lish",
+    "Milliy valyutaga ega bo‘lish",
+    "Hokimiyat vakolatlarini taqsimlash prinsipi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamiyatda odamlarning biologik qonunlari emas, balki qanday qonunlari ustuvor hisoblanadi?",
+   "options": [
+    "Siyosiy",
+    "Ijtimoiy",
+    "Tabiy",
+    "Shartli"
+   ],
+   "answer": 1
+  }
+ ]
+}

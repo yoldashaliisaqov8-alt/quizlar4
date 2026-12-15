@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 35-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan ... davlat Konstitutsiyaning 1-moddasi.",
+   "options": [
+    "Demokratik, harbiy, siyosiy va ijtimoiy",
+    "Suveren, siyosiy, harbiy, ijtimoiy va dunyoviy",
+    "Demokratik, ijtimoiy, siyosiy va iqtisodiy",
+    "Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning ... prinsipiga asoslanadi Konstitutsiyaning 11-moddasi.",
+   "options": [
+    "Qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi",
+    "Qonuniylik va yakkaboshchilik",
+    "Kollegiallik va yakkaboshchilik",
+    "Sud, prokuratura, ichki ishlar organlari va vazirliklarga bo‘linishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat ... irodasini ifoda etib, uning manfaatlariga xizmat qiladi Konstitutsiyaning 2-moddasi.",
+   "options": [
+    "Elat",
+    "Fuqarolar",
+    "Xalq",
+    "Millat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... davlat hokimiyatining birdan-bir manbaidir Konstitutsiyaning 7-moddasi.",
+   "options": [
+    "Mansabdor shaxslar",
+    "Fuqarolar",
+    "Xalq",
+    "Millat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hech qaysi mafkura ... sifatida o‘rnatilishi mumkin emas Konstitutsiyaning 12-moddasi.",
+   "options": [
+    "Davlat mafkurasi",
+    "Shaxs mafkurasi",
+    "To‘g'ri javob yo‘q",
+    "Ishlbilarmonlar mafkurasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Biror voqeaning sababi va aybdorini aniqlashga qaratilgan faoliyat?",
+   "options": [
+    "Vasiyatnoma",
+    "Tergov",
+    "Ta’magirlik",
+    "Xususiy ajrim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining davlat tili ... tilidir Konstitutsiyaning 4-moddasi.",
+   "options": [
+    "O‘zbek va rus",
+    "O‘zbek",
+    "O‘zbek, rus va boshqa xorijiy",
+    "O‘zbek va boshqa xorijiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2023-yil 1-maydan e'tiboran amalga kiritilgan Yangi tahrirdagi Konstitutsiyaning tarkibiy tuzilishi qaysi javobda to‘g'ri ko‘rsatilgan?",
+   "options": [
+    "Muqaddima, 6 bo‘lim, 26 bob va 155 modda",
+    "6 bo‘lim, 27 bob va 155 modda",
+    "Muqaddima, 6 bo‘lim, 27 bob va 128 modda",
+    "Muqaddima, 6 bo‘lim, 27 bob va 155 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat ramzlari ... himoyasidadir Konstitutsiyaning 5-moddasi.",
+   "options": [
+    "Fuqarolar",
+    "Davlat",
+    "Mansabdor shaxslar",
+    "Xalq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasi mamlakatning butun hududida ... ega, ... amal qiladi, ... tashkil etadi Konstitutsiyaning 15-moddasi.",
+   "options": [
+    "Oliy yuridik kuchga/to‘g'ridan-to‘g'ri/qonunosti hujjatlari normalarini",
+    "Oliy yuridik kuchga/to‘g'ridan-to‘g'ri/yagona huquqiy makonning asosini",
+    "Yuridik kuchga/to‘g'ridan-to‘g'ri/qonunosti hujjatlar normalarini",
+    "Yuridik kuchga/bilvosita/yagona huquqiy makonning asosini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining poytaxti — ... Konstitutsiyaning 6-moddasi.",
+   "options": [
+    "Termiz shahri",
+    "Toshkent shahri",
+    "Namangan shahri",
+    "Buxoro shahri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasida ... ustunligi so‘zsiz tan olinadi Konstitutsiyaning 15-moddasi.",
+   "options": [
+    "O‘zbekiston Respublikasi Konstitutsiyasi va qonunlarining",
+    "O‘zbekiston Respublikasi Konstitutsiyasining",
+    "Ijro hokimiyati organlarining rahbarlari ko‘rsatmalarining",
+    "Mansabdor shaxslarning buyruqlarining"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Farmoyish nima?",
+   "options": [
+    "Bitim ko’p tomonlama xalqaro shartnoma turlaridan biri",
+    "Davlat boshlig‘i tomonidan chiqariladigan hujjat",
+    "Davlatni boshqarish hujjatlari turlaridan biri",
+    "Shikoyat qilish, norozilik bildirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Majburiyatni o’z vaqtida bajarmaganligi uchun beriladigan sanksiya, to’lanadigan summa?",
+   "options": [
+    "Penya",
+    "Sanksiya",
+    "Qonun",
+    "Patent"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan ekologik javobarlikning mazmun va mohiyatiga ko'ra ko'rinishiga kirmaydiganinini belgilang.",
+   "options": [
+    "Ekologik-siyosiy javobgarlik",
+    "Ekologik-iqtisodiy javobgarlik",
+    "Ekologik-ijtimoiy odiy javobgarlik",
+    "Ekologik-huquqiy javobgarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi mulohazalardan to'g'risini aniqlang",
+   "options": [
+    "Avval huquq, keyin davlat paydo bo'ladi",
+    "Huquq va davlat turli xil paytda paydo bo'ladi",
+    "Avval davlat, keyin huquq paydo bo'ladi",
+    "Huquq va davlat bir paytda paydo bo'ladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat o'z faoliyatini inson va jamiyat farovonligini ko'zlab, va prinsiplari asosida amalga oshiradi. Bo'sh joyni to'ldiring",
+   "options": [
+    "Ijtimoiy adolat va qonuniylik",
+    "Qonuniylik va demokratizm",
+    "Ijtimoiy adolat va demokratizm",
+    "Qonuniylik va fuqarolarning tengligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Barcha qonunlar yig'ilib nimani tashkil etadi?",
+   "options": [
+    "Konstitutsiyani",
+    "Qonunchilikni",
+    "Davlat hokimiyatini",
+    "Qonun chiqaruvchi, ijro etuvchi va sud hokimiyatni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud jarayonida oqlovchi bilan qoralovchi o'rtasidagi e'tirozlar bu-...?",
+   "options": [
+    "Argument",
+    "Norozilik",
+    "Replika",
+    "Veto"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amnistiya aktining huquqiy oqibatlari (a) ta, afv aktining huquqiy oqibatlari esa(b) ta. Bo'sh joyni quyidagilar moslashtirgan holda to'ldiring 1)3; 2) 4; 3) 5; 4) 6",
+   "options": [
+    "a-3; b-2",
+    "a-4; b-3",
+    "a-3; b-1",
+    "a-4: b-2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qachondan davlatga huquqlarini poymol qiluvchi sifatida emas, aksincha ularga xizmat qiluvchi sifatida qaray boshlandi?",
+   "options": [
+    "Ilk davlatchilik asoslari paydo bo'lgandan",
+    "Uyg'onish davridan",
+    "Urug' qabila munosabatlari parchalangandan",
+    "Mustaqillikka erishganimizdan keyin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ispaniya va Gretsiya davlatlarining tuzulish shaklini aniqlang.",
+   "options": [
+    "Respublika",
+    "federatsiya",
+    "Monarxiya",
+    "Unitar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi jinoyatning ijtimoiy xavflilik xususiyati nafaqat mulkchilikka balki mulkiy munosabatlarga ham tajavvuz qilishdan iborat?",
+   "options": [
+    "Og'rilik",
+    "Talonchilik",
+    "Firibgarlik",
+    "Tovlamachilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror nazoratiga oid hujjat turlari nechta?",
+   "options": [
+    "3",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "BMT ni barpo etish haqidagi qaror qayerda qabul qilingan?",
+   "options": [
+    "Moskvada",
+    "San-Fransiskoda",
+    "Los-Anjelesda",
+    "Nyu-Yorkda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi jinoyatning obyekti odamning erkinligi, ya'ni istagan yerida bo'lishi erkinligini kafolatlovchi ijtimoiy munosabatlar hisoblanadi?",
+   "options": [
+    "Odam savdosi",
+    "Bosqinchilik",
+    "Odam o'g'irlash",
+    "Zo'rlik ishlatib g'ayriqonuniy ravishda ozodlikdan mahrum qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekistonda vazirliklar hamda tashkilotlarning, fuqarolarning huquqlari va qonuniy manfaatlariga daxldor normativ hujjatlarni qayd etish davlat tizimi joriy etish vazifasi qaysi davlat organiga tegishli ?",
+   "options": [
+    "Adliya vazirligi",
+    "Oliy Majlis",
+    "Prokuratura",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolarning huquq va erkinliklariga rioya etishning kafili kim?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Prezident",
+    "Oliy Majlis",
+    "Bosh prokuror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaharchalar, qishloqlar, ovullarda, shuningdek, shaharlar, qishloqlar va ovullardagi o'zini o'zi boshqarish organlari qanday nomlanadi?",
+   "options": [
+    "tuman xalq deputatlari kengashi",
+    "fuqarolar yig'ini",
+    "shahar xalq deputatlari kengashi",
+    "viloyat xalq deputatlari kengashi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston suverenitetining moddiy asosi nima?",
+   "options": [
+    "Hududimiz",
+    "Konstitutsiya",
+    "Tabiiy boyliklarimiz",
+    "Moliya va kredit"
+   ],
+   "answer": 2
+  }
+ ]
+}

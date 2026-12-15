@@ -1,0 +1,66 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · Atamalar",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Standart so‘zning ma’nosi",
+   "options": [
+    "Ingliz.mezon",
+    "B.J.T.",
+    "Ingliz.norma",
+    "Ingliz.asos"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agressiya nima?",
+   "options": [
+    "Shikoyat qilish",
+    "Qurolli tajovuz",
+    "B.J.T.",
+    "Hujum"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Veto so‘zning ma’nosi?",
+   "options": [
+    "Yunon.taqiqlayman",
+    "Lot.o‘tkazilgan",
+    "Lot.taqiqlayman",
+    "Lot.taqiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriyat so‘zning ma’nosi?",
+   "options": [
+    "Lot.idora",
+    "Yunon.buyruqlar beruvchi uyushma",
+    "Arab.buyruqlar beruvchi uyushma",
+    "Lot.buyruqlar beruvchi uyushma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bevatan?",
+   "options": [
+    "Apadrid",
+    "Xalq",
+    "Bipatrid",
+    "Fuqaro"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Impichment so‘zining ma’nosi?",
+   "options": [
+    "Ingliz.aybli deb bilish",
+    "Ingliz.ayblash",
+    "B.J.T.",
+    "Ingliz.badnom qilish"
+   ],
+   "answer": 2
+  }
+ ]
+}

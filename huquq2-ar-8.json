@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 8-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Prokuratura organlari faoliyatini asosiy prinsiplari qaysi qatorda to'g'ri ko'rsatilgan",
+   "options": [
+    "birlik, markazlashganlik,mustaqillik",
+    "birdamlik,oshkoralik,qonuniylik",
+    "birlik,mustaqillik,shaffoflik",
+    "qonuniylik, adolatlilik, oshkoralik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi Bosh prokuraturasida bosh boshqarmalar,boshqarmalar,bo'limlarning boshliqlari,ularning o'rinbosarlarini kim tomonidan lavozimiga tayinlaydi va ozod etadi",
+   "options": [
+    "Prezident",
+    "Bosh prokuror",
+    "Oliy Majlis",
+    "Qonunchilik palatasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokurorining buyruqlari va boshqa hujjatlari O‘zbekiston Respublikasining Konstitutsiyasi va qonunlariga zid bo‘lsa kimning qarori asosida bekor qilinadi",
+   "options": [
+    "Prezident",
+    "Oliy Majlis",
+    "Oliy Sud",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokurori O‘zbekiston Respublikasi Prezidentiga qonuniylik hamda jinoyatchilikka qarshi kurashning holati to‘g‘risida qancha vaqtda axbarot berib turishi kerak",
+   "options": [
+    "muntazam ravishda",
+    "har olti oyda",
+    "zudlik bilan",
+    "har uch oyda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi prokurori o‘ziga bo‘ysunuvchi xodimlar uchun majburiy bo‘lgan qanday hujjatlar chiqaradi.",
+   "options": [
+    "buyruqlar, ko‘rsatmalar, farmoyishlar",
+    "qaror, farmoyish, buyruq",
+    "qaror,farmoyish,ko'rsatmalar",
+    "qaror va buyruq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Majburiy ijro byurosi direktorining o‘rinbosarlari kimning taqdimnomasiga binoan O‘zbekiston Respublikasi Bosh prokurori tomonidan lavozimga tayinlanadi hamda lavozimidan ozod etiladi.",
+   "options": [
+    "Departament boshlig‘i",
+    "Oliy Majlis",
+    "Byuro direktor",
+    "Prezident"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuror protsessual qonunda belgilangan tartibda o‘z vakolatlari doirasida sudning hukmi, hal qiluv qarori, ajrimi va qaroriga qanday hujjat keltirishga haqli",
+   "options": [
+    "ariza",
+    "taqdimnoma",
+    "qaror",
+    "protest"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokurorning qaysi hujjatlari kollegial organ tomonidan ko'rib chiqiladi",
+   "options": [
+    "Ariza va Taqdimnoma",
+    "Ogohlantiruv va Protest",
+    "Protest va Taqdimnoma",
+    "Qaror va Taqdimnoma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuror Ma’muriy yoki intizomiy javobgarlik to‘g‘risidagi ishni qo‘zg‘atish haqida qanday hujjat chiqaradi",
+   "options": [
+    "Protest",
+    "Qaror",
+    "Taqdimnoma",
+    "Ariza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Taqdimnoma darhol ko‘rib chiqilishi va ko‘rilgan choratadbirlar to‘g‘risida qancha muddat ichida prokurorga yozma ravishda ma’lum qilinishi lozim",
+   "options": [
+    "3 kun ichida",
+    "15 kun ichida",
+    "bir oylik muddat ichida",
+    "o'n kunlik muddat ichida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuratura organlari xodimlariga davomiyligi qancha kalendar kundan iborat haq to‘lanadigan yillik ta’til beriladi",
+   "options": [
+    "30",
+    "36",
+    "21",
+    "40"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "20 yildan ortiq ish stajiga ega bo‘lgan prokuratura organlariga davomiyligi nechi kalendar kun qo‘shimcha ta’til beriladi.",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuratura organlari xodimlari attestatsiyadan o‘tkazilishini kim belgilaydi",
+   "options": [
+    "Sud",
+    "Bosh prokuror",
+    "Prezident",
+    "Toshkent shahar prokurori"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Protestni ko‘rib chiqish natijalari to‘g‘risida noqonuniy qaror chiqargan organ nechi kun ichida prokurorga yozma ravishda ma’lum qilinadi",
+   "options": [
+    "o‘n kunlik",
+    "uch kunlik",
+    "bir oylik",
+    "bir yillik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokuraturasi huzurida qanday departament tuzilgan",
+   "options": [
+    "jinoiy ishllar bo'yicha",
+    "Iqtisodiy jinoyatlarga qarshi kurashish",
+    "fuqarolik jinoyatiga qarshi kurashish",
+    "Ijtimoiy sohalarni rivojlantirish bo'yicha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuratura organlari xodimlarini O‘zbekiston Respublikasi davlat mukofotlariga kim taqdim etadi",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis",
+    "Prezident",
+    "Bosh Prokuror"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, shuningdek viloyatlar, Toshkent shahar, tumanlar va shaharlar prokurorlarining hamda ularga tenglashtirilgan prokurorlarning vakolat muddati nechi yil",
+   "options": [
+    "7",
+    "5",
+    "10",
+    "cheksiz"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi organuquqbuzarliklar profilaktikasi va jinoyatchilikka qarshi kurashish bo‘yicha respublika idoralararo komissiyasining yagona muvofiqlashtiruvchi organidir",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Prezident",
+    "Bosh prokuratura",
+    "Oliy Majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti O‘zbekiston Respublikasi Bosh prokurorini qaysi organ ma’qullaganidan keyin lavozimga tayinlaydi hamda uni lavozimidan ozod etadi.",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis Senati",
+    "Oliy Majlis Qonunchilik palatasi",
+    "Oliy Majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokuraturasi hay’atining tarkibini tasdiqlash to‘g‘risidagi takliflarni qaysi organga kiritadi",
+   "options": [
+    "Prezident",
+    "Senat Raisi",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bo’g’ma tug’diruvchi mikrobni aniqlangan olim?",
+   "options": [
+    "F. A. Lesh",
+    "F. Lyofler",
+    "R. Virxov",
+    "K. Eber"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanotning ko’tarish kuchini aniqlash formulasini yaratgan rus olimi?",
+   "options": [
+    "A. Mojayskiy",
+    "N. Kibalchich",
+    "N. Lobachevskiy",
+    "N. Jukovskiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq nima?",
+   "options": [
+    "Faqat odat qoidalari",
+    "Faqat diniy qoidalar",
+    "Jamiyatda tartibni ta’minlovchi majburiy normalar tizimi",
+    "Faqat davlat tomonidan chiqarilgan qoidalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Konstitutsiyasi qachon qabul qilingan?",
+   "options": [
+    "2000-yil 1-may",
+    "1991-yil 31-avgust",
+    "1993-yil 1-yanvar",
+    "1992-yil 8-dekabr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy layoqat qaysi paytdan vujudga keladi?",
+   "options": [
+    "18 yoshdan",
+    "16 yoshdan",
+    "Tug‘ilgan paytdan",
+    "14 yoshdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarlikning asosiy belgisi qaysi?",
+   "options": [
+    "Ijtimoiy xavfli harakat",
+    "Tasodifiy harakat",
+    "Foydali harakat",
+    "Beparvo harakat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi organ O‘zbekistonda qonun chiqaruvchi organ hisoblanadi?",
+   "options": [
+    "Oliy sud",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "Prokuratura"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston fuqaroligi nimaga asoslanadi?",
+   "options": [
+    "Boylikka",
+    "Tenglik va adolat tamoyillariga",
+    "Yashash joyiga",
+    "Millatga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriy javobgarlik qaysi holatda qo‘llaniladi?",
+   "options": [
+    "Hech qachon",
+    "Jinoyat sodir etilganda",
+    "Mayda huquqbuzarlikda",
+    "Faqat sud qarori bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat kodeksi nimani tartibga soladi?",
+   "options": [
+    "Mehnat munosabatlarini",
+    "Jinoyat va jazoni",
+    "Fuqarolik munosabatlarini",
+    "Oilaviy munosabatlarni"
+   ],
+   "answer": 1
+  }
+ ]
+}

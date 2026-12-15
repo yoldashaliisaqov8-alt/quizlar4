@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston Respublikasining hukumati ijro etuvchi hokimiyatni kim amalga oshiradi?",
+   "options": [
+    "Oliy Sud",
+    "Oliy Majlis",
+    "Prezident",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddat qancha?",
+   "options": [
+    "7 yil",
+    "5- yil",
+    "4- yil",
+    "3 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasi tarkibi kim tomonidan tasdiqlanadi?",
+   "options": [
+    "Oliy Sud raisi",
+    "Prezident",
+    "Bosh vazir",
+    "Senat raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respubiikasi Konstitutsiyasining nechanchi moddasi Vazirlar Mahkamasiga taalluqli?",
+   "options": [
+    "114-119 modda",
+    "115- 119- modda",
+    "114- 119- modda",
+    "117- 118- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlis ishining tashkiliy shakli nima deb ataladi?",
+   "options": [
+    "Majlis",
+    "Sessiya",
+    "T.J.Y",
+    "Yegilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fozil davlat uning aholisi o‘zaro yordam berishiga, insonparvarlikka, insoniy mehr-oqibatga, uning eng oliy boylik ekanini payqab olishga, yaxshilashga asoslanish kerak.",
+   "options": [
+    "AMIR TEMUR",
+    "N.VINER",
+    "ALISHER NAVOIY",
+    "FAROBIY"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pora faqat nogaqlig-u zolimlarga yordam beruvchidir",
+   "options": [
+    "MUXAMMAD ZAMAXSHARIY",
+    "ALISHER NAVOIY",
+    "NAJMIDDIN KUBRO",
+    "AMIR TEMUR"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Axborot- bu bizning tashqi dunyoga moslashish jarayonida undan oladigan ma’lumotlarni o‘zida ifoda etadigan tushunchadir.",
+   "options": [
+    "AMIR TEMUR",
+    "N.VINNER",
+    "A.SMIT",
+    "ALISHER NAVOIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Eng mushkul ish qonunni joriy qilish....",
+   "options": [
+    "Aflotun",
+    "Amir Temur",
+    "ABU ALI IBN SINO",
+    "Alisher Navoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oltin va kumushi bo‘lmagan odam kambag‘al emas, balki es-hushi va kasb-hunari bo‘lmagan kishi kambag‘aldir.",
+   "options": [
+    "AMIR TEMUR",
+    "ABU ALI IBN SINO",
+    "MAJIDDIN XAVOFIY",
+    "ALISHER NAVOIY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "G‘ofil odam ko‘z yumib g‘aflat uyqusiga botadi, ey, irodali mard, g‘ofil bo‘lma, hushyor bo‘l.",
+   "options": [
+    "YUSUF XOS HOJIB",
+    "FAROBIY",
+    "FITRAT",
+    "LUQMONI HAKIM"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatda inson eng oliy qadriyatdir",
+   "options": [
+    "ALISHER NAVOIY",
+    "LUQMONI HAKIM",
+    "HIKMAT",
+    "AMIR TEMUR"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat ishlarining to‘qqiz ulushi kengash, tadbir va mashvarat, qolgan bir ulushi esa qilich bilan bajo keltirilishini angladim.",
+   "options": [
+    "MAJIDDIN XAVOFIY",
+    "FAROBIY",
+    "AMIR TEMUR",
+    "ALISHER NAVOIY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tuhmatchi bir soatda bir oyga tatigulik fitna qo‘zg‘atadi.",
+   "options": [
+    "AFLOTUN",
+    "SENEKA",
+    "ALISHER NAVOIY",
+    "FAROBIY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jahling chiqqanida so'zlaringga diqqat qil...",
+   "options": [
+    "Najmiddin Kubro",
+    "Aflotun",
+    "Luqmoni Hakim",
+    "Yusuf Xos Hojib"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dono vazir shuldurki, o‘z o‘rniga qarab, goh qattiqqo‘llik, gohida esa muloyimlik bilan ish yuritadi....",
+   "options": [
+    "Abu Ali Ibn Sino",
+    "Farobiy",
+    "Amir Temur",
+    "Aflotun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar davlat qonunlarga tayanmasa, u o‘zining shon-shuhrati va buyukligini uzoq vaqt saqlay olmaydi.",
+   "options": [
+    "ABU BAKR XORAZMIY",
+    "FAROBIY",
+    "AMIR TEMUR",
+    "ARISTOTEL"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "ENG MUSHKUL ISH QONUNNI JORIY QILISHDIR⚖️ USHBU SO‘Z KIMGA TEGISHLI ?",
+   "options": [
+    "ABU ALI IBN SINO",
+    "AFLOTUN",
+    "KARIMOV BEHZODJON",
+    "FAROBIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson ixtiro qilgan vayronkor qurollar orasida so‘z eng xatarli qurolligicha qolmoqda",
+   "options": [
+    "N.VINER",
+    "ALISHER NAVOIY",
+    "NAJMIDDIN KUBRO",
+    "PAULO KOELO"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar bir mamlakat aholisi axloqsizlik va johillik bilan oilaviy munosabatlarni zaiflashtirib yuborsa va intizomsizlikka yo‘l qo‘ysa, shunda bu millatning saodati va hayoti shubha ostida qoladi.",
+   "options": [
+    "FITRAT",
+    "AMIR TEMUR",
+    "LUQMONI HAKIM",
+    "SHAN YAN"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pora o‘nglanib ketgan ishlarni buzadi, bitayotgan ishlarni barbod qiladi.",
+   "options": [
+    "AMIR TEMUR",
+    "MAXMUD ZAMAXSHARIY",
+    "HIKMAT",
+    "ALISHER NAVOIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoiy adolat va tartibotni ta’minlagan odil hukmdor hukmronlik qilgan davlat mukammal davlatdir.",
+   "options": [
+    "ALISHER NAVOIY",
+    "ABU ALI IBN SINO",
+    "MAJIDDIN XAVOFIY",
+    "AMIR TEMUR"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Otang pandlariga sen qilg‘il amal Yurarsan baxtiyor bo‘lib har mahal........",
+   "options": [
+    "YUSUF XOS HOJIB",
+    "HIKMAT",
+    "ALISHER NAVOIY",
+    "LUQMONI HAKIM"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yaxshi ishlarning yana bir afzalligi shundaki, u qalbni yuksaltiradi va uni yanada ezgu ishlarga moyil qiladi.",
+   "options": [
+    "N VINER",
+    "GYOTE",
+    "JAN JAK RUSSO",
+    "ALISHER NAVOIY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qattiq jazo choralarini qo‘llab, jinoyat uchun o‘zaro javobgarlik tizimi joriy etilganida odamlar o‘zlarida qonun kuchini sinab ko‘rishga jur’at qila olishmaydi.",
+   "options": [
+    "Seneka",
+    "Shan Yan",
+    "Alisher Navoiy",
+    "N. VINER"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa, u holda sud hakami sitamgarga aylanishiga imkoniyat tug‘iladi.",
+   "options": [
+    "SITSERON MARK TULLIY",
+    "SHAN YAN",
+    "MONTESKIYO",
+    "ABU ALI IBN SINO"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar hokimiyat atrofida adolat hukm surmasa, u inqirozga yuz tutadi.",
+   "options": [
+    "AFLOTUN",
+    "ALISHER NAVOIY",
+    "ABU BAKIR XORAZMIY",
+    "AMIR TEMUR"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonun ustuvor bo‘lgan adolatli jamiyat ta’limotini yaratishda katta hissa qo‘shgan",
+   "options": [
+    "ABU ALI IBN SINO",
+    "MONTESKIYO",
+    "AMIR TEMUR",
+    "ARISTOTEL"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Platon menga do‘st, lekin haqiqat qimmatlidir.",
+   "options": [
+    "ARISTOTEL",
+    "SENEKA",
+    "GYOTE",
+    "AFLOTUN"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Monarxiya qaysi so'zdan olingan?",
+   "options": [
+    "Yunon",
+    "Lotin",
+    "Arab",
+    "Ingliz"
+   ],
+   "answer": 0
+  }
+ ]
+}

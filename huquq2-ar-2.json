@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 2-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "|•⚖️📚•|🎯Jamiyatni boshqarish va xalq manfaatlarini himoya qilishni amalga oshiradigan davlat organlarining yaxlit tizimi qanday nomlanadi?",
+   "options": [
+    "davlat funksiyasi",
+    "davlat mexanizmi",
+    "siyosiy tartibot",
+    "konfederativ davlat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "|•⚖️📚•|🎯«Jinoyat» tushunchasi ilk bor qaysi hujjatda uchrashini aniqlang.",
+   "options": [
+    "Fransiyaning 1789-yilgi Konstitutsiyasida",
+    "Fransiyaning 1795-yilgi Konstitutsiyasida",
+    "Fransiyaning 1791-yilgi Jinoyat kodeksida",
+    "Fransiyaning 1787-yilgi Jinoyat kodeksida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯O’zbekiston Respublikasida soliqqa tortishning nechta turi mavjud?",
+   "options": [
+    "3 ta turi: bevosita, aylanma va manatoriy",
+    "1 ta turi: bevosita",
+    "3 ta turi: to’g’ridan-to’g’ri, aylanma va bilvosita",
+    "2 ta turi: bevosita va bilvosita"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•|🎯 Legitimlik – bu ……?",
+   "options": [
+    "davlat oliy mansabdor shaxslarini javobgarlikka tortishning alohida tartibi;",
+    "tantanali ochilish;",
+    "yig‘ilish qatnashchilarining uning qarorlari haqiqiy deb tan olinadigan eng kam soni;",
+    "qandaydir huquq yoki vakolat qonuniyligini tan olish yoki tasdiqlash;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•| 🎯Maxsus avtomatlashtirilgan foto va videoni qayd etish texnika vositalari orqali qayd etilgan yo‘l harakati qoidalarini buzganlik uchun solingan jarimani huquqbuzar qancha vaqt ichida to‘lashi lozim.",
+   "options": [
+    "jarima solish to‘g‘risidagi qaror chiqarilgan kundan boshlab to‘qson kundan kechiktirmay",
+    "jarima solish to‘g‘risidagi qaror chiqarilgan kundan boshlab o‘ttiz kundan kechiktirmay",
+    "jarima solish to‘g‘risidagi qaror chiqarilgan kundan boshlab oltmish kundan kechiktirmay",
+    "jarima solish to‘g‘risidagi qaror chiqarilgan kundan boshlab o‘n besh kundan kechiktirmay"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯Voyaga yetmagan qonunbuzarlarga nisbatan qanday jazo turi qo‘llaniladi? (9-sinf darslik)",
+   "options": [
+    "axloq tuzatish ishlari",
+    "ozodlikdan cheklash",
+    "uy qamog‘i",
+    "ozodlikdan mahrum etish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•|🎯O’zbekiston Respublikasining qaysi moddalarida Fuqarolarning burchlari ifodalangan?",
+   "options": [
+    "36-42-moddalar",
+    "43-46-moddalar",
+    "59-64-moddalar",
+    "53-55-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚Konstitutsiyaviy qonunlar Oliy Majlis a’zolari umumiy tarkibining necha qismi ovoz bergan taqdirda qabul qilingan hisoblanadi?",
+   "options": [
+    "to‘rtdan bir qismi",
+    "uchdan bir qismi",
+    "ikkidan bir qismi",
+    "uchdan ikki qismi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•|🎯Mamlakatimizda jinoiy jazolashning o‘limga mahkum etish turi bekor qilinishiga doir tarixiy sanalarni aniqlang. 1) 2005-yil 1-sentabr; 2) 2008-yil 1-yanvar; 3) 2008-yil 1-fevral; 4) 2005-yil 1-avgust;",
+   "options": [
+    "1 va 3",
+    "1 va 2",
+    "3 va 4",
+    "2 va 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•|🎯O’zbekiston Respublikasi Jinoyat Kodeksining tegishli jazo turlarini moddalari bilan moslashtiring. 1) Jarima; 2) Axloq tuzatish ishlari; 3) Ozodlikdan mahrum qilish; a) 83-modda; b) 85-modda; c) 82-modda;",
+   "options": [
+    "1-a, 2-b, 3-c",
+    "1-c, 2-a, 3-b",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-b, 3-a"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "|•⚖️📚•|🎯Qaysi atamaga huquq va majburiyatlarni vujudga keltirish, o‘zgartirish yoki bekor qilish bilan bog‘liq holatlar deyiladi ?",
+   "options": [
+    "Yuridik shaxs",
+    "Yuridik faktlar",
+    "Yuridik javobgarlik",
+    "Yuridik akt"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "|•⚖️📚•|🎯Quyidagi fikrlardan to‘g‘ri fikrni aniqlang ?",
+   "options": [
+    "Har qanday jamiyat fuqarolik jamiyatiga misol bo‘la oladi",
+    "Jamiyat murakkab ijtimoiy tuzilma",
+    "Jamiyat yuksak darajadagi ijtimoiy rivojlanish belgisi",
+    "Har qanday jamoa jamiyat bo‘la oladi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "|•⚖️📚•|🎯Bolgariyada erkaklar va ayollar uchun nikoh yoshi necha yosh hisoblanadi ?",
+   "options": [
+    "ayollar uchun – 16; erkaklar uchun – 18;",
+    "ayollar uchun – 17; erkakalr uchu – 17;",
+    "ayollar uchun – 18; erkaklar uchun – 18;",
+    "ayollar uchun – 18; erkaklar uchun – 19;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯Qaysi qatorda Xalqaro oila kuni deb e’tirof etilgan sana ko‘rsatilgan?",
+   "options": [
+    "16-noyabr",
+    "22-iyun",
+    "15-may",
+    "1-dekabr"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯Yoshlarni harbiy vatanparvarlik ruhida tarbiyalashning nechanchi bosqichida konstitutsion burch va harbiy qasamyodga sodiqlik tuyg‘ularini shakllantirib boorish kabilar nazarda tutiladi ?",
+   "options": [
+    "Ikkinchi bosqichida",
+    "Uchinchi bosqichida",
+    "To‘rtinchi bosqichida",
+    "Birinchi bosqichda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯Huquqiy munosabatlarning elementlarini ko‘rsating. 1) subyekt; 2) obyektiv huquq; 3) yuridik majburiyat; 4) obyekt; 5) subyektiv huquq; 6) huquq layoqati.",
+   "options": [
+    "2, 3, 4, 6",
+    "3, 4, 5, 6",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Senatning tarkibi qanday tashkil topadi?",
+   "options": [
+    "Prezident tomonidan tayinlanadi",
+    "Tajribali va malakali mutaxassislardan tashkil topadi",
+    "Asosan xalq deputatlari mahalliy Kengashlari vakillaridan tashkil topadi",
+    "Yashirish ovoz berish yo‘li bilan saylab qo‘yiladi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozbekiston Respublikasi Oliy Majlisining Senat azolari soni togri berilgan javobni aniqlang.",
+   "options": [
+    "100",
+    "150",
+    "86",
+    "65"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Hukumat-so`zlovchi qonun, qonun esa gung hukumatdir» ushbu fikrning muallifini aniqlan",
+   "options": [
+    "SITSERON MARK TULLIY",
+    "MONTESKIYO",
+    "SHAN Yan",
+    "ABU ALI IBN SINO"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunchilik palatasi deputatlari tarkibi qanday tashkil topadi?",
+   "options": [
+    "Asosan xalq deputatlari kengashi vakillari",
+    "Prezident tomonidan tayinlanadi",
+    "Senat tomonidan tayinlanadi",
+    "Yashirin ovoz berish yo‘li bilan saylab qo‘yiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kim qonun ustuvor bo`lgan adolatli jamiyat ta’limotim yaratishga, uni rivojlaatirishga katta hissa qo‘shgan?",
+   "options": [
+    "ABU ALI IBN SINO",
+    "Amir Temur",
+    "Alisher Navoiy",
+    "Beruniy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hukumat majlisida raislik qilish huquqiga kim ega?",
+   "options": [
+    "Qonunchilik palatasi spikeri",
+    "Bosh vazir",
+    "Prezident",
+    "Senat raisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasi o‘z faoliyatini amalga oshirish jarayonida ....oldida javobgar hisoblanadi.",
+   "options": [
+    "Bosh vazir",
+    "O‘zbekiston Respublikasi OLIY MAJLIS",
+    "Hech kim",
+    "Bosh prokuror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonunchilik palatasi maqomi, vakolatlari va faoliyat yo‘nalishlan qaysi qonunda aniq belgilab berilgan?",
+   "options": [
+    "O‘zbekiston Respublikasi Oliy Kengashi to‘g‘risidagi qonun",
+    "O‘zbekiston Respublikasi Senat to‘g‘risidagi qonun",
+    "O‘zbekiston Respublikasi Oliy Majlisi to‘g‘risidagi qonun",
+    "O‘zbekiston Respublikasi Qonunchilik palatasi to‘g‘risidagi qonun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaga ko‘ra soliqlar joriy etishga qaysi organ haqli?",
+   "options": [
+    "O‘zbekiston Respublikasi Oliy Majlisi",
+    "O‘zbekiston Respublikasi Davlat Soliq qo‘mitasi",
+    "O‘zbekiston Respublikasining Moliya vazirlig",
+    "O‘zbekiston Respublikasi MarkaziyvBanki"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonun chiqaruvchi hokimiyatni qaysi organ amalga oshiradi?",
+   "options": [
+    "Oliy Kengash",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "Oliy Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respubiikasi Konstitutsiyasining 83-moddasida nima ta’kidlab qo‘yilgan?",
+   "options": [
+    "Oliy sudlarni saylash",
+    "O‘zbekiston Respublikasi Prezident farmonlarini tasdiqlash",
+    "Qonunchilik tashabbusi haqida",
+    "O‘zbekiston Respublikasi qonunlarini ko‘rib chiqish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasi qanday normativhuquqiy hujjatlar chiqaradi?",
+   "options": [
+    "Farmon",
+    "Qarorlar farmoyishlar",
+    "Qonunlar",
+    "Qonunlar qarorlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zhekiston Respubiikasi Oliy Majlisining qonunchilik palatasi qonunga muvofiq saylanadigan bir yuz ellik nafar deputaidan iborat» ligi konstitutsiyamizning nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "95- modda",
+    "92- modda",
+    "91- modda",
+    "93- modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "О ‘zbekiston Respublikasining Oliy Majlisi oliy davlat vakillik organi bolib, qonun chiqaruvchi hokimiyatni amalga oshiradi» deb konstitutsiyaning qaysi moddasida belgilab qoyilgan?",
+   "options": [
+    "95- modda",
+    "91- modda",
+    "92- modda",
+    "93- modda"
+   ],
+   "answer": 1
+  }
+ ]
+}

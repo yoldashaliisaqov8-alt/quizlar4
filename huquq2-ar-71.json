@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 71-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risida qaror qabul qilingan taqdirda, ro‘yxatdan o‘tkazuvchi organ qaror qabul qilingan sanadan e’tiboran necha kun ichida qaror qabul qiladi",
+   "options": [
+    "7",
+    "3",
+    "15",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat gerbi to'g'risidagi qonunga muvofiq ilova qilinayotgan rangli va oq qora tasviriga aniq va mos bolishi kerak -nechinchi moddda",
+   "options": [
+    "1",
+    "5",
+    "6",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasi haqida konstitutsiyaning nechanchi bobida ma’lumot keltiriladi?",
+   "options": [
+    "21-bob",
+    "19-bob",
+    "18-bob",
+    "20bob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar mahkamasi o'z faoliyatini qaysi prinsiplar asosida amalga oshiradi? 1) demokratik 2) qonuniylik 3) mustaqillik 4)kollegiallik 5)samaradorlik",
+   "options": [
+    "1;3;4",
+    "1;2;4;",
+    "1;2;3;4;5;",
+    "1;2;3;4;"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar mahkamasi qonunchilik tashabbusi huquqiga ega ekanligi qonunning nechanchi moddasida belgilangan?",
+   "options": [
+    "4-modda",
+    "6-modda",
+    "20-modda",
+    "1-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasining vakolatlarini moslashtiring. a) konstitutsiya b) qonun 1)117-modda 2)1-modda 3)8-modda 4)115-modda",
+   "options": [
+    "1 b)3",
+    "4 b)3",
+    "4 b)2",
+    "1 b)2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezident qaysi subyektlarni sha’ni qadr-qimmatiga dog‘ tushirganligi ichun lavozimidan ozod eta oladi?",
+   "options": [
+    "Viloyat Toshkent shahar hokimliklari",
+    "Tuman shahar hokimliklari",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hududlarning kommunal xo‘jaligi qaysi subyektlar orqali boshqariladi?",
+   "options": [
+    "Hokim o‘rinbosarlari tomonidan",
+    "Xalq deputatlari kengashlari tomonidan",
+    "Hokimiyat bo‘limlari tomonidan",
+    "Hokim tomonidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq deputatlari kengashining vakolat muddatini moslashtiring. a) konstitutsiya b) qonun 1)122-modda 2)1-modda 3)2-modda 4)120-modda",
+   "options": [
+    "a4 b)3",
+    "a)4 b)2",
+    "a)1 b)3",
+    "a)1 b)2"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolar yig‘ini qanday tugatilishi mumkin?",
+   "options": [
+    "Sud qarori bn",
+    "Tegishli hudud hokimi tomonidan",
+    "Vazirlar Mahkamasining topshirig‘i bn",
+    "Tegishli hudud aholisining qabul qilgan qarori bn"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarni o‘z-o‘zini boshqarish organlari huzurida tuzilmagan komissiyani belgilang.",
+   "options": [
+    "Ijtimoiy qo‘llab-quvvatlash bo‘yicha",
+    "Tadbirkorlikni rivojlantirish bo‘yicha",
+    "Ma’rifat-madaniyat masalalari bo‘yicha",
+    "Iste’molchilar huquqini himoyalash bo‘yicha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolarning o'zini o‘zi boshqarish organlarini faoliyatining asosiy prinsiplari xato ko'rsatilgan javobni belgilang",
+   "options": [
+    "Jamoat birdamligi",
+    "Oshkoralik",
+    "Iltimoiy adolat",
+    "Ko'ngillilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy sud plenumi majlisida qatnasha olmaydigan subyektni belgilang.",
+   "options": [
+    "Tadbirkorlik ombudsmani",
+    "Sudyalar",
+    "Oliy sud huzuridagi Ilmiy-huquqiy maslahat kengashi a’zolari",
+    "Bosh prokuror"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining amaldagi sud tizimi haqida qonunning nechanchi moddasida belgilangan?",
+   "options": [
+    "3-modda",
+    "4-modda",
+    "2-modda",
+    "1-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sudda ishlarni xolis va beg‘araz ko‘rib chiqish qaysi prinsipga mutanosib ravishda amalga oshiriladi?",
+   "options": [
+    "Qonuniylik",
+    "Majburiylik va adolat",
+    "Har tomonlama va to‘liq",
+    "Obyektivlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’lum bir shaxs sudya bo‘lishi uchun kamida necha yoshga to‘lgan bo‘lishi zarur?",
+   "options": [
+    "28 yosh",
+    "30 yosh",
+    "35 yosh",
+    "33 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Harbiy Sudyasi bo‘lish uchun necha yillik sudyalik staji zarur?",
+   "options": [
+    "2 yillik",
+    "4 yillik",
+    "5 yillik",
+    "7 yillik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudlarning chiqaradigan hujjatlari bitun mamlakat hududida amal qilishi nechanchi moddada belgilangan?",
+   "options": [
+    "130-modda",
+    "138-modda",
+    "134-modda",
+    "137-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan sudya vakolati tugatiladigan holat berilmagan javobni belgilang.",
+   "options": [
+    "Fuqarolikdan chiqqanda",
+    "Sudyalar hay’ati tomonidan sudyaning vakolati tugatilishi to‘g‘risidagi intizomiy jazo qo‘llanilsa",
+    "Qasamyodini buzganda",
+    "Sudya yozma yoki og‘zaki ariza berganda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaviy sud Davlatdagi konstitutsiyaviy holat to‘g‘risida Oliy Majlis va Prezidentga qanday hujjat taqdim etadi?",
+   "options": [
+    "Taqdimnoma",
+    "Hisobot",
+    "Axborot",
+    "Ma’lumot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi subyektlarning ovoz berish huquqi cheklanishi mumkin?",
+   "options": [
+    "Jinoyat sodir etgan shaxslarning",
+    "Og‘ir yoki o‘ta og‘ir jinoyat sodir etgan shaxslarning",
+    "Og‘or jinoyat sodir etganlarning",
+    "Saylash huquqini cheklashga yo‘l qo‘yilmaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Saylov uchastkalarini tashkil etish nimaning kafolati bo‘lib xizmat qiladi?",
+   "options": [
+    "Saylovlarni risoladagidek o‘tishini",
+    "Saylovlarda chalkashliklar bo‘lmasligini",
+    "Tiqilinch navbatlar bo‘lmasligini",
+    "Saylov huquqi umumiyligini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Senatorlar saylovlar o‘tgandan keyin qancha vaqt ichida shakllantiriladi?",
+   "options": [
+    "1 oy",
+    "Darhol shakllantiriladi",
+    "2 oy",
+    "1 hafta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylovni o‘tkaziah tartiblari qaysi normativ-huquqiy hujjatda belgilangan?",
+   "options": [
+    "Oliy Majlis saylovlari to‘g‘risidagi qonun",
+    "Konstitutsiya",
+    "O‘zbekiston Respublikasi Prezidentiga saylov to‘g‘risidagi qonun",
+    "Saylov Kodeksi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuratura organlarining vazifalari qonunning nechanchi moddasida belgilangan?",
+   "options": [
+    "5-modda",
+    "10-modda",
+    "1-modda",
+    "2-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror tomonidan kelib tushgan taqdimnoma qancha vaqtda ko‘rib chiqilishi shart?",
+   "options": [
+    "1 oy",
+    "Darhol",
+    "3 kun",
+    "10 kun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokurorlarning xarajatlari qanday qoplanadi?",
+   "options": [
+    "Tegishli hudud byudjeti hisobidan",
+    "Qonunchilik palatasi belgilagan moliyaviy mablag’ bazalari hisobidan",
+    "Davlat byudjeti hisobidan",
+    "Prokuratura organlari byudjeti hisobidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasida soliqqa tortish prinsiplari Kodeksning nechanchi moddasida belgilangan?",
+   "options": [
+    "7-modda",
+    "6-modda",
+    "5-modda",
+    "8-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Beg‘arazlik ramzi ko‘rsatilgan qatorni aniqlang.",
+   "options": [
+    "Bir qo‘lida qilich tutgan femida",
+    "Ko‘zi bog‘ich bn bog‘langanligi",
+    "Qo‘lida tarozi tutganligi",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bildirilishi shart bo‘lgan\" ma’nosini anglatuvchi atama berilgan javobni aniqlang.",
+   "options": [
+    "Muammo",
+    "Referendum",
+    "Naturallashtirish",
+    "Legitim"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 16-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "«emansipatsiya» qaysi tildan olingan?",
+   "options": [
+    "Arabcha",
+    "Lotincha",
+    "Yunoncha",
+    "Grekcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat inson huquqlari bo‘yicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlar yaratadi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "50",
+    "52",
+    "56",
+    "55"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston ham 1989-yilda Bolalar huquqlari haqidagi Konvensiyani imzoladi, unga ko‘ra olingan majburiyatlarni amalga oshirish maqsadida qanday fond tashkil qildi?",
+   "options": [
+    "Sen yetim emassan",
+    "Umid",
+    "T.J.Y",
+    "Sog‘lom avlod uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bola O‘zbekiston hududida yoki undan tashqarida tug‘ilganiga qaramay, agar uning ota-onasi O‘zbekiston fuqarolari bo‘lishsa bola?",
+   "options": [
+    "O‘zbekiston fuqarosi",
+    "Chet el fuqarosi",
+    "Apatrid",
+    "2 davlat fuqarosi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "25",
+    "22",
+    "23",
+    "20"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "MA’MURIY HUQUQBUZARLIKLAR TO‘G‘RISIDAGI ISHLARNI:ko’ruvchi organni toping.",
+   "options": [
+    "Jinoyat sudi",
+    "Fuqarolik sudi",
+    "Ma’muriy ishlar bo‘yicha sud",
+    "Ichki ishlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning 8-bobi nechanchi moddalarni o'z ichiga oladi?",
+   "options": [
+    "34-39",
+    "38-42",
+    "39-45",
+    "36-40"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar teng huquqliligining buzilishi konstitutsional huquq va erkinliklarga qarshi jinoyat deb tan olinadi va O‘zbekiston Respublikasi Jinoyat kodeksiga nechanchi moddasiga muvofiq jinoiy-huquqiy javobgarlikka tortiladi.",
+   "options": [
+    "154",
+    "141",
+    "134",
+    "145"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston xalqini millatidan qat’i nazar, O‘zbekiston Respublikasining fuqarolari tashkil etadi deb Konstitusiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "11",
+    "9",
+    "8",
+    "10"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasining Konstitutsiyasi O‘zbekiston Respublikasining Konstitutsiyasiga zid bo‘lishi mumkin emas deb Konstitutsiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "87",
+    "90",
+    "86",
+    "88"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat o‘qituvchilarning sha’ni va qadr-qimmatini himoya qilish, ularning ijtimoiy va moddiy farovonligi, kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qiladi deb Konstitusiyamizning nechanchi moddasida yozilgan?",
+   "options": [
+    "50",
+    "51",
+    "53",
+    "52"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "bu huquq va qonunning ustuvorligi hamda sud mustaqilligi ta’minlanadigan, inson huquqlari va erkinliklari kafolatlanadigan, ....qonun chiqaruv chi, ijro etuvchi va sud hokimiyatlariga bo‘linishi prinsipi asosida amalga oshiriladigan davlatdir.",
+   "options": [
+    "Dunyoviy davlat",
+    "Etatik davlat",
+    "Fuqarolik jamiyati",
+    "Huquqiy davlat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi O‘zbekiston Respublikasi Prezidenti tomonidan taqdim etilgan O‘zbekiston Respublikasi Bosh vaziri nomzodini taqdimnoma kiritilgan kundan e’tiboran qancha muddat ichida ko‘rib chiqadi?",
+   "options": [
+    "10 kun",
+    "3 oy",
+    "1 oy",
+    "2 oy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aholining ijtimoiy jihatdan ehtiyojmand toifalarini uy-joy bilan ta’minlash tartibi qonun bilan belgilanadi deb Konstitusiyasimizning nechanchi moddasida yozilgan?",
+   "options": [
+    "45",
+    "50",
+    "47",
+    "48"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqaro huquqning xalqaro tartibga solish predmeti bo'lgan munosabatlarga ta'sirining asosiy munosabatlari bu ...?",
+   "options": [
+    "Xalqaro huquq funksiyalari",
+    "Xalqaro shartnoma",
+    "Xalqaro rasm-rusm",
+    "Xalqaro huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ózbekiston Respublikasining Konstitutsiya va qonunlariga rioya etilishining kafili kim yoki qaysi organ?",
+   "options": [
+    "Adliya vaziri",
+    "President",
+    "Prokror",
+    "Oliy Majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sinov muddati berilmaydigan shaxslar ro'yxati mehnat kodeksining nechanchi moddasiga qayd etilgan?",
+   "options": [
+    "129-modda",
+    "201-modda",
+    "189-modda",
+    "415-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat idoralari uni olishga xohish bildirgan hammaga maqbul ishni taqdim etish uchun barcha choralarni ko'rishga majbur. Ish qidirish vaqtida ishsizlik bo‘yicha nafaqa to‘lanadi. Ushbu ta'rif mehnat huquqining qaysi asosiy tamoyiliga tegishli?",
+   "options": [
+    "Mehnat qilish huquqini ta'minlash, ishsizlikdan muhofaza qilish ta'moyili",
+    "Mehnatni muhofaza qilishni ta'minlash dam olish ta'moyili",
+    "Mehnat va bandlikda teng huquqlilik ta'moyili",
+    "Mehnat erkinligi ta'moyili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat kodeksining 477-moddasida nima bayon etilgan?",
+   "options": [
+    "Tungi vaqtlarda ishlash",
+    "Noqulay mehnat sharoitlariga ishlash",
+    "Bayram arafasidagi kunlarida ish muddati 1 soatga qisqarishi",
+    "Ish vaqtidan tashqari ishlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ishga qabul qilish vaqtida qonunda kõrsatilmagan hujjatlarni ta'lab qilish taqiqlanishi Mehnat kodeksining nechanchi moddasi?",
+   "options": [
+    "106-modda",
+    "189-modda",
+    "124-modda",
+    "201-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jabrlanuvchiga nisbatan zo'rlik ishlatish tahdidi bilan yoki zo'rlik ishlatish bilan boshqalar mol-mulkini talon-taroj qilish bilan hujum qilish bu ....?",
+   "options": [
+    "O‘g‘irlik",
+    "Tovlamachilik",
+    "Bosqichilik",
+    "Huquqbuzarlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ishchi yoki ish beruvchining o'zaro huquq va majburiyatlarini kollektiviga va yakka tartibdagi nima muhim o'rin tutadi?",
+   "options": [
+    "Mehnat nizolari komissiyasi",
+    "Mehnat jamoalari",
+    "Mehnat kodeksi",
+    "Mehnat shartnomasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mehnat daftarchasida quyidagilardan qaysi biri ko‘rsatilishi kerak emas?",
+   "options": [
+    "Lavozimi",
+    "Ish haqi",
+    "Mutaxasisligi",
+    "Ishga qabul qilish sanas"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT ning ma'muriy organi qaysi?",
+   "options": [
+    "Bosh kotibyat",
+    "Xalqaro sud",
+    "Bosh assambleyasi",
+    "Vasiylik kengashi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha bo'lgan shaxslarning ish vaqti faqat yuklarning qo‘lda ko'tarish va tashish bilan bog'liq bo'lganda, ular uchun yuk ko'tarish va tashish normasi qancha?",
+   "options": [
+    "4,1 kg",
+    "6,5 kg",
+    "3,5 kg",
+    "2 kg"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma'muriy huquq subyekti bo'lmaganini ko‘rsating?",
+   "options": [
+    "Davlat boshqaruvi organlarining xizmatchilari",
+    "15 yoshga to'lgan O‘zbekiston Respublikasi fuqarolari",
+    "Prezident",
+    "Fuqaroligi bo'lmagan shaxslar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15 yoshdan voyaga yetmaganlar ta'til vaqtida yoki o'qish vaqtidan bo‘sh vaqtlarida haftasiga necha soat ishlashlari mumkin?",
+   "options": [
+    "36",
+    "12",
+    "24",
+    "18"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat shartnomasi bir xil kuchga ega bõlgan kamida ikki nusxada tuziladi va har bir tarafga saqlash uchun topshiriladi. Bu Mehnat kodeksining nechanchi moddasiga keltirilgan?",
+   "options": [
+    "187-modda",
+    "314-modda",
+    "106-modda",
+    "201-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xodim uchun ish vaqtining normal muddati haftasiga necha soatdan oshmasligi kerak?",
+   "options": [
+    "24",
+    "42",
+    "40",
+    "36"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolarning teng huquqliligi buzilishi nimaga qarshi jinoyat deb tan olinadi?",
+   "options": [
+    "Teng huquqlilikka qarshi jinoyat",
+    "Konstitutsiya huquq va erkinliklariga qarshi jinoyat",
+    "Tinchlik va osoyishtalikka qarshi jinoyat",
+    "O'zbekiston Respublikasi xavfsizligiga qarshi jinoyat"
+   ],
+   "answer": 1
+  }
+ ]
+}

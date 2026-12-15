@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 59-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qaysi holatda voyaga yetmagan ayblanuvchiga ehtiyot choralari qo‘llanilgani to’g’risidagi ma’lumot muassasa rahbariga beriladi?",
+   "options": [
+    "Ota onasi bilan yashaydigan bo’lsa",
+    "Bolalar muassasasida tarbiyalanayotgan bo’lsa",
+    "Qonunda ko’rsatilmagan javobgarlikka tortilsa",
+    "O’g’ir miqdorda jarohat yetkazsa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqbuzarlik guruhlari ichida bir-biriga nisbatan o‘xshashroq bo’lgani qaysilar?",
+   "options": [
+    "Fuqaroviy va Mehnat",
+    "Jinoiy va Ma’muriy",
+    "Ma’muriy va Intizomiy",
+    "Intizomiy va Jinoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat sodir etgan insondan davlat hisobiga pul undirilishi qanday nomlanadi?",
+   "options": [
+    "Ozodlikni cheklash",
+    "Jarima",
+    "Qamoq",
+    "Intizomiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqbuzarlikning xususiyati va belgilarga qarab nechta guruhga ajratib olish mumkin?",
+   "options": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Taqiqlangan qilmish sodir etganda qo‘llaniladigan javobgarlikning eng og‘ir turi qaysi?",
+   "options": [
+    "Iqtisodiy javobgarlik",
+    "Ma’muriy javobgarlik",
+    "Jinoiy javobgarlik",
+    "Fuqaroviy jinoyatlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nechi yoshga to‘lmaganlar kichik yoshdagilar hisoblanadi?",
+   "options": [
+    "14 yoshga",
+    "16 yoshga",
+    "18 yoshga",
+    "12 yoshga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarliklarning xususiyati va belgilariga qarab qaysi guruhlarga ajratib olish mumkin?",
+   "options": [
+    "Jinoiy",
+    "Ma’muriy, Intizomiy",
+    "Fuqaroviy",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi jazo turi voyaga yetmagan mahbuslarga nisbatan asosiy jazo chorasi sifatida tayinlanadi?",
+   "options": [
+    "Ozodlikdan mahrum qilish",
+    "Axloq tuzatish ishlari",
+    "Ozodlikni cheklash",
+    "Majburiy jamoat ishlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat qilgunga qadar 18 yoshga to‘lmagan shaxsning jinoyati haqidagi ishlar bo‘yicha qanday ma’lumotlar aniqlanishi shart hisoblanadi?",
+   "options": [
+    "Ayblanuvchining aniq yoshi, uning shaxsiga xos xususiyatlari va salomatlik holati",
+    "Uning turmush va tarbiyalanish sharoitlari",
+    "Katta yoshli dalolatchilar va boshqa ishtirokchilarning bor yoki yo‘qligi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan gumon qilinuvchini yoki ayblanuvchini so‘roq qilishga ketgan vaqt kun davomida dam olish va ovqatlanish uchun bir soatlik tanaffusni hisobga olmaganda nech soatdan oshmasligi kerak?",
+   "options": [
+    "6 soatdan oshmasligi",
+    "5 soatdan oshmasligi",
+    "7 soatdan oshmasligi",
+    "10 soatdan oshmasligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozodlikni cheklash jazosi voyaga yetmagan mahbuslarga nisbatan qancha muddatga belgilanadi?",
+   "options": [
+    "Ikki oydan bir yilgacha",
+    "Ikki yildan olti yilgacha",
+    "Olti oydan ikki yilgacha",
+    "Ikki oydan olti oygacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmaganlarning jinoyatlari haqidagi ishni yuritishda kimlarning sudda qatnashishi shart hisoblanadi?",
+   "options": [
+    "Qonuniy vakili, vasiylik va homiylik organining vakili",
+    "Advokatatura va notariuslar hodimlari",
+    "Hudud profilaktika inspektori",
+    "Tegishli tuman (shahar) prokurori va Sudyalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jazoning qaysi turi faqat mehnatga layoqatli, voyaga yetmaganlarga nisbatan 60 soatdan 240 soatgacha bo‘lgan muddatda belgilanadi?",
+   "options": [
+    "Ozodlikdan mahrum qilish",
+    "Ozodlikni cheklash",
+    "Axloq tuzatish ishlari",
+    "Majburiy jamoat ishlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan ayblanuvchiga nisbatan ehtiyot choralarini qo’llanganligi to’g’risida kimlarga xabar qilinadi?",
+   "options": [
+    "Tegishli tuman (shahar) prokurori va Sudyalar",
+    "Qonuniy vakiliga, agar u bo‘lmasa qarindoshlariga",
+    "Shaxsiy advokatiga",
+    "Shahar hokimiga yoki o’rinbosariga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Jinoyat kodeksining nechinchi moddasida jinoyat qonuni bilan qo‘riqlanadigan obyektlar ko‘rsatilgan?",
+   "options": [
+    "4-moddasida",
+    "2-moddasida",
+    "5-moddasida",
+    "3-moddasida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozodlikdan mahrum qilish nechi yoshdan boshlab qo‘llaniladi?",
+   "options": [
+    "18 yoshdan",
+    "13 yoshdan",
+    "17 yoshdan",
+    "15 yoshdan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "18 yoshga to‘lmagan erkaklarga ozodlikdan mahrum qilish jazosini o’tash tartibi qanday amalga oshiriladi?",
+   "options": [
+    "Umumiy tartibli tarbiya koloniyalarida",
+    "Kuchaytirilgan tarbiya koloniyalarida",
+    "Kuchaytirilmagan umumiy tarbiya koloniyalarida",
+    "Umumiy yoki kuchaytirilgan tartibli tarbiya koloniyalarida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Axloq tuzatish ishlari jazosi voyaga yetmaganlarga qancha muddatga tayinlanadi?",
+   "options": [
+    "Bir oydan bir yilgacha",
+    "Bir oydan sakkiz haftagacha",
+    "Bir yildan yigirma yilgacha",
+    "Bir sutkadan tort oygacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud voyaga yetmaganlarga jazo tayinlashda qanday holatlarda tayinlanadigan jazo majburiy chora bilan almashtirilishi mumkin?",
+   "options": [
+    "Rivojlanganlik darajasi, turmush sharoiti va tarbiyasi",
+    "O‘z hatti-harakati ahamiyatini toliq va aniqlamasligi aniqlansa",
+    "So’ligini va katta yoshdagilarning ta’sirini",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqaro necha yoshda to‘la muomala layoqatiga erishadi?",
+   "options": [
+    "17",
+    "18",
+    "21",
+    "16"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har xil mualliflik huquqlarini amalga oshirish, qonunga muvofiq banklar omonat quyish va ularni tasarruf etish, har xil maishiy bitimlar tuzish huquqiga ega bo‘lgan voyaga yetmaganlarni yoshi necha yosh hisoblanishi kerak?",
+   "options": [
+    "18 yoshdan, 20 yoshgacha",
+    "14 yoshdan, 18 yoshgacha",
+    "16 yoshdan, 18 yoshgacha",
+    "11 yoshdan, 16 yoshgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqaroning o‘z harakatlari bilan fuqarolik huquqlariga ega bo’lishi va ularni amalga oshirish o‘zi uchun fuqarolik burchlarini vujudga keltirish va ularni bajarish nima hisoblanadi?",
+   "options": [
+    "Muomala layoqati",
+    "Huquqiy ong",
+    "Huquq layoqati",
+    "Fuqarolik burchlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud qaysi holatda voyaga yetmaganni muomala layoqatini yo’qotishi haqida qaror qabul qiladi?",
+   "options": [
+    "Odamlar hayotiga suiqast qilsa",
+    "Fuqaroligi mavjud bo’lmasa",
+    "Nikoh haqiqiy emas deb topilsa",
+    "Mehnat paytida jarohatlansa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakatimizda fuqarolar o‘rtasidagi munosabatlar qaysi manbalar orqali tartibga solinadi?",
+   "options": [
+    "Jinoyat Kodeksi",
+    "Fuqarolik Kodeksi",
+    "Konstitutsiya",
+    "B va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqaroning tug’ilishi paytidan e’tiboran vujudga kelib, vafot etishi bilan tugaydi. Bu...",
+   "options": [
+    "Huquqiy madaniyat",
+    "Huquq layoqati",
+    "Huquqiy Norma",
+    "Muomala layoqati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Emansipatsiya so’zi “emancipatio” so‘zidan olingan bo‘lib qanday ma’noni anglatadi?",
+   "options": [
+    "Norozilik bildirish",
+    "Shikoyat qilish",
+    "Ariza berish",
+    "Huquqlarda tenglashish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudning voyaga yetmagan shaxsni to’la muomala layoqati bor deb e’lon qilishi fuqarolik huquqida qanday nomlanadi?",
+   "options": [
+    "Apellatsiya",
+    "Obligatsiya",
+    "Kontributsiya",
+    "Emansipatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmaganlar ishlari bo‘yicha komissiyalarning vazifalari nimalardan iborat?",
+   "options": [
+    "Nazoratsiz va qarovsiz qolishlari, huquqbuzarliklarni oldini olish, noqonuniy xatti-harakatlari",
+    "Huquqlarini va manfaatlarini himoya qilish, ijtimoiy jihatdan xavfli ahvolda bo‘lgan voyaga yet",
+    "Tergov ishlarini amalga oshirish hamda sudni yoshlarni huquq va erkinliklariga g’amxo’rlik qilish",
+    "A va B javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi holatda voyaga yetgunga qadar muomala layoqatiga to‘liq ega bo‘lish mumkin?",
+   "options": [
+    "Mehnat faoliyatini boshlasa",
+    "O’z joniga qast qilsa",
+    "Nikohdan o’tsa",
+    "Odam o’ldirib qoysa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "6 yoshdan - 14 yoshgacha bo‘lgan kichik yoshdagi bolalar qanday huquqlardan foydalanadilar?",
+   "options": [
+    "Mayda maishiy bitimlarni va tekin manfaat ko’rishga qaratilgan bitimlar tuzish",
+    "Qonuniy ravishda xohlagan tartibda erkin foydalanish uchun berilgan mablag‘larni tasarruf etish h",
+    "Prezidentlik va deputatlik saylovlarida saylanuvchi sifatida ishtirok etish",
+    "A va B javob to’g’ri"
+   ],
+   "answer": 3
+  }
+ ]
+}

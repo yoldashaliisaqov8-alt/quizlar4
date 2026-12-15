@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 8-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qaysi tushuncha shaxsning davlat bilan barqaror huquqiy aloqalarini anglatadi?",
+   "options": [
+    "Fuqarolik",
+    "Deputat",
+    "Ombudsman",
+    "Demokratiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylovchilar bloki qanday tashkilotlar ittifoqidir?",
+   "options": [
+    "Saylovlarda birgalikda nomzod ko‘rsatish uchun siyosiy partiyalar bitimi",
+    "Maxsus harbiy tashkilotlar ittifoqi",
+    "Faqat xalqaro tashkilotlar ittifoqi",
+    "Davlat boshlig‘i va markaziy hokimiyat ittifoqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat gerbi nimani anglatadi?",
+   "options": [
+    "Davlatning rasmiy emblemasi",
+    "Davlatning qonunchilik hujjati",
+    "Davlat boshqaruv tizimi",
+    "Davlatning rasmiy bayrog‘i"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kvorum nima?",
+   "options": [
+    "Xalq tomonidan qabul qilinadigan qonun",
+    "Harbiy qudrat darajasi",
+    "Saylov natijalari to‘g‘risidagi qaror",
+    "Yig‘ilish qarorlari tan olinadigan eng kam qatnashchilar soni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lotincha “aggressio” so’zining ma’nosi nimani anglatadi?",
+   "options": [
+    "Qurolli tajovuz",
+    "Qurolli kuchlarni taqiqlash",
+    "Himoya choralari",
+    "Davlat madaniyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik jamiyati qanday jamiyat hisoblanadi?",
+   "options": [
+    "Diniy jamoa",
+    "Inson huquqlari kafolatlanadigan va mafkuraviy plyuralizm ta’minlanadigan jamiyat",
+    "Huquqlardan mahrum jamiyat",
+    "Maxfiy jamiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning rasmiy ramzi sifatida tanilgan belgi qaysi?",
+   "options": [
+    "Davlat gerbi",
+    "Davlat madhiyasi",
+    "Parlament",
+    "Davlat armiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi ibora xalq hokimiyatini ifodalaydi?",
+   "options": [
+    "Senzura",
+    "Konstitutsiya",
+    "Demokratiya",
+    "Federatsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agressiya nima?",
+   "options": [
+    "Diplomatik vakolat berish",
+    "Inson huquqlarini himoya qilish",
+    "Saylov tizimining turlaridan biri",
+    "Qurolli kuchlarning noqonuniy qo‘llanishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Parlament nima?",
+   "options": [
+    "Davlatdagi oliy vakillik va qonun chiqaruvchi organ",
+    "Xalqaro iqtisodiy hamkorlik markazi",
+    "Fuqarolik jamiyati tashkiloti",
+    "Mamlakat mudofaa boshqarmasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qurol kuchlarini to’plashni ifodalovchi tushuncha nima deb ataladi?",
+   "options": [
+    "Armiya",
+    "Majoritar tizim",
+    "Davlat huquqi",
+    "Apellatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Genotsid so’zi nimani anglatadi?",
+   "options": [
+    "Diniy ozchilikni qo’llab-quvvatlash",
+    "Xalqaro iqtisodiy yordam",
+    "Davlat ichki ishlarida qatnashish",
+    "Aholining ayrim guruhlarini qirib tashlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik nimani anglatadi?",
+   "options": [
+    "Iqtisodiy resurslardan foydalanishni",
+    "Shaxsning davlat bilan barqaror huquqiy aloqalarini",
+    "Harbiy xizmatni bajarishni",
+    "Xalqaro tashkilot bilan aloqalarni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezidentning ma’nosi nimani bildiradi?",
+   "options": [
+    "Mahalliy hokimiyat rahbari",
+    "Davlat boshlig‘i va barcha ijro etuvchi hokimiyat rahbari",
+    "Xalq vakili",
+    "Xalqaro tashkilot vakili"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning ijtimoiy-iqtisodiy va siyosiy asoslarini tartibga soluvchi huquqiy tarmoq qanday ataladi?",
+   "options": [
+    "Davlat huquqi",
+    "Deputat",
+    "Legitimlik",
+    "Ombudsman"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriyat qanday tashkilotlarni anglatadi?",
+   "options": [
+    "Notijorat tashkilotlar",
+    "Sud tizimi",
+    "Xalqaro tashkilotlar",
+    "Ijro etuvchi hokimiyat organlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Deputat nima vazifani bajaradi?",
+   "options": [
+    "Saylovlarda nazorat qilish",
+    "Xalqaro munosabatlarni boshqarish",
+    "Davlatni himoya qilish",
+    "Xalq vakili bo’lib ishlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ishonch yorlig‘i nima?",
+   "options": [
+    "Davlatning byudjeti",
+    "Xorijiy davlatga tayinlanayotgan diplomatik vakilning maqomini guvohlantiruvchi hujjat",
+    "Qonun chiqaruvchi organ vakili",
+    "Qonuniy shikoyat hujjati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Veto nima uchun ishlatiladi?",
+   "options": [
+    "Davlat qonunlarini mustahkamlash uchun",
+    "Xalqaro qonunlarni kuchga kiritish uchun",
+    "Qarorni to‘xtatib turish yoki kuchga kiritmaslik uchun",
+    "Saylov natijalarini ma’qullash uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Preambula deganda nimani tushunasiz?",
+   "options": [
+    "Yangi qonun loyihasi",
+    "Saylov natijalari haqidagi hisobot",
+    "Qonunning kirish yoki muqaddima qismi",
+    "Qonunning amaliy qismi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Referendum nima?",
+   "options": [
+    "Faqat parlament a’zolari qatnashadigan so‘rov",
+    "Konstitutsiya loyihasini muhokama qilish",
+    "Davlat organlari o‘rtasidagi majlis",
+    "Umumxalq so‘rovi yoki saylov huquqi bo‘yicha so‘rov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Legitimlik nimani anglatadi?",
+   "options": [
+    "Siyosiy partiyalar ittifoqi",
+    "Qandaydir huquq yoki vakolat qonuniyligini tan olish yoki tasdiqlash",
+    "Davlat siyosiy tizimi",
+    "Diplomatik munosabatlar tashkiloti"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inauguratsiya marosimi qachon o‘tkaziladi?",
+   "options": [
+    "Yangi davlat boshlig‘ining lavozimni egallashidagi marosim",
+    "Saylov natijalari e’lon qilinganida",
+    "Davlat boshlig‘ining lavozimdan tushirilganda",
+    "Qonun kuchga kirganida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylovchilarning ko‘pchilik ovozini olgan nomzod saylangan deb hisoblanadigan saylov tizimi qanday nomlanadi?",
+   "options": [
+    "Majoritar saylov tizimi",
+    "Proporsional saylov tizimi",
+    "Quota tizimi",
+    "Federativ tizim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratiya deganda nimani tushunasiz?",
+   "options": [
+    "Xalq hokimiyatchiligiga asoslangan davlat tuzilishi shakli",
+    "Fuqarolarning davlat bilan huquqiy aloqalari",
+    "Iqtisodiy taraqqiyot darajasi",
+    "Oliy ta’lim tizimi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Apellatsiya qanday huquqiy jarayondir?",
+   "options": [
+    "Saylovda ishtirok etish",
+    "Yangi qonun qabul qilish",
+    "Referendum o‘tkazish",
+    "Qaror ustidan yuqori instansiyaga shikoyat qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik jamiyati qanday tushunchani anglatadi?",
+   "options": [
+    "Tadbirkorlikni qo’llab-quvvatlovchi",
+    "Harbiy hukumat ostidagi",
+    "Mafkuraviy plyuralizmga ega bo’lgan",
+    "Shaxsiy mulkchilik asosidagi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muqobil saylovlar deganda nimani tushunasiz?",
+   "options": [
+    "Saylov natijalarini qayta ko‘rib chiqish",
+    "Davlat rahbarini tayinlash marosimi",
+    "Xalqaro saylovlar",
+    "Raqobatlashayotgan ikki yoki undan ortiq nomzodlar o‘rtasida saylov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ombudsman nima?",
+   "options": [
+    "Saylovda ishtirok etuvchi tashkilot",
+    "Konstitutsiyaviy maslahatchi",
+    "Inson huquqlarini himoya qiluvchi organ",
+    "Davlat boshqaruv organi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Promulgatsiya qilish nimani bildiradi?",
+   "options": [
+    "Qonunning majburiy kuchga ega bo‘lishi uchun rasman chop etilishi",
+    "Davlat madhiyasini qabul qilish",
+    "Qonun ustidan shikoyat qilish",
+    "Yangi prezident saylanishi"
+   ],
+   "answer": 0
+  }
+ ]
+}

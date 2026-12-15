@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 6-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Advokatura qanday tamoyillar asosida faoliyat yuritadi?",
+   "options": [
+    "Majburiy a’zolik va davlat nazorati",
+    "Siyosiy betaraflik va markazlashuv",
+    "Markazlashuv va davlat boshqaruvi",
+    "Mustaqillik va o‘zini o‘zi boshqarish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi holatlardan qaysi biri advokatlik faoliyatining mohiyatiga eng mos?",
+   "options": [
+    "Mijozning qonuniy huquq va manfaatlarini huquqiy vositalar orqali himoya qilish",
+    "Davlat organining noqonuniy topshirig‘ini bajarish",
+    "Sud qarorini mustaqil ravishda bekor qilish",
+    "Mijozga qonunni chetlab o‘tish yo‘lini ko‘rsatish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Advokatning himoyasidagi shaxs bilan muloqotiga noqonuniy to‘sqinlik qilinishi eng avvalo qaysi prinsipga zid?",
+   "options": [
+    "Soliq prinsiplariga",
+    "Advokatning kasbiy mustaqilligi va himoya huquqining kafolatlariga",
+    "Mahalliy boshqaruv prinsiplariga",
+    "Saylov huquqiga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokatlik faoliyatining qaysi jihati uni oddiy tadbirkorlik faoliyatidan farqlaydi?",
+   "options": [
+    "Faqat foyda olishga qaratilganligi",
+    "Faqat davlat buyurtmasi asosida amalga oshirilishi",
+    "Faqat yuridik shaxslarga xizmat ko‘rsatishi",
+    "Yuridik yordam ko‘rsatishga yo‘naltirilgan kasbiy faoliyat ekanligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi juftliklardan qaysi biri advokatura institutining mazmunini eng to‘liq ifodalaydi?",
+   "options": [
+    "Mustaqillik + o‘zini o‘zi boshqarish",
+    "Davlat boshqaruvi + ma’muriy bo‘ysunish",
+    "Buyruqbozlik + markazlashuv",
+    "Nazorat + jazolash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Advokatning kasbiy faoliyati davomida o‘ziga ma’lum bo‘lgan ma’lumotlarning himoyalanishi qaysi tushuncha bilan eng bevosita bog‘liq?",
+   "options": [
+    "Davlat siri",
+    "Advokatlik siri",
+    "Xizmat siri",
+    "Tijorat siri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokatlik faoliyatining asosiy mazmuni qaysi javobda to‘g‘ri ifodalangan?",
+   "options": [
+    "Faqat jinoyat ishlarida himoya qilish",
+    "Jismoniy va yuridik shaxslarga malakali yuridik yordam ko‘rsatish",
+    "Faqat sudda vakillik qilish",
+    "Davlat organlariga huquqiy xulosa berish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokatning kasbiy vazifalarini bajarishiga to‘sqinlik qilish masalasida qaysi javob eng to‘g‘ri?",
+   "options": [
+    "Faqat advokatlik tuzilmasi rahbari taqiqlashi mumkin",
+    "Bunday kafolat mavjud emas",
+    "Advokatning qonuniy kasbiy faoliyatiga noqonuniy aralashuvga yo‘l qo‘yilmaydi",
+    "Har qanday mansabdor shaxs buni amalga oshirishi mumkin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Eng murakkab: Shaxs oliy yuridik ma’lumotga ega, biroq advokatlik faoliyati bilan shug‘ullanish huquqini beruvchi litsenziyani olmagan. U o‘zini “advokat” deb e’lon qilib, fuqarolarga professional yuridik yordam ko‘rsata boshladi Qaysi xulosa eng to‘g‘ri?",
+   "options": [
+    "Fuqarolarning roziligi bo‘lsa, litsenziyasiz faoliyat yuritish mumkin",
+    "Oliy yuridik ma’lumotning o‘zi advokatlik faoliyati uchun yetarli",
+    "Har qanday yurist avtomatik ravishda advokat hisoblanadi",
+    "Advokatlik maqomi litsenziyalash tartibiga bog‘liq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Advokatlik faoliyatini amalga oshirish uchun litsenziya bilan bog‘liq quyidagi ketma-ketliklardan qaysi biri to‘g‘riroq?",
+   "options": [
+    "Advokatlar palatasi a’zoligi → sud qarori → litsenziya",
+    "Advokatlik tuzilmasi → sud qarori → litsenziya",
+    "Oliy yuridik ma’lumot → belgilangan talablar va malaka imtihoni → litsenziyalash tartibi",
+    "Litsenziya → oliy yuridik ma’lumot → malaka imtihoni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokatlik tuzilmasining faoliyati bilan advokatning shaxsiy kasbiy faoliyatini tenglashtirish haqida qaysi fikr to‘g‘ri?",
+   "options": [
+    "Advokatlik tuzilmasi davlat organidir",
+    "Advokat alohida kasbiy maqomga ega emas",
+    "Advokatlik tuzilmasi va advokatning huquqiy maqomi bir-biridan farq qiladi",
+    "Ular mutlaqo bir xil tushunchalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokat o‘z himoyasidagi shaxs bilan uchrashuv masalasida qaysi holat to‘g‘ri?",
+   "options": [
+    "Qonunda belgilangan kafolatlar asosida to‘sqinliksiz va xoli uchrashish imkoniga ega",
+    "Faqat sud ruxsat berganda uchrashadi",
+    "Faqat advokatlik tuzilmasi rahbari ishtirokida uchrashadi",
+    "Faqat tergovchining ishtirokida uchrashadi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Advokatlik faoliyatining kafolatlari nimaga xizmat qiladi?",
+   "options": [
+    "Advokatni davlat organining xodimiga aylantirishga",
+    "Advokatga qonundan tashqari vakolatlar berishga",
+    "Advokatni sud vakolatiga ega qilishga",
+    "Advokatning mustaqil va qonuniy kasbiy faoliyat yuritishini ta’minlashga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri advokatlik tuzilmasining shakllariga oid?",
+   "options": [
+    "Davlat muassasasi",
+    "Aktsiyadorlik jamiyati",
+    "Davlat korxonasi",
+    "Advokatlik byurosi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Advokatlik byurosining boshqa advokatlik tuzilmalaridan asosiy farqi nimada?",
+   "options": [
+    "Advokatlar palatasidan mustaqil bo‘la olmaydi",
+    "Faqat yuridik shaxslar uchun xizmat qiladi",
+    "Faqat davlat tomonidan tashkil etiladi",
+    "Advokat tomonidan yakka tartibda tashkil etilishi mumkin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Advokatning huquqiy yordam ko‘rsatishi bilan bog‘liq munosabatlarda qaysi holat qonuniylik prinsipiga mos?",
+   "options": [
+    "Advokat sud qarorini o‘zgartira oladi",
+    "Advokat tergovchining barcha topshiriqlarini bajaradi",
+    "Advokat faqat qonun bilan taqiqlanmagan va qonuniy usullardan foydalanadi",
+    "Advokat istalgan vositadan foydalanishi mumkin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyani tark etmaydigan yo‘riqnomasi sifatida baholagan kim?",
+   "options": [
+    "Moteski",
+    "Jorj Vashington",
+    "Shavkat Mirziyoyev",
+    "Jorj Oruel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir avlod o‘z konstitutsiyasini yaratish huquqiga ega?",
+   "options": [
+    "Tomas Jeferson",
+    "Avram Linkolar",
+    "Ottafon Bismark",
+    "Jorj Vashington"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiya so‘zining manosi noto‘g‘ri berilgan qatorni toping?",
+   "options": [
+    "Nizom",
+    "Tartib o‘rnatish",
+    "Belgilash",
+    "Tuzilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaga o‘zgartirish haqida taklif rad etilganda yana qancha muddatdan so‘ng kiritilishi mumkin?",
+   "options": [
+    "3 oy",
+    "6 oy",
+    "Mumkin emas",
+    "1 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqqa hurmatsiz munosabatda bo‘lish?",
+   "options": [
+    "Muomala layoqatining cheklanganligi",
+    "Huquqiy savodsizlik",
+    "Huquqiy yursdiksiya",
+    "Huquqiy nigilizm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatning birinchi vazifasi?",
+   "options": [
+    "Qonun ustuvorligini taminlash",
+    "Tinchlikni taminlash",
+    "Demokratik davlat bunyod etish",
+    "Xalq manfaatlarini himoya qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Barcha shaxslar, davlatning huquqqa mos faoliyati?",
+   "options": [
+    "Huquqiy ong",
+    "Qonun ustuvorligi",
+    "Huquqiy madaniyat",
+    "Huquq ustuvorligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dunyo tarixidagi dastlabki konstitutsiya?",
+   "options": [
+    "Papa qarorlari",
+    "AQSh konstitutsiyasi",
+    "Qadmgi Rim konstitutsiyasi",
+    "Xammurapi qonunlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya\" atamasi ilk bor qayerda ishlatilgan?",
+   "options": [
+    "Misrda",
+    "Qadimgi Sharqda",
+    "Qadimgi Rimda",
+    "Yunonistonda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insoniyatning jamiyat hayotini tartibga solishdagi eng muhim kashfiyotlardan biri?",
+   "options": [
+    "AQSh kinstitutsiyasi",
+    "Davlat",
+    "Konstitutsiya",
+    "Demokratiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat suverenitetining yaqqol ifodasi?",
+   "options": [
+    "Davlatning ichki va tashqi irodasi",
+    "Hokimiyatning boshqaruv shakli",
+    "Kanstitutsiya va qonunlarning mavjudligi",
+    "Davlat ramzlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yangi konstitutsiya normalari qanchaga ko‘paydi?",
+   "options": [
+    "50%",
+    "3,6 baravar",
+    "3 baravar",
+    "3,5 baravar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning to‘rtinchi bo‘limi?",
+   "options": [
+    "Mamuriy-hududiy tuzilish",
+    "Jamiyat va shaxs",
+    "Davlat hokimiyatini tashkil etish",
+    "Inson va fuqarolarning huquq va erkinliklari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi so‘zning ma'nosi oliy hokimiyat?",
+   "options": [
+    "Suverenitet",
+    "Unitar",
+    "Monarxiya",
+    "Prezident"
+   ],
+   "answer": 0
+  }
+ ]
+}

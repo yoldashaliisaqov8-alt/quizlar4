@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 41-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Vazirlar Mahkamasi kimlarning oldida javobgar",
+   "options": [
+    "Bosh vazir",
+    "Prezident",
+    "A va C",
+    "Oliy Majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kredit sõzi qaysi tildan olingan",
+   "options": [
+    "Yunon",
+    "Lotin",
+    "Fransuz",
+    "Ingliz"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash to'g'risidagi qaror qachon qabul qilingan?",
+   "options": [
+    "2019-yil 14-noyabr",
+    "2017-yil 18-yanvar",
+    "2020-yil 20-avgust",
+    "2018-yil 23-fevral"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuridik javobgarlik necha turga bo'linadi?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jahon intellektual mulk tashkiloti qachon tasis etilgan?",
+   "options": [
+    "1977",
+    "1987",
+    "1967",
+    "1957"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mayda bezorilik yo'l harakati va transport vositalaridan foydalanish qoidalarini buzish qanday huquqbuzarlika kiradi?",
+   "options": [
+    "Intizomiy huquqbuzarlik",
+    "Ma’muriy huquqbuzarlik",
+    "Jinoiy huquqbuzarlik 30224",
+    "Fuqarolik huquqbuzarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ishlarning xolis va beģaraz kõrib chiqiloshi Odil sudlovni amalga oshirishning qaysi asosiy talablaridan biriga kiradi",
+   "options": [
+    "Har tomonlama va tuliq",
+    "Obyektivlik",
+    "Qonuniylik",
+    "Majburiylik va adolat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning õzini õzi boshqarish organlari tuğrisidagi Özbekiston Respublikasi qonuning 4-moddasi",
+   "options": [
+    "Fuqarolarning õzini õzi boshqarish organlari",
+    "Fuqarolarning õzini õzi boshqarishi tushunchasi",
+    "Fuqarolarning õzini õzi boshqarish organlari faoliyatining asosiy prinsiplari",
+    "Fuqarolarning õzini õzi boshqarish huquqi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik va siyosiy huquqlar to'g'risidagi xalqaro pakt qachon qabul qilingan",
+   "options": [
+    "1996-yil 16 dekabr",
+    "1966-yil 16 dekabr",
+    "1997-yil 16 dekabr",
+    "1999-yil 16 dekabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kim davogar talablari qonuniyligini rad etadi yoki oqlaydi?",
+   "options": [
+    "Prokuror",
+    "Sud",
+    "Advokat",
+    "Kotib"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Majburiy chora degan ma’noni nima anglatadi?",
+   "options": [
+    "Gipoteza",
+    "Sanksiya",
+    "Dispozitya",
+    "Norma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi qatorda konfederativ tuzilishdagi davlat keltirilgan",
+   "options": [
+    "Yevropa Ittifoqi",
+    "Pokiston",
+    "Aqsh",
+    "Rossiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bilim olishning o‘zgargan shakli bu?",
+   "options": [
+    "Ta’lim olish",
+    "Sport bilan shug‘ullanish",
+    "Axborotdan foydalanishin",
+    "A,B,C"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qachon Yangi institut Õzbekiston Respublikasi Sudyalar oliy kengashi joriy etildi",
+   "options": [
+    "2019-yil 6 aprel",
+    "2017-yil 6 aprel",
+    "2018-yil 6 aprelda",
+    "2016-yil 6 aprel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mamlakatning ichki huquq tizimi tarmoqlari necha xil bo‘ladi?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Birinchi bosqichi necha yoshdan necha yoshgacha?",
+   "options": [
+    "18-30 yosh",
+    "16-18 yosh",
+    "7-16 yosh",
+    "3-17 yosh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mualliflik huquqi va turdosh huquqlari to'g'risidagi qonun qachon qabul qilingan?",
+   "options": [
+    "1996 30-avgust",
+    "1997 30-avgust",
+    "1998 30-avgust",
+    "1995 30-avgust"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mamlakatimizda qachon Soliq islohotlari amalga oshirilgan?",
+   "options": [
+    "2017",
+    "2020",
+    "2018",
+    "2019"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat obyektiv tomonidan o'rtacha yoki og'ir tan jarohati yetkazilishiga sabablar nechta?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarlikni sodir etgan shaxsning huquq normalariga asoslangan muz qilmishi uchun javob berishi davlat majburlov choralarini ko'rishdagi oqibatlarga duchor bo'lishi va ularni boshdan kechirishdir\" Gap nima haqida ketyapti?",
+   "options": [
+    "Ayblilik",
+    "Yuridik javobgarlik",
+    "Jinoyat",
+    "Huquqbuzarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "lotincha so'z bo'lib himoyachi oqlovchi degan ma'noni bildiradi\" gap nima haqida ketyapti?",
+   "options": [
+    "Notarial",
+    "Prokuror",
+    "Advokat",
+    "Adliya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Giyohvand moddalar iste'mol qilishga jalb qilsachi?",
+   "options": [
+    "6 oydan 2 yilgacha",
+    "5 yildan 10 yilgacha",
+    "3 yildan 5 yilgacha",
+    "3 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Barcha fuqarolar mehnat huquqlariga ega bo'lish va ulardan foydalanishda teng imkoniyatdan egadir Mehnat kodeksini nechanchi moddasi?",
+   "options": [
+    "7 modda",
+    "10 modda",
+    "6 modda",
+    "5 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy odatga qaysi davlat misol bo‘la oladi?",
+   "options": [
+    "B.Britaniya",
+    "Kanada",
+    "Aqsh",
+    "Avstraliya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat shartnomasi bir xil kuchga ega bolgan kamidan necha nusxada tuziladi",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Soliqlar ularni tõlovchi shaxslar uchun qullik emas, balki ozodlik alomatidir Ushbu sõzlar muallifini toping",
+   "options": [
+    "Jan Jak Russo",
+    "A. Smit",
+    "Maxmud Zamaxshariy",
+    "Yusuf Xos Hojib"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XXIII BOB nomi",
+   "options": [
+    "Saylov tizimi",
+    "Vazirlar Mahkamasi",
+    "Advokatura",
+    "Sud hokimiyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq necha xil vazifani bajaradi",
+   "options": [
+    "3 xil",
+    "4 xil",
+    "5 xil",
+    "2 xil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat shuhrati ordeni qachon ta'sis etilgan",
+   "options": [
+    "1994-yil 5 may",
+    "1993-yil 7 may",
+    "1995-yil 30 avgust",
+    "1989 yil 20 yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Iste'molchilarning huquqlarining himoya qilish to'g'risidagi qonunni qaysi moddasida iste'molchi so'ziga ta'rif berilgan?",
+   "options": [
+    "3-modda",
+    "2-modda",
+    "1-modda",
+    "4-modda"
+   ],
+   "answer": 2
+  }
+ ]
+}

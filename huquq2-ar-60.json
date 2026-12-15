@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 60-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston Respublikasining qaysi organlari huzurida voyaga yetmaganlar ishlari bo‘yicha komissiyalar tuzilgan?",
+   "options": [
+    "Milliy madaniy markazlar va Baynalminal tashkilotlar",
+    "Adliya vazirligi, Oliy va Konstitutsiyaviy sud, Viloyat, tuman va shahar prokuraturalari",
+    "Vazirlar Mahkamasi, Qoraqalpog‘iston Respublikasi vazirlar kengashi, viloyat, tuman va shahar hok",
+    "Bosh Prokuratura, Adliya vazirligi, Vazirlar Mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik huquq va burchlari qanday holatlarda vujudga keladi?",
+   "options": [
+    "Boshqa shaxsga zarar yetkazish, asossiz boyib ketish fuqarolar va boshqa yuridik shaxslarning har",
+    "Qonunda nazarda tutilgan bitim va shartnomalardan va sudning fuqarolik huquq va burchlarini belgi",
+    "Barcha javoblar to’g’ri",
+    "Mol-mulk olish natijasida, fan san’at adabiyot asarlarini yaratish va boshqa intellektual faoliya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining qaysi kodeksiga binoan insonning to’la hajmdagi muomala layoqati 18 yoshdan ekanligi ko’rsatib o’tilgan?",
+   "options": [
+    "Oila Kodeksi",
+    "Fuqarolik Kodeksi",
+    "Mehnat Kodeksi",
+    "Jinoyat Kodeksi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temurning navkar tanlashda amal qilgan uchinchi qoidasi qaysi?",
+   "options": [
+    "Yigitning kuch quvvati",
+    "Qilichni o’ynata olish",
+    "Adolatli yashash tarzi",
+    "Aql zakovati va komilligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Taktik tezkorlik va strategik miqyoslarda urush va harbiy harakatlar olib borishga mo‘ljallangan maxsus harbiy tashkilot qanday nomlanadi?",
+   "options": [
+    "Vazirlar Kahkamasi",
+    "Adliya organlari",
+    "Qurolli Kuchlar",
+    "Milliy gvardiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Qurolli Quchlari nima maqsadida tuziladi?",
+   "options": [
+    "Odil Sudlovni amalga oshirish va tashkillash",
+    "Davlat suvereniteti hududiy yaxlitligini saqlash",
+    "Aholining tinch hayoti va xavfsizligini himoya qilish",
+    "B va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechanchi bosqichida 3 yoshdan - 17 yoshgacha bo‘lgan bolalar vazifalari korsatilgan?",
+   "options": [
+    "4-bosqich",
+    "3-bosqich",
+    "2-bosqich",
+    "1-bosqich"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida 16 yoshdan - 18 yoshgacha bo‘lgan yoshlar vazifalari ko‘rsatilgan?",
+   "options": [
+    "4-bosqich",
+    "1-bosqich",
+    "2-bosqich",
+    "3-bosqich"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temurning navkar tanlashda amal qilgan ikkinchi qoidasi qaysi?",
+   "options": [
+    "Aql zakovati",
+    "Qilichni o’ynata olish",
+    "Yigitning kuch quvvati",
+    "Komilligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat harbiy tashkilotining va mamlakat mudofaa tizimining negizi nima?",
+   "options": [
+    "Adliya organlari",
+    "Vazirlar Kahkamasi",
+    "Milliy gvardiya",
+    "Qurolli Kuchlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vatan tushunchasi qanday ma’nolarida qo‘llaniladi?",
+   "options": [
+    "Keng",
+    "Birxil",
+    "Tor",
+    "A va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vatan atamasi qanday ma’noni bildiradi?",
+   "options": [
+    "Katta o’lka",
+    "Uy, oila",
+    "Ona yurt",
+    "Mahalla, qo’shni"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vatan bilan hamisha yonma yon keluvchi, ajralmas tushuncha qaysi?",
+   "options": [
+    "Mahalla",
+    "Oila",
+    "Vatanparvarlik",
+    "Davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakat mudofaasiga va qurolli kuchlariga rahbarlikni kim amalga oshiradi?",
+   "options": [
+    "Bosh Vazir",
+    "Senat Raisi",
+    "Bosh Prokuror",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida bolalarga atrofimizdagi olam haqidagi dastlabki tushunchalarni oilada va maktabgacha ta’lim muassasalar orqali amalga oshirish nazarda tutilgan?",
+   "options": [
+    "1-bosqich",
+    "4-bosqich",
+    "2-bosqich",
+    "3-bosqich"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qurolli Kuchlar tizimida qaysi tashkilotning birlamchi bo‘linmalari tuzilgan?",
+   "options": [
+    "“Barkamol avlod",
+    "“Yoshlar Ittifoqi",
+    "“Komolot yoshlar ijtimoiy harakati",
+    "“Yosh Kitobxon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Harbiy xizmatga qaysi talablarga mos keluvchi fuqarolar chaqiriladi?",
+   "options": [
+    "18 yoshga to‘lgan salomatligiga ko‘ra harbiy xizmatni o‘tashga yaroqsiz",
+    "17 yoshga to‘lgan salomatligiga ko‘ra front ortida xizmat o‘tashga yaroqli",
+    "16 yoshga to‘lgan salomatligiga ko‘ra harbiy xizmatni o‘tashga yaroqli",
+    "18 yoshga to‘lgan salomatligiga ko‘ra harbiy xizmatni o‘tashga yaroqli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Qurolli Kuchlarining Oliy Bosh Qo‘mondoni kim?",
+   "options": [
+    "Bosh Prokuror",
+    "Senat Raisi",
+    "Prezident",
+    "Bosh Vazir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temurning navkar tanlashda amal qilgan birinchi qoidasi qaysi?",
+   "options": [
+    "Komilligi",
+    "Qilichni o’ynata olish",
+    "Yigitning kuch quvvati",
+    "Aql zakovati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida yoshlarni har tomonlama yetuk, ota-ona va konstitutsiyon burch va harbiy qasamyotga sodiqlik tuyg‘ularini shakllantirish kabi vazifalar belgilangan?",
+   "options": [
+    "4-bosqich",
+    "1-bosqich",
+    "2-bosqich",
+    "3-bosqich"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlarining nechinchi bosqichida o’quvchilar “Temurbeklar vorislari” , “O’zbekiston farzandlari botir bo‘lur” kabi harbiy musobaqalarida faol ishtirok etishlari ko’rsatib o’tilgan?",
+   "options": [
+    "1-bosqich",
+    "4-bosqich",
+    "2-bosqich",
+    "3-bosqich"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vatan tushunchasining qanday ma’no turida – “kishi tug’ilib o’sgan mahalla, qishloq” nazarda tutilgan?",
+   "options": [
+    "Keng",
+    "Birxil",
+    "Tor",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temur davrida “qo‘shin” yoki “harbiy tuzilma” qanday nomlangan?",
+   "options": [
+    "Cherik",
+    "Qanbul",
+    "Naqib",
+    "Voliy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash” Konsepsiyasining mazmuni nimalardan iborat?",
+   "options": [
+    "Mamlakatda senzurani bekor qilish va barcha madaniy, modiy intilishlarni qo’llab quvatlash",
+    "Sud va Sudlar tartibida o’zgartirishlar amalga oshirish ularni Qurolli Kuchlar Vakillari idoralar",
+    "Ona-vatanni ko‘z qorachig‘idek asrab-avaylash",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur navkar tanlashda nechta qoidaga amal qilgan?",
+   "options": [
+    "4 ta",
+    "5 ta",
+    "3 ta",
+    "2 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bugungi kunda dunyoning ayrim mintaqalarida tobora keskinlashib borayotgan qonli mojarolar, ziddiyatlar, terrorizm va ekstremizm xavfi bizddan doimiy ogoh va hushyor bo’lishini talab etmoqda” Yuqoridagi so’zlar muallifi kim?",
+   "options": [
+    "Alisher Sadullayev",
+    "Shavkat Mirziyoyev",
+    "Muhammad Ali",
+    "Abdulla Aripov"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qurolli Kuchlari o‘z ichiga qanday qismlarni oladi?",
+   "options": [
+    "Harbiy birlashmalar, qo‘shilmalar, qismlarni",
+    "Rota, rezerv, otliq, piyoda",
+    "Askariy bo’linma, terorchi, maxsus qisim",
+    "Suv osti va suv usti floti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kuch-qudratli yigit har qanday qiyinchiliklarga azob-uqubatlarga chidamli bo‘ladi, qilich oynata oladigan kishi raqibini mag‘lub eta oladi, oqil navkar mushkullarni bartaraf etmog‘i mumkin” Yuqoridagi so’zlar muallifi kim?",
+   "options": [
+    "Amir Temur",
+    "Sharofiddin Ali Yazdiy",
+    "Najmiddin Kubro",
+    "Alisher Navoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat xavfsizlik xizmati qanday vazifalarni bajaradi?",
+   "options": [
+    "Davlat siri bilan bog’liq joylarda bu sirlarni saqlaydi",
+    "Mamlakat davlat chegaralarini qo‘riqlash va himoya qilish",
+    "Terrorizm, ekstremizm, uyushgan jinoyatchilarga qarshi kurashadi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat xavfsizlik tizimini takomillashtirish chora-tadbirlari to’g’risida”gi farmon asosida qaysi davlat organining nomi Davlat xavfsizlik xizmati nomiga ozgartirildi?",
+   "options": [
+    "Milliy xavfsizlik xizmati",
+    "Ichki xavfsizlik xizmati",
+    "Fuqaro xavfsizlik xizmati",
+    "Mudofa xavfsizlik xizmati"
+   ],
+   "answer": 0
+  }
+ ]
+}

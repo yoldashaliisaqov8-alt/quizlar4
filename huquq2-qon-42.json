@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 42-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kimlar Oliy Majlis tarkibida xalq manfaatlarini ifodalab ish yuritadi?",
+   "options": [
+    "Deputatlar",
+    "Vazir va raislar",
+    "25 yoshga to‘lgan shaxs",
+    "Sudyalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kishilarning xulq-atvoriga, hatti-harakatiga va odatiga ta’sir o‘tkazish imkoniyatini nima?",
+   "options": [
+    "Ta’lim tizimi",
+    "Oilaviy qadriyatlar",
+    "Hokimiyat",
+    "Din va an’analar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida qonunchilik tashabbusi huquqiga ega organlar ko‘rsatilgan?",
+   "options": [
+    "97-moddasi",
+    "99-moddasi",
+    "100-moddasi",
+    "98-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy Majlis Qonunchilik palatasi mutloq vakolatlari Konstitutsiyamizning nechinchi moddasida?",
+   "options": [
+    "94-moddasi",
+    "95-moddasi",
+    "93-moddasi",
+    "91-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tuzilishining qaysi shaklida boshqarishga qulay ma’muriy hududlarga bo‘linadi?",
+   "options": [
+    "Konfederatsiya",
+    "Monarxiya",
+    "Federatsiya",
+    "Unitar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik protsessining to‘rtinchi bosqichi qanday jarayonlarni o‘z ichiga oladi?",
+   "options": [
+    "Qonun loyihasining qabul qilinishi",
+    "Qonunning matbuotda e’lon qilinishi",
+    "Oliy Majlisda ko‘rib chiqilishi",
+    "Qonunlarning e’lon qilinishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi qanday qismlardan iborat?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi, viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar va ovul",
+    "Faqat viloyatlardan",
+    "O‘zbekiston va Qoraqalpog‘iston Respublikasidan iborat",
+    "O‘zbekistonning barcha shaharlari va qishloqlardan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kishilar va jamiyat o‘rtasidagi munosabatlarni tartibga solib turuvchi kuch nima?",
+   "options": [
+    "Ijtimoiy ta’limot",
+    "Oilaviy an’analar",
+    "Davlat hokimiyati",
+    "Mahalla instituti"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining federativ davlat tuzilishi ayrim alomatlari qaysilar?",
+   "options": [
+    "O‘zbekiston Respublikasi tarkibida suveren Qoraqalpog‘iston Respublikasining mavjudligi",
+    "Faqat O‘zbekiston Konstitutsiyasi",
+    "Qoraqalpog‘iston Respublikasida alohida markaziy hukumat va sud organlari mavjud",
+    "Qoraqalpog‘iston Respublikasida mahalliy qonunlar yo‘q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuqoridagi matnga mos atamani toping !",
+   "options": [
+    "Missionerlik",
+    "Prozelitizm",
+    "Absolutizm",
+    "Qonunga xilof diniy faoliyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Din ishlari boyicha qomita qaysi organ huzurida?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "OLIY MAJLIS",
+    "Tashqi ishlar vazirligi",
+    "Adliya vazirligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasida din davlatdan ajratilgan. Ushbu qonunning qaysi moddasi?",
+   "options": [
+    "7 moddasi",
+    "5moddasi",
+    "17 moddasi",
+    "27moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diniy professional ta’lim olgan shaxslar diniy ta’lim muassasalarida diniy fanlarni o‘qitish faoliyati bilan shug‘ullanish huquqiga egadir. Ushbu qonun qaysi moddasi",
+   "options": [
+    "8 moddasi",
+    "9 moddasi",
+    "18 moddasi",
+    "28 moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diniy mazmundagi materiallarni tayyorlash, olib kirish va tarqatish tartibi O‘zbekiston Respublikasi qaysi organi tomonidan belgilanadi?",
+   "options": [
+    "Prezident",
+    "Sud",
+    "Vazirlar Mahkamasi",
+    "Tashqi ishlar vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risidagi hujjatlarni ko‘rib chiqish muddatlari Ushbu qonun qaysi moddasi",
+   "options": [
+    "11 moddasi",
+    "31 moddasi",
+    "21 moddasi",
+    "1 moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "diniy tashkilotni ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran qancha muddatda korib chiqiladi?",
+   "options": [
+    "10 kunlik",
+    "15 kunlik",
+    "1 oylik",
+    "2 haftalik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "diniy tashkilotni qayta ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran qancha muddatda korib chiqiladi?",
+   "options": [
+    "1 oylik",
+    "2 haftalik",
+    "10 kunlik",
+    "15 kunlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi organlar ushbu qonun ijrosini va uni aholi ortasida mohiyati tushuntirilishini taminlashga masul?",
+   "options": [
+    "Vaz.Mahk.huzuridagi Din ishlari boyicha qomita",
+    "Vazir.Mahk.huzuridagi Din ishlari boy. qomita va Adliya vazirligi",
+    "Vazirlar Mahkamasi va Adliya vaz.",
+    "Vaz. Mahk.huzuridagi Din ishlari boy.qomita va Tashqi ishlar vazirligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu qonun qachon kuchga kiradi? (35 modda)",
+   "options": [
+    "Elon qilingan kundan 1 oy õtib",
+    "Prezident tomonidan imzolangandan song",
+    "Rasman elon qilingan kundan etiboran",
+    "Vazirlar Mahkamasi tasdiqlagandan song"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston respublikasi ma’muriy javobgarlik togrisidagi kodeksi ozbekiston respublikasi nechinchi yilda qonuni bilan tasdiqlangan?",
+   "options": [
+    "1992",
+    "1996",
+    "1995",
+    "1994"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’muriy qamoqqa olish qancha muddatga qo‘llaniladi?",
+   "options": [
+    "3 sutkadan 30 sutgacha",
+    "3 sutkadan 15 sutgacha",
+    "2 sutkadan 10 sutkagacha",
+    "5 sutkadan 20 sutgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriy qamoqqa olish kim tomonidan qo'llaniladi?",
+   "options": [
+    "Prokuror",
+    "Prezident",
+    "Sud",
+    "Tugri javob yuq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston respublikasining ma’muriy javobgarlik togrisidagi kodeksining qaysi moddasida jarima to‘lashi mudatlari keltirilgan",
+   "options": [
+    "312",
+    "314",
+    "322",
+    "332"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jarima huquqbuzar tomonidan unga jarima solish togrisidagi qaror topshirilgan kundan boshlab necha kundan kechiktirmay to‘lanishi lozim?",
+   "options": [
+    "10 kun",
+    "15 kun",
+    "20 kun",
+    "30 kun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasining fuqarolik kodeksi qachon amalga kiritilgan?",
+   "options": [
+    "1997",
+    "1995",
+    "1994",
+    "1996"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik kodeksining 1-qismi qacon tasdiqlangan?",
+   "options": [
+    "1997",
+    "1994",
+    "1995",
+    "1993"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik kodeksining ikkinchi qismi qachon tasdiqlangan?",
+   "options": [
+    "1994",
+    "1993",
+    "1997",
+    "1996"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamoat subyektlariga kimlar kiradi?",
+   "options": [
+    "Jamoat birlashmalari",
+    "Hech kim",
+    "Yuridik shaxslar",
+    "Jismoniy shaxslar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik kodeksining qaysi moddasida yuridik shaxs atamasiga ta’rif berilgan?",
+   "options": [
+    "40 moddasi",
+    "39 moddasi",
+    "38 moddasi",
+    "37-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Emansipatsiya qaysi so‘zdan olingan?",
+   "options": [
+    "arab",
+    "lotin",
+    "yunon",
+    "ingiliz"
+   ],
+   "answer": 1
+  }
+ ]
+}

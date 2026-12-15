@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 27-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nikoh yoshi Fransiya va Vengriyada ayollar uchun necha yosh?",
+   "options": [
+    "21 yosh",
+    "17 yosh",
+    "16 yosh",
+    "18 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-onani otalik va onalik huquqidan mahrum qilmay turib bolani ota-onadan olish to‘g‘risidagi hal qiluv qarorini chiqarishi qaysi organ amalga oshiradi?",
+   "options": [
+    "Vasiylik organi",
+    "Mahalla qo‘mitasi",
+    "Sud",
+    "FHDYo organi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-onaning bolalarga ta’lim-tarbiya berishga oid huquq va majburiyatlari qaysi modda bilan belgilangan?",
+   "options": [
+    "65-moddasi",
+    "78-moddasi",
+    "70-moddasi",
+    "73-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh yoshi Fransiya va Vengriyada erkaklar uchun qancha?",
+   "options": [
+    "20 yosh",
+    "18 yosh",
+    "16 yosh",
+    "17 yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetmagan farzandlarning qonuniy vakili kimlar?",
+   "options": [
+    "Ota-onasi",
+    "FHDYo organlari",
+    "Mahalla",
+    "Sud"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bola o‘z ota-onasi tomondan qanday huquqlarga ega?",
+   "options": [
+    "Tarbiyalanish, manfaat ko‘rish, har taraflama kamol topish, insoniy qadr-qimmatlarini hurmati",
+    "Ota-onasidan moddiy yordam olish",
+    "Faqat oilada yashash",
+    "Har taraflama kamol topish va mustaqil bo‘lish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Otalik va onalik huquqi asosan kimning qarori bilan mahrum qilinadi?",
+   "options": [
+    "FHDYo organlari",
+    "Mahalla raisi",
+    "Farzandlar qarori",
+    "Sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikohga kirish vaqtida o‘z familiyasini o‘zgartirgan er (xotin) nikohdan ajralgandan so‘ng nikoh davridagi familyasiga qaytishga haqliymi?",
+   "options": [
+    "Ha, haqli",
+    "Yo‘q, haqli emas",
+    "Turmush o‘rtog‘ining roziligi",
+    "Faqat sud qaroriga ko‘ra haqli"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-onalar qanday amallar orqali ota-onalik huquqini suiiste’mol qilishadi?",
+   "options": [
+    "Farzandlarga e’tibor qaratish",
+    "Bolalarni sport mashg‘ulotlariga yuborish",
+    "Bolalarga shafqatsiz munosabatda bo‘ladilar, bolalarni tahqirlaydilar, ichkilik yoki giyohvandlik",
+    "Farzandlarga yaxshi tarbiya berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-ona teng huquqli bo‘lishdan tashqari yana qanday majburiyatlarga ega hisoblanadi?",
+   "options": [
+    "Bolani moddiy jihatdan ta’minlash, jismonan, ruhan va axloqan sog‘lom qilib tarbiyalash, ularni",
+    "Faqat ta’lim olishiga yordam berish",
+    "Faqat moddiy yordam berish",
+    "Uy ishlari bilan shug‘ullanish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ota-onadan aliment undirish haqida qaror qabul qiluvchi organ qaysi?",
+   "options": [
+    "Mahalla qo‘mitasi",
+    "Ta’lim organlari",
+    "Sud",
+    "FHDYo organi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh asosida vujudga keladigan shaxsiy munosabatlar nimalarga asoslanadi?",
+   "options": [
+    "Ijtimoiy munosabatlarga asoslanadi",
+    "Oilaviy sirlar va ishonchga asoslanadi",
+    "Shaxsiy fikr va qarashlarga asoslanadi",
+    "Familiya tanlash huquqi va oila turmush masalalarini hal qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh yoshi AQSHda har ikki jins vakillari uchun nechiga belgilangan?",
+   "options": [
+    "20 yoshdan 22 yoshgacha",
+    "16 yoshdan 21 yoshgacha",
+    "15 yoshdan 20 yoshgacha",
+    "18 yoshdan 25 yoshgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muomala layoqatining elementi nima hisoblanadi?",
+   "options": [
+    "Aql-idrok va bilim darajasi",
+    "Nikohni himoya qilish uchun huquq",
+    "Mehnati va fuqarolik huquqi",
+    "O‘ziga ishonch va bilim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh yoshi Angliyada har ikki jins vakillari uchun qancha?",
+   "options": [
+    "18 yosh",
+    "16 yosh",
+    "21 yosh",
+    "14 yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-onalik huquqidan mahrum qilishga doir ishlar kimlar ishtirokida ko‘rib chiqiladi?",
+   "options": [
+    "FHDYo organi, ota-ona",
+    "Sud, ota-onalar",
+    "Prokuror, vasiylik va homiylik organi",
+    "Mahalla vakillari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi davlatda belgilangan nikoh yoshini ikki yoshga kamaytirish vakolatiga ega idoralar mavjud?",
+   "options": [
+    "Balgariya",
+    "AQSH",
+    "Rossiya Federatsiyasi",
+    "Angliya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh yoshi Balgariyada har ikki jins vakillari uchun qancha?",
+   "options": [
+    "17 yosh",
+    "18 yosh",
+    "20 yosh",
+    "21 yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nima sababdan ota-onalar voyaga yetmagan farzandlarga qonuniy asosda vakil hisoblanadi?",
+   "options": [
+    "Bolalar o‘z huquq va majburiyatlarini mustaqil himoya qila olmaydilar",
+    "Nikoh shartlari asosida",
+    "Farzandlarning jamiyat oldidagi burchi tufayli",
+    "O‘qish yoshiga yetmagani uchun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ayollar siyosiy jihatdan erkaklar bilan teng huquqqa ega bo‘lganlaridek oilada qanday majburiyatlarga ega hisoblanadi?",
+   "options": [
+    "Uylanish va turmushga chiqish uchun o‘zlariga huquq tanlash",
+    "Bolalarni tarbiyalash majburiyati",
+    "Faqat moliyaviy masalalar bilan shug‘ullanish",
+    "Barcha shaxsiy va mulkiy munosabatlarda ular bilan teng huquqlardan foydalanib bab-baravar ega"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyatlarni dastlabki tergab tekshirish shakllaridan biri",
+   "options": [
+    "So‘roq",
+    "Tahdid",
+    "Qidiruv",
+    "Surishtiruv"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat yo‘li bilan ma’muriy jismoniy yoki mulkiy zarar yetkazilgan shaxs",
+   "options": [
+    "Davogar",
+    "Bosqinchilik",
+    "Jabrlanuvchi",
+    "T.J.Y"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mol mulkni ochiqdan ochiq o‘g‘irlash",
+   "options": [
+    "Talonchilik",
+    "Tahdid",
+    "Bosqinchilik",
+    "Firibgarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amnistiya qaysi tildan olingan",
+   "options": [
+    "Lotincha",
+    "Yunoncha",
+    "Arabcha",
+    "Grekcha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suverenitet so‘zi qaysi tildan olingan",
+   "options": [
+    "Fransuzcha",
+    "Yunoncha",
+    "Lotincha",
+    "Arabcha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mazkur ishga doir aniqlanishi kerak bo‘lgan qandaydir holatlar unga ma’lum bo‘lishi mumkin bo‘lgan shaxs",
+   "options": [
+    "So‘roq",
+    "Davogar",
+    "Jismoniy shaxs",
+    "Guvoh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qo‘rquv dahshat",
+   "options": [
+    "Fashizm",
+    "Tovlamachilik",
+    "Terorizm",
+    "Animizm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘z mulkida alohida mol mulki bo‘lgan va o‘z majburiyatlariga ana shu mol mulki bilan javob beradigan tashkilot",
+   "options": [
+    "T.J.Y",
+    "Jismoniy shaxs",
+    "Yuridik shaxs",
+    "Tashkilot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Harakatlarning ijtimoiy xavfliligi va huquqqa zidligini anglash",
+   "options": [
+    "Haqorat qilish",
+    "Huquqbuzarlik",
+    "Qasd",
+    "Bosqinchilik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Moddiy va madaniy boyliklarni bema’nilarcha yo‘q qilish jamoat inshootlarini bulg'ash",
+   "options": [
+    "Vandalizm",
+    "Fashistik",
+    "Terorizm",
+    "Nojo‘ya harakat"
+   ],
+   "answer": 0
+  }
+ ]
+}

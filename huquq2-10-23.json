@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 17-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Odil sudlovni amalga oshirishda nima to’g’risidagi konstitutsiyaviy tamoyil alohida ahamiyatga ega hisoblanadi?",
+   "options": [
+    "Jins to‘g‘risida",
+    "Til to‘g‘risida",
+    "Din to‘g‘risida",
+    "Yosh to‘g‘risida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Podishoh o‘zlarini adolat bilan bezatishlari kerak, xalq bunday podshoga ehtirom ko‘rsatishi zarur\" yuqoridagi so‘zlar kimga tegishli?",
+   "options": [
+    "Abu Bakr Xorazmiy",
+    "Yusuf Xos Xojib",
+    "Abdulloh Muqni",
+    "Abdulloh Kalaviy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida - \"Oila jamiyatning asosiy bo‘g‘inidir hamda jamiyat va davlat muhofazasida bo‘lish huquqiga ega\" deb ko‘rsatilgan?",
+   "options": [
+    "76-moddasi",
+    "18-moddasi",
+    "63-moddasi",
+    "61-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Unitar davlatdan farqli o‘laroq federativ davlat qanday tuzilma hisoblanadi?",
+   "options": [
+    "Yalpi ichki mahsuloti ko‘p bo’lgan",
+    "Aholisi nisbatan ko‘p bo‘lgan",
+    "Iqtisodiy jihatdan rivojlangan",
+    "Murakkab davlat tuzilmasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh Vaziri nomzodi kimning taqdimiga binoan tasdiqlanadi?",
+   "options": [
+    "Konstitutsiyaviy Sud",
+    "Oliy Sud",
+    "Prezident",
+    "Oliy Majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Manarxiyaning asosiy belgilari xato berilgan javobni aniqlang.",
+   "options": [
+    "Manarx o‘z faoliyatida mustaqil",
+    "Manarx davlatni shaxsiylashtiradi",
+    "Manarx vakolati parlament bilan cheklanadi",
+    "Manarx mamlakatni umrbod boshqaradi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi davlat hokimiyatining Oliy vakillik organi qaysi?",
+   "options": [
+    "Prokuratura",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis",
+    "Sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika so‘zi yunoncha so‘z bo‘lib qanday ma’noni anglatadi?",
+   "options": [
+    "Xalq hokimiyati",
+    "Yakka hokimlik",
+    "Umumiy ish",
+    "Prezidentlik hokimiyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida \"Hamma sudlarda ishlar ochiq ko‘riladi. Ishlarni yopiq majlisda tinglashga qonunda belgilangan hollardagina yo‘l qo‘yiladi\" deb yozib qo‘yilgan?",
+   "options": [
+    "106-modda",
+    "112-modda",
+    "123-modda",
+    "113-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jang san’ati va qonunlarini ishlab chiqqan mashhur lashkarboshi kim?",
+   "options": [
+    "Amir Temur",
+    "Jaloliddin Manguberdi",
+    "Alisher Navoiy",
+    "Bobur Mirzo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning to’qqiz ulushini kengash, tadbir va mashvarat, qolgan bir ulushini esa qilich bilan bajo keltirishni angladim\" yuqoridagi so‘zlar kimga tegishli?",
+   "options": [
+    "Temur Malik",
+    "Bobur Mirzo",
+    "Jaloliddin Manguberdi",
+    "Amir Temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida Bosh Vazirning vakolat va vazifalari ko‘rsatib o‘tilgan?",
+   "options": [
+    "98-moddasida",
+    "93-moddasida",
+    "101-moddasida",
+    "102-moddasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxs tushunchasining odam, inson, individ so‘zlaridan farqi nimada?",
+   "options": [
+    "Shaxsning shaxsi tasdiqlanganligi bois insondan farq qiladi",
+    "Shaxs tabiatning bir bo‘lagi va unga mutanosib ravishda",
+    "Shaxsda tabiiy xususiyatlar, ehtiyojlar, his-hayajon, tuyg‘ulardan tashqari jihatlar mavjud",
+    "Shaxs ko‘plik indvid esa birlik hisoblanganligi uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat funksiyalari faoliyat ko‘rsatish muddati bo‘yicha qaysilarga bo‘linadi?",
+   "options": [
+    "Ichki va tashqi",
+    "Doimiy va vaqtinchalik",
+    "Majburiy va ixtiyoriy",
+    "Asosiy va asosiy bo‘lmagan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur davlat boshqaruvi sohasida qanday tajribalardan keng foydalana olgan?",
+   "options": [
+    "O‘tmishda mavjud bo‘lgan siyosiy boshqaruv tajribalaridan",
+    "Harbiy sohaga asoslangan tajribalardan",
+    "Chet mamlakatlar yani xorijiy tajribalardan",
+    "Yuqorida keltirilgan barcha tajribalardan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O‘zbekiston Respublikasida Sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatlardan siyosiy partiyalar va boshqalardan mustaqil holda faoliyat yuritadi deb yozib qo‘yilgan?",
+   "options": [
+    "108-modda",
+    "112-modda",
+    "106-modda",
+    "113-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maxalliy davlat hokimiyati vakillik organlarining qarorlari, ular qonunchilik normalariga muvofiq bo‘lmagan taqdirda, bekor qilish kimning vakolati?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Senat",
+    "Xalq deputatlar kengashi",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Notarial idoralar vazifalari neshta?",
+   "options": [
+    "11",
+    "8",
+    "12",
+    "18"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi Konstitutsiyasining O'zbekiston Respublikasi Konstitutsiyasiga, Qoraqalpog‘iston Respublikasi Qonunlarining O'zbekiston Respublikasining Qonunlariga muvofiqligi to'g'risida xulosa beradi kimning vakolati?",
+   "options": [
+    "Bosh Vazir",
+    "Prezident",
+    "Spiker",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik palatasi va Senatining birgalikdagi vakolatlari neshta?",
+   "options": [
+    "18",
+    "21",
+    "12",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezident vakolatlari neshta?",
+   "options": [
+    "18",
+    "25",
+    "12",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya va qonunlar bilan mustahkamlangan insonning huquq va erkinliklarini himoya qilinishni ta’minlash kimning vakolati?",
+   "options": [
+    "Prokuratura",
+    "Vazirlar Mahkamasi",
+    "Notarial idoralar",
+    "Adliya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasining referendumini o’tkazish to‘g‘risida va uni o’tkazish sanasini tayinlash haqida qaror qabul qilish kimning vakolati?",
+   "options": [
+    "Senat",
+    "Prezident",
+    "Qonunchilik palatasi va Senatning",
+    "Qonunchilik palatasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qo‘mitalar agentliklar va boshqa respublika davlat organlari rahbarlarini qonunchilikka muvofiq lavozimiga tayinlaydi va lavozimdan ozod etadi kimning vakolati?",
+   "options": [
+    "Spiker",
+    "Prezident",
+    "Bosh Vazir",
+    "Senat raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Parlamentlararo aloqalarni amalga oshirish ishlariga hamda xalqaro parlament tashkilotlari ishi bilan bog‘liq Senat guruhlarining faoliyatiga rahbarlik qiladi kimning vakolati?",
+   "options": [
+    "Senat raisi",
+    "Prezident",
+    "Bosh Vazir",
+    "Spiker"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pul summalari va qimmatbaho qog‘ozlarni depozitga qabul qilib oladi kimning vakolati?",
+   "options": [
+    "Adliya",
+    "Bosh Vazir",
+    "Notarial idoralar",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "DXXning vazifalari neshta?",
+   "options": [
+    "9",
+    "8",
+    "11",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish kimning vakolati?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Soliq Qo‘mitasi",
+    "Senat",
+    "Spiker"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Siyosiy, ijtimoiy-iqtisodiy hayot sohasidagi u yoki bu masalalar yuzasidan, shuningdek davlatning ichki va tashqi siyosati masalalari yuzasidan qarorlar qabul qilish kimning vakolati?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Senat",
+    "Prezident",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xususiy mulk va tadbirkorlikni qo‘llab quvvatlash kimning vazifasi?",
+   "options": [
+    "Prokuratura",
+    "Bosh Vazir",
+    "DXX",
+    "Adliya"
+   ],
+   "answer": 0
+  }
+ ]
+}

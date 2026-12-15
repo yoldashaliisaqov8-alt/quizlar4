@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · Umumiy · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kishining jamiyatdagi xulq-atvorini tartibga soluvchi talab va qoidalar tizimi",
+   "options": [
+    "Axloq",
+    "Qonun",
+    "Norma",
+    "Huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnatga qodir, voyaga yetmaganni mehnatga mehnatga majburan jalb qilish",
+   "options": [
+    "Majburiy jamoat ishlari",
+    "Jarima",
+    "AXLOQ TUZATISH ISHLARI",
+    "Ozodlikdan marhum qilishga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Takrorlayman javob beraman",
+   "options": [
+    "VETO",
+    "REPLIKA",
+    "QASAMYOD",
+    "LUQMA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Korxonada asosiy ishdan tashqari boshqa haq to‘lanadigan lavozimda ishlash",
+   "options": [
+    "O‘RINDOSHLIK",
+    "SHIRKAT",
+    "KOMPANIYA",
+    "YURIDIK LAVOZIM"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gipoteza qaysi tildan olingan",
+   "options": [
+    "INGLIZCHA",
+    "YUNONCHA",
+    "LOTINCHA",
+    "FRANSUZCHA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lotin tilidan olingan bo'lib bayon qilish degan ma'noni bildiradi",
+   "options": [
+    "SANKSIYA",
+    "DISPOZITSIYA",
+    "NORMA",
+    "GIPOTEZA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror voqea yoki hodisaning aybdorini aniqlashga qaratilgan harakat",
+   "options": [
+    "QIDIRUV",
+    "SURISHTIRUV",
+    "TERGOV",
+    "SO’ROQ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mol dunyo ottirish yo'lida qilingan jinoyat",
+   "options": [
+    "TA’MAGIRLIK",
+    "BOSQINCHILIK",
+    "O‘G‘IRLIK",
+    "FIRIBGARLIK"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘rtoqlik uyushmasi bu",
+   "options": [
+    "KOMPANIYA",
+    "SHIRKAT",
+    "MUASSASA",
+    "TASHKILOT"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiat uchun xavfli bo‘lgan harakat yoki haraktsizlik",
+   "options": [
+    "Jinoyat",
+    "QONUNBUZARLIK",
+    "Ayb",
+    "Huquqbuzarlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aliment qaysi tildan olingan",
+   "options": [
+    "FRANSUZ",
+    "YUNON",
+    "INGLIZ",
+    "LOTIN"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Norma qaysi tildan olingan",
+   "options": [
+    "Lotin",
+    "Fransuz",
+    "Yunon",
+    "Arab"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hququbuzarning qonun va huquq normalarida belgilab qo'yilgan majburiy talablarini buzishidir",
+   "options": [
+    "AYBLILIK",
+    "QONUNBUZARLIK",
+    "INTIZOMIY JINOYAT",
+    "HUQUQQA ZIDLIK"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuridik majburiyatlarni va huquqlarni yuzaga keltirish, o'zgartirish yoki bekor qilish",
+   "options": [
+    "Shartnoma",
+    "Bitim",
+    "Yuridik fakt",
+    "Yuridik akt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bitim, ko'p tomonlama xalqaro shartnoma turlaridan biri",
+   "options": [
+    "BITIM",
+    "KONVENSIYA",
+    "SHARTNOMA",
+    "XALQARO SHARTNOMA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuriskonsult qaysi tildan olingan",
+   "options": [
+    "Fors",
+    "Fransuz",
+    "Yunon",
+    "Lotin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat organlari, mansabdor shaxslar tomonidan tuzilgan o‘z vakolatlari doirasidagi farmoyish",
+   "options": [
+    "Yuridik akt",
+    "Farmoyish",
+    "Yuridik fakt",
+    "Farmon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Emansipatsiya qaysi tildan olingan",
+   "options": [
+    "LOTIN",
+    "YUNON",
+    "SHVED",
+    "GREK"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Eksternat qaysi tildan olingan",
+   "options": [
+    "FORS",
+    "ARAB",
+    "LOTIN",
+    "YUNON"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Majburiyatini o‘z vaqtida bajarmagani uchun davlat tomonidan qo'llaniladigan sanksiya, to‘lanadigan summa",
+   "options": [
+    "PARITET",
+    "PATENT",
+    "SANKSIYA",
+    "PENYA"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zganing mulkini g‘arazgo‘ylik maqsadida egallash",
+   "options": [
+    "TA’MAGIRLIK",
+    "TOVLAMACHILIK",
+    "BOSQINCHILIK",
+    "FIRIBGARLIK"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud muhokamasi davrida hukm bilan bir vaqtda chiqarilgan qaror",
+   "options": [
+    "Qonun",
+    "Ajrim",
+    "Hukm",
+    "Qaror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shikoyat qilish, norozilik bildirish Viktorina",
+   "options": [
+    "KASATSIYA",
+    "SHIKOYAT",
+    "APELLYATSIYA",
+    "AMNITSIYA"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adliya so‘zi qaysi tildan olingan",
+   "options": [
+    "FORS",
+    "ARAB",
+    "Lotin",
+    "YUNON"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning konstitutsiyaviy shaxsiy huquq va erkinliklardan biri",
+   "options": [
+    "Fikrlash so‘zlash huquqi",
+    "Shaxs daxlsizligi",
+    "Yashash huquqi",
+    "Turar joyli bo‘lish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuror qaysi tilda qoralovchi degan ma'noni bildiradi",
+   "options": [
+    "Fransuz",
+    "LOTIN",
+    "YUNON",
+    "GREK"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar Mahkamasining vakolatlari qaysilar?",
+   "options": [
+    "samarali iqtisodiy siyosat olib boradi",
+    "ijro etuvchi hokimiyat organlarining ishini muvofiqlashtiradi",
+    "ijtimoiy himoya qilish tizimini ta’minlaydi",
+    "qonuniylik va samaradorlikni ta’minlaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bosh Vazirning vakolatlari qaysilar?",
+   "options": [
+    "Prezident nomidan ish ko‘radi",
+    "Vazirlar Mahkamasining majlislarida raislik qiladi",
+    "davlat siyosatining amalga oshirilishini ta’minlaydi",
+    "Sudya o‘rinbosarlarini tayinlaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasining huzuridagi ochiq ma’lumotlar internet portali qanday nomlanadi?",
+   "options": [
+    "statistics.gov.uz",
+    "data.gov.uz",
+    "info.gov.uz",
+    "open.gov.uz"
+   ],
+   "answer": 1
+  }
+ ]
+}

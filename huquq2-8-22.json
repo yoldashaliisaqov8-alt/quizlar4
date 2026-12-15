@@ -1,0 +1,286 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Atamalar · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ichki ishlar vazirligining asosiy faoliyati nimadan iborat?",
+   "options": [
+    "Ta’lim tizimi va masalalariga rahbarlik qilish",
+    "Milliy valyuta aylanishi ustidan nazorat amalga oshirish",
+    "Sogliqni saqlash va bepul tibbiy xizmatdan foydalanish",
+    "Mamlakatda huquq-tartibotni ta’minlash bilan bogliq masalalarini hal etish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mamuriy huquq manbalari sirasiga kirmaydigan javobni toping?",
+   "options": [
+    "O‘zbekiston respublikasi prezidentining qarorlari",
+    "O‘zbekiston respublikasi oliy majlisining qarorlari",
+    "O‘zbekiston respublikasining konistitutsiyasi",
+    "Ozbekiston respublikasi sud hokimiyatining qarorlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mamuriy huquq manbalari sirasiga kiradigan javobni toping?",
+   "options": [
+    "O‘zbekiston respublikasi prokuratura organlarining qarorlari",
+    "Mahalliy davlat hokimiyati organlarining qarorlari",
+    "Adliya vazirligi va organlarning qarorlari",
+    "Barcha javoblar togri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasining ma’muriy javobgarlik to‘g‘risidagi kodeksning o‘zbekiston respublikasining nechanchi yildagi qonun bilan tasdiqlangan?",
+   "options": [
+    "1996",
+    "1994",
+    "1995",
+    "1992"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozbekiston respublikasining ma’muriy javobgarlik togrisidagi kodeksi ozbekiston respublikasining nechinchi yilda gi qonuni bilan joriy etilgan?",
+   "options": [
+    "1996",
+    "1992",
+    "1994",
+    "1995"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Transport vositalarining haydovchilari va ov qilish qoidalarini buzgan shaxslar maxsus huquqdan mahrum etish to‘g‘risida qaror chiqarilgan necha kundan necha kun o‘tib shu huquqdan mahrum etilgan hisoblanadi?",
+   "options": [
+    "15 kun",
+    "3 kun",
+    "Qaror chiqarilgan kundan",
+    "10 kun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq ta’limi vazirligining asosiy faoliyati nimadan iborat?",
+   "options": [
+    "Sogliqni saqlash va bepul tibbiy xizmatdan foydalanish",
+    "Mamlakatda huquq-tartibotni ta’minlash bilan boglab masalalarini hal etish",
+    "Milliy valyuta aylanishi ustidan nazorat amalga",
+    "Ta’lim tizimi va masalalariga rahbarlik qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamoat tashkilotlarining qarorlari kimlar uchun majburiy hisoblanadi?",
+   "options": [
+    "Barcha uchun majburiy",
+    "Fuqaroligi bo‘lmagan shaxslar uchun",
+    "18 to'lgan barcha uchun",
+    "Faqat shu tashkilotga kiradigan fuqarolar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inauguratsiya",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Arab",
+    "Yunon tantanali egallash",
+    "Ingliz lavozimni tantanali egallash marosimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bir necha siyosiy partiyalar bitimi",
+   "options": [
+    "Suverenitet",
+    "Saylovchilar bloki",
+    "Saylovchilar",
+    "Senzura"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaviy prinsiplar e’tirof etishga asoslangan davlat tuzilish shakli bu?",
+   "options": [
+    "Demokratiya",
+    "Xalqchilik",
+    "Nodemokratiya",
+    "Deputat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Apatrid qaysi so‘zdan olingan atama?",
+   "options": [
+    "Russ",
+    "Lotin",
+    "Grek",
+    "Ingliz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriyat so‘zning ma’nosi?",
+   "options": [
+    "Yunon buyruqlar beruvchu uyushma",
+    "Lotin idora",
+    "Lotin buyruqlar beruvchu uyushma",
+    "Arab buyruqlar beruvchu uyushma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Impichment so‘zining ma’nosi?",
+   "options": [
+    "Ingliz badnom qilish",
+    "Ingliz aybli deb topish",
+    "Ingliz ayblash",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet so‘zining ma’nosi?",
+   "options": [
+    "Yunon karmon",
+    "Lotin karmon",
+    "O‘zbek karmon",
+    "Ingliz karmon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Legitimlik so‘zining ma’nosi",
+   "options": [
+    "Yunon qonun",
+    "Lotin qonun",
+    "Yunon qonuniylik",
+    "Lotin qonuniylik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mafkuraviy plyuralizm ta’minlanadigan jamiyat bu......",
+   "options": [
+    "Yoshlar jamiyati",
+    "Ommaviy jamiyat",
+    "Shaxsiy jamiyat",
+    "Fuqarolik jamiyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ombudsman qaysi tildan olingan?",
+   "options": [
+    "Shotland",
+    "Shved",
+    "Arab",
+    "O‘zbek"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning rasmiy emblemasi?",
+   "options": [
+    "Davlat ramzi",
+    "Davlat gerbi",
+    "Davlat huquqi",
+    "Davlat madhiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aholi ayrim guruhlarining milliy,irqiy,diniy bahonalar bn qirib tashlanishi",
+   "options": [
+    "Kvorum",
+    "Genotsid",
+    "Legitm",
+    "Impichment"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsning konkret davlat bn barqaror huquqiy aloqalari....",
+   "options": [
+    "Shaxs",
+    "Fuqaro",
+    "Davlat fuqarosi",
+    "Fuqarolik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aholi ma’lum qismining vakili?",
+   "options": [
+    "Fuqaro",
+    "Deputat",
+    "Senator",
+    "Fermer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Standart so‘zning ma’nosi",
+   "options": [
+    "Ingliz asos",
+    "Barcha javoblar to‘g‘ri",
+    "Ingliz norma",
+    "Ingliz mezon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bildirilishi shart bo‘lgan narsa",
+   "options": [
+    "Referendum",
+    "Bildirilgan",
+    "Umumiy saylov",
+    "Ovoz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat hokimiyati organlari tizimini belgilovchi huquq tarmog‘i?",
+   "options": [
+    "Davlat ramzi",
+    "Davlat huquqi",
+    "Davlat qonuni",
+    "Davlat organi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "So‘z boshi fransuzcha",
+   "options": [
+    "Prezident",
+    "Referendum",
+    "Preambula",
+    "Parlament"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diplomatik vakilning maqomini rasman guvohlantiruvchi diplomatiya hujjati bu.....",
+   "options": [
+    "Ishonch yorlig‘i",
+    "Ishonch guvohnomasi",
+    "Ishonch hujjati",
+    "Ishonch lavozimi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Majoritar so‘zining ma’nosi?",
+   "options": [
+    "Arab ko‘pchilik",
+    "Lotin ko‘pchilik",
+    "Fransuz ko‘pchilik",
+    "Yunon ko‘pchilik"
+   ],
+   "answer": 2
+  }
+ ]
+}

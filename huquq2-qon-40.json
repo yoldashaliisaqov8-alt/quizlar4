@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 40-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Voyaga yetmagan bolalar ehtiyojini qondirish uchun olingan buyumlar qaysi buyumlar bo‘lishi mumkin?",
+   "options": [
+    "Uy-joy, ko‘chmas mulk",
+    "Er-xotinning shaxsiy buyumlari",
+    "Avtomobil va texnik asboblar",
+    "Kiyim-bosh, maktab jihozlari, sport jihozlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tomonlar o‘rtasida nizo bo‘lsa, er-xotinning mol-mulkini bo‘lish ulushlarini qanday aniqlash amalga oshiriladi?",
+   "options": [
+    "Sud tartibda",
+    "Oila a’zolarining guvohligi bilan",
+    "Notariusda",
+    "O’zaro kelishuv bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Er va xotindan birining mehnati hisobiga mol-mulklarning qiymati oshgan bo‘lsa, qanday holatda bu mulk umumiy mulk deb topiladi?",
+   "options": [
+    "Qayta ta’mirlash, jihozlash va qayta qurish bo‘lsa",
+    "Faqat yangilangan qismlar bo‘lsa",
+    "Katta mablag‘lar sarf qilinmasa",
+    "A va B javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oila kodeksining qaysi moddasida er va xotinning shaxsiy foydalanishdagi buyumlar belgilangan?",
+   "options": [
+    "15-moddasi",
+    "30-moddasi",
+    "26-moddasi",
+    "10-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday asosda olingan mol-mulk ota-onalardan har birining shaxsiy mulki hisoblanadi?",
+   "options": [
+    "Nikohga qadar sovg‘a tariqasida olingan mulk",
+    "Nikoh davomida orttirgan umumiy mol-mulk",
+    "Nikohga oid umumiy buyumlar",
+    "Umumiy xo’jalikdan tushgan daromad"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh davomida orttirgan mol-mulklari er yoki xotindan birining nomiga rasmiylashtirilgan bo‘lsa, bu qanday mulk hisoblanadi?",
+   "options": [
+    "Shaxsiy mulk",
+    "Er va xotinning umumiy mol-mulki",
+    "Qarz hisoblangan mulk",
+    "Kelishilgan shaxsiy mulk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Er-xotinning umumiy mol-mulki o‘zaro kelishuv asosida bo‘linib olinishi mumkinmi?",
+   "options": [
+    "Faqat sud orqali",
+    "Yo’q",
+    "Ha",
+    "Og’zaki"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday hollarda sud er va xotin mol-mulkini shaxsiy mulk deb topishi mumkin?",
+   "options": [
+    "Nikohdan oldin olingan bo‘lsa",
+    "Alohida yashagan davrlarda orttirilgan bo‘lsa",
+    "Nikoh guvohnomasiga kiritilmagan",
+    "Nikoh paytida orttirilgan mulk bo‘lsa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT Bosh Assambleyasining qachongi yig‘ilishida Xalqaro oila yilini nishonlashga qaror qabul qilingan?",
+   "options": [
+    "1992-yil, 20-sentyabr",
+    "1994-yil, 15-may",
+    "1995-yil, 1-iyun",
+    "1993-yil, 20-sentyabr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddalari \"Shaxsiy huquq va erkinliklar\" to‘g‘risida?",
+   "options": [
+    "36-42-moddalar",
+    "24-31-moddalar",
+    "32-35-moddalar",
+    "18-24-moddalar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddalari \"Iqtisodiy va ijtimoiy huquqlar\" to‘g‘risida?",
+   "options": [
+    "24-31-moddalar",
+    "18-24-moddalar",
+    "36-42-moddalar",
+    "32-35-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddalari \"Siyosiy huquqlar\" to‘g‘risida?",
+   "options": [
+    "36-42-moddalar",
+    "24-31-moddalar",
+    "32-35-moddalar",
+    "18-24-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat o‘z fuqarolarning qonunda ko‘rsatilgan huquq va erkinliklarini kafolatlashi qayerda mustahkamlab qo‘yadi?",
+   "options": [
+    "Jinoyat kodeksi",
+    "Fuqarolik kodeksi",
+    "Xalqaro shartnoma",
+    "Konstitutsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson va fuqarolarning asosiy huquq va erkinliklari qanday turlarga bo‘linadi?",
+   "options": [
+    "Shaxsiy, siyosiy",
+    "Iqtisodiy va ijtimoiy",
+    "Madaniy",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasiga binoan \"demokratiya\" umuminsoniy prinsiplarga asoslanishi ko‘rsatib o‘tilgan?",
+   "options": [
+    "13-moddasi",
+    "52-moddasi",
+    "17-moddasi",
+    "10-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iqtisodiy va ijtimoiy huquqlarga kirmaydigani qaysi?",
+   "options": [
+    "Fuqaroning huquq va manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar va boshqa materiallar bilan",
+    "Xususiy mulkdor bo‘lish huquqi, yoshiga ko‘ra (pensiya), ijtimoiy ta’minot olish huquqi",
+    "Mehnat qilish sharoitiga ega bo‘lish va ishsizlikdan himoyalanganlik huquqi",
+    "Qonun bilan taqiqlanmagan iqtisodiy faoliyat huquqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaning nechinchi bo‘limi “Inson va fuqarolarning asosiy huquqlari, erkinliklari va burchlari” deb nomlanadi?",
+   "options": [
+    "II bo’lim",
+    "III bo’lim",
+    "IV bo’lim",
+    "I bo’lim"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Erkak yoki ayol bir xildagi ijtimoiy huquqlari va imkoniyatlarga ega ekanligini e’tirof etuvchi konvensiya qaysi?",
+   "options": [
+    "Xalqaro huquq",
+    "Korrupsiya",
+    "Gender tengligi",
+    "Mulk tengligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsiy huquq va erkinliklarga kirmaydigani qaysi?",
+   "options": [
+    "Fuqaroning huquq va manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar va materiallar",
+    "Davlat organlari, muassasalari yoki xalq vakilligiga arizalar, shikoyatlar",
+    "Fikrlash, so‘z va e’tiqod erkinligi, vijdon va diniy e’tiqod erkinligi",
+    "Yashash, erkinlik, sudda himoya qilish va shaxsiy daxlsizlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Madaniy huquqlarga kiruvchi javobni toping",
+   "options": [
+    "Fuqaroning huquq va manfaatlariga daxldor bo‘lgan hujjatlar",
+    "Davlat organlari, muassasalari yoki xalq vakilligiga arizalar",
+    "Qonun bilan taqiqlanmagan iqtisodiy faoliyat huquqi",
+    "Ta’lim olish, ilmiy texnikaviy ijod erkinligi, madaniyat yutuqlaridan foydalanish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi davrdan boshlab davlat shaxs huquqlarini poymol etuvchi institut emas, uning inson va jamiyat manfaatlariga xizmat qilish nuqtai nazaridan yondashuvi ta’minlanishi boshlangan?",
+   "options": [
+    "Madaniyat asri",
+    "O’rta asrlar davri",
+    "Uyg’onish davri",
+    "Taraqiyparvarlar davri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Burxoniddin al-Marg‘inoniy qanday g‘oyani ilgari surgan?",
+   "options": [
+    "Ijro hokimyatini sud hokimyati va boshqa hokimyatlardan ajratish to’g’risida",
+    "Insonni tabiiy huquqlariga rioya etilishini qonuniylashtirish va ta’minlash zarurligi to‘g‘risida",
+    "Huquqiy bilimlar va axloqiy qarashlarning alohida qilib belgilangan meyorlari to’plami",
+    "Har bir davlatlarning suveren tengligi va mustaqil tashqi siyosatlari kafolatlari haqida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida \"O‘zbekiston Respublikasi fuqarosi va davlat bir-biriga nisbatan bo‘lgan huquqlari va burchlari bilan bo‘g‘liq\" deb ko‘rsatib o‘tilgan?",
+   "options": [
+    "12-moddasi",
+    "7-moddasi",
+    "19-moddasi",
+    "18-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - \"Xalq davlat hokimiyatining yagona manbai\" deb ko‘rsatib o‘tilgan?",
+   "options": [
+    "7-moddasi",
+    "13-moddasi",
+    "4-moddasi",
+    "9-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Barcha fuqarolar bir xil huquq va erkinliklarga ega bo‘lib jinsi, irqi, millati, tili, dini, ijtimoiy kelib chiqishi, e’tiqodi, shaxsi va ijtimoiy mavqeyidan qat’i nazar qonun oldida teng\" ekanligini ko‘rsatib o‘tilgan?",
+   "options": [
+    "18-moddasi",
+    "21-moddasi",
+    "19-moddasi",
+    "11-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Odamlar, moddiy obyektlari, hududlarni boshqarish, buyruq berishni amalga oshiradi...",
+   "options": [
+    "Hokimyat",
+    "Sud",
+    "Tashkilot",
+    "Davlat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Uyg‘onish davri mutafakkiri va sharqning mashhur huquqshunosi kim?",
+   "options": [
+    "Abu Nasr al-Farobiy",
+    "Imom Burxoniddin al-Marg’iloniy",
+    "Abu Ali ibn Sino",
+    "Imom Ismoil Muhammad al-Buxoriy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning \"barcha huquq va erkinliklari\" konstitutsiyaning nechinchi moddalarida ko‘rsatilgan?",
+   "options": [
+    "24-31-moddalar",
+    "18-24-moddalar",
+    "1-36-moddalar",
+    "18-46-moddalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zining xorijiy davlatga mansubligini isbotlay olmagan fuqarolar qanday nomlanadi?",
+   "options": [
+    "Apartidlar",
+    "Fuqaroligi bo’lmagan shaxslar",
+    "Chet-el fuqarolari",
+    "A va B javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Siyosiy huquqlarga kirmaydigani qaysi?",
+   "options": [
+    "Davlat hokimiyatining vakillik organlariga saylash va saylanish huquqi",
+    "Qonunchiligiga muvofiq mitinglar, tinch yig‘ilishlar va namoyishlar shaklida",
+    "Fuqaroning huquq va manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar",
+    "Davlat organlari, muassasalari yoki xalq vakilligiga arizalar, shikoyatlar"
+   ],
+   "answer": 2
+  }
+ ]
+}

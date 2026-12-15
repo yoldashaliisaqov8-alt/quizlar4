@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 9-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Shayx ur rais kim?",
+   "options": [
+    "Farobiy",
+    "Amir Temur",
+    "Abu Ali ibn Sino",
+    "Beruniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muayyan hududda yashovchi, o’z ehtiyot va manfaatlariga ko’ra birlashgan kishilardan iborat jamoa bu",
+   "options": [
+    "Jamiyat",
+    "Urug’",
+    "To’da",
+    "Qabila"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekiston Respublikasi mustaqil davlat sifatida quyidagi qaysi huquqga ega emas?",
+   "options": [
+    "O’z mulkiga egalik qilish",
+    "Turli fuqorolik joriy qilish",
+    "O’z Konstitutsiyasi",
+    "Daxlsizlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat xavfsizlik xizmatining vazifasi qaysi",
+   "options": [
+    "Siyosiy partiyalarni rõyxatga olish",
+    "Qurol yaroğ giyohvandlik vositalari va pisihatrop moddalarning noqonuniy muamoga qarshi kurashish",
+    "Hamma javoblar to‘g‘ri",
+    "Soliq solish obyektlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuridik javobgarlikning qaysi turlari mavjud",
+   "options": [
+    "Huquqni tiklovchi javobgarlik",
+    "Jarima",
+    "Jazo",
+    "Hamma javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning õz harakatlari bilan fuqarolik huquqlariga ega bo‘lish va ularni amalga oshirish õzi uchun fuqarolik burchlarini vujudga keltirish va ularni bajarish layoqati muomila layoqati fuqarolik kodeksining nechanchi moddasi",
+   "options": [
+    "23",
+    "11",
+    "12",
+    "22"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning muayyan joyda ekanligi faktini kim tastiqlaydi",
+   "options": [
+    "Adliya",
+    "Nataruslar",
+    "Vazirlar mahkamasi",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolik jamiyatining hususiyatlari nechta",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasi mustaqillikka erishgandan keyin qo‘shilgan birinchi xalqaro huquqiy hujjat qaysi",
+   "options": [
+    "Xalqaro shartnoma",
+    "Konstitutsiya",
+    "Mustaqillik deklaratsiyasi",
+    "Inson huquqlari umumjahon deklaratsiyasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "18-yoshga tõlmagan shaxslar mehnatga oid huquqiy munosabatlarda katta yoshdagi hodimla bilan teng huquqda bõladilar mehnatni muhofaza qilish ish vaqti tatillar va boshqa mehnat shartlari MK ning nechanchi modasi",
+   "options": [
+    "120",
+    "413",
+    "240",
+    "420"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu jamiyatdagi mavjud huquq normalarining bir butun voqelik sifatida harakatlanishi",
+   "options": [
+    "Huquq normasi",
+    "Huquq",
+    "Huquqiy munosabat",
+    "Huquq tizimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Parlamentar Respublikasiga yaqol misol qilib qaysi davlatlarni keltirish mumkin",
+   "options": [
+    "AQSh Meksika",
+    "Hamma javoblar to‘g‘ri",
+    "Italiya Germaniya Hindiston",
+    "Ispaniya Portugaliya Argentina"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriy jazoga qaysi biri tegishli emas",
+   "options": [
+    "Ma’muriy qamoq",
+    "Buyumni musodara qilish",
+    "Jarima",
+    "Mehnat shartnomasini bekor qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tergov organlari jinoyatchilikka qarshi kurash olib boruvchi organlar tizimiga kiradi amaldagi qonunga muvofiq dastlabki tergov ishlarini kimlar olib boradi",
+   "options": [
+    "Prokuratura organlarining tergovchilari",
+    "Ichki ishlar vazirligi tergovchilari",
+    "Hamma javoblar to‘g‘ri",
+    "Davlat xavfsizlik xizmati tergovchilari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqbuzarlikning shakillari nechta",
+   "options": [
+    "3",
+    "7",
+    "2",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Õz harakatlari tushunadigan va unga javob bera oladigan insoning huquqqa zid qonunlariga qarshi xatti harakat",
+   "options": [
+    "Ayblilik",
+    "Huquq",
+    "Huquqbuzarlik",
+    "Jazoga loyiqlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ijtimoiy siyosiy sohaga qaysilar kiradi",
+   "options": [
+    "Hammasi tõğri",
+    "Fuqarolar oilalar",
+    "O‘zini o‘zi boshqarish organlari",
+    "Siyosiy partiyalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunga muvofiq ravishda o‘z tizimiga ijtimoiy hayotning muayyan sohasini boshqarish bo‘yicha aniq belgilangan vakolatiga ega bo‘lgan davlat idorasi yoki muassasasi",
+   "options": [
+    "Davlat organi",
+    "Siyosiy tartibot",
+    "Huquqiy davlat",
+    "Davlat mehanizmi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "15 dan 16 yoshgacha bo'lgan xodimlar uchun haftalik qisqartirilgan ish vaqti ko'pi bilan necha soat qilib belgilanadi?",
+   "options": [
+    "24 soat.",
+    "30 soat",
+    "18 soat",
+    "20 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "16 dan 18 yoshgacha bo'lgan xodimlar uchun haftalik ish vaqti davomiyligi ko'pi bilan necha soatdan oshmasligi kerak?",
+   "options": [
+    "36 soatdan.",
+    "40 soatdan",
+    "24 soatdan",
+    "32 soatdan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quv yili davomida o'qishdan bo'sh vaqtida ishlayotgan o'quvchilarning haftalik ish vaqti davomiyligi qancha bo'lishi mumkin?",
+   "options": [
+    "Haftasiga qat'iy 10 soatdan oshmasligi kerak",
+    "Tegishli yoshdagi shaxslaruchun belgilanganengko'p davomiylikning uchdan biridan oshmasligi kerak",
+    "Tegishli yoshdagi shaxslar uchun belgilangan eng ko'p davomiylikningyarmidan oshishi mumkinemas.",
+    "Oddiy yoshdoshlari bilan bir xil miqdorda bo'ladi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ". 15 dan 16 yoshgacha bo'lgan oddiy xodimlar uchun 6 kunlik va 5 kunlik ish haftasida har kunlik ishning (smenaning) eng ko'p davomiyligi qancha?",
+   "options": [
+    "6 kunlikda — 5 soat, 5 kunlikda — 6 soat",
+    "6 kunlikda — 4 soat, 5 kunlikda — 5 soat.",
+    "6 kunlikda — 3 soat, 5 kunlikda — 4 soat",
+    "6 kunlikda — 4 soat, 5 kunlikda — 6 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "16 dan 18 yoshgacha bo'lgan oddiy xodimlar uchun 5 kunlik ish haftasida bir smenaning davomiyligi ko'pi bilan qancha bo'lishi mumkin?",
+   "options": [
+    "7 soatu 30 daqiqa",
+    "6 soat",
+    "6 soatu 30 daqiqa",
+    "7 soat."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "16 dan 18 yoshgacha bo'lgan oddiy xodimlar uchun 6 kunlik ish haftasida har kunlik ish vaqti ko'pi bilan necha soatdan oshishi mumkin emas?",
+   "options": [
+    "7 soatdan",
+    "4 soatdan",
+    "5 soatdan",
+    "6 soatdan."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'quv yili davomida ishni o'qish bilan birga olib boruvchi 15 dan 16 yoshgacha bo'lgan o'quvchilar uchun 6 kunlik va 5 kunlik ish haftasida kunlik ish vaqti ko'pi bilan qancha?",
+   "options": [
+    "6 kunlikda — 2 soat, 5 kunlikda — 2 soatu 30 daqiqa.",
+    "6 kunlikda — 3 soat, 5 kunlikda — 4 soat",
+    "6 kunlikda — 2 soatu 30 daqiqa, 5 kunlikda — 3 soat",
+    "6 kunlikda — 1 soatu 30 daqiqa, 5 kunlikda — 2 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'quv yili davomida ishni o'qish bilan birga olib boruvchi 16 dan 18 yoshgacha bo'lgan o'quvchilar uchun 6 kunlik va 5 kunlik ish haftasida kunlik ish vaqti ko'pi bilan necha soatdan oshishi mumkin emas?",
+   "options": [
+    "6 kunlikda — 2 soatu 30 daqiqa, 5 kunlikda — 3 soatu 30 daqiqa",
+    "6 kunlikda — 3 soat, 5 kunlikda — 4 soat.",
+    "6 kunlikda — 2 soat, 5 kunlikda — 3 soat",
+    "6 kunlikda — 4 soat, 5 kunlikda — 5 soatd"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Intizomiy jazo qo'llash to'g'risidagi buyruq qabul qilingan kundan e'tiboran necha kun ichida xodimga imzo qo'ydirib e'lon qilinadi (xodim ishda bo'lmagan vaqt hisobga olinmasdan)?",
+   "options": [
+    "5 kalendar kun ichida",
+    "7 ish kuni ichida",
+    "1 ish kuni ichida",
+    "3 ish kuni ichida."
+   ],
+   "answer": 3
+  },
+  {
+   "q": ". O'zbekiston Respublikasining Mehnat kodeksi (217-modda) ga ko'ra, barcha xodimlar uchun har yilgi asosiy eng kam mehnat ta'tili davomiyligi qancha?",
+   "options": [
+    "Kamida 24 kalendar kun",
+    "Kamida 15 ish kuni",
+    "Kamida 21 kalendar kun.",
+    "Kamida 18 kalendar kun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuratura organlari, ichki ishlar, bojxona va qutqaruv xizmati xodimlari uchun yillik asosiy mehnat ta'tili davomiyligi necha kalendar kun?",
+   "options": [
+    "36 kalendar kun",
+    "24 kalendar kun",
+    "30 kalendar kun.",
+    "21 kalendar kun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat kodeksining 220-moddasiga ko'ra, bitta tashkilotda yoki tarmoqda ko'p yillik ish staji uchun har yilgi qo'shimcha mehnat ta'tili qanday tartibda beriladi?",
+   "options": [
+    "Har 5 yil uchun 3 kalendar kun, jami 12 kundan ko'p bo'lmagan miqdorda",
+    "Har 5 yil uchun 2 kalendar kun, jami 8 kalendar kundan ko'p bo'lmagan miqdorda.",
+    "Har 10 yil uchun 5 kalendar kun, jami 15 kundan ko'p bo'lmagan miqdorda",
+    "Har 3 yil uchun 2 kalendar kun, jami 10 kundan ko'p bo'lmagan miqdorda"
+   ],
+   "answer": 1
+  }
+ ]
+}

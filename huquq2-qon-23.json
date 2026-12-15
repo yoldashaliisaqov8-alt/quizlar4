@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 23-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Mehnat shartnomasi asosida ishlayotgan korxona xodimlari qanday nomlanadi?",
+   "options": [
+    "Mehnat jamoasi",
+    "Xodim",
+    "Ish beruvchi",
+    "Vakilik idorasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat kodeksining nechinchi moddasida Mehnat kodeksida nazarda tutilmagan intizomiy jazolarni qo'llash taqiqlanadi delb aytib o'tilgan?",
+   "options": [
+    "310-moddasi",
+    "312-moddasi",
+    "388-moddasi",
+    "315-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasida mehnatga haq to'lashning qanday shakllari qo’lanadi?",
+   "options": [
+    "Kechgi Tungi",
+    "Vaqtbay﻿﻿ Ishbay",
+    "Vaqtbat kunbay",
+    "Naxt Plastik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Noqulay mehnat sharoitlaridagi ishlarda haftasiga nechi soat ish vaqti belgilangan?",
+   "options": [
+    "32 soat",
+    "40 soat",
+    "36 soat",
+    "28 soat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xodim uchun ish vaqtining normal muddati qancha?",
+   "options": [
+    "Haftasiga 48 soatdan ortiqbo'lishi mumkin emas",
+    "Haftasiga 36 soatdan ortiqbo'lishi mumkin emas",
+    "Haftasiga 40 soatdan ortiqbo'lishi mumkin emas",
+    "Haftasiga 40 soatdan ortiqbo'lishi mumkin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonun hujjatlari tomonidan eng ko'p muddat qancha etib belgilanadi?",
+   "options": [
+    "2 oy",
+    "3 oy",
+    "6 oy",
+    "1 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bayram (ishlanmaydigan) kunlari arafasidagi ishning muddati qisqartirilishi nechinchi modada ko’rsatilgan?",
+   "options": [
+    "181-moddasi",
+    "161-moddasi",
+    "187-moddasi",
+    "188-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bayram (ishlamaydigan) kunlari arafasida ishning muddati necha soatga qisqartiriladi?",
+   "options": [
+    "1 soat",
+    "2 soat",
+    "1 sutka",
+    "4 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ishchilar mehnatini baholashda va biror tayyorlangan mahsulot birligining sifatiga binoan to'lanadigan haq qanday?",
+   "options": [
+    "Vaqtbay",
+    "Ishbay",
+    "Naxt",
+    "Kunbay"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Haftada 6 kunlik ish kuni bo'lganda - kunlik ish vaqti miqdori qancha?",
+   "options": [
+    "5 soat",
+    "8 soat",
+    "7 soat",
+    "9 soat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat kodeksining nechanchi moddasi mehnat shartnomasini bekor qilish to’g’risida?",
+   "options": [
+    "158-m",
+    "177-m",
+    "118-m",
+    "161-m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mulkchilik shaklidan qat'iy nazar har ganday korxona yoki 18 yoshga to Igan shaxslar qanday subyekt?",
+   "options": [
+    "Vakilik organi",
+    "Mehnat jamoasi",
+    "Ish beruchi",
+    "Xodim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insoning shaxs sifatida shakllanishida ta’siri katta hisoblangsn narsalar orasida quyidagilardan qaysi biri yo‘q?",
+   "options": [
+    "Do‘stlar",
+    "Oila",
+    "Qo‘ni-qo‘shni",
+    "Bozor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi so‘z orqali o‘ziga xos xususiyatlar, xohish istaklar, orzu va intilishlar, bilim ko‘nikma, malakalarga ega, manaviy dunyosi boy bo‘lgan inson tushuniladi?",
+   "options": [
+    "Shaxs",
+    "Indvid",
+    "Inson",
+    "Odam"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tahlilning bu turida mavzuning ilmiyligi va izchilligi, oddiydan murakkabga tomon yo’nalishi, ko’rgazmaliligi va berilayotgan bilim, yangi axborotlarning hayotiyligi, ularning jonli va ravon tilda ochib berilishi nazarda tutiladi",
+   "options": [
+    "metodologik tahlil",
+    "metodik tahlil",
+    "didaktik tahlil",
+    "uslubiy tahlil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Dars vaqtini oqilona tashkillashtirish, darsning maqsad, shakl va usullarini aniqlash” o'qituvchilar kasbiy kompetensiyasining qaysi mehnatvazifasidagi ko'nikmalariga kiradi?",
+   "options": [
+    "O'quv jarayonini boshqarish",
+    "O'quv jarayonini tashkil etish",
+    "O'quv jarayonini rejatashtirish",
+    "O'quv jarayonini tahlillash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi darsining tuzilishi? a) tashkiliy qism; b) o‘rganilganlarni umumiy tarzda takrorlash (yodga tushirish); v) nazorat ishini o‘tkazish; g) uy vazifasi (o‘rganilganlarni qayta takrorlash maqsadida).",
+   "options": [
+    "O’rganilganlarni takrorlash va mustahkamlash darsi",
+    "O‘quvchilarning bilim, ko‘nikma va malakalarini nazorat qilish darsi",
+    "yangi bilimlarni bayon qilish darsi",
+    "Aralash dars"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mayl, havas, ichki qiziqish– bir shaxsning ikkinchi shaxsga, muayyan subyektlar guruhiga yoki qandaydir ijtimoiy hodisaga nisbatan ijobiy hissiy munosabati.",
+   "options": [
+    "empatiya",
+    "antipatiya",
+    "sezish",
+    "simpatiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'quvchiga amaliy topshiriqni bajarish uchun muayyan vazifa va uni amalga oshirish shartlari belgilab berildi. O'quvchi o'z faoliyatini shunga muvofiq rejalashtirdi. Bu qobiliyat qaysi faoliyat turiga kiradi?",
+   "options": [
+    "kommunikativ",
+    "regulyativ",
+    "konstruktiv",
+    "kreativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hamdardlik, qayg'udosh bo'lish – bir shaxsning u tomonidan ikkinchi shaxsning fikrlari, xohish-istaklari, qiziqishlari, intilishlarining his etilishi, tushunilishi, qabul qilinishini ifodalovchi munosabati",
+   "options": [
+    "Antipatiya",
+    "Empatiya",
+    "Hamdardlik",
+    "Simpatiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "#attestatsiya_2024 Darslarda mavzuga mos keladigan ko'rgazmali va tarqatma materiallardan qanday maqsadda foydalaniladi?",
+   "options": [
+    "To'g'ri baholash va qayta aloqani o'rnatish uchun",
+    "Ta'lim samadorligini ta'minlash uchun",
+    "Differensial yondashuvni ta'minlash uchun",
+    "o'z-o'zini rivojlantirish va kasbiy o'sish uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘qituvchi o ‘quvchiga tanbeh berdi. O‘quvchi ustozga e ’tiroz bildirib gap qaytardi. O‘qituvchi ota onasini chaqirtirib ota-onasini oldida o ‘quvchi bn gaplashdi. O‘qituvchi qanday yo ‘l tutdi?",
+   "options": [
+    "rag'bat",
+    "uyaltirish",
+    "jazolash",
+    "tanbeh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yoqtirmaslik, xush ko‘rmaslik– bir shaxsning ikkinchi shaxsga, muayyan subyektlar guruhiga yoki qandaydir ijtimoiy hodisaga nisbatan salbiy hissiy munosabati",
+   "options": [
+    "simpatiya",
+    "antipatiya",
+    "sezish",
+    "empatiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "4K modelini nimalar tashkil qiladi? 1.Kreativ 2.Kritik 3.Kombinaterika 4.Komminikatsiya 5.Kooperatsiya 6.Kollaboratsiya",
+   "options": [
+    "2, 3, 5, 6",
+    "1, 2, 4, 6",
+    "2, 3,. 4.5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'qituvchining sinfi maktabdagi tadbirlarda juda faol. Sinfda bolalar ham birbirlari bilan juda inoq. Bunday holatda o'qituvchida qaysi qobilyat yaxshi rivojlangan?",
+   "options": [
+    "anglash",
+    "tashkilotchilik",
+    "kommunikativ",
+    "perseptiv"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi qobilyat turiga kiradi? O'z-o'zini mukammal bilishi, tushunishi va his qilish qobiliyati, erkin shaxsda ichki qobiliyat mukammal rivojlanadi, irodasi mustahkam, qat'iyatli, har qanday vaziyatda o'z fikr-mulohazasini erkin bayon eta oladi",
+   "options": [
+    "muloqot qilish qobilyati",
+    "shaxsning ichki qobilyati",
+    "bilish qobilyati",
+    "anglash qobilyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Baholashning qaysi turi ta’lim oluvchi va o‘qituvchi o‘rtasida tezkor o‘zaro aloqani hamda o‘quvchi va o‘qituvchi o‘rtasida qayta aloqani ta’minlaydi, ta’lim jarayonini takomillatirishga imkon beradi?",
+   "options": [
+    "summativ",
+    "Diagnostik baholash",
+    "Yakuniy baholash",
+    "Formativ baholash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Direktor o'quv ishlari bo'yicha o'rinbosari o'qituvchining darsiga tahliliga kirdi. Darsda o'qituvchi va o'quvchi orasidagi muhit yaxshi ekanligini, o'quvchilar kayfiyati yaxshi ekanligini darsda ijobiy muxit yaratilganligini ko'rdi va darsni baholadi.",
+   "options": [
+    "metodologik tahlil",
+    "psixologik tahlil",
+    "didaktik tahlil",
+    "pedagogik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "yquoridagilarni moslashtiring",
+   "options": [
+    "1-a, 2-b",
+    "1-c, 2-b",
+    "2-b. 1-a",
+    "1-b, 2-c"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Blum taksonomiyasi bosqichlarini to'g'ri ketma-ketlikda belgilang 1) bilish; 2) tushunish; 3) tahlil qilish; 4) qo'llash; 5) sintez; 6) baholash",
+   "options": [
+    "6, 5, 4, 3, 2,1",
+    "2, 1, 3, 4, 6, 5",
+    "1, 2, 3, 5, 4",
+    "1, 2, 4, 3, 5, 6"
+   ],
+   "answer": 3
+  }
+ ]
+}

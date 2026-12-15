@@ -1,0 +1,298 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 28-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Xorjiy shaxslarni uning arizasiga binoan fuqarolikka qabul qilish",
+   "options": [
+    "Konvensiya",
+    "Fuqarolik",
+    "Oferta",
+    "Naturalizatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsning mazkur mamlakat huquqi yo‘l qo‘yiladigan fuqarolik huquqlari va burchlarining ifodachisi bo‘lish layoqati",
+   "options": [
+    "Emansipatsiya",
+    "T.J.Y",
+    "Huquqiy layoqat",
+    "Muomala layoqati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Intizomiy yoki ma’muriy javobgarlikka sabab bo‘ladigan huquqqa qarshi harakat",
+   "options": [
+    "Bezorilik",
+    "Nojo‘ya harakat",
+    "Bosqinchilik",
+    "Tovlamachilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pasportdagi belgi davlatning kelish chiqish hudud orqali o‘tishga yoki yashashga ruxsatini anglatadi",
+   "options": [
+    "Senzura",
+    "Viza",
+    "Tekshiruv",
+    "Vandalizm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqaro o‘zining mol mulki xususida vafot etishini nazarda tutgan holda farmoyish berishi",
+   "options": [
+    "Ashyo",
+    "Vasiyat",
+    "Hayr ehson",
+    "Hadya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolik huquqi subyekti sifatida alohida olingan fuqaro",
+   "options": [
+    "Yuridik shaxs",
+    "Apatirid",
+    "T.J.Y",
+    "Jismoniy shaxs"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik huquqida mulk obyekti",
+   "options": [
+    "Ashyo",
+    "Mulk",
+    "Boylik",
+    "Huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hali kuchga kirmagan sud qarori yoki hukm ustidan yuqori sudga shikoyat qilish",
+   "options": [
+    "Kassatsiya",
+    "Hukm",
+    "Amnistiya",
+    "Qaror"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Viza qaysi tildan olingan",
+   "options": [
+    "Arabcha",
+    "Grekcha",
+    "Lotincha",
+    "Yunoncha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining qonun hujjatlariga muvofiq 18 yoshga yetmagan shaxslar",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Voyaga yetmaganlar",
+    "Jismoniy shaxs",
+    "Yuridik shaxslar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hukumatlar darajasida tuzilgan xalqaro shartnoma nomlaridan biri",
+   "options": [
+    "Konvensiya",
+    "Bitim",
+    "Konsensus",
+    "Shartnoma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsman qachon tashkil etilgan???",
+   "options": [
+    "1995",
+    "1994",
+    "1996"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bitimga tarif fuqarolik kodeksining nechanchi moddasi???",
+   "options": [
+    "332",
+    "101",
+    "353"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarni ôzini ôzi boshqarish tushunchasi \"Fuqarolarni ôzini ôzi boshqarish organ Ari togrisidagi ôzb res qonunining nechanchi moddasi ???",
+   "options": [
+    "8--modda",
+    "5--modda",
+    "3--modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonun osti hujjatlar nechta",
+   "options": [
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ommaviy axborot vositalari nechanchi bob???",
+   "options": [
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Istemolchining huquqlari buzilgan taqdrda , u sudga murojaat qilishga haqli . Bu \"istemolchilarning huquqlarini himoya qilish togrisidagi \" qonunning nechinchi moddasi ???",
+   "options": [
+    "29--modda",
+    "30--modda",
+    "57--modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mazkur jinoyatning obyekti odamning erkinligi , ya'ni istalgan yerida bolishi eekinligini kafolatlovchi ijtimoiy munosabatlar hisoblanadi . Jinoyatning toping ??",
+   "options": [
+    "Odam og'irlash",
+    "Zorlik ishlatib gayriqonuniy ravishda ozodlikdan mahrum qilish",
+    "Odam savdosi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmaganlarni yoki mahnatga layoqatsz shaxslarni moddiy taminlashdan boyin tovlash \" jinoyatning kodeksining nechanchi moddasi ???",
+   "options": [
+    "122",
+    "127",
+    "123"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oila kodeksining nechanchi moddasida erkaklar va ayollar uchun nikoh yoshi 18 yosh deb belgilangan?",
+   "options": [
+    "126-modda",
+    "15-modda",
+    "51-modda",
+    "43³-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh yuridik ahamiyatga ega bo’lishi uchun qayerda qayd etilishi kerak?",
+   "options": [
+    "FHDYO organlarida",
+    "Sudda",
+    "Mahalliy hokimiyatda",
+    "Notariusda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qur’oni Karimning qaysi surasida erkaklarning qanday ayollarga uylanishi harom ekani yozilgan?",
+   "options": [
+    "Niso surasi",
+    "Qadr surasi",
+    "Baqara surasi",
+    "Tovba surasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi holatda nikoh haqiqiy emas deb hisoblanadi?",
+   "options": [
+    "Diniy rasm-rusumlar bilan tuzilgan",
+    "Notarial rasmiylashtirilgan holatda",
+    "FHDYOda qayd etilgan",
+    "Sud qarori bilan bekor qilingan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar o‘z xohishlarini izhor eta olmaydi va nikoh tuzishga to‘liq javob bera olmaydilar?",
+   "options": [
+    "Voyaga yetmagan shaxslar",
+    "Ruhiy kasallar yoki aqli zaiflar",
+    "18 yoshga yetmagan shaxslar",
+    "Oila a’zolari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat kodeksining 126-moddasida ko‘pxotinlikka qanday jazo choralari belgilangan?",
+   "options": [
+    "18 yoshdan oshgan bo‘lishi kerak",
+    "3 yilgacha ozodlikdan mahrum qilish",
+    "30 sutka ma’muriy qamoq",
+    "50 baravar jarima yoki uch yilgacha axloq tuzatish ishlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ko‘pxotinlikka yo‘l qo‘ygan shaxsga jinoyat kodeksining nechanchi moddasiga asosan jazo qo‘llaniladi?",
+   "options": [
+    "47³-modda",
+    "125¹-modda",
+    "126-modda",
+    "15-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yot aralashmagan qarindoshlar kimlar?",
+   "options": [
+    "Umumiy ota yoki umumiy onaga ega bo‘lganlar",
+    "FHDYO tomonidan qayd etilgan qarindoshlar",
+    "Nikohdan o‘tgan qarindoshlar",
+    "Ota-ona va farzandlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yakka nikohlik tamoyili qanday asoslardan kelib chiqadi?",
+   "options": [
+    "Boshqa davlatlarning qonunlaridan",
+    "Yuksak axloqiy qoidalardan",
+    "FHDYO organlari tartibidan",
+    "Tibbiy xulosalardan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday holatda sud voyaga yetmagan er yoki xotinni to‘la muomala layoqatini yo‘qotgan deb topishi mumkin?",
+   "options": [
+    "Nikoh qonuniy bo‘lgan holatda",
+    "Nikoh erkin tuzilgan holatda",
+    "Nikoh qayd etilgan holatda",
+    "Nikoh haqiqiy emas deb topilgan holatda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "To‘g‘ri shajaradagi qarindoshlar kimlar hisoblanadi?",
+   "options": [
+    "O‘gay aka-ukalar",
+    "Bobo, ota, o‘g‘il va nevara kabi shaxslar",
+    "Aka-uka va opa-singillar",
+    "Yot qarindoshlar"
+   ],
+   "answer": 1
+  }
+ ]
+}

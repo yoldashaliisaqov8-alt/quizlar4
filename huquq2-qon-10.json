@@ -1,0 +1,308 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 10-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Prokuratura to'g'risida\"gi Qonunga ko'ra, 15 yildan ortiq ish stajiga ega bo'lgan prokuratura organlari xodimlariga necha kalendar kun qo'shimcha ta'til beriladi?",
+   "options": [
+    "5 kalendar kun",
+    "10 kalendar kun",
+    "20 kalendar kun",
+    "15 kalendar kun."
+   ],
+   "answer": 3
+  },
+  {
+   "q": ". Ishlayotgan I va II guruh nogironligi bo'lgan xodimlarga hamda 18 yoshgacha bo'lgan xodimlarga qancha davomiylikdagi yillik uzaytirilgan ta'til beriladi?",
+   "options": [
+    "30 kalendar kun.",
+    "21 kalendar kun",
+    "24 kalendar kun",
+    "36 kalendar kun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat kodeksining 228-moddasiga ko'ra, xodim yillik mehnat ta'tili beriladigan vaqt to'g'risida ta'til boshlanishidan kamida necha kun oldin xabardor qilinishi kerak?",
+   "options": [
+    "15 kun oldin.",
+    "7 kun oldin",
+    "3 kun oldin",
+    "10 kun oldin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning 51-moddasiga ko‘ra, mehnatga biron-bir shaklda ma’muriy tarzda majburlash qanday javobgarlikka sabab bo‘ladi?",
+   "options": [
+    "BHMning 50 baravaridan 100 baravarigacha jarima.",
+    "15 sutkagacha ma’muriy qamoq",
+    "Faqat ogohlantirish berish",
+    "BHMning 10 baravaridan 30 baravarigacha jarima"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi guruh nogironligi bo‘lgan shaxslarga majburiy jamoat ishlari qo‘llanilmaydi?",
+   "options": [
+    "Faqat I guruh nogironligi bo‘lgan shaxslarga",
+    "I va II guruh nogironligi bo‘lgan shaxslarga.",
+    "II va III guruh nogironligi bo‘lgan shaxslarga",
+    "Barcha guruh nogironligi bo‘lgan shaxslarga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ayollarga nisbatan majburiy jamoat ishlari qaysi holatda qo‘llanilmaydi?",
+   "options": [
+    "Homilador bo‘lganda yoki 3 yoshga to‘lmagan bolalari bo'lganda.",
+    "Faqat 1 yoshga to‘lmagan bolasi bo‘lganda",
+    "Faqat 7 yoshga to‘lmagan ikki va undan ortiq bolasi bo‘lganda",
+    "Barcha ayollarga nisbatan qo‘llanilmaydi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Necha yoshga to‘lmagan shaxslarga nisbatan majburiy jamoat ishlari qo‘llanilmaydi?",
+   "options": [
+    "16 yoshga to'lmagan.",
+    "18 yoshga to‘lmagan",
+    "14 yoshga to‘lmagan",
+    "21 yoshga to‘lmagan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksiga ko‘ra, majburiy jamoat ishlari jazo chorasi sifatida qancha muddatga tayinlanadi?",
+   "options": [
+    "200 soatdan 600 soatgacha",
+    "60 soatdan 240 soatgacha",
+    "100 soatdan 360 soatgacha",
+    "120 soatdan 480 soatgacha."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi ishlardan qaysi biri qonunchilikka ko‘ra majburiy mehnat hisoblanmaydi?",
+   "options": [
+    "Ish beruvchining buyrug‘i bilan dam olish kunlari bajariladigan obodonlashtirish ishlari",
+    "Tashkilot rahbari talabi bilan bajariladigan qishloq xo‘jaligi ishlari",
+    "Favqulodda holat yuz bergan sharoitlarda bajarilishi lozim bo‘lgan ishlar.",
+    "Xodimning roziligisiz qo‘shimcha haq to‘lamasdan bajartiriladigan ishlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "I va II guruh nogironligi bo‘lgan xodimlar uchun haftalik ish vaqti davomiyligi ko‘pi bilan necha soat qilib belgilanadi?",
+   "options": [
+    "40 soat",
+    "36 soat.",
+    "24 soat",
+    "30 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "I va II guruh nogironligi bo‘lgan xodimlar uchun 5 kunlik va 6 kunlik ish haftasida kunlik smena davomiyligi qancha bo‘lishi kerak?",
+   "options": [
+    "5 kunlikda — 8 soat, 6 kunlikda — 7 soatdan oshmasligi kerak",
+    "5 kunlikda — 5 soat, 6 kunlikda — 4 soatdan oshmasligi kerak",
+    "5 kunlikda — 7 soat 30 daqiqa, 6 kunlikda — 6 soatdan oshmasligi kerak.",
+    "5 kunlikda — 6 soat, 6 kunlikda — 5 soatdan oshmasligi kerak"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "15 yoshdan 16 yoshgacha bo‘lgan xodimlar uchun haftalik ish vaqti ko‘pi bilan necha soatni tashkil etadi?",
+   "options": [
+    "30 soat",
+    "24 soat.",
+    "36 soat",
+    "18 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15–16 yoshli xodimlar uchun kunlik ish (smena) davomiyligi ko‘pi bilan necha soat qilib belgilangan?",
+   "options": [
+    "5 kunlikda — 6 soat, 6 kunlikda — 5 soat",
+    "5 kunlikda — 5 soat, 6 kunlikda — 4 soat.",
+    "5 kunlikda — 4 soat, 6 kunlikda — 3 soat",
+    "5 kunlikda — 7 soat, 6 kunlikda — 6 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha (16 va 17 yoshli) xodimlar uchun haftalik ish vaqti davomiyligi necha soatdan oshmasligi kerak?",
+   "options": [
+    "36 soatdan.",
+    "24 soatdan",
+    "32 soatdan",
+    "40 soatdan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "16–18 yoshli xodimlar uchun 6 kunlik ish haftasida kunlik smena davomiyligi necha soatdan oshishi mumkin emas?",
+   "options": [
+    "5 soatdan",
+    "7 soatdan",
+    "6 soatdan.",
+    "4 soatdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "16–18 yoshli xodimlar uchun 5 kunlik ish haftasida kunlik smena davomiyligi ko‘pi bilan qancha?",
+   "options": [
+    "7 soat 30 daqiqa.",
+    "8 soat",
+    "6 soat",
+    "7 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "18 yoshga to‘lgan xodimlar uchun normal ish vaqtining haftalik va kunlik me’yori qanday?",
+   "options": [
+    "Haftasiga 36 soat; 5 kunlikda — 7,5 soat, 6 kunlikda — 6 soat",
+    "Haftasiga 42 soat; 5 kunlikda — 8,5 soat, 6 kunlikda — 7 soat",
+    "Haftasiga 38 soat; 5 kunlikda — 8 soat, 6 kunlikda — 6 soat",
+    "Haftasiga 40 soat; 5 kunlikda — 8 soat, 6 kunlikda — 7 soat."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlayotgan 15–16 yoshli o‘quvchilar uchun kunlik smena davomiyligi qancha?",
+   "options": [
+    "5 kunlikda — 5 soat, 6 kunlikda — 4 soat",
+    "5 kunlikda — 2 soat 30 daqiqa, 6 kunlikda — 2 soat.",
+    "5 kunlikda — 4 soat, 6 kunlikda — 3 soat",
+    "5 kunlikda — 3 soat, 6 kunlikda — 2 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlayotgan 16–18 yoshli o‘quvchilar uchun kunlik smena davomiyligi qancha?",
+   "options": [
+    "5 kunlikda — 5 soat, 6 kunlikda — 4 soat",
+    "5 kunlikda — 7 soat 30 daqiqa, 6 kunlikda — 6 soat",
+    "5 kunlikda — 2 soat 30 daqiqa, 6 kunlikda — 2 soat",
+    "5 kunlikda — 4 soat, 6 kunlikda — 3 soat."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu qonunning tarkibiy tuzilishi qanday",
+   "options": [
+    "2 bo'lim 17 bob 93 modda",
+    "7 bo'lim 56 modda",
+    "Tjy",
+    "14 bob 101 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasida notarial harakatlar davlat tilida amalga oshiriladi.",
+   "options": [
+    "11",
+    "30",
+    "45",
+    "55"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Notarius qasamyodi",
+   "options": [
+    "20 modda",
+    "80 modda",
+    "3 modda",
+    "75 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Notarius puli to‘lanmagan, aksept qilinmagan va aksept sanasi ko‘rsatilmagan vekselni qonunchilikka muvofiq protest qiladi",
+   "options": [
+    "56",
+    "92",
+    "81",
+    "77"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Notarial harakatni amalga oshirishni rad etish asoslari",
+   "options": [
+    "A bitim qonun talablariga muvofiq bo‘lmasa;",
+    "B bu harakat boshqa notarius tomonidan amalga oshirilishi kerak bo‘lsa;",
+    "A va C",
+    "A va B",
+    "C bunday harakatni amalga oshirish qonunga zid bo‘lsa;",
+    "A B C"
+   ],
+   "answer": 5
+  },
+  {
+   "q": "Notarius mualliflik va turdosh huquq obyekti taqdim etilgan vaqtni tasdiqlaydi.",
+   "options": [
+    "8¹",
+    "8",
+    "72¹",
+    "72²"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "CHET EL HUQUQI NORMALARINING QO‘LLANILISHI. XALQARO SHARTNOMALAR nechanchi bob",
+   "options": [
+    "15",
+    "14",
+    "17",
+    "12"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "93 modda",
+   "options": [
+    "Chet elda amal qilishga mo‘ljallangan ishonchnomalar",
+    "Xalqaro shartnoma",
+    "Notariusning chet elda tuzilgan hujjatlarni qabul qilishi",
+    "Notariusning boshqa davlatlar adliya organlari bilan o‘zaro munosabatlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xususiy amaliyot bilan shug‘ullanuvchi notariuslarning faoliyati tufayli yetkazilgan zararning o‘rnini qoplash maqsadida Notarial palata huzurida Kompensatsiya fondi tashkil etiladi.",
+   "options": [
+    "22",
+    "22 prim 9",
+    "25",
+    "22 prim 7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarius lavozimi O‘zbekiston Respublikasi Adliya vazirligi tomonidan ta’sis etiladi va tugatiladi.",
+   "options": [
+    "17",
+    "15",
+    "18",
+    "67"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Notariusga qo'yilgan talablar nechanchi modda",
+   "options": [
+    "5",
+    "2",
+    "8",
+    "9"
+   ],
+   "answer": 1
+  }
+ ]
+}

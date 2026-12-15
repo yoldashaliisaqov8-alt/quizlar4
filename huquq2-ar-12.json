@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 12-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Inson kapitaliga kiradigan tushunchalar xato berilgan javobni aniqlang.",
+   "options": [
+    "Aql-idrok, zakovat",
+    "Bilim,kuch-quvvat",
+    "Ko'nikma, tajriba",
+    "Yuqorida ta'kidlanganlarning barchasi to'g'ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamuriy javobgalik to'g'risidagi kodeks qaysi organ qarori bilan qabul qilingan?",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Oliy Majlis",
+    "Prezident",
+    "Oliy Kengash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hokimiyat yoki mansab vakolatini suiiste'mol qilish jinoyati obyektiv tomondan muqarrar belgidan iborat. Bo'sh joyni to'ldiring.",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "Yagona"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnatni muhofaza qilish qoidalarini buzish deganda nima tushuniladi?",
+   "options": [
+    "texnika xavfsizligi qoidaiarini buzish",
+    "sanoat sanitariyasi qoidaiarini buzish",
+    "mehnatni muhofaza qilishning boshqa qoidaiarini buzish",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan yoki mebnatga layoqatsiz shaxslarni moddiy ta’minlashdara bo‘yin tovlash jinoyati, undariladigan mablag‘larni jami qancha muddat to‘lamaslikda ifodalanadi?",
+   "options": [
+    "uch oydan ortiq",
+    "ikki oydan ortiq",
+    "ikki yildan ortiq",
+    "bir oydan ortiq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsni ota-onalik huquqidan mahrum qilish alimentlarni to‘lashdan ozod etadimi?",
+   "options": [
+    "ozod etadi",
+    "faqat onalarni ozod etadi",
+    "ozod etmaydi",
+    "faqat otalami ozod etadi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasiga qarshi jinoyatlarga nimalar kirmaydi?",
+   "options": [
+    "O‘zbekiston Respublikasi Prezidentiga tajovuz qilish",
+    "O‘zbekiston Respublikasining konstitutsiyaviy tuzumiga tajovuz qilish",
+    "davlatga xoinlik qilish",
+    "O‘zbekiston Respublikasining qonunlariga qat’iy amal qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ".pul mablag‘lari jamg‘armalarini yaratish va ulardan foydalanish jarayonidagi ijtimoiy munosabatlarni aks ettiruvchi iqtisodiy kategoriyadir.",
+   "options": [
+    "bank",
+    "iqtisod",
+    "kredit",
+    "moliya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiya viy tuzunming huquqiy kafolati to‘g‘ri ko‘rsatilgan javobni toping.",
+   "options": [
+    "A va В",
+    "qonunlaming ustuvoriigi",
+    "O‘zbekiston Respublikasining konstitutsiyaviy tuzumiga tajovuz qilish",
+    "konstitutsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Har bir shaxs mehnat qilish, erkin kasb tanlash, adolatli mehnat sharoitlarida ishlash va qonunda ko‘rsatilgan tartibda ishsizlikdan himoyalanish huquqiga ega», deb konstitutsiyaniug nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "40-modda",
+    "43-modda",
+    "42-modda",
+    "44-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat va jamiyatning asosiy burchi nima?",
+   "options": [
+    "Saylov kommisiyalari tashkil qilish va tugatish",
+    "Prokuratura va bosqa HMQO organlarini faoliyatini tashkil qilish",
+    "Inson kapitalini rivojlantirib mamlakatni jahon arenasiga olib chiqish",
+    "Huquqni qo‘l ostidagi barcha vositalar bilan kafolatlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2018-2019-o‘quv yilidan boshlab kasb-hunar kollejidagi o‘qish muddati qancha etib belgilandi?",
+   "options": [
+    "5 oydan 3 yilgacha",
+    "6 oydan 2 yilgacha",
+    "3 oydan 2 yilgacha",
+    "1 yildan 4 yilgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bosh prokuratura huzurida qachon Majburiy ijro byurosi tashkil etldi",
+   "options": [
+    "2019yil 1avgust",
+    "2019yil 29may",
+    "2019yil 9yanvar",
+    "2018yil 29may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òzbekiston Respublikasi hududida qonunlarning aniq va br xilda bajarilishi ustidan nazoratni Bosh prokuror va unga bo'ysinuvchi prokurorlar amalga oshiradi. Òzb.Respb.Konstitutsiyasi nechinchi modda",
+   "options": [
+    "145",
+    "143",
+    "118",
+    "144"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimlar partiyalar a’zosi bo‘la olmaydilar davlat organlariga rahbarlik lavozimlarida ishlamaydilar va saylovlarda ishtirok eta olmaydilar?",
+   "options": [
+    "Fuqaroligi bo‘lmagan shaxslar va chet el fuqarolari",
+    "Oliy ma’lumotga ega hisoblanmagan shaxs",
+    "35 yoshga to’lmagan har handay shaxs",
+    "Faqat chet el fuqarolari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolar siyosiy huquqlarining eng muhimi qaysi?",
+   "options": [
+    "Xalq muhokamasida ishtirok etishlari",
+    "Harbiy va muqobil harbiy xizmatni o‘tash",
+    "Saylovlarda ishtirok etish",
+    "Umummajburiy soliqlarni to’lash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "JK ning nechinchi moddasiga binoan:jarima,huquqdan mahrum qlish,axloq tuzatish ishlari, xizmat bo'yicha cheklash,qamoq,intizomiy qismga jònatish,ozodlikdan mahrum qlish belgilangan",
+   "options": [
+    "44",
+    "45",
+    "42",
+    "43"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Haydovchilarning tashqi yoritish asboblardan foydalansh qoidalarni buzishi,yolovchLarga loyqa sachratish eng kam oylik ish haqining 2/1 qsmi mqdorida jarima solishga sabab bolad. MA'MURIY JAVOBGARLIK TO'G'RISIDAGI KODEKSINING NECHINCHI MODDASIDA KELTRLGAN",
+   "options": [
+    "118",
+    "128",
+    "119",
+    "127"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi Qonunga muvofiq murojaatlar, takliflar, arizalar, shikoyatlar ko‘rinishida yozma, elektron yoki og‘zaki shaklda yakka tartibda yoki jamoaviy tarzda amalga oshirishi aytib o‘tilgan?",
+   "options": [
+    "\"Qonun loyihalarining umumxalq muhokamasi to‘g‘risida\"gi Qonun",
+    "“Fuqarolarning huquqiy ong va huquqiy madaniyatini yuksaltrish to’g’risida”gi Qonun",
+    "\"Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida\"gi Qonun",
+    "“Davlat Bojxona xizmati to’g’risida”gi Qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqaroligidan mahrum etish qaysi asoslarga ko‘ra amalga oshiriladi?",
+   "options": [
+    "Xorijiy mamlakatda doimiy yashab turgan fuqaro yetti yil konsullik hisobida turmagan bo‘lsa",
+    "Yolg‘on, qalbaki hujjatlar taqdim etib fuqarolik olingan bo’lsa va xorijiy mamlakat fuqaroligiga",
+    "Fuqaroni xorijiy davlatga harbiy xizmatga va boshqa davlat organlariga ishga kirishi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida majburiy mehnat taqiqlanganligi ko‘rsatilgan?",
+   "options": [
+    "51-moddasi",
+    "39-moddasi",
+    "44-moddasi",
+    "36-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson va fuqarolarning asosiy huquq va erkinliklarining alohida guruhini qanday huquqlar tashkil qiladi?",
+   "options": [
+    "Ekologik va Shaxsiy huquqlar",
+    "Iqtisodiy va Ijtimoiy huquqlar",
+    "Ijtimoiy va Madaniy huquqlar",
+    "Siyosiy va Iqtisodiy huquqlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òlim jazosi tògrisidagi qonun qachon bekor qlndi",
+   "options": [
+    "2005yil1yanvar",
+    "2008yil1avgust",
+    "2008yil 1yanvar",
+    "2005yil 1avgust"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasida pasport qaysi tillarda to‘ldiriladi?",
+   "options": [
+    "O’zbek, Ingliz",
+    "Ingliz, Tojik, O’zbek",
+    "O’zbek, Tojik,",
+    "Qirg’iz, Tojik, Qoraqalpoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’lum bir shaxslar va tashkilotlarning xatti-harakatlari, ijtimoiy siyosiy voqealarga nisbatan munosabatini oshkora ifodalash maqsadida o‘tkaziladigan fuqarolarning tinch yigilishi qanday nomlanadi?",
+   "options": [
+    "Elektron",
+    "Miting",
+    "Namoyish",
+    "Yig’ilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat kodeksiga muvofiq korxona ma’muriyati voyaga yetmaganlarni nechta boshlab ishga qabul qilishga haqli?",
+   "options": [
+    "18 yosh",
+    "17 yosh",
+    "15 yosh",
+    "16 yosh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston respublikasida ikki mamlakat fuqarosi bo‘lish mumkinmi?",
+   "options": [
+    "Yo’q",
+    "Ha",
+    "Oliy unvon sazovorlari",
+    "Qonunda ko’rsatilgan shartlar asosida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik to’g‘risidagi qonunning nechinchi moddasida xorijiy davlat fuqarosi ekanligini tasdiqlovchi asosga ega bo‘lmagan shaxslar fuqaroligi bo‘lmagan shaxslar hisoblanishi qayd etilgan?",
+   "options": [
+    "24-moddasi",
+    "3-moddasi",
+    "22-moddasi",
+    "20-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini yanada takomillashtirish tòģrisidagi farmoni qachon imzolandi",
+   "options": [
+    "2019yil 1avgust",
+    "2019yil 9yanvar",
+    "T.j.y",
+    "2018yil 9yanvar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iqtisodiy va ijtimoiy huquqlarga misol bo’la olmaydigan javobni aniqlang.",
+   "options": [
+    "Sud himoyasidan foydalanish",
+    "Sog’liqni saqlash",
+    "Adolatli mehnat sharoitida ishlash",
+    "Onalik va bolalikni himoyasi"
+   ],
+   "answer": 0
+  }
+ ]
+}

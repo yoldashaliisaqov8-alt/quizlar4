@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 87-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Shaxsning ozodligi sha’ni qadr-qimmatiga qarshi jinoyatlar qaysilar",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Odam savdosi , odam o‘g‘irlash",
+    "Ayolni erga tegishga majbur qilish yoki uning erga tegishga to‘sqinlik qilish",
+    "Tuxmat , haqorat qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan o’tkaziladi - ushbu qoida qaysi moddada ko'rsatilgan?",
+   "options": [
+    "47-modda",
+    "50-modda",
+    "49-modda",
+    "48-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ta’lim tashkilotlarida alohida talim ehtiyojiga ega bo’lgan bolalar uchun inklyuziv ta’lim ta’minlanadi - ushbu qoida qaysi moddada yozilgan?",
+   "options": [
+    "50-modda",
+    "49-modda",
+    "52-modda",
+    "51-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Uy-joyidan mahrum etilgan mulkdorga uy-joyning qiymati va u ko’rgan zararlarning o’rni qachon qoplab beriladi?",
+   "options": [
+    "agar davlat mahrum etsa, qoplab berilmaydi",
+    "oldindan qoplanishi kerak",
+    "uy-joyidan mahrum etilib, o’rniga yangi inshoot qurib bo’lingach",
+    "uy-joydan mahrum etish jarayoni davomida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi normalar qaysi moddalarda belgilab qo’yilgan ekanligini belgilang a) Har kim ta’lim olish huquqiga ega b) Har kim sog’lig’ini saqlash va malakali tibbiy xizmatdan foydalanish huquqiga ega 1) 48-modda 2) 49-modda 3) 50-modda 4) 51-modda",
+   "options": [
+    "a-1, b-3",
+    "a-2, b-4",
+    "a-1, b-4",
+    "a-2, b-3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umumiy o’rta ta’lim majburiydir - ushbu norma qaysi moddada ko'rsatilgan?",
+   "options": [
+    "51-modda",
+    "52-modda",
+    "49-modda",
+    "50-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning Iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari bobi qaysi moddalardan iborat?",
+   "options": [
+    "40-51-moddalar",
+    "44-56-moddalar",
+    "41-51-moddalar",
+    "41-53-moddalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasi ta’lim huquqiga bag’ishlanadi?",
+   "options": [
+    "49-51-moddalar",
+    "48-50-moddalar",
+    "50-51-moddalar",
+    "49-52-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi qaysi norma 44-moddada belgilab qo'yilgan?",
+   "options": [
+    "Bola mehnatining sogligi,axloqi,aqliy rivojlanishiga tosqinlik qiluvci har qanday shakli taqiqlanadi",
+    "Intellektual mulk qonun bilan muhofaza qilinadi",
+    "Davlat hokimiyati organlarida muxolifatchi shaxslar huquqlarini hech kim kamsitishi mumkin emas",
+    "Pensiya,nafaqa,yordam puli rasman belgilangan eng kam istemol xarajatlaridan oz bo’lishi mumkin emas"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Uy-joy huquqiga Konstitutsiyaning qaysi moddasi bilan tartibga solinadi?",
+   "options": [
+    "45-modda",
+    "47-modda",
+    "46-modda",
+    "48-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi qaysi moddalar “Siyosiy huquqlar” deb atalgan bob tarkibiga kiradi?",
+   "options": [
+    "35-38-moddalar",
+    "39-41-moddalar",
+    "37-40-moddalar",
+    "36-39-moddalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kim dam olish huquqi qaysi huquqlari turiga kiradi?",
+   "options": [
+    "shaxsiy huquqlar",
+    "siyosiy huquqlar",
+    "ekologik huquqlar",
+    "ijtimoiy, iqtisodiy, madaniy huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasida miting, yig’ilishlar va namoyishlar o’tkazish taqiqlanganmi?",
+   "options": [
+    "xavfsizlik nuqtyai nazaridan taqiqlash mumkin",
+    "yo’q, har qanday miting, namoyish, yig’ilishlar o’tkazish mumkin",
+    "Davlat siyosatiga zid miting, namoyish, yig’ilishlar taqiqlanishi mumkin",
+    "ha, butunlay taqiqlangan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekiston Konstitutsiyasiga ijtimoiy faollik amalga oshirishning qanday turlari mavjud?",
+   "options": [
+    "partiya, kasaba uyushmasi",
+    "ariza, taklif, shikoyat",
+    "mulkdor bo’lish, ta’lim olish",
+    "miting, namoyish, yig’ilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasi ekologiya huquqiga bag’ishlanadi?",
+   "options": [
+    "49-modda",
+    "47-modda",
+    "48-modda",
+    "50-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yollanib ishlovchilarga dam olish huquqi ish vaqtining davomiyligini, dam olish va ishlanmaydigan bayram kunlarini, haq to‘lanadigan har yilgi mehnat ta’tilini belgilash orqali ta’minlanadi”. Ushbu norma Konstitutsiyaning qaysi moddasida berilgan?",
+   "options": [
+    "46-modda",
+    "47-modda",
+    "45-modda",
+    "44-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat jismoniy tarbiya va sportni rivojlantirish, aholi o‘rtasida sog‘lom turmush tarzini shakllantirish uchun shart-sharoitlar yaratadi”. Ushbu norma Konstitutsiyaning qaysi moddasida berilgan?",
+   "options": [
+    "49-modda",
+    "46-modda",
+    "47-modda",
+    "48-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning 43-moddasi nimaga bag’ishlanadi?",
+   "options": [
+    "mehnat qilish, erkin kasb tanlash huquqi",
+    "majburiy mehnat taqiqlanishi",
+    "dam olish huquqi",
+    "bandlik va ishsizlikdan himoyalanish huquqi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasi o’qituvchilarning maqomi, kasbiy sha’niy-qadr-qimmatiga bag’ishlanadi?",
+   "options": [
+    "50-modda",
+    "52-modda",
+    "51-modda",
+    "53-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy ta’lim tashkilotiga akademik erkinlik berilganligi Konstitutsiyaning qaysi moddasi bilan kafolatlanadi?",
+   "options": [
+    "50-modda",
+    "52-modda",
+    "51-modda",
+    "53-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Homiladorligi yoki bolasi borligi sababli ayollarni ishga qabul qilishni rad etish, ishdan bo’shatish taqiqlanadi\" - ushbu norma qaysi moddada mustahkamlangan?",
+   "options": [
+    "41-modda",
+    "43-modda",
+    "42-modda",
+    "40-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nuqtalar o’rnini to’ldiring 36-modda: “Davlat organlarining faoliyati ustidan …… nazoratini amalga oshirish tartibi qonun bilan belgilanadi”.",
+   "options": [
+    "prokuratura",
+    "jamoatchilik",
+    "Oliy Majlis",
+    "Prezident"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaga ko’ra qanday hollarda majburiy mehnat ruxsat etiladi?",
+   "options": [
+    "Prezident farmoni bilan tasdiqlangan hollarda",
+    "yashash joyini ozoda tutish uchun",
+    "o’qish joyini tozalash uchun safarbar etiladi",
+    "sud qarori bilan tayinlangan jazoni ijro etish tartibida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning VIII bob nomi to’g’ri berilgan qatorni aniqlang",
+   "options": [
+    "iqtisodiy, ijtimoiy huquqlar",
+    "Shaxsiy huquqlar",
+    "madaniy va ekologik huquqlar",
+    "siyosiy huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kim bevosita o’zi boshqalar bilan birgalikda davlat organlariga arizalar, takliflar, va shikoyatlar bilan murojaat qilishi huquqiga ega\" - ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo'yilgan?",
+   "options": [
+    "41-modda",
+    "40-modda",
+    "43-modda",
+    "42-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning IX bob nomi to’g’ri berilgan qatorni aniqlang",
+   "options": [
+    "iqtisodiy, ijtimoiy, madaniy va ekologik huquqlar",
+    "Inson va fuqarolarning huquq va erkinliklari kafolatlari",
+    "Shaxsiy huquqlar",
+    "siyosiy huquqlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar mulkdor bo’lish huquqiga ega?",
+   "options": [
+    "har bir shaxs",
+    "o’zbek millatli kishilar",
+    "har qanday voyaga yetgan kishilar",
+    "O’zbekiston fuqarolari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar jamiyat va davlat ishlarini boshqarishda bevosita hamda o’z vakillari orqali ishtirok etish huquqiga egalar?",
+   "options": [
+    "O’zbekiston fuqarolari",
+    "o’zbek millatli kishilar",
+    "har qanday voyaga yetgan kishilar",
+    "har bir shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qaysi norma 48-moddadan o'rin olgan?",
+   "options": [
+    "Hech kim sudning qarorisiz va qonunga zid tarzda uy-joyidan mahrum etilishi mumkin emas",
+    "Davlat jismoniy tarbiya va sportni rivojlantirishga shart-sharoitlar yaratadi",
+    "Har kim dam olish huquqiga ega",
+    "Davlat Orolbo'yi mintaqasining ekologik tizimini muhofaza qilish yuzasidan choralar ko‘radi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston insonlar qanday holatlarda ijtimoiy nafaqa olish huquqiga ega? 1) o’qiyotganda vaqtda 2) kasodga uchraganda 3) mehnat qobiliyatini yo’qotganda 4) ishsizlikda 5) boquvchini yo’qotganda 6) yangi uyga ko’chganda",
+   "options": [
+    "2, 4, 6",
+    "1, 3, 5",
+    "1, 2, 6",
+    "3, 4, 5"
+   ],
+   "answer": 3
+  }
+ ]
+}

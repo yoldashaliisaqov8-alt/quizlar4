@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 11-sinf (mavzulashgan) · 1-5-mavzular · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "«Inson tarbiyasining darajasi boshqaning huquqini hurmat qilish bilan belgilanadi» ushbu jumlaning muallifi kim?",
+   "options": [
+    "MAJIDDIN XAVOFIY",
+    "Muxammad KAMOL PILAV",
+    "Farobiy",
+    "SITSERON MARK TULLIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "AMIR Temur «cherik»ka navkar olgan vaqtda nechta qoidaga amal qilgan?",
+   "options": [
+    "5 ta",
+    "4 TA",
+    "2 ta",
+    "3 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Adliya» so‘zi arabchada qanday ma’nolarini bildiradi?",
+   "options": [
+    "Adolat tenglik qonuniylik",
+    "Adolat to‘g‘rilik haqqoniylik",
+    "G‘amxo‘rlik qiluvchi",
+    "Ozodlik tenglik birodarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash ishlari nechta bosqichda amalga oshiriladi?",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Adliya organlari qabul qilingan qonunlar, boshqa normativ-huquqiy hujjatlarning mazmuni, ahamiyatini ijrochilarga yetkazish, qanday prinsip boyicha huquqni muhofaza qiluvchi va sud organlari bilan birgalikda huquqiy targbotni amalga oshiradi?",
+   "options": [
+    "Viloyat respublika qishloq ovul",
+    "Respublika viloyat tuman mahalla",
+    "Respublika shahar maktab mahalla",
+    "Viloyat respublika tuman mahalla"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat xizmatlari markazlari» qanday maqsadda tashkil etildi?",
+   "options": [
+    "Davlat organlarining vaqtini tejash uchun",
+    "Xalq davlat organlariga xizmat qilish uchun",
+    "Davlat organlarining xarajatlarini kamaytirish uchun",
+    "Aholining vaqt va harajatlari kamaytirish maqsadida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar yig‘ini raisi va uning maslahatchilari nechi yil muddatga saylanadi?",
+   "options": [
+    "5 yil",
+    "2 yil",
+    "3 yil",
+    "1 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zini o‘zi boshqarish organlariga qaysilar kiradi?",
+   "options": [
+    "Oliy Majlis palatalari va vazirlik idoralari",
+    "Shaharcha, qishloqlar, ovular va mahallalarda tashkil etilgan organlar",
+    "Viloyatlar va tumanlar hokimliklari",
+    "Shahar va tuman va tumandan olis joylarda tashkil etilgan organlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonunning nechinchi moddasida “Fuqarolarning o‘zini o‘zi boshqarish tushunchasi”ga ta’rif berilgan?",
+   "options": [
+    "3-moddasi",
+    "4-moddasi",
+    "2-moddasi",
+    "5-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari huzurida tashkil etiladigan komissiyalar qaysi?",
+   "options": [
+    "Ekologiya va tabiatni muhofaza qilish komissiyasi",
+    "Asosiy yo‘nalishlar bo‘yicha komissiya",
+    "Jamoatchilik nazorati komissiyasi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zini o‘zi boshqarish organlari kimlar tomonidan saylanadi?",
+   "options": [
+    "Fuqarolar",
+    "Prezident",
+    "Mahalliy kengashlar",
+    "Oliy Majlis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari davlat hokimiyati organlari tizimiga kiradimi?",
+   "options": [
+    "Ha",
+    "Yo‘q",
+    "Faqat qishloqlarda",
+    "Faqat ayrim holatlarda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolar yig‘inida ishtirok etish uchun shaxslarga yana qanday talab qo‘yiladi?",
+   "options": [
+    "Tegishli hududda doimiy yashashi shart",
+    "O‘rta ma’lumotga ega bo’lish",
+    "Ish joyiga ega bo’lish",
+    "Oliy ma’lumotga ega bo’lish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zini o‘zi boshqarish organlarining faoliyatini kim belgilaydi?",
+   "options": [
+    "Davlat organlari",
+    "Fuqarolar yig‘ini qarori",
+    "Hokimiyatlar",
+    "Prezident"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari ro‘yxatga olinishi qaysi organ tomonidan belgilangan?",
+   "options": [
+    "Prezident",
+    "Vazirlar Mahkamasi",
+    "Mahalliy kengash",
+    "Oliy Majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaharchalar, qishloqlar, ovullar, shuningdek shaharchalar, qishloqlar va ulardagi o‘zini o‘zi boshqarish organlarini nima tashkil qiladi?",
+   "options": [
+    "Oliy Majlis",
+    "Fuqarolar yig‘ini",
+    "Viloyat hokimiyati",
+    "Davlat organlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonunning nechinchi moddasida “Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatining asosiy prinsiplari” ko‘rsatib o‘tilgan?",
+   "options": [
+    "4-moddasi",
+    "5-moddasi",
+    "6-moddasi",
+    "3-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Toshkent davlat yuridik universiteti ommaviy huquq fakulteti dekani, yuridik fanlar nomzodi, proffessor\" kim",
+   "options": [
+    "Ismailov",
+    "To‘ychiyeva",
+    "Tilaeva",
+    "Saydullaev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biz erkin nimaga asoslangan jamiyatda yashaymiz?",
+   "options": [
+    "Ijtimoiy adolat",
+    "Bozor iqtisodiyotiga",
+    "Konstitutsiyan",
+    "Qonuniylik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pandemiya davrida insonlar qanday holat uchun \"inson huquqlarini buzilishi\" deydilar?",
+   "options": [
+    "Chekishgani uchun",
+    "Niqob taqishgani",
+    "Mol mulkdan foydalanisshgani",
+    "Ekologiyaga zarar yetkazishgani"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "T. Husanov kim?",
+   "options": [
+    "Senat a’zosi",
+    "Proffessor, fan arbobi, yuridik fanlar doktori",
+    "Doktor, arbob , nomzodi",
+    "Fan arbobi, yuridik fanlar diktor, proffessor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gender tengligiga misol davlatlar",
+   "options": [
+    "Norvegiya Isroil",
+    "AQSh Kanada",
+    "Isroil Eron",
+    "Norvegiya Islandiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yaponiyada nima uchun inson o‘z joniga qasd qiladi",
+   "options": [
+    "Gender tengligi bo‘lmagani uchun",
+    "Konstitutsiyaning yo‘qligi uchun",
+    "Ijtimoiy adolat yo‘qligi uchun",
+    "Zo‘ravonlik uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy sanksiya nima?",
+   "options": [
+    "Javobgarlik",
+    "Soliq",
+    "Penya",
+    "Paritet"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Temir daftar va Ayollar daftari nimaga misol bo‘la oladi",
+   "options": [
+    "Qonuniylik",
+    "Insonparvarlik",
+    "Ijtimoiy adolat",
+    "Nafaqa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston nechta BMTning protokoliga qo‘shilgan",
+   "options": [
+    "4",
+    "80",
+    "9",
+    "7"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nimalar inson huquqlari va erkinliklarini himoya qilish bo‘yicha milliy tizimida muhim ahamiyat kasb etadi",
+   "options": [
+    "Inson huquqlari bo‘yicha milliy markaz",
+    "Inson huquqlari bo‘yicha milliy institutlar",
+    "Tadbirkorlik subyektlari",
+    "Ombudsman"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oila kodeksi qachon qabul qilingan",
+   "options": [
+    "1998 1 sentyabr",
+    "1997 1 sentyabr",
+    "1998 30 aprel",
+    "1998 3 aprel"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Arabcha- ittifoq kelishish",
+   "options": [
+    "Konfederatsiya",
+    "Nikoh",
+    "Federatsiya",
+    "Unitar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikohlanuvchi shaxslar qanday kasalliklar uchun tibbiy ko‘rikdan o‘tkaziladi",
+   "options": [
+    "OIV/OITS, sil",
+    "Narkalogik, tanosil",
+    "Sil, Jigar",
+    "Psixologik. OIV/ OITS"
+   ],
+   "answer": 0
+  }
+ ]
+}

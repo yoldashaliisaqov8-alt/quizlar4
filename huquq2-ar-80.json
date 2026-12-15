@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 80-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasida normalar soni nechta?",
+   "options": [
+    "343ta",
+    "424ta",
+    "434ta",
+    "256ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... - vakolatli davlat organlarining qonun chiqarish faoliyati hamda har bir vakolatli davlat organining qat’iy belgilangan huquqiy-normativ hujjatlarni chiqarish huquqiga egaligidir.",
+   "options": [
+    "Prezident",
+    "Qonunchilik",
+    "Senat",
+    "Oliy majlis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquqning ikki yoki bir necha subyekti tomonidan qabul qilingan bitim bo‘lib, huquq va majburiyatlarni belgilovchi, o‘zgartiruvchi yoki bekor qiluvchi hujjati bu nima?",
+   "options": [
+    "Xalqaro shartnoma",
+    "Xalqaro konvensiyas",
+    "Xalqaro huquq sistemasi",
+    "Xalqaro normativ hujjatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi qonunlarini nechta guruhga bo'lish mumkin",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaga o‘zgartish va qo‘shim chalar kirituvchi qonunlar bu....?",
+   "options": [
+    "Konstitutsiya",
+    "TJY",
+    "Konstitutsiyaviy qonunlar",
+    "Asosiy qonunlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘z xatti-harakatini tushunadigan va unga javob bera oladigan shaxsning huquqqa zid xatti-harakatidan kelib chiquvchi aybidir?",
+   "options": [
+    "Huquqqa zidlik",
+    "Jazoga lo'yiqlik",
+    "Ayblilik",
+    "Huquqbuzarlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ushbu Kodeks bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan jinoyat deb topiladi. Jk nechanchi moddasida keltirilgan?",
+   "options": [
+    "15-modda",
+    "13-modda",
+    "14-modda",
+    "16-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining yuqori palatasining qancha miqdori O’zbekiston Respublikasi Prezidenti tomonidan belgilanadi?(Yangi tahriri)",
+   "options": [
+    "12nafar",
+    "9nafar",
+    "5nafar",
+    "4nafar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birlashgan Millatlar Tashkilotining Ta’lim, fan va madaniyatga ixtisoslashgan muassasasi qanday nomlanadi?",
+   "options": [
+    "Aysesko",
+    "Interpool",
+    "Unisef",
+    "Yunesko"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq xususiyati va belgilariga qarab nechta guruhga bo'linadi?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insoniyatning ibtidoiy jamoa tuzumidan sivilizatsiya tomon burilishi to'g'ri ko'rsatilgan javobni aniqlang",
+   "options": [
+    "Jamiyat shakillanishi",
+    "Konstitutsiya paydo bo'lishi",
+    "Huquqiy davlatning tuzulishi",
+    "Davlatning paydo bo'lishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat shakllaru qaysi javobta to'g'ri ko'rsatilgan?",
+   "options": [
+    "Respublika, Monarxiya",
+    "Boshqaruv shakli, tuzilish shakli, siyosiy tartibot",
+    "Boshqaruv shakli, ma'muriy - hududiy tuzulishi",
+    "Unitar, Federativ, Konfederativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Intizomiy jazo turlari qaysi variantda to'g'ri ko'rsatilgan?",
+   "options": [
+    "Ishtan chetlatish, jarima",
+    "Ozodlikni cheklash, axloq tuzatish ishlari",
+    "Jarima, mehnat shartnomasini to'xtatib turish",
+    "Hayfsan, jarima, mehnat shartnomasini bekor qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi hollarda fuqaro istisno tariqasida to'la muomala layoqatiga ega bo'ladi?",
+   "options": [
+    "Nikohdan o'tgan vaqtdan boshlab",
+    "Maktabni tugatish bilan",
+    "Fuqarolik pasportini olish bilan",
+    "Jinoyat sodir etganda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Notarial idoralarning qay tartibda tashkil etiladi va tugatiladi?",
+   "options": [
+    "Prezident tomonidan tashkil etiladi va tugatiladi",
+    "Notariuslar o'z faoliyatini mustaqil tashkil etadi va tugatadi",
+    "Notariuslarni tashkil etish va tugatish hech qaysi davlat organi vakolati emas",
+    "Adliya vazirligi tomonidan tashkil etiladi va tugatiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi alloma har qanday jamiyat, davlat ma'lum adolatni himoya etuvchi, qonunlar asosida idora etiladigan, adolatsizlikka yo'l qo'yilmaydigan qonun ustuvor bo'lgan adolatli jamiyat ta'limotini yaratishga va rivojlantirishga katta hissa qo'shgan?",
+   "options": [
+    "Al-Xorazmiy",
+    "Abu Nasr Farobiy",
+    "Abu Rayhon Beruniy",
+    "Abu Ali ibn Sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ekologiya huquqi sohasi orqali qanday munosabat tartibga solinadi?",
+   "options": [
+    "Korxonalar, tashkilotlar va ularning xodimlari o'rtasidagi mehnat munosabatlari",
+    "Tabiatni muhofaza qilish jarayonida yuzaga keladigan munosabatlar",
+    "TJY",
+    "Mulk bilan aloqador hamda nomulkiy munosabatlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hujjat amaldagi qonunlar uchun yuridik asos bo'ladi?",
+   "options": [
+    "Xalqaro shartnoma",
+    "Prezident qarori",
+    "Xalqaro norma",
+    "Konstitutsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat hokimiyatini amalga oshirish usullari va uslublari tizimiga nima deyiladi?",
+   "options": [
+    "Davlatni boshqarish",
+    "Siyosiy tartibot",
+    "Jamiyatning shakllanishi",
+    "Demokratiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun osti hujjatlari nechaga bo'linadi?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq normalarining qaysi birida huquq subyetlarining huquq va majburiyatlari belgilab beriladi?",
+   "options": [
+    "Dispozitsiya",
+    "Sanktsiya",
+    "Gipoteza",
+    "Huquq tizimi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tinchlik va millatlararo totuvlik davlatning qanday vazifasiga kiradi?",
+   "options": [
+    "Moliyaviy vazifalarga",
+    "Ijtimoiy vazifalariga",
+    "Siyosiy huquqiy vazifalariga",
+    "Xavfsizlik va himoyalash borasidagi vazifalariga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kishining jamiyatdagi xulqatvorini tartibga soluvchi talab va qoidalar yig’indisi nima deb ataladi?",
+   "options": [
+    "Huquq tizimi",
+    "Huquq",
+    "Axloq",
+    "Norma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday voqea yuridik fakt bo‘lib nikoh munosabatlarini bekor qilishi mumkin?",
+   "options": [
+    "VAFOT ETISH",
+    "JINOYAT SODIR ETISH",
+    "KASALLANISH",
+    "ODAM O‘G‘IRLASH"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikohdan ajralishning oddiy va soddalashtirilgan tartibi mavjud bo‘lib u qanday tartib deb ataladi?",
+   "options": [
+    "JINOIY",
+    "MAMURIY",
+    "SUD",
+    "OILAVIY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoiy qilmishning obyektiv xossasi deganda nimani tushunasiz",
+   "options": [
+    "Jinoyat qanday sodir etganligini aniqlaydi",
+    "Muayyan maqsad va sabablarga ko‘ra sodir etilgan aybli amal hisoblanadi",
+    "Jinoyat qonuni bilan qo‘riqlanadigan har qanday ijtimoiy munosabat",
+    "Jamiyat uchun xavfli xarakat yoki xarakatsizlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq tarixida dastlab qaysi davlatda kulgusi er-xotinlarning mol-mulkiga bitimlar tuzilgan",
+   "options": [
+    "Bobil",
+    "Yunoniston",
+    "Misr",
+    "RIM"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozbekiston respublikasi oila kodeksining nechanchi moddasiga muvofiq shartnoma shartlari talablariga zid bo‘lgan taqdirda sud er-xotindan birining talabi bo‘yicha nikoh shartnomasini to‘liq yoki qisman haqiqiy emas deb topishi mumkin?",
+   "options": [
+    "34",
+    "31",
+    "32",
+    "33"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat sodir etib kunga qadar 16 yoshga to‘lgan aqli raso jismoniy shaxslar javobgarlikka tortiladilar o‘zbekiston respublikasi jinoyat kodeksi nechanchi moddasidan",
+   "options": [
+    "17",
+    "14",
+    "16",
+    "15"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh shartnomasi yozma shaklda tuzilib qanday tasdiqlanishi kerak?",
+   "options": [
+    "Og‘zaki tartibda",
+    "Yozma tartibda",
+    "Notarial tartibda",
+    "Sud tartibda"
+   ],
+   "answer": 2
+  }
+ ]
+}

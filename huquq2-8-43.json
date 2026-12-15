@@ -1,0 +1,295 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Umumiy · 12-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Vali onasi",
+   "options": [
+    "Zebi",
+    "Ra’no"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Asar kimlar haqida",
+   "options": [
+    "Onalar",
+    "Otalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Argument qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Grek",
+    "Yunon",
+    "Lot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Legitimlik so‘zining ma’nosi",
+   "options": [
+    "Yunon qonuniy",
+    "LOT qonun",
+    "Yunon qonun",
+    "Lot qonuniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Apellyatsiya so‘zining ma’nosi?",
+   "options": [
+    "Yunon murojaat",
+    "Lotin shikoyat",
+    "LOT uydurma",
+    "Yunon bildirma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriyat so‘zning ma’nosi?",
+   "options": [
+    "Yunon buyruqlar beruvchu uyushma",
+    "Lotin buyruqlar beruvchu uyushma",
+    "Lotin idora",
+    "Arab buyur beruvchi uyushma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fransuzcha parler",
+   "options": [
+    "Suhbatlashmoq",
+    "Gapirmoq",
+    "So‘zlamoq",
+    "So‘z"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yagona ittifoq davlat organlariga ega davlat bu......",
+   "options": [
+    "Konstitutsiya",
+    "Monarxiya",
+    "Federatsiya",
+    "Unitar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bo‘lsa x+y+z ni toping",
+   "options": [
+    "10",
+    "9",
+    "15",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tenglamaning barcha natural yechimlari yig'indisini toping",
+   "options": [
+    "6",
+    "3",
+    "1",
+    "10",
+    "15"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tenglamaning manfiy ildizlar yig‘indisi,agar u bitta bo‘lsa,shu ildizni toping",
+   "options": [
+    "0",
+    "-2",
+    "4",
+    "-4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bo‘lsa x-y ni qiymatini toping",
+   "options": [
+    "1",
+    "-1",
+    "0",
+    "6",
+    "-6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "tenglama [0; п] kesmada nechta ildizga ega?",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hisoblang",
+   "options": [
+    "27^1/3",
+    "3^1/2",
+    "1",
+    "3",
+    "9"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mahsulotning narxi ketma - ket 25 % dan oshirildi, shunda narx umumiy necha foizga ortgan?",
+   "options": [
+    "156,25",
+    "56,25",
+    "50",
+    "25"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aniqmas integralni hisoblang",
+   "options": [
+    "x•sinx-cosx+C",
+    "x•sinx+cosx+C",
+    "x•cosx+sinx+C",
+    "x•cosx-sinx+C"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tengsizlikni yeching (& cheksizlik belgisi)",
+   "options": [
+    "(-&;-2)U(3;&)",
+    "(-&;-3)",
+    "(-&;&)",
+    "(-&;2)U(3;&)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimning tashabbusi bilan O‘zbekistonning beshta ustuvor yo‘nalishlari bo‘yicha Harakatlar Strategiyasi qabul qilingan?",
+   "options": [
+    "Prezident Islom Karimov",
+    "Senat raisi Nig‘matulla Yo‘ldoshev",
+    "Bosh vazir Abdulla Aripov",
+    "Prezident Shavkat Mirziyoyev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson o‘zini mustaqil va baxtli his qila olishi uchun avvalambor nima bilan ta’minlangan bo‘lishi shart?",
+   "options": [
+    "Uning o‘zi xohlagancha yashashiga davlat imkoniyat yaratib berishi kerak",
+    "Uning huquq va erkinliklari taminlangan bo‘lishi kerak",
+    "Uning iqtisodiy va moliyaviy harajatlari taminlangan bo‘lishi kerak",
+    "Uning faoliyatin jarayonidagi to‘siqlar yo‘q bo‘lishi kerak"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odamiy ersang , demagil odami, Onikim yo‘q xalq g‘amindin g‘ami Ushbu fikr mualifi",
+   "options": [
+    "Farobiy",
+    "Konfutsiy",
+    "Alisher Navoiy",
+    "Umar Hayyom"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Alisher Navoiy nechanchi yillarda Samarqandda bo‘lgan paytlarida bir necha yil mashhur faqih ( huquqshunos ) Xo‘ja Fazlulloh Abullays huzurida huquq ilmidan dars olgan",
+   "options": [
+    "1457-1465 yillar",
+    "1467-1478 yillar",
+    "1489-1493 yillar",
+    "1464-1469 yillar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’lum bir axloqiy sifatlarga ega bo‘lmasdan munosib inson bo‘lmay turib ijtimoiy hayotda harakat qilib bo‘lmaydi ushbu fikr mualifi",
+   "options": [
+    "Arastu ( Aristotel )",
+    "Konfutsiy",
+    "Alisher Navoiy",
+    "Fitrat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Foyda olishni maqsad qilib olmagan muassasa va tashkilotlarga qaysilar mansub",
+   "options": [
+    "Quruvchi tashkilotlar",
+    "Shifohonalar",
+    "Sotuv bo‘limlari",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuridik shaxslarga qaysi biri mansub",
+   "options": [
+    "D. A va B javob to‘g‘ri",
+    "C.Xorijiy davlatlarning fuqarolari",
+    "B. Notijorat tashilotlar",
+    "A.Tijorat tashkilotlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Biologik jihatdan fikrlash so‘zlash qobiliyatiga ega bo‘lgan shu tufayli jonli tabiatning boshqa hamma jonzotlardan ustun turuvchi bir qismi",
+   "options": [
+    "Inson",
+    "Shaxs",
+    "Hamma javob to‘g‘ri",
+    "Odam"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shartnomaviy munosabatlar qaysi munosabatga mansub",
+   "options": [
+    "Moliyaviy",
+    "Huquqiy",
+    "Ijtimoiy -iqtisodiy",
+    "Siyosiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar qilmadi el himoyat senga. O‘zingdan kerakdir shikoyat senga Ushbu fikr mualifi",
+   "options": [
+    "Alisher Navoiy",
+    "Farobiy",
+    "Aristotel",
+    "Umar Hayyom"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umumijtimoiy tushuncha bo‘lib muayyan jamiyatda insoniy fazilatlarga ega ekanligini ifoda etadi",
+   "options": [
+    "Inson",
+    "Odam",
+    "Individ",
+    "Shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muayyan hududda yashovchi o‘z ehtiyojlari va manfaatlariga ko‘ra birlashgan kishilardan iborat jamoat",
+   "options": [
+    "Ahloq",
+    "Huquq tizimi",
+    "Jamiyat",
+    "Huquq"
+   ],
+   "answer": 2
+  }
+ ]
+}

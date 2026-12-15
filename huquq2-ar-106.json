@@ -1,0 +1,297 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 106-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Bunday boshqaruvda Prezidentlik va parlamentar respublika elementlari aralashib ketgan bo'ladi. Bu qanday boshqaruv?",
+   "options": [
+    "Parlamentar",
+    "Noan'anaviy",
+    "Aralash",
+    "Teokratik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Manba\" so'zi qaysi tildan olingan va qanday man'noni anglatadi?",
+   "options": [
+    "Lotincha boshlanish ibtido",
+    "Yunoncha umumiy ish",
+    "Arabcha boshlanish ibtido",
+    "Yunoncha ibtido boshlanish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pretsedent so'zi qaysi tildan olingan va qanday ma'nonlarni angalatadi?",
+   "options": [
+    "Yunoncha avvalgisi oldingisi",
+    "Arabcha boshlanish ibtido",
+    "Inglizcha norma mezon",
+    "Lotincha avvalgisi oldingisi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Normati-huquqiy hujjatlar nechta xususiyatlari bilan huquq manbalarining boshqa turlaridan farqlanadi?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasining xalqaro shartnomalari qanday tuziladi?",
+   "options": [
+    "O'zbekiston Respublikasi nomidan davlatlararo shartnomalar",
+    "O'zbekiston Respublikasi hukumati nomidan hukumatlararo shartnomalar",
+    "Barchasi to'g'ri",
+    "Davlat organlari nomidan o'z vakolatlari doirasida idoralararo shartnomalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqning o'zi to'g'ridan to'g'ri tasdiqlamagan qonun haqiqiy emas. Ushbu fikr muallifi kim?",
+   "options": [
+    "Ali ibn Abu Tolib",
+    "Jan Jak Russo",
+    "Xusrav Dehlaviy",
+    "Lev Tolstoy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq normalari ularda mustahkamlangan qoidalar xususiyatidan kelib chiqib qanday guruhlarga bo'linadi?",
+   "options": [
+    "ABC",
+    "Huquq va vakolat beruvchi normalar",
+    "Majburiyat yuklovchi normalar",
+    "Man qiluvchi normalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy xulq atvor xususiyatlari nechta?",
+   "options": [
+    "8",
+    "3",
+    "6",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Faol huquqiy xulq-atvor, odatiy huquqiy xulq-atvor, sust huquqiy xul-atvor bular nima?",
+   "options": [
+    "Huquqiy xulq-atvor xususiyatlari",
+    "Huquqiy xulq-atvor",
+    "Huquqiy xulq-atvorning shakllari",
+    "Xulq-atvor turlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsning jamiyatda qabul qilingan xulq-atvor normlari va qoidalarini buzuvchi harakati yoki harakatsizligi bu nima?",
+   "options": [
+    "G'ayriijtimoiy xulq-atvor",
+    "Ayblilik",
+    "Betaraf huquqiy xulq-atvor",
+    "Ijtimoiy xafvlilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hech kim ayni bir jinoyat uchun takroran hukm qilinishi mumkin emas nechinchi moddada keltirilgan?",
+   "options": [
+    "30",
+    "29",
+    "27",
+    "28"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoiy jazoning turlarini to'g'ri toping",
+   "options": [
+    "Muayyan huqudan mahrum qilish, umrbod ozodlikdan mahrum qilish jarima",
+    "Xizmat bo'yicha cheklash, ozodlikdan mahrum qilish, intizomiy qismga jo'natish",
+    "Ozodlikni cheklash, axloq tuzatish ishlari, majburiy jamoat ishlari,",
+    "ABC"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat hisobiga aybdordan belgilangan miqdorda pul undirish nima?",
+   "options": [
+    "Subsidiya",
+    "Penya",
+    "Paritet",
+    "Jarima"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "18 yoshga to'lmasdan jinoyat sodir etgan shaxslarga qanday asosiy jazolar qo'llaniladi?",
+   "options": [
+    "Jarima, majburiy jamoat ishlari axloq tuzatish ishlari,ozodlikdan mahrum qilish, ozodlikni cheklash.",
+    "Intizomiy qismga jo'natish",
+    "Umrbod ozodlikdan mahrum qilish",
+    "Muayyan huquqdan mahrum qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmagaan gumon qilinuvchini ayblanuvchini so'roq qilishga ketgan umumiy vaqt necha soatdan oshmasligi kerak?",
+   "options": [
+    "7 soatdan oshmasligi kerak",
+    "Dam olish va ovqatlanishni hisobga olmaganda 8 soatdan",
+    "TJY",
+    "Kun davomida dam olish va ovqatlanishni hisobga olmaganda 6 soatdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmaganlarga qo'llaniladigan ahtiyot choralariga quyidagilardan qaysilari kirmaydi?",
+   "options": [
+    "Jarima, axloq tuzatish ishlari",
+    "Garov, shaxsiy kafillik",
+    "Munosib xulq-atvorda bo'lish to'g'risida tilxat",
+    "Uy qamog'i,qamoqqa olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bola manfaatlariga zid bo'lmagan holatlardan tashqari har bir bola qanday huquqlarga ega? 1.oilada yashash 2. Tarbiyalanish 3.o'z ota-onasini bilish; ota-onasining g'amxo'rligidan foydalanish 4.ular bilan birga yashash",
+   "options": [
+    "1,2,4",
+    "1,2,3,4",
+    "2,3,4",
+    "1,2,3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ayrim sabablarga ko'ra bolaning ota-onasi bo'lmaganda uning oilada tarbiyalanish huquqi kimlar tomonidan ta'minlanadi?",
+   "options": [
+    "Homiylik",
+    "Vasiylik organi",
+    "Prokuratura yoki sud organlari",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bolaning huquqi va qonuniy manfaatlari ta'minlanishi uning ota-onasi yo'q bo'lsa kimlar tomonidan amalga oshiriladi? 1.ota-onasining o'rnini bosuvchlar 2.vasiylik idoralari 3.homiylik idoralari 4.prokuratura organlari 5.sud organlari",
+   "options": [
+    "1,2,3",
+    "3,4,5",
+    "2,3,4,5",
+    "1,2,3,4,5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Necha yoshgacha bo'lgan xodimlarga haftasiga 36 soatdan ish kuni belgilanadi?",
+   "options": [
+    "16 yoshdan 17 yoshgacha",
+    "16 yoshdan 18 yoshgacha",
+    "14 yoshdan 16 yoshgacha",
+    "14 yoshdan 15 yoshgacha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15 yoshdan 16 yoshgacha bo'lganlarga ish vaqti haftasiga necha soatdan oshmasligi kerak?",
+   "options": [
+    "24 soatdan",
+    "36 soatdan",
+    "40 soatdan",
+    "18 soatdan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ish kuchi uing amal qilish natijasi bolgan mehnat nima?",
+   "options": [
+    "Shaxsiy insoniy omil",
+    "Ashyoviy omil",
+    "Inson kapitali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ish kuchi bu- .....",
+   "options": [
+    "Insonning mehnat qilishga qaratilgan jismoniy va aqliy qobilyati",
+    "A va B",
+    "Ishlab chiqarishning umumiy shart sharoitidur"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ish kuchining 2 xil o'lchami bor bular qaysilar?",
+   "options": [
+    "Miqdoriy va mahorat",
+    "Miqdoriy va sifat",
+    "Sifat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iqtisodiyot necha bo'lakka bo'linadi va bular qaysilar",
+   "options": [
+    "4ga, mehnat, kapital, yer, g'oya",
+    "3ga, mikro, makro, mega",
+    "2ga, moddiy va nomoddiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".....-bu fan predmetni o'rganishga, qanday ilmiy tamoyillar asosida yondashish uslublarini bildiradi",
+   "options": [
+    "Iqtisodiyot nazariyasi",
+    "Metadalogiya",
+    "Abstraktsiyalash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Analiz bu nima-....",
+   "options": [
+    "To'g'ri javob yo'q",
+    "Taklif qilish o'rganish",
+    "Ishlab chiqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iqtisodiy munosabat obyekti bu-.....",
+   "options": [
+    "A va B",
+    "Iqtisodiy munosabatlar nima xususida yuz bersa ushalar bo'ladi",
+    "Hodisal va jarayonlarni o'rganishdur"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abstraktsiyalash bu-....",
+   "options": [
+    "Iqtisodiyot va tabiat o'rtasidagi o'zoro bog'lanishni hisobga olishdir",
+    "Iqtisodiyotning nazariy modelini yaratishdir",
+    "Iqtisodiy munosabat nima xususida yuz bersa ushalar bo'ladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "......- bunda firmalar va xonadonlarning iqtisodiy xatti harakati ayrim bozordagi o'rganishlar o'rganiladi Bo'sh joyni to'ldiring",
+   "options": [
+    "Mikradarajada",
+    "Makrodarajada",
+    "Megadarajada"
+   ],
+   "answer": 0
+  }
+ ]
+}

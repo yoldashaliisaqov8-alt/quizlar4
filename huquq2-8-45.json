@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Umumiy · 14-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Mamlakatimizdagi olamshumul islohotlarning bosh ğoyasi, maqsadi qilib nima belgilandi ?",
+   "options": [
+    "Insonning siyosiy huquqlarini ta'minlash",
+    "Insonning ijtimoiy huquqlarini ta'minlash",
+    "Insonning huquq va erkinliklarini ta'minlash",
+    "Insonning iqtisodiy huquqlarini ta'minlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy davlatning asosiy belgilari nechta ?",
+   "options": [
+    "11 ta",
+    "10 ta",
+    "9 ta",
+    "8 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Abu Ali ibn Sinoning qaysi sohalarga oid g'oyalari ayniqsa qimmatli ?",
+   "options": [
+    "Jamoa, oila ,davlat boshqaruvi",
+    "Jamiyat ,fuqarolik, davlat boshqaruvi",
+    "Jamiyat, fuqarolik, davlat organlari",
+    "Jamiyat, fuqarolik, davlat tashkilotlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson o'z huquq va erkinliklarini amalga oshirishda boshqa shaxslarning , davlat va jamiyatning qonuniy manfaatlari, huquqlari va erkinliklariga putur yetkazmasliklari shart \" deb Konstitutsiyaning qaysi moddasida belgilab qoyilgan",
+   "options": [
+    "21 modda",
+    "17 modda",
+    "14 modda",
+    "66 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Boshqaruv shakliga ko'ra davlat qanday turlarga bo'linadi ?",
+   "options": [
+    "Konfederativ va demokratik",
+    "Demokratik va nodemokratik",
+    "Unitar va federativ",
+    "Monarxiya va respublika"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tadbirkorlik va ishbilarmonlik harakati o‘zbekiston liberal-demokratik partiyasi qachon tashkil topgan",
+   "options": [
+    "1995",
+    "2003",
+    "2019",
+    "1991"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Necha yoshga to‘lgan fuqarolar ma'muriy javobgarlika tortilish mumkin?",
+   "options": [
+    "14",
+    "18",
+    "15",
+    "16"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tarixiy jarayon qanday tizimni davlat tikka turib o‘rnatilishiga olib kelgan ishini tasdiqladi?",
+   "options": [
+    "Ko‘ppartiyaviylik tizimi",
+    "Yakka shaxs hukmronligi",
+    "Yakkapartiyaviylik tizimi",
+    "Hukumatning kuchsizligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ombudsman quyidagi qaysi organ huzurida tashkil etilgan?",
+   "options": [
+    "Ijro etuvchi hokimiyat",
+    "Moliya vazirligi",
+    "Adliya organi",
+    "Oliy majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mushtarak manfaat asosida fuqarolarning ixtiyoriy belgilashlari vujudga kelgan tuzilma bu?",
+   "options": [
+    "Davlat",
+    "Jamoat birlashmalari",
+    "Senzura",
+    "Jamiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq demokratik partiyasi qachon tashkil etilgan?",
+   "options": [
+    "1996",
+    "1995",
+    "1992",
+    "1991"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ekologiya partiyasi qachon tashkil topgan?",
+   "options": [
+    "2003",
+    "1991",
+    "1995",
+    "2019"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Soglom avlod uchun ordeni qachon tasis etilgan",
+   "options": [
+    "1992",
+    "1991",
+    "1995",
+    "1993"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson huquqlari bo‘yicha milliy markaz qaysi organ tizimida tashkil etilgan",
+   "options": [
+    "Ijro etuvchi hokimiyat",
+    "Adliya organi",
+    "Moliya vazirligi",
+    "Oliy majlis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Adolat sotsial-demokratik partiyasi qachon tashkil topgan?",
+   "options": [
+    "1995",
+    "1991",
+    "1992",
+    "1994"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Milliy markaz qachon tashkil etilgan?",
+   "options": [
+    "1996",
+    "1997",
+    "1998",
+    "1995"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratik huquqiy davlatda kamida nechta partiya bo‘lishi kerak",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Milliy tiklanish demokratik partiyasi qachon tashkil topgan?",
+   "options": [
+    "1995",
+    "2003",
+    "1991",
+    "2019"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud faoliyatiga aralashishga kim haqli?",
+   "options": [
+    "Prokuror",
+    "Hech kim",
+    "Prezident",
+    "Senat raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Barcha g‘alabalar o'z ustingdan g‘alaba qilishdan boshlanadi ushbu fikrlarga tegishli bo‘lgan shaxsning vatani toping",
+   "options": [
+    "Rim",
+    "Fransiya",
+    "Xitoy",
+    "Hindiston"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qachondan boshlab 14-yanvar vatan himoyachilar kuni deb nishonlanib kelinmoqda",
+   "options": [
+    "1994",
+    "1991",
+    "1993",
+    "1992"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson tugilgandan boshlab to necha yoshga to‘lguniga qadar bola hisoblanadi",
+   "options": [
+    "16",
+    "17",
+    "14",
+    "18"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Как только",
+   "options": [
+    "be through",
+    "just as",
+    "require",
+    "come before"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Предлагать",
+   "options": [
+    "come back",
+    "pumpkin",
+    "in summary",
+    "propose"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Предшествовать",
+   "options": [
+    "require",
+    "come before",
+    "just as",
+    "be through"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Требовать",
+   "options": [
+    "require",
+    "come before",
+    "be through",
+    "just as"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Таким образом",
+   "options": [
+    "release",
+    "purpose",
+    "labour",
+    "thus"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Возвращаться",
+   "options": [
+    "come back",
+    "propose",
+    "in summary",
+    "pumpkin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Закончить, прекратить, дозвониться",
+   "options": [
+    "be through",
+    "require",
+    "just as",
+    "come before"
+   ],
+   "answer": 0
+  }
+ ]
+}

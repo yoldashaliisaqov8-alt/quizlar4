@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 6-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston Respublikasida favqulodda sudlar tuzilishiga yo`l qo`yilmaydi degan ta’kid to`g`rimi?",
+   "options": [
+    "ha, to`g‘ri",
+    "faqat Oliy sudning roziligi bilan",
+    "faqat Konstitutsiyaviy sudning roziligi bilan",
+    "noto‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining vazifalari jinoyat kodeksining nechinchi moddasida berilgan?",
+   "options": [
+    "2",
+    "14",
+    "16",
+    "15"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining 16-moddasi nima haqida?",
+   "options": [
+    "Jinoyat tushunchasi",
+    "Jinoyatlarni tasniflash",
+    "Jinoyat uchun javobgarlik va uning asoslari",
+    "Jismoniy shaxslarning javobgarligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat tushunchasi jinoyat kodeksining nechinchi moddasida berilgan?",
+   "options": [
+    "15",
+    "16",
+    "2",
+    "14"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyatlar o'z xususiyati va ijtimoiy xavflilik darajasiga ko'ra: ijtimoiy xavfi katta bo‘lmagan, og'ir bo'lmagan, og'ir, o‘ta og‘ir jinoyatlarga bo'linadi. Jinoyat kodeksining nechinchi moddasi?",
+   "options": [
+    "16",
+    "15",
+    "2",
+    "14"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston respublikasining konstitutsiyaviy tuzumiga tajovuz qilish jinoyat kodeksining nechinchi moddasida berilgan?",
+   "options": [
+    "164",
+    "159",
+    "126",
+    "127"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh yosh to'g'risidagi qonunchilikni buzgan shaxslar jinoyat kodeksining nechinchi moddasiga muvofiq javobgarlikka tortiladi?",
+   "options": [
+    "123",
+    "127",
+    "126",
+    "125¹"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat kodeksining 127-moddasi nima haqida",
+   "options": [
+    "Ko'p xotinlik bo’lish",
+    "Ota-onani moddiy ta'minlashdan bo‘yin tovlash",
+    "Voyaga yetmagan yoki mehnatga loyiqsiz shaxslarni moddiy ta'minlashdan bo‘yin tovlash",
+    "Voyaga yetmagan shaxsni g'ayriijtimoiy xatti-harakatlarga jalb qilish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qasddan odam o'ldirish",
+   "options": [
+    "97",
+    "83",
+    "84¹",
+    "85"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozodlikdan mahrum qilish voyaga yetmaganlarga nisbatan qancha muddatga tayinlanadi?",
+   "options": [
+    "6 oydan 2 yilgacha",
+    "6 oydan 12 yilgacha",
+    "6 oydan 6 yilgacha",
+    "6 oydan 10 yilgacha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Axloq tuzatish ishlari (voyaga yetmaganlarga nisbatan) jinoyat kodeksining nechinchi moddasida bo'lgan",
+   "options": [
+    "85",
+    "84¹",
+    "83",
+    "82¹"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozodlikni cheklash voyaga yetmaganlarga nisbatan qancha muddatga tayinlanadi?",
+   "options": [
+    "6 oydan 10 yilgacha",
+    "6 oydan 12 yilgacha",
+    "6 oydan 2 yilgacha",
+    "6 oydan 7 yilgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jazoni yengillashtiruvchi holatlar jinoyat kodeksining modassida berilgan?",
+   "options": [
+    "43",
+    "56",
+    "55",
+    "82"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmaganlarga nisbatan jarima qancha miqdorda tayinlanadi?",
+   "options": [
+    "Ikki baravardan yigirma baravarigacha",
+    "Ikki baravardan besh baravarigacha",
+    "Ikki baravardan o’n baravar kecha",
+    "Bir baravaridan ikki baravargacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bosqinchilik ya'ni o'zganing mol-mulkina talon taroj qilish maqsadida hujum qilib hayot yoki sog‘liq uchun xavfli bo'lgan zo'rlik ishlatib, qo'rqitib sodir etilgan bo'lsa qancha muddatgacha ozodlikdan mahrum qilish jazosi tayinlanadi?",
+   "options": [
+    "1 yildan 3 yilgacha",
+    "2 yildan 10 yilgacha",
+    "5 yildan 8 yilgacha",
+    "3 yildan 5 yilgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta'minlashdan bo`yin tovlash",
+   "options": [
+    "123",
+    "97",
+    "125",
+    "122"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ota-onani moddiy ta'minlashdan bo‘yin tovlash",
+   "options": [
+    "122",
+    "127",
+    "123",
+    "125"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyatni og'irlashtiruvchi holatlar jinoyat kodeksining nechinchi moddasi?",
+   "options": [
+    "97",
+    "56",
+    "15",
+    "55"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nega yer yuzida yovuzlik bu qadar ko‘p \" degan savolga : \"Sababchisi siz - u \" deb javob bergan shaxs kim?",
+   "options": [
+    "Abu Bakr Xorazmiy",
+    "Shavkat Mirziyoyev",
+    "Amir Temur",
+    "Abu Ali ibn sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy madaniyat, ya'ni insonga huquq beradigan barcha ijobiy va qimmatli tomonlarni o‘zlashtirishning qo‘shimcha tarkibiy qismi nima deyiladi?",
+   "options": [
+    "Huquqiy bilim",
+    "Huquqiy ta’lim",
+    "Huquqiy munosabat",
+    "Huquqiy institut"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya nima degan ma’noni anglatadi?",
+   "options": [
+    "Belgilash",
+    "Tuzilish",
+    "A va B",
+    "Tartiblash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning asosiy qonuni nima ?",
+   "options": [
+    "Prezident farmonlari",
+    "Konstitutsiya",
+    "Oliy majlis qarorlari",
+    "Barcha qarorlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi asosiy huquq tarmoqlari nechta",
+   "options": [
+    "8",
+    "9",
+    "5",
+    "6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining alomatlari nechta?",
+   "options": [
+    "9",
+    "7",
+    "4",
+    "3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasi loyihasi qachon bo‘lgan ?",
+   "options": [
+    "1990 yil 20 iyun",
+    "1992 8 dekabr",
+    "1990 yil 20 iyul",
+    "1992 10 dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Keng umumxalq muhokamasi davomida bildirilgan ko‘p takliflar inobatga olingan holda komissiya tomonidan Konstitutsiya loyihasi nimaning muhokamasiga qo‘yiladi?",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Oliy Kengash",
+    "Oliy majlis",
+    "Prezident"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning jiddiy va e’tiborli xususiyati nimada ?",
+   "options": [
+    "O‘zbek xalqining qadimiy madaniyatiga",
+    "Milliy qadriyatlariga asoslanganligi",
+    "A va B",
+    "Qonun ustuvorligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining tuzulishi qanday ?",
+   "options": [
+    "6 bo‘lim 26 bob 128 modda",
+    "6 bo‘lim 27 bob 155 modda",
+    "Muqaddima,6 bo‘lim 27 bob 155 modda",
+    "Muqaddima, 7 bo‘lim 26 bob 155 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston nechanchi yilda va qaysi sessiyada mustaqil davlat sifatida e’lon qilindi ?",
+   "options": [
+    "1992 yil 31- avgust 6 sessiya",
+    "1991 yil 31- avgust 11 sessiya",
+    "1992 yil 31 avgust 7 sessiya",
+    "1991 31 avgust 7 sessiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi suvereniteti alomatlari nechta?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "13"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 5-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Uchinchi bo‘lim. Jamiyat va Shaxs 18 ta modda va 4 ta bobni o‘z ichiga oladi va yana qaysi bo‘limda shu holat takrorlangan.",
+   "options": [
+    "6-bo‘lim",
+    "2-bo‘lim",
+    "4-bo‘lim",
+    "1-bo‘lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "20 O‘zbekiston Respublikasi Prezidentining vakolatlari nechta konstitutsiyaga muvofiq?",
+   "options": [
+    "18",
+    "21",
+    "25",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ilmiy va texnikaviy ijod erkinligi",
+   "options": [
+    "42",
+    "53",
+    "29",
+    "40"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bepul talim olish nechinchi modda",
+   "options": [
+    "50",
+    "51",
+    "41",
+    "53"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Malakali tibbiy yordamdan foydalanish nechinchi modda",
+   "options": [
+    "48",
+    "40",
+    "29",
+    "39"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning yashash huquqini ta'minlashga kafolatlari nechta",
+   "options": [
+    "4",
+    "5",
+    "8",
+    "9"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xususiy mulkdor bo‘lish qanday huquq",
+   "options": [
+    "Siyosiy",
+    "TJY",
+    "Ijtimoiy va Iqtisodiy",
+    "Shaxsiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ayibsizlik prizumpsiyasi qaysi modda",
+   "options": [
+    "26",
+    "27",
+    "21",
+    "28"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar huquqlari buzulganda huquqni himoya qilish organlariga nima beradi",
+   "options": [
+    "SHIKOYAT",
+    "TAKLIF",
+    "ARIZA",
+    "TJY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolari jamiyat va davlat ishlarida bevosita yoki vakillari orqali ishtirok etish huquqiga ega",
+   "options": [
+    "128",
+    "36",
+    "32",
+    "30"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kasbga tayyorlash kollejlarda qancha muddat",
+   "options": [
+    "2 yil",
+    "1 yildan 2 yilgacha",
+    "6 oydan 2 yilgacha",
+    "6 oydan 3 yilgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining butun hududida yagona fuqarolik o‘rnatiladi",
+   "options": [
+    "24",
+    "22",
+    "20",
+    "21"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma'lum bir siyosiy talablarni bildirish maqsadidagi ommaviy yurish",
+   "options": [
+    "Miting",
+    "Namoyish",
+    "Yigilish",
+    "TJY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ayrim baxonalar bilan aholini qirib tashlash",
+   "options": [
+    "Fashtik",
+    "Manarx",
+    "Diskriminatsiya",
+    "Genotsid"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "11 yillik talim qachondan boshlangan",
+   "options": [
+    "2018 yil 25 yanvar",
+    "Tjy",
+    "2020 yil 20 avgust",
+    "2019 yil 25 yanvar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mamlakatda demokriyatiyaning mavjudligini bir fakt bilan isbotlang",
+   "options": [
+    "Hokimiyatning bo‘linishi",
+    "Qonun ustuvorligi",
+    "Yashash huquqi",
+    "Davlatda QONUN chiqaruvchi organ borligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kim qariganda mehnat layoqatini yo‘qotganda ijtimoiy taminot olish huquqiga ega",
+   "options": [
+    "30",
+    "46",
+    "39",
+    "45"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chiqish vizasi \" chip qachon kuchga kirdi",
+   "options": [
+    "2019 yil 1-avgust",
+    "2020 yil 1-yanvar",
+    "2020 yil 1-abgust",
+    "2019 yil 1-yanvar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning davlat va jamoatchilik faoliyatini takomillashtirish bo‘yicha yavsiyalarni ifodalovchi murojat",
+   "options": [
+    "Shikoyat",
+    "Taklif",
+    "Ariza",
+    "O‘zing top"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hujjatda fuqaroligi bo‘lmagan shaxs UZB fuqarosi emas deyilgan",
+   "options": [
+    "FUQAROLIK TO‘G‘RISIDA",
+    "KODEKS",
+    "TJY",
+    "KANSTITUTSIYA"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ortiqchasini toping",
+   "options": [
+    "Urushda qatnashishdan voz kechish",
+    "Atrof muhitni muhofaza qilish",
+    "Ochiq va malakali tibniy yordam olish imkoniyati",
+    "Saylash va saylanish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Advokatlik faoliyatida advokatning shaxsiy manfaatidan ustun turadigan mezon qaysi?",
+   "options": [
+    "Mansabdor shaxsning ko‘rsatmasi",
+    "Qonun va mijozning qonuniy manfaatlari",
+    "Jamoatchilik fikri",
+    "Advokatlik tuzilmasining foydasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokatning kasbiy faoliyati davlat tomonidan himoya qilinishining asosiy maqsadi nima?",
+   "options": [
+    "Advokatni davlat xizmatchisiga aylantirish",
+    "Advokatni sudyaga tenglashtirish",
+    "Advokatning qonuniy kasbiy vazifalarini mustaqil bajarishini ta’minlash",
+    "Advokatga davlat hokimiyati vakolatlarini berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokat o‘zining yuridik yordam ko‘rsatishi uchun jismoniy va yuridik shaxslardan nima olish huquqiga ega?",
+   "options": [
+    "Gonorar",
+    "Kompensatsiya",
+    "Subsidiya",
+    "Nafaqa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Advokatning kasbiy faoliyatiga aralashish masalasida qaysi fikr to‘g‘ri?",
+   "options": [
+    "Istalgan davlat organi aralashishi mumkin",
+    "Ish beruvchi ruxsati bilan aralashish mumkin",
+    "Faqat sud ruxsati bilan aralashish mumkin",
+    "Qonunda nazarda tutilmagan tarzda advokat faoliyatiga aralashishga yo‘l qo‘yilmaydi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi fikrlardan qaysi biri noto‘g‘ri?",
+   "options": [
+    "Advokat qonuniy manfaatlarni himoya qilishi mumkin.",
+    "Advokat huquqiy maslahat berishi mumkin.",
+    "Advokatlik faoliyati faqat suddagi vakillikdan iborat.",
+    "Advokat qonunda nazarda tutilgan boshqa yuridik yordamlarni ham ko‘rsatishi mumkin."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokatning qonuniy manfaatlarini himoya qilishda eng muhim kafolatlardan biri qaysi?",
+   "options": [
+    "Advokatning sudyaga hisobdorligi",
+    "Advokatning siyosiy tashkilotga a’zoligi",
+    "Advokat faoliyatining davlat organlariga bo‘ysunishi",
+    "Advokatning kasbiy mustaqilligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Advokatning huquqiy yordam ko‘rsatishi qaysi subyektlarga qaratilgan?",
+   "options": [
+    "Faqat yuridik shaxslarga",
+    "Faqat O‘zbekiston fuqarolariga",
+    "Fuqarolar, chet el fuqarolari, fuqaroligi bo‘lmagan shaxslar hamda tashkilotlarga",
+    "Faqat davlat organlariga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri advokatning kasbiy faoliyatiga mos kelmaydi?",
+   "options": [
+    "Qonunda taqiqlangan usullar orqali manfaatni ta’minlash",
+    "Huquq va qonuniy manfaatlarni himoya qilish",
+    "Vakillik qilish",
+    "Yuridik maslahat berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Advokatlik faoliyati bilan shug‘ullanish huquqini beruvchi litsenziyani olish bilan bog‘liq jarayonda qaysi holat muhim?",
+   "options": [
+    "Sudyaning tavsiyasini olish",
+    "Malaka imtihonidan o‘tish va belgilangan",
+    "Faqat advokatlar palatasiga murojaat qilish",
+    "Faqat oliy yuridik ma’lumotning mavjudligi"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 112-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quyidagi qaysi moddalar “Siyosiy huquqlar” deb atalgan bob tarkibiga kiradi?",
+   "options": [
+    "36-40-moddalar",
+    "25-35-moddalar",
+    "35-38-moddalar",
+    "37-40-moddalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har kim dam olish huquqi qaysi huquqlari turiga kiradi?",
+   "options": [
+    "siyosiy huquqlar",
+    "ekologik huquqlar",
+    "shaxsiy huquqlar",
+    "ijtimoiy va iqtisodiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuqoridagi jadvalda Konstitutsiya moddalari va undagi normalar to’g’ri tartibda berilgan qatorni aniqlang",
+   "options": [
+    "2, 3",
+    "1, 4",
+    "2, 4",
+    "1, 3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar alohida davlat himoyasida hisoblanadi?",
+   "options": [
+    "Mehnatga layoqatsiz va yolg‘iz keksalar",
+    "Nogironligi bo‘lgan shaxslar",
+    "Aholining ijtimoiy jihatdan ehtiyojmand boshqa toifalari",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kim qonunchilikda va xalqaro shartnomalariga muvofiq, agar davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanib bo‘lingan bo‘lsa, insonning huquq va erkinliklarini himoya qiluvchi xalqaro organlarga murojaat etishga haqli.",
+   "options": [
+    "55-modda",
+    "57-modda",
+    "81-modda",
+    "56-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat inson huquqlari bo‘yicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlar yaratadi",
+   "options": [
+    "54-modda",
+    "55-modda",
+    "56-modda",
+    "48-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuqoridagi jadvalda Konstitutsiya moddalari va undagi normalar to’g’ri tartibda berilgan qatorni aniqlang",
+   "options": [
+    "1, 4, 6",
+    "1, 3, 5",
+    "2, 5, 6",
+    "2, 3, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolar Konstitutsiya va qonunlarga rioya etishga, boshqa insonlarning huquqlari, erkinliklari, sha’ni va qadr qimmatini hurmat qilishga majburdirlar.",
+   "options": [
+    "61-modda",
+    "64-modda",
+    "59-modda",
+    "60-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kimga buzilgan huquq va erkinliklarini tiklash uchun uning ishi qonunda belgilangan muddatlarda vakolatli, mustaqil hamda xolis sud tomonidan ko‘rib chiqilishi huquqi kafolatlanadi.",
+   "options": [
+    "57-modda",
+    "59-modda",
+    "55-modda",
+    "75-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyada belgilab qo’yilgan burchlarni bajarish majburiyati kimlarga yuklatilgan?",
+   "options": [
+    "O’zbekiston fuqarolari",
+    "barcha fuqarolar",
+    "o’zbek xalqi",
+    "voyaga yetgan O’zbekiston aholisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolar O‘zbekiston xalqining tarixiy, ma’naviy, madaniy, ilmiy va tabiiy merosini asrab-avaylashi shart. Tarixiy, ma’naviy, madaniy, ilmiy va tabiiy meros davlat tomonidan muhofaza qilinadi.",
+   "options": [
+    "59-modda",
+    "62-modda",
+    "61-modda",
+    "66-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekiston har kim qanday holatda inson huquq va erkinlarini himoya qiluvchi xalqaro organlarga murojaat etishi mumkin?",
+   "options": [
+    "o’z huquqlari buzilganligini sezgan zahoti",
+    "O’zbekiston Respublikasi Tashqi ishlar vazirligi ruxsatnomasi bilan",
+    "O’zbekistonda davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanilgan bo’lsa",
+    "xorijiy davlatlar O’zbekistonga tashrif buyurgan vaqtda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat nogironligi bo‘lgan shaxslarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan to‘laqonli foydalanishi uchun shartsharoitlar yaratadi",
+   "options": [
+    "55-modda",
+    "47-modda",
+    "49-modda",
+    "57-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Soliq va boshqa majburiy to’lovlqr qanday bo’lishi shart?",
+   "options": [
+    "Qonuniy bo’lishi",
+    "Insoniylik xarakteriga ega",
+    "Adolatli bo’lishi",
+    "Mutanosiblik prinsipi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekiston Konstitutsiyasi XI bobi qanday nomlanadi?",
+   "options": [
+    "ijtimoiy, iqtisodiy huquqlar",
+    "inson va fuqarolarning huquq va erkinlari kafolalari",
+    "Fuqarolarning burchlari",
+    "Siyosiy huquqlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekistonda Inson va hamda fuqaroning Konstitutsiya va qonunlarda mustahkamlangan huquqlari va erkinlarini ta’minlash kimning zimmasida?",
+   "options": [
+    "Davlat",
+    "Oliy Majlis",
+    "Ichki ishlar vazirligi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat organlarining yoxud ularning mansabdor shaxslarining qonunga xilof qarorlari va harakatlari tufayli kishilarga yetkazilgan zararning o’rnini kim qoplaydi?",
+   "options": [
+    "shaxsning o’zi qoplaydi",
+    "davlat qoplaydi",
+    "deputatlar hisobidan qoplab beriladi",
+    "qoplab berilmaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi qaysi burchlar faqat O’zbekiston fuqarolariga tegishli? 1) soliq va yig’imlarni to’lash, 2) O’zbekistonni himoya qilish, 3) tarixiy, ma’naviy, madaniy, tabiiy merosni asrab-avaylash, 4) Konstitutsiya va qonunlarga rioya qilish",
+   "options": [
+    "2 va 3",
+    "faqat 2",
+    "1, 2, 3, 4",
+    "1 va 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning oliy maqsadi bu…?",
+   "options": [
+    "Insonning huquq va erkinlarini ta’minlash",
+    "Dunyoning eng rivojlangan davlatlari qatoriga kirish",
+    "Aholiga siyosiy huquqlar berish",
+    "Eksport-importni rivojlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qaysi norma 57-moddada ko’rsatib o’tilgan?",
+   "options": [
+    "Inson huquqlari bo’yicha milliy institutlar inson huquqini himoyasini mavjud shaklini to’ldiradi",
+    "Davlat nogironligi bo’lgan shaxslarning ishga joylashishiga, ta’lim olishiga ko’maklashadi",
+    "Davlat xotin-qizlar va erkaklarga jamiyat va davlat ishlarini boshqarishda teng imkoniyatli",
+    "Har kimning buzilgan huquqlar sudda ko’rib chiqiladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xotin-qizlar va erkaklar teng huquqlidirlar. Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda, shuningdek jamiyat va davlat hayotining boshqa sohalarida teng huquq va imkoniyatlarni ta’minlaydi.",
+   "options": [
+    "55-modda",
+    "59-modda",
+    "54-modda",
+    "58-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi moddalar Konstitutsiyaning X bobi tarkibiga kiradi?",
+   "options": [
+    "55-60-moddalar",
+    "52-26-moddalar",
+    "54-58-moddalar",
+    "59-64-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekiston Konstitutsiyasi X bobi qanday nomlanadi?",
+   "options": [
+    "ijtimoiy, iqtisodiy huquqlar",
+    "Siyosiy huquqlar",
+    "inson va fuqarolarning huquq va erkinlari kafolalari",
+    "Fuqarolarning burchlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat inson hamda fuqaroning Konstitutsiya va qonunlarda mustahkamlangan huquqlari va erkinliklarini ta’minlaydi.",
+   "options": [
+    "55-modda",
+    "28-modda",
+    "54-modda",
+    "62-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar qonun bilan belgilangan soliqlar va yig‘imlarni to‘lashi shart. Soliq va yig‘imlar adolatli bo‘lishi hamda fuqarolarning konstitutsiyaviy huquqlarini amalga oshirishiga to‘sqinlik qilmasligi kerak. Ushbu normalar konstitutsiyada nechanchi modda?",
+   "options": [
+    "63-modda",
+    "59-modda",
+    "61-modda",
+    "62-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xotin qizlar va erkaklar teng huquqlidirlar”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "57-modda",
+    "58-modda",
+    "55-modda",
+    "59-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatga xizmat qilishning qanday shakllari bor?",
+   "options": [
+    "2 ta: harbiy va muqobil",
+    "1 ta: harbiy xizmat",
+    "3 ta: harbiy, muqobil, ixtiyoriy",
+    "2 ta: harbiy va oila xizmati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaning 64-moddasi nima haqida?",
+   "options": [
+    "tarixiy, ma’naviy merosni asrabavaylash",
+    "soliq va yig’imlarni to’lash majburiyati",
+    "O’zbekistonni himoya qilish",
+    "Konstitutsiya va qonunlarga rioya qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar atrof tabiiy muhitga ehtiyotkorana munosabatda bo’lishga majbur ekanligi qaysi modda bilan tartibga solinadi?",
+   "options": [
+    "64-modda",
+    "60-modda",
+    "62-modda",
+    "63-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidalardan O’zbekiston Konstitutsiyaning III bo’limi tarkibiga kiruvchi boblarni kiriting 1) Oila, bolalar, yoshlar, 2) Inson va fuqarolar huquqlari kafolatlari, 3) Fuqarolarning burchlari, 4) Ommaviy axborot vositalari",
+   "options": [
+    "2 va 4",
+    "1 va 3",
+    "2 va 3",
+    "1 va 4"
+   ],
+   "answer": 3
+  }
+ ]
+}

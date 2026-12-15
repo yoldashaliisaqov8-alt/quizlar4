@@ -1,0 +1,286 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Atamalar · 4-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yig‘ilish qatnashchilarining uning qarorlari haqiqiy deb tan olinadigan eng kam soni",
+   "options": [
+    "Yetarlicha",
+    "Legitimlik",
+    "Kvorum",
+    "Ishonch yorlig‘i"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hech qaysi davlatning fuqarosi bo‘lmagan shaxs",
+   "options": [
+    "Bipatrid",
+    "Apatrid",
+    "Hech kim",
+    "Vatansiz shaxs"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muammo so‘zining ma’nosi?",
+   "options": [
+    "ARAB yechilishi qiyin",
+    "Fransuz yechilishi qiyin",
+    "Yunon yechilishi qiyin",
+    "Lot yechilishi qiyin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Apellyatsiya so‘zining ma’nosi?",
+   "options": [
+    "YUNON BITIM",
+    "LOT UYDIRMA",
+    "LOT SHIKOYAT",
+    "YUNON MUROJAAT"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agressiya so‘zining ma’nosi?",
+   "options": [
+    "Grek hujum",
+    "Yunon hujum",
+    "Fransuz hujum",
+    "LOT hujum"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bevatan?",
+   "options": [
+    "Bepatrid",
+    "Fuqaro",
+    "Xalq",
+    "Apatrid"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘tkazilgan ko‘zdan kechirilgan",
+   "options": [
+    "Davo",
+    "Veto",
+    "Viza",
+    "Hujjat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Uzaytirish bu.....",
+   "options": [
+    "Prolongatsiya",
+    "Standart",
+    "Referendum",
+    "Promulgatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Birlik,bir butun",
+   "options": [
+    "Yagona",
+    "BITTA",
+    "Unitar",
+    "Yakka"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senzura bu......",
+   "options": [
+    "Davlat organi",
+    "Davlat nazorati",
+    "Birlik",
+    "Sud tizmi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ajnabiyni fuqarolikka qabul qilish bu.....",
+   "options": [
+    "O‘zgarish",
+    "O‘zlashish",
+    "Yaqinlashtirish",
+    "Naturallashtirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ommaga e’lon qilish",
+   "options": [
+    "Prolongatsiya",
+    "Standart",
+    "Referendum",
+    "Promulgatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Armiya qaysi tildan olingan?",
+   "options": [
+    "Inglizcha",
+    "Lotincha",
+    "Yunoncha",
+    "Arabcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ikki yoki undan ortiq nomzodlar saylanishi",
+   "options": [
+    "Saylov",
+    "Odatiy saylovlar",
+    "Mojaritar saylov",
+    "Muqobil saylovlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat oliy mansabdor shaxslarini javobgarlikka tortishning alohida tartibi",
+   "options": [
+    "Kvorum",
+    "Impichment",
+    "Genotsid",
+    "Innauguratsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fransuzcha parlament",
+   "options": [
+    "Suxbatlashmoq",
+    "So‘z",
+    "So‘zlamoq",
+    "Gapirmoq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qandaydir narsaning birinchiligi,afzalligi,birlamchiligi ifodasi bu.......",
+   "options": [
+    "Bosh",
+    "Taqiq",
+    "Ustuvor",
+    "Ustun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qurollantirish nima degani?",
+   "options": [
+    "Armiya",
+    "Budjet",
+    "Qo‘shin",
+    "Argument"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Odil sudlov ramzi bu........",
+   "options": [
+    "Aralash",
+    "Veto",
+    "Femida",
+    "Genotsid"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agressiya nima?",
+   "options": [
+    "Qurolli tajovvuz",
+    "Hujum",
+    "MUROJAAT",
+    "Shikoyat qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Argument qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Yunon",
+    "Lotin",
+    "Grek"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning rasmiy ramzi?",
+   "options": [
+    "Davlat gerbi",
+    "Davlat qonuni",
+    "Davlat madhiyasi",
+    "Davlat huquqi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar oilani baxtini boylik belgilaganida edi, bironta boy xonadonda oilaviy janjal kotarilmas edi. Ushbu so'zlar muallifini aniqlang.",
+   "options": [
+    "O'tkir Hoshimov",
+    "Said Ahmad",
+    "Abdulla Qodiriy",
+    "Tohir Malik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oilani barkamol rivojlanishi shuningdek tinch bo'lishiga kimlar javobgar?",
+   "options": [
+    "Jamiyat va davlat",
+    "Mahalla",
+    "Mansabdor shaxslar",
+    "Davlat organlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamiyat qanday vujudga kelgan?",
+   "options": [
+    "Davlatlar tashkil topishidan",
+    "Qonun-qoidalar rivojlanishidan",
+    "Insonlar birlasguvidan",
+    "oilalar birlashuvidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Butun dunyoda qaysi sana xalqaro oila kuni sifatida nishonlab kelinmoqda?",
+   "options": [
+    "12-iyun",
+    "15-may",
+    "4-fevral",
+    "20-sentyabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Barcha tomonlardan o'rnak bo'lib kelayotgan oilalarni 15-may sanasida qaysi mukofot bilan taqdirlash prezident farmonida belgilangan?",
+   "options": [
+    "Shuhrat medali",
+    "Sog'lom avlod uchun ordeni",
+    "Namunali oila nominatsiyasi",
+    "Ibratli oila ko'krak nishoni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekistonda oila qonunchiligini asosi qaysi manbalar hisoblanadi?",
+   "options": [
+    "Oilaviy qadriyatlari",
+    "Konstitutsiya, oila kodeksi",
+    "Fuqarolik kodeksi",
+    "Vazirlar Mahkamasi chiqaradigan normativ-huquqiy hujjatlar"
+   ],
+   "answer": 1
+  }
+ ]
+}

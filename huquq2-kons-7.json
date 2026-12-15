@@ -1,0 +1,295 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · 26-27-boblar · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "XXVI bobning nomi nima",
+   "options": [
+    "Prokuratura",
+    "Mudofaa va xavfsizlik",
+    "Advokatura",
+    "Moliya,pul va bank tizimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XXVI bobga nechinchi moddalar bag‘ishlangan",
+   "options": [
+    "139-146",
+    "145-155",
+    "146-151",
+    "147-151"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston respublikasi o‘zining yagona moliya, pul va bank tizimiga ega",
+   "options": [
+    "147",
+    "150",
+    "148",
+    "146"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasi hududida yagona soliq tizimi amal qiladi",
+   "options": [
+    "130",
+    "149",
+    "150",
+    "148"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasining pul birligi so‘mdir",
+   "options": [
+    "149",
+    "148",
+    "150",
+    "147"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi bank tizimi qaysilarda iborat",
+   "options": [
+    "Sud va banklar",
+    "Bilmadim",
+    "Senat va banklar",
+    "Markaziy bank va banklar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘z Res butun hududida yagona cheklanmagan qonuniy to‘lov qaysi",
+   "options": [
+    "So‘m",
+    "Dollar$$",
+    "Tanga",
+    "Euro"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Markaziy banki o‘z vazifalarini bajarishda mustaqildir",
+   "options": [
+    "152",
+    "151",
+    "155",
+    "150"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XXVII bobning nomi nima",
+   "options": [
+    "Advokatura",
+    "Moliya, pul va bank tizimi",
+    "Prokuratura",
+    "Mudofaa va xavfsizlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XXVII bobga qaysi moddalar ajratilgan",
+   "options": [
+    "152-156",
+    "152-153",
+    "155-156",
+    "153-154"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘z Res o‘z xavfsizligini ta’minlash uchun yetarli darajada qurolli kuchlariga ega",
+   "options": [
+    "154",
+    "153",
+    "155",
+    "152"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "6 - bo'lim qanday nomlanadi?",
+   "options": [
+    "O'zbekiston Respublikasining Prezidenti",
+    "Mudofaa va xavfsizlik",
+    "Konstitutsiyani o'zgartirish tartibi",
+    "Asosiy prinsplar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "6 - bo'limda nechta bob bor ?",
+   "options": [
+    "5",
+    "Bob yoq",
+    "1",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar O'zbekiston Respublikasi oliy majlisi Konstitutsiyani o'zgartirish to'g'risidagi taklifni rad etsa, taklif bir yil o'tgandan keyingina qayta kiritilishi mumkin.",
+   "options": [
+    "156",
+    "155",
+    "To'g'ri javob yoq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "156 modda qaysi bo‘limda?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "To'g'ri javob yoq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "155 modda qaysi bobda ?",
+   "options": [
+    "6",
+    "2",
+    "5",
+    "To'g'ri javob yoq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "154 - 155 moddalar nechanchi bo‘limda ?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "To'g'ri javob yoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu Konstitutsiyani 1-moddasining va ushbu modda ikkinchi qismining qoidalari qayta ko‘rib chiqilishi mumkin emas",
+   "options": [
+    "154",
+    "155",
+    "134",
+    "15"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XXI bobning nomi nima",
+   "options": [
+    "Sud hokimyati",
+    "Vazirlar mahmamasi",
+    "Saylov tizimi",
+    "Mahalliy davlat hokimyati asoslari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XXI bobga nechinchi moddalar bag‘ishlangan",
+   "options": [
+    "121-123",
+    "125-129",
+    "123-129",
+    "120-127"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalq deputatlari kengashlarining valolat muddati necha yil",
+   "options": [
+    "6",
+    "19",
+    "10",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hokimlarning vakolat muddati necha yil",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "Umrbod"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq deputatlari kengashlarining vakolatlari qaysi moddada berilgan",
+   "options": [
+    "122",
+    "125",
+    "123",
+    "124"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokimlarning vakolatlari nechanchi moddada berilgan",
+   "options": [
+    "122",
+    "123",
+    "124",
+    "125"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Saylov tizimiga qaysi moddalar ajratilgan",
+   "options": [
+    "XXIV",
+    "XXII",
+    "XXIII",
+    "XXI"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud hokimyatiga qaysi moddalar ajratilgan",
+   "options": [
+    "130-140",
+    "133-143",
+    "132-139",
+    "130-142"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasida odil sudlov faqat sud tomonidan amalga oshiriladi",
+   "options": [
+    "145",
+    "132",
+    "133",
+    "130"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Favqulodda sudlar tuzishga yo‘l qo‘yilmaydi",
+   "options": [
+    "131",
+    "132",
+    "133",
+    "143"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasi konstitutsiyaviy sudining vakolatlari nechinchi moddada berilgan",
+   "options": [
+    "132",
+    "133",
+    "134",
+    "135"
+   ],
+   "answer": 1
+  }
+ ]
+}

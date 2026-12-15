@@ -1,0 +1,56 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · 114-127-moddalar",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazishi mumkin emas nechinchi modda",
+   "options": [
+    "29",
+    "12",
+    "26",
+    "22"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Maktabgacha ta’lim va tarbiya umumiy o‘rta ta’lim davlat nazoratida nechinchi modda",
+   "options": [
+    "41",
+    "40",
+    "50",
+    "42"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat o‘qituvchining shani qadr qimmatini himoya qilish ularning ijtimoiy va moddiy farovonligini kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qiladi nechinchi modda",
+   "options": [
+    "88",
+    "99",
+    "52",
+    "78"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir shaxs mulkdor bo‘lishga haqli nechinchi modda",
+   "options": [
+    "41",
+    "27",
+    "15",
+    "33"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir inson o‘z shaxsini erkin kamol toptirish huquqiga ega nechinchi modda",
+   "options": [
+    "92",
+    "21",
+    "52",
+    "73"
+   ],
+   "answer": 1
+  }
+ ]
+}

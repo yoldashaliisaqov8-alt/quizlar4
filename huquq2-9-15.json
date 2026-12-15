@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 10-11-mavzular · 6-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Siyosiy huquqlar qatoriga kirmaydigan javobni belgilang?",
+   "options": [
+    "Davlat xizmatiga kirish",
+    "Jaxon internet axborot tarmog'idan foydalanish",
+    "Ariza, taklif, shikoyat bilan murojat qilish",
+    "Ommaviy harakatlarda ishtirok etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mulk bilan bog'liq faoliyat turlari qaysi qonunchilik bilan tartibga solingan?",
+   "options": [
+    "Mamuriy qonunchilik",
+    "Fuqarolik qonunchiligi",
+    "Jinoyat qonunchiligi",
+    "Yer qonunchiligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xabeas korpus nima?",
+   "options": [
+    "Shaxsni sud qarorsiz aybdor deb hisoblamaslik",
+    "Shaxsning ushlab turish to'g'risidagi sud qarorini talab qilish",
+    "Shaxsning bir yerdan boshqa yerga ko'chib o'tishi",
+    "Shaxsning mulkiy munosabatga kirishishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh vazirini lavozimiga tayinlash tartibi?",
+   "options": [
+    "Oliy Majlis taqdimiga binoan Prezident tomonidan maqullanadi",
+    "Oliy Majlis deputatlari orasidan Prezident tomonidan tayinlanadi",
+    "Prezident taqdimiga binoan vazirlar ovoz berishi orqali tayinlanadi",
+    "Prezident taqdimiga binoan Oliy Majlis tomonidan maqullanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik palatasi o‘zini o‘zi tarqatib yuborganda yangi saylov qancha muddat ichida o‘tkaziladi?",
+   "options": [
+    "2 oy",
+    "3 oy",
+    "1oy",
+    "6 oy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoat birlashmalari qaysi davlat organi tomonidan ro‘yxatga olinadi?",
+   "options": [
+    "Adliya vazirligi",
+    "Prokuratura",
+    "Prezident devomxonasi",
+    "Davlat xizmatlari markazi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik jamiyati haqidagi ilk tasavvurlar qaysi asarda keltirilgan?",
+   "options": [
+    "Geradot \"Tarix\"",
+    "Abu Rayxon Beruniy \"Qadimgi xalqalardan qolgan yodgorliklar\"",
+    "Abu Nasr Farobiy \"Fozil odamlar shahri\"",
+    "Aristotel \"Siyosat\""
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik jamiyatining asoslari?",
+   "options": [
+    "Iqtisodiy, ijtimoiy-diniy, marifiy",
+    "Iqtisodiy, ijtimoiy-siyosiy, manaviy.",
+    "Iqtisodiy, siyosiy, madaniya",
+    "Iqtisodiy, siyosiy-marifiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonunchilik palatasi qo‘mitalarining vazifasi?",
+   "options": [
+    "Qarorlar ijrosini taminlash",
+    "Qonun loyihasini ko‘rib chiqish",
+    "Qarorlar qabul qilish",
+    "Qonun loyihasini tayyorlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yoshlar deb qaysi yosh toifasidagilar nazarda tutiladi?",
+   "options": [
+    "14-30",
+    "18-35",
+    "18-30",
+    "18-21"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT ga azo davlatlarning nechtasida prezidentlik lavozimi mavjut?",
+   "options": [
+    "155 ta",
+    "143 ta",
+    "134 ta",
+    "193 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimlar uchun inkluziv ta'lim va tarbiya ta'minlanadi?",
+   "options": [
+    "Yetim bolalar uchun",
+    "Alohida ta'lim ehtiyojlariga ega bo‘lgan bolalar uchun",
+    "Maktab yoshidagi barcha bolalar uchun",
+    "Chekka hududlarga yashaydigan bolalar uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bugungi kunda O‘zbekistondagi nodavlat notijorat tashkilotlari soni",
+   "options": [
+    "10 mingdan ortiq",
+    "9 mingdan ortiq",
+    "9 mingga yaqin",
+    "10 mingga yaqin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aybsizlik prezumpsiyasi tamoyili ilk bor qaysi davlatda amalga kiritilgan?",
+   "options": [
+    "Germaniya",
+    "Fransiya",
+    "Angliya",
+    "AQSh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat xavfsizlik xizmati raisini tayinlash vakolati qaysi subyektga tegishli?",
+   "options": [
+    "Oliy Majlis Senati",
+    "Oliy Majlis",
+    "Prezident",
+    "Oliy Majlis Qonunchilik palatasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolarning fuqarolik pazitsiyasiga ega ekanligi fuwarolik jamiyatining qaysi asosiya oid?",
+   "options": [
+    "Iqtisodiy",
+    "Siyosiy",
+    "Ijtimoiy",
+    "Ma'naviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xabeas korpus akti dastlab qaysi davlatda qabul qilingan?",
+   "options": [
+    "Angliya",
+    "Shvetsiya",
+    "AQSh",
+    "Fransiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar mahkamasi o‘z faoliyati yuzasidan qaysi subyekt(lar) oldida javobgardir?",
+   "options": [
+    "Prezident",
+    "Prezident va Oliy Majlis",
+    "Prezident va Oliy hokimiyat",
+    "Oliy majlis va Bosh vazir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoat birlashmasini tuzish uchun qancha odamda tashabbus bo‘lishi kerak?",
+   "options": [
+    "100 nafar",
+    "3 nafar",
+    "1000 nafar",
+    "10 nafar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi davlatda parlament Milliy Majlis deb nomlanadi?",
+   "options": [
+    "AQSh",
+    "Yaponiya",
+    "Koreya Respublikasi",
+    "Buyuk Britaniya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi davlatda prezidentni saylash uchun maxsus anjuman chaqiriladi?",
+   "options": [
+    "Fransiya",
+    "Chexiya",
+    "Germaniya",
+    "Italiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson shaxsiy huquq va erkinliklariga qachon ega bo‘ladi?",
+   "options": [
+    "16 yoshga to‘lganda",
+    "Tug‘ilgan zahoti",
+    "Maktab yoshiga yetganda",
+    "18 yoshga to‘lganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlis Senati azolari soni",
+   "options": [
+    "100ta",
+    "54ta",
+    "150ta",
+    "65 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Umumijtimoiy tushuncha bo‘lib, muayyan jamiyat­da insoniy fazilatlarga ega ekanlikni ifoda etadi.",
+   "options": [
+    "Odam.",
+    "Kishi.",
+    "Shaxs.",
+    "Inson."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shartnomaviy munosabatlar qaysi munosabat turiga kiradi?",
+   "options": [
+    "Ijtimoiy-iqtisodiy.",
+    "Siyosiy.",
+    "Huquqiy.",
+    "Ma‘naviy."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ijtimoiy davlat” tushunchasi qanday tushuncha bilan chambarchas bog‘liq bo‘ladi?",
+   "options": [
+    "\"Armiya - xalq birligi.",
+    "\"Yoshlar - sog‘lom avlod garovi.",
+    "inson qadri”.",
+    "\"Sog‘lom oila - sog‘lom jamiyat\"."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ongli ravishda o‘z faoliyatini boshqarish imkoniyatiga ega bo‘lgan, huquqiy munosabat ishtirokchisi sifatida muayyan huquq va majburiyatlarga ega inson kim?",
+   "options": [
+    "Inson.",
+    "Kishi.",
+    "Odam.",
+    "Shaxs."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Al-ishorat va al-tanbihot\" kimning asari?",
+   "options": [
+    "Abu ali ibn Sinoning.",
+    "Alisher Navoiyning.",
+    "Amir Temurning.",
+    "Lev Tolstoyning."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Notijorat tashkilotlar (foyda olishni maqsad qilib olmagan muassasa va tashkilotlar xato berilgan javobni toping?",
+   "options": [
+    "Repititor maskanlari.",
+    "Maktab.",
+    "Xayriya jamg‘armalari.",
+    "Shifoxona."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Alisher Navoiy 1464–1469-yillarda qayerda bo‘lgan paytlarida, bir necha yil mashhur faqih (huquqshunos) Xoja Fazlulloh Abul­lays huzurida fiqh (huquq) ilmidan dars olgan?",
+   "options": [
+    "Toshkent.",
+    "Buxoro.",
+    "Samarqand.",
+    "Xorazm."
+   ],
+   "answer": 2
+  }
+ ]
+}

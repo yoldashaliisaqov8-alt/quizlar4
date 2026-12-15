@@ -1,0 +1,76 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 51-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Agar tovar sotilgan kunni aniqlashning imkoni bo‘lmasa, kafolat muddati qachondan boshlab hisoblanadi?",
+   "options": [
+    "A va В",
+    "tovar ishlab chiqanlgan kundan",
+    "xizmat ko‘rsatilgan kundan",
+    "tovar iste’molchiga sotilgan kundan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15 yoshdan voyaga yetmaganlarni ishga qabul qilishda yengil mehnatni bajarish uchun bir vaqtning o‘zida necha kg dan ko‘p bo‘lmagan yuklarni tashishga ruxsat beriladi?",
+   "options": [
+    "2 kg",
+    "4,1 kg",
+    "6,5 kg",
+    "3,5 kg"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoat mulki huqiqi subyekti to`g`ri ko`rsatilgan javobni toping",
+   "options": [
+    "fuqarolar",
+    "nodavlat yuridik shaxslarni",
+    "davlat",
+    "A va B"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Har bir inson mulkka ega bo‘lishga haqli» deb O‘zbekiston Respublikasi Konstitutsiyasining nechanchi moddasida belgilab qo‘yilgan",
+   "options": [
+    "41-modda",
+    "38-modda",
+    "34-modda",
+    "32-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Intellektual mulk tushunchasi nechanchi yilda Jafaon intellektual mulk tashkilotini ta’sis etgan Konvensiyaga binoan joriy qilindi?",
+   "options": [
+    "1966-yil",
+    "1976-yil",
+    "1967-yil",
+    "1957-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriy huquqbuzarlik sodir etganlik uchun solingan jarima huquqbuzar tomonidan qayerga to’lanadi?",
+   "options": [
+    "tegishli bank muassasasiga",
+    "tegishli soliq idorasiga",
+    "tegishli ichki ishlar bo'limiga",
+    "A, B,C"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlarni ishga qabul qilishda kimlarning yozma roziligi bo‘lishi shart?",
+   "options": [
+    "mahalla raisining",
+    "maktab ma’muriyatining",
+    "hech kimning roziligi shart emas",
+    "ota-onasining"
+   ],
+   "answer": 3
+  }
+ ]
+}

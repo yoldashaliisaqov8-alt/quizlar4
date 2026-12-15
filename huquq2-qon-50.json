@@ -1,0 +1,304 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 50-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Transport vositalarining haydovchilari va ov qilish qoidalarini buzgan shaxslar qachondan boshlab shunday huquqdan mahrum etilgan deb hisoblanadilar?",
+   "options": [
+    "maxsus huquqdan mahrum etish to’g‘risida qaror chiqarilgan kundan boshlab",
+    "maxsus huquqdan mahrum etish to‘g‘risida qaror chiqarilgan 3 kun o’tib",
+    "maxsus huquqdan mahrum etish to’g’risida qaror chiqarilgandan 10 kun o’tib",
+    "maxsus huquqdan mahrum etish to‘grisida qaror chiqarilgandan 5 kun o’tib"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "15 yoshdan ishga qabul qilishda kimlarning yozma roziligi bo`lishi shart?",
+   "options": [
+    "A va В",
+    "ota-onasining o‘mini bosuvchi shaxs",
+    "ota-onasi",
+    "maktab ma’muriyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat shartnomasi qanday muddatlarga tuzilishi mumkin?",
+   "options": [
+    "nomuayyan muddatga",
+    "muayyan muddatga",
+    "А, В, С",
+    "muayyan ishni bajarish vaqtiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat daftarchasiga qanday yozuvlar kiritiladi? 1) ishga qabul qilish sanasi; 2) mutaxassisligi; 3) oylik maoshi; 4) lavozimi; 5) ish vaqti; 6) rag'batlantirishlar; 7) ishdan bo‘shash sanasi",
+   "options": [
+    "l,2,3,4,5,6",
+    "1,3,4,5",
+    "1,2,3,4,5,6,7",
+    "1,2,4,6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nuqtalar o`rniga mos so`zni qo`ying. ……. xodimlar bilan ish beruvchilar o`rtasida mehnat qonun hujjatlarining qo‘llanilishi yuzasidan kelib chiqqan kelishmovchiliklardir.",
+   "options": [
+    "mehnat qoidalari",
+    "mehnatga haq to‘lash",
+    "mehnat shannomasi",
+    "mehnat nizolari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kafolat muddati qachondan boshlab hisoblanadi?",
+   "options": [
+    "tovar iste’molchiga sotilgan kundan",
+    "tovar ishlab chiqarilgan kundan",
+    "xizmat ko'rsatilgan kundan",
+    "A va В"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’n olti yoshdan o‘n sakkiz yoshgacha bo’lmagan shaxslarning mustaqil ish haqibo’lmagan taqdirda jarima qanday undiriladi?",
+   "options": [
+    "A va В",
+    "ularning ota-onalari",
+    "ota-ona o‘rnini bosuvchi shaxslardan",
+    "majburiy mehnatga jalb qilinadi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kafolat muddati qaysi hujjat(lar)da ko`rsatiladi?",
+   "options": [
+    "B )tovami sotish paytida tovar bilan birgalikda iste’molchiga beriladigan hujjatda",
+    "C) xizmat ko'rsatish paytida tovar bilan birgalikda iste’molchiga beriladigan hujjatda",
+    "D) А, В, С",
+    "A) tovar (xizmat)ning pasportida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nuqtalar o`rniga mos so`zni qo‘ying. …... fuqarolik huquqining bir qismi bo`lib, aqliy mehnat bilan shug'ullanadigan fuqarolar huquqlarini himoya qilishga уо‘naltirilgan.",
+   "options": [
+    "mualliflik shartnomasi",
+    "shaxsiy mulk",
+    "intellektual mulk",
+    "mualliflik huquqi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’muriy jazoning maqsadi nimalardan iborat?",
+   "options": [
+    "A va В",
+    "ma’muriy huquqbuzarlik sodir etgan shaxsni qonunlarga rioya etish ruhida tarbiyalash",
+    "huquqbuzarlikning o‘zi tomonidan ham, boshqalar tomonidan ham sodir etilishini oldini olish."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "5 kunlik ish haftasida - kuniga necha soatni tashkil qiladi?",
+   "options": [
+    "C.8soat",
+    "B) 7 soat",
+    "A) 6 soat",
+    "D) 4 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qanday mehnat bilan yaratilgan asarlar intellektual mulk deyiladi?",
+   "options": [
+    "В va С",
+    "jismoniy mehnat",
+    "ma’naviy mehnat",
+    "aqliy mehnat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mualliflik huquqi vazifalariga nimalar kiradi?",
+   "options": [
+    "mualliflarning mulkiy, shaxsiy nomulkiy va qonuniy manfaatlarini muhofaza qilish",
+    "huquqiy vositalar yordamida ilmiy va badiiy asarlami yaratish uchun eng maqbul sharoitlar yaratish",
+    "A va В",
+    "to‘g‘ri javob yo'q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ishchi va ish beruvchining o‘zaro huquq va majburiyatlarini aniqlashda qaysi hujjat muhim o‘rin tutadi?",
+   "options": [
+    "ishchi ish beruvchi nomiga yozgan arizasi",
+    "A va В",
+    "yakka tartibdagi mehnat shartnomasi",
+    "kollektiv tartibdagi mehnat shartnomasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O`zbekiston Respublikasining Fuqarolik kodeksiga muofiq bitimlarning “Ixtiyoriy” talabi to`g`ri ko`rsatilgan javobni aniqlang",
+   "options": [
+    "bitimlar aksariyat hollarda muomalaga to'iiq layoqatli shaxslar tomonidan tuziladi",
+    "og‘zaki yoki yozma (oddiy yoki notarial tasdiqlangan)",
+    "qo'rqitish, yanglishish, aldash va zo’rlik bilan tuzilgan bitimlarni taqiqlaydi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlarni ishga qabul qilishda to‘liq bo‘lmagan ish kuni sharoitida haftasiga necha soatdan ko‘p bo‘lmagan vaqt ishlashga ruxsat etiladi?",
+   "options": [
+    "48 soat",
+    "36 soat",
+    "12 soat",
+    "24 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriy qamoqqa olish qancha muddatga tayinlanadi?",
+   "options": [
+    "1 oydan 3 oygacha",
+    "5 sutkadan 15 sutkagacha",
+    "3 sutkadan 15 suikagacba",
+    "30 sutkagacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir xodimning mehnat haqi uning shaxsiy mehnat hissasi va sifatiga bog`liqligi haqida qaysi hujjatlarda belgilab qo`yilgan?",
+   "options": [
+    "mehnat qonun hujjatlarida",
+    "mehnat shartnomasida",
+    "kasaba uyushmasi qarorida",
+    "A va В"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekistonda fuqarolar huquq munosabatiarini qaysi qonun(lar) tartibga soladi?",
+   "options": [
+    "Konstitutsiya",
+    "О‘zbekiston Respublikasming Fuqarolik kodeksi",
+    "A va В",
+    "О‘zbekiston Respublikasining Ma’muriy kodeksi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Da’vogar arizasiga ko‘ra, sud qarori ma’muriyat tomonidan necha kunlik muddatda bajariladi?",
+   "options": [
+    "5 kun",
+    "3 kun",
+    "7 kun",
+    "10 kun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Fuqarolik kodeksiga muvofiq bitimlarga qanday talablar qo‘yiladi? 1) qonuniylik; 2) tarajlarmng yetarlicha huquqiy layoqati 3) ixtiyoriylik; 4) shaklga rioya qilish; vakillik",
+   "options": [
+    "1,2,3",
+    "1,2, 3,4",
+    "1,2",
+    "1,2, 3,4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Fuqarolik kodeksiga muvofiq bitimlarning «qonuniylik» talabi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "qo`rqitish, yangilash, aldash va zo`rlik bilan tuzilgan bitimlrni taqiqlaydi",
+    "Og`zaki yoki yozma (oddiy yoki notarial tasdiqlangan)",
+    "bitimlar aksariyat hollarda muomalaga to`liq layoqatli shaxslar tomonidan tuziladi",
+    "qonunga zid harakatlar ta’qib qdinadi va jazolanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Mehnat shartnomasida shart qilib ko‘rsatilgan ishni lozim darajada bajarishni xodimdan talab qilish» yuqoridagi ma’lumot kimga taalluqli?",
+   "options": [
+    "xodimga",
+    "kasaba uyushmasiga",
+    "ish beruvchiga",
+    "ish yurituvchiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasida mulk qanday shakllarida bo‘ladi?",
+   "options": [
+    "А, В, С",
+    "xususiy mulk",
+    "jamoat mulki",
+    "davlat mulki"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Barcha yakka nizolar avval (a) bilan (b) ning qo‘shma yig‘ilishida ko‘rib cbiqiladi.",
+   "options": [
+    "a-mehnat nizolari komissiyalari; b-kasaba uyushmalari",
+    "a-mehnat nizolari koimssiyalari; b- ma’muriyat",
+    "a-mehnat birjasi; b-kasaba uyushmalari",
+    "a-bandlikni ta’minlash idorasi; b- mahalla"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mehnat haqining miqdori qanday belgilanadi?",
+   "options": [
+    "xodim va kasaba uyushmalari o‘rtasida belgilanadi",
+    "ish beruvchi va kasaba uyushmalari o‘rtasida belgilanadi",
+    "faqat ish beruvchining o‘zi belgilaydi",
+    "ish beruvchi bilan xodim o‘rtasidagi kelishuvga binoan belgilanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "But bo`lmagan tovar topshirilgan taqdirda, sotib oluvchi o`z ixtiyoriga ko`ra, qanday huquqlarga ega?",
+   "options": [
+    "tovarni oqilona muddatda butlashni talab qilish",
+    "A va В",
+    "faqat A to‘g‘ri",
+    "sotuvchidan xarid narxini mutanosib ravishda kamaytirishni talab qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xodimning mehnat stajini tasdiqlovchi asosiy hujjat to’g‘ri ko‘rsatilgan javobni toping.",
+   "options": [
+    "mehnat shartnomasi",
+    "jamg‘arib boriladigan pensiya daftarchasi",
+    "mehnat daftarchasi",
+    "to‘g'ri javob yo‘q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ishga qabul qilish qanday rasmiylashtiriladi?",
+   "options": [
+    "bu haqda tilxat olinadi",
+    "buyruq xodimga ma’lum qilinadi",
+    "ma’muriyat buyrug‘i bilan rasmiylashtiriladi",
+    "А, В, С"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi mehnat qonun hujjatlariga muvofiq insonning mehnatga layoqati necha yoshdan boshlanadi?",
+   "options": [
+    "15 yosh",
+    "16 yosh",
+    "14 yosh",
+    "18 yosh"
+   ],
+   "answer": 1
+  }
+ ]
+}

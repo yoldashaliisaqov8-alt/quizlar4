@@ -1,0 +1,256 @@
+{
+ "title": "Huquq 2 · 11-sinf (mavzulashgan) · 1-10-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Shaxsiy munosabatlarga qanday huquqlar kiradi?",
+   "options": [
+    "er-xotinning familiya tanlash huquqi",
+    "bolalar tarbiyasi va oila-turmush masalalami hal etish huquqi",
+    "kasb va turar joy tanlash huquqi",
+    "А, В, С"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Oila jamiyatning asosiy bo‘g‘inidir hamda jamiyat va davlat muhofazasida bo`lish huquqiga ega..» deb konstitutsiyamizning nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "77-modda",
+    "76-modda",
+    "78-modda",
+    "79-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Xalqaro oila kuni» sanasi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "16-noyabr",
+    "15-mart",
+    "2-sentabr",
+    "15-may"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat tarkibi tuzilishi bo‘yicha elementlari to‘g‘ri kor‘satilgan javobni toping.",
+   "options": [
+    "obyekt va obyektiv tomon",
+    "subyekt va subvektiv tomon",
+    "obyekt va subyekt",
+    "В va С"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Er-xotindan birining huquqlarini cheklash qo‘yishga qaratilgan shartnomalar...",
+   "options": [
+    "haqiqiy eraas",
+    "haqiqiy",
+    "asosli emas",
+    "asosli"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar jinoyatning subyekti deb tan olinadi?",
+   "options": [
+    "jinoyat sodir etgan shaxs",
+    "jinoyatda gumondor shaxs",
+    "jinoyat oqibatida jabrlangau shaxs",
+    "jinoyatga undagan shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Er va xotinning shaxsiy foydalanishidagi buyumlari ularning xususiy mulki hisoblanadi deb, O‘zbekiston Respublikasi Oila kodeksining nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "26-modda",
+    "22-modda",
+    "24-modda",
+    "28-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratik huquq va erkinliklar qanday himoya qilinadi?",
+   "options": [
+    "Konstitutsiya bilan",
+    "normativ-huquqiy hujjatlar bilan",
+    "A va В",
+    "qonunlar bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday nikoh yuridik nikoh deb hisoblanadi?",
+   "options": [
+    "qayd etilgan nikoh",
+    "ro`yxatga olingan nikoh",
+    "shar’iy nikoh",
+    "A vaB"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyatga oid qonunlarda subvektga nisbatan qanday tushunchalar ishlatiladi? 1) aybdor; 2) mahkum; 3) jinoyat sodir etgan shaxs; 4) jinoyat sodir etishda aybdor",
+   "options": [
+    "3,4",
+    "1",
+    "1,2",
+    "1,2, 3, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Er va xotinning umumiy mol-muikini bo‘lish qanday amalga oshirilishi mumkin?",
+   "options": [
+    "er va xotindan birining talabiga ko‘ra,",
+    "ular nikohda bo'lgan davrda ham, nikohdan ajralishgandan keyin ham arz qilgan hollarda",
+    "er va xotindan birining umumiy mol-mulkini bo'lish talabi bilan arz qilgan hollarda",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat qonunida jinoyat ishtirokchilari turlari to`g’ri ko`rsatilgan javobni toping. 1) bajaruvchi; 2) tashkilotchi; dalolatchi; 4) yordamchi",
+   "options": [
+    "1,2",
+    "1,3",
+    "1,2, 3,4",
+    "1,2,4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsning ozodligi, sha’ni va qadr-qimmatiga qarshi jinoyatlarning obyekti to‘g‘ri ko‘rsatilgan javobni toping.",
+   "options": [
+    "shaxsning ozodligi",
+    "shaxsning sha’ni",
+    "shaxsning qadr-qimmati",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Er va xotinning xohishi bilan ularning umumiy mol-mulkni bo`lishi to‘g‘risidagi o‘zaro kelishuv! qanday tartibda tasdiqlanadi?",
+   "options": [
+    "mahalla tartibida",
+    "o‘zaro kelishuv tartibida",
+    "notarial tartibda",
+    "sud tartibida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat tarkibi tuzilishi bo‘yicha nechta elementdan iborat",
+   "options": [
+    "3 ta",
+    "2 ta",
+    "5 ta",
+    "4 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat qanday maqsadlarda aldash yo‘li bilan odam savdosini amalga oshirishda ifodalanadi?",
+   "options": [
+    "boylik orttirish maqsadida",
+    "boshqa g‘arazli maqsadida",
+    "A va В",
+    "to‘g‘ri javob yo‘q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ota-ona huquqidan mahrum qilishga doir ishlar qaysi organ(lar) ishtirokida ko‘rib chiqiladi?",
+   "options": [
+    "huquqiy vasiylik va homiylik organi",
+    "prokuror",
+    "A va В",
+    "to‘g‘ri javob yo‘q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nizo tug‘ilgan hollarda er va xotinning umumiy mol-mulkini bo`lish, shuningdek, er va xotinning bu mol-mulkdagi ulushini aniqlash qanday tartibda amalga oshiriladi?",
+   "options": [
+    "ozaro kelishuv tartibida",
+    "notarial tartibida",
+    "mahalla tartibida",
+    "sud tartibida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Erkin bo‘lish uchun qonunlarga bo`ysunish zarur». Ushbu so‘zlarning muallifini aniqlang.",
+   "options": [
+    "Shan Yan",
+    "Kamil Pilav",
+    "Sitseron Mark Tulliy",
+    "Monteskiyo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh tuzish shunchaki rasmiyatchilik emas, uning davlat tomonidan qayd etilishi nima hiosoblanadi",
+   "options": [
+    "o`zaro kelishuv",
+    "yuridik shartnoma",
+    "yuridik fakt",
+    "jismoniy fakt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh asosida qanday munosabatlar kelib chiqadi?",
+   "options": [
+    "shaxsiy va ijtimoiy",
+    "shaxsiy va nomulkiy",
+    "umumiy va mulkiy",
+    "shaxsiy va mulkiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shartnoma shartlari O‘zbekiston Respublikasi Oila kodeksining nechanchi moddasi talablariga zid boigan taqdirda. sud er-xotindan birining talabi bo‘yicha nikoh shartnomasini to‘liq yoki qisman haqiqiy emas, deb e’tirof qilishi mumkin?",
+   "options": [
+    "32-modda",
+    "33-modda",
+    "31 -modda",
+    "30-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday hollarda er-xotin bo‘lib yashash ularning mulkini er-xotinning birgalikdagi umumiy mulki deb topish uchun asos bo‘lmaydi.",
+   "options": [
+    "nikoh shartnomasini tuzmasdan turib",
+    "shar’iy nikoh o‘qitmasdan turib",
+    "А, В, С",
+    "nikohni tegishli tartibda qayd ettirmasdan turib"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ".... boshqa shaxslardan o‘z niyatiga ko`ra foydalanish yokijinsiy majburlashning turlari, majburiy mehnat yoki xizmatlar, qulchilik, erkidan mahrum qilish yoki inson a’zoto‘qimalarining transplantatsiyasi hisoblanadi.",
+   "options": [
+    "odamlarni o‘g‘irlash",
+    "odamlarni ekspluatatsiya qilish",
+    "zo‘rlik ishlatish bilan qo‘rqitish",
+    "odam savdosi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun hujjatlaridagi o‘zgarishlarni qaysi sayt orqali kuzatish mumkin?",
+   "options": [
+    "www.ziyonet",
+    "www.lex.uz",
+    "www.advice.uz",
+    "www.gov.uz"
+   ],
+   "answer": 1
+  }
+ ]
+}

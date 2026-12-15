@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 3-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ibtidoiy jamoa tuzumida mehnat qurollarining takomillashuvi qanday jarayonni keltirib chiqardi",
+   "options": [
+    "Harbiy kuch va mudofaa",
+    "Ishlab chiqarish, turmush farovonligi va iste'mol buyumlarini yaratish hamda ayirboshlash",
+    "Huquqiy munosabatlarni",
+    "Sud apparatini boshqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "El nazaridan qolsang, Davleting bo'lg'ay barbod!\" Fikr muallifi kim",
+   "options": [
+    "Amir Temur",
+    "Konfutsiy",
+    "Alisher Navoiy",
+    "Arastu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Zulum ko'rgan kishilar sezilishi uchun qizil kiyim kiyishini buyurgan shoh haqidagi hikoya qaysi asardan olingan",
+   "options": [
+    "\" Kitob al-Hidoya\"",
+    "\"Majolis un-nafois\"",
+    "\"Siyar ul-muluk\"",
+    "\"Fozil odamlar shahri\""
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri davlatning ichki funksiyalariga kiradi",
+   "options": [
+    "Mudofaa va xalqaro savdo",
+    "Diplomatik munosabatlar",
+    "Madaniy aloqalar",
+    "Sifatli ta'lim bilan ta'minlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalqaro munosabatlarning subyekti sifatida ishtirok etayotgan davlatlarning tashqi faoliyatdagi vazifalarini hal qilishi bilan bog‘liqdir",
+   "options": [
+    "Tashqi funksiyalar",
+    "Diplomatik munosabatlar",
+    "Huquqiy tartibot",
+    "Ichki funksiyalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat shakllari deyilganda davlat qanday jihatlardan bo'linishi tushuniladi",
+   "options": [
+    "Faqat iqtisodiy va harbiy qudrati bo'yicha",
+    "Faqat hududi va aholi soni bo'yicha",
+    "Diniy va milliy tarkibi bo'yicha",
+    "Boshqaruv shakli, tuzilish shakli va siyosiy tartiboti (rejimi) bo'yicha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Monarxning hukmronligi konstitutsiya yoki parlament bilan cheklanadigan davlatlarga qaysi mamlakatlar misol bo'ladi",
+   "options": [
+    "Qatar va O'mon",
+    "Daniya va Norvegiya",
+    "Vatikan va Malayziya",
+    "Fransiya va Janubiy Koreya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatni bevosita xalq saylaydigan va keng vakolatlarga ega prezident boshqaradigan respublika turiga qaysi davlatlar kiradi",
+   "options": [
+    "AQSh, Rossiya Federatsiyasi, O'zbekiston",
+    "Daniya va Norvegiya",
+    "Germaniya, Italiya, Gretsiya",
+    "Fransiya va Janubiy Koreya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning ma'muriy-hududiy tashkil etilishi nima deyiladi",
+   "options": [
+    "Siyosiy rejim",
+    "Davlatning tuzilish shakli",
+    "Davlatning boshqaruv shakli",
+    "Siyosiy tartibot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "SMART texnologiyasida \"Specific\" so'zi davlatning maqsad va funksiyalari haqida nimani anglatadi",
+   "options": [
+    "Erishsa bo'ladigan bo'lishini",
+    "O'lchovli bo'lishini",
+    "Vaqt bilan o'lchanishini",
+    "Aniq bo'lishini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biror mamlakat ishlarining orqaga ketishiga sabab — tuzuklari-yu tartibotlarining susayishidandir\" fikr muallifi kim",
+   "options": [
+    "Abu Rayhon Beruniy",
+    "Amir Temur",
+    "Zamaxshariy",
+    "Abu Tolib"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat boshqaruvi va diniy hokimiyat monarx qo'lida to'plangan monarxiya turi va unga misol keltirilgan davlat qaysi",
+   "options": [
+    "Noan'anaviy monarxiya — Malayziya",
+    "Mutlaq monarxiya — Qatar",
+    "Cheklangan monarxiya — Daniya",
+    "Teokratik monarxiya — Vatikan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Alisher Navoiy 1464–1469-yillarda Samarqandda qaysi mashhur faqih (huquqshunos) huzurida fiqh ilmidan dars olgan",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Nizomulmulk",
+    "Xoja Fazlulloh Abullays",
+    "Burhoniddin Marg'inoniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyat qanday biologik emas, balki qanday qonunlar ustuvor bo'lgan tuzilmadir",
+   "options": [
+    "Tabiiy qonunlar",
+    "Diniy qonunlar",
+    "Kimyoviy qonunlar",
+    "Ijtimoiy qonunlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lotincha \"oddiy\", \"yagona\" degan ma'noni bildiruvchi va butun mamlakat miqyosida umumiy tizimga ega bo'lgan davlat tuzilishi bu — ...",
+   "options": [
+    "Unitar davlat",
+    "Federativ davlat",
+    "Konfederativ davlat",
+    "Demokratik davlat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Agar qilmadi el himoyat senga, o‘zingdin kerakdir shikoyat senga. Ushbu so‘zlar kimga tegishli?",
+   "options": [
+    "Konfutsiy",
+    "Aristotel",
+    "Alisher Navoiy",
+    "Beruniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oilaviy munosabatlarga oid,shuningdek savdo-sotiq,jinoyat va jazo,insonning burch va ma'suliyatlariga taluqli muammolar qaysi kitobda hal etilgan?",
+   "options": [
+    "Fozil odamlar shahri",
+    "\"Kitob al-Hidoya",
+    "To‘g‘ri javob yo‘q",
+    "Majolis un-nafois"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi qatorda tijorat tashkilotlari xato berilgan?",
+   "options": [
+    "Xayriya jamg‘armalari",
+    "Quruvchi tashkilotlar",
+    "Sotuv bo‘limlari",
+    "Ulgurji savdo do‘konlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamiyat - davlatning ......., Davlat esa jamiyatning....... . Nuqtalar o‘rniga mos javoblarni qo‘ying.",
+   "options": [
+    "1)onasi,2)otasi",
+    "1)otasi,2)onasi",
+    "1)onasi,2)farzandi",
+    "1)otasi,2)farzandi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "El nazaridan qolsang, Davlating bo‘lg‘ay barbod!\" Kimning so‘zlari?",
+   "options": [
+    "Konfutsiy",
+    "Alisher Navoiy",
+    "Amir Temur",
+    "Abu Ali ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dastlabki bosqichda davlat boshqaruvi qaysi usulga asoslangan?",
+   "options": [
+    "ixtiyoriy",
+    "zo‘ravonlik",
+    "tenglik",
+    "majburlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biz yuridik adabiyotlarda va huquqshunoslik fanida kimgadir nisbatan qanday tushunchadan foydalanamiz?",
+   "options": [
+    "Shaxs",
+    "Inson",
+    "Odam",
+    "Fuqaro"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat qurollarining takomillashuvi nimaning kelib chiqishiga sabab bo‘lgan?",
+   "options": [
+    "Mehnat taqsimotini",
+    "Tabaqalashuvga",
+    "Odamlarning mulkchilik munosabatlarini",
+    "Savdo taqsimotini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqshunoslik fanida shaxs tushunchasi 2ta ma’noda....?",
+   "options": [
+    "Oddiy va boy",
+    "Vakolatli va vakolatsiz",
+    "Yuridik va jismoniy",
+    "Oddiy va murakkab"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq hokimiyatining ilk sodda ko‘rinishi bu ....?",
+   "options": [
+    "Ijtimoiy hokimiyat",
+    "To‘g‘ri javob yo‘q",
+    "Ibtidoiy demokratiya",
+    "Ibtidoiy jamoa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jismoniy shaxslar qaysi qatorda noto‘g‘ri berilgan?",
+   "options": [
+    "Chet elliklar",
+    "O‘zbekiston Respublikasi fuqarolari",
+    "Fuqaroligi bo‘lmagan shaxslar",
+    "Tashkilotlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat xalq irodasini ifoda etib uning manfaatlariga xizmat qiladi. Konstitutsiyamizning nechinchi moddasi?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuridik shaxslarning nechta turi mavjud?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ta'lim faqat so‘z va o‘rgatish bilan bo‘ladi. Tarbiya esa amaliy ish,tajriba bilan bo‘ladi. Ushbu so‘zlar kimga tegishli?",
+   "options": [
+    "Konfutsiy",
+    "Umar Xayyom",
+    "Shavkat Mirziyoyev",
+    "Alisher Navoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuridik shaxsga misol qaysi qatorda xato berilgan?",
+   "options": [
+    "Muassasalar",
+    "Yuridik yo‘nalishda o‘qigan insonlar",
+    "Korxona",
+    "Tashkilot"
+   ],
+   "answer": 1
+  }
+ ]
+}

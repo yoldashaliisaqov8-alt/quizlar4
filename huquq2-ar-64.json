@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 64-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nechta davlat BMT nizomini imzolagan?",
+   "options": [
+    "56 ta",
+    "51 ta",
+    "54 ta",
+    "52 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasida ikki palatali parlament qachon vujudga keladi?",
+   "options": [
+    "2005-yil 27-yanvar",
+    "2001-yil 22-yanvar",
+    "2004-yil 22-yanvar",
+    "2002-yil 27-yanvar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yangi piometrik xorijiy pasport necha yilga beriladigan bo'ldi?",
+   "options": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mushtarak manfaat asosida fuqarolarning ixtiyoriy belgilashlari natijasida vujudga kelgan tuzilma bu?",
+   "options": [
+    "Jamiyat",
+    "Senzura",
+    "Davlat",
+    "Jamoat birlashmalari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kanada tuzilish jihatdan qanday davlat?",
+   "options": [
+    "Unitar",
+    "Konfederativ",
+    "Federativ",
+    "Etatik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Federativ davlat qatoriga kirmaydigan davlatni toping?",
+   "options": [
+    "Meksika",
+    "Pokiston",
+    "Belgiya",
+    "Italiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kishilar va jamiyat o‘rtasidagi munosabatlarni tartibga solib turuvchi kuch bu?",
+   "options": [
+    "Sud organi",
+    "Adliya organi",
+    "Oliy Majlis",
+    "Hokimiyat organi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysilari siyosiy huquqlariga oid ekanligini toping?",
+   "options": [
+    "To'lanadigan dam olish huquqi",
+    "Ilmiy va texnikaviy ijod erkinligi",
+    "Ommaviy harakatlarda ishtirok etish lari mumkin etishi",
+    "Vijdon va diniy e’tiqod erkinligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston respublikasi fuqaroligiga qabul qilish fuqarolikka qayta tiklash va fuqarolikdan chiqish kimning farmoni bilan rasmiylashtiriladi?",
+   "options": [
+    "Bosh Senator",
+    "Bosh Prokuror",
+    "Prezident",
+    "Bosh Vazir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq deputatlari kengashlari va hokimlarning vakolat muddati necha yil?",
+   "options": [
+    "Cheklanmagan",
+    "5 yil",
+    "2 yil",
+    "3 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy instansiya sudi sifatida nazorat tartibida ishlarni ko'rib chiquvchi organ bu?",
+   "options": [
+    "Oliy Xo'jalik Sudi",
+    "Konstitutsiyaviy sud",
+    "Toshkent shahar sudi",
+    "Oliy sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezident o'z vakolatlarini amalga oshirishni kimga topshirishi mumkin?",
+   "options": [
+    "Davlat idorasiga",
+    "Senat raisiga",
+    "Mansabdor shaxsga",
+    "Hech kimga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar yig'inida necha yoshga to‘lgan fuqarolar qatnashchilari mumkin?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Viloyatlar tumanlari shaharlar hududlaridagi vakillik va ijro hokimiyatini kim boshqaradi?",
+   "options": [
+    "Rais",
+    "Uchastka pristavi",
+    "Hokim",
+    "Qishloq oqsoqoli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi qachon BMT ga azo bo'lib kirgan?",
+   "options": [
+    "1993-yil 29-oktabr",
+    "1945 24-oktabr",
+    "1992 2-mart",
+    "1993 26-fevral"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hozirgi vaqtdan nechta davlat O'zbekistonni mustaqil davlat sifatida tan olgan?",
+   "options": [
+    "146 ta",
+    "155 ta",
+    "193 ta",
+    "312 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratik huquqiy davlatda kamida nechta partiya bo`lishi kerak?",
+   "options": [
+    "4 ta",
+    "3 ta",
+    "2 ta",
+    "1 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qay biri Oliy sud plenumida ishtirok etishi mumkin emas?",
+   "options": [
+    "Konstitutsiya sud raisi",
+    "Sudyalar",
+    "Adliya vaziri",
+    "Bosh vazir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuratura organlarini vakolat muddati necha yil?",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nega dunyoda yovuzlik bu qadar ko'p?\" degan savolga Abu Ali Ibn Sino qanday sababni keltirgan edi?",
+   "options": [
+    "Davlatni",
+    "Siz-u bizni",
+    "Jamiyatni",
+    "Dunyoni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya loyihasining umumxalq muhokamasi qancha vaqt davom etdi?",
+   "options": [
+    "1 oy",
+    "3 oy",
+    "2 oy",
+    "4 oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Barcha davlat organlari o'z aktlarini nimaga muvofiqligi uchun mas'uldirlar?",
+   "options": [
+    "Prezident farmonlariga",
+    "Prezident farmoyishlariga",
+    "Konstitutsiyaga",
+    "Qonunlarga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Demokratiyaning necha xil shakli bor?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Faqat kimning sanksiyasiga muvofiq fuqarolarni qamoqqa olish va hibisida saqlash mumkin?",
+   "options": [
+    "Sud raisi",
+    "Prezident",
+    "Senat raisi",
+    "Bosh Prokuror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Preambula qaysi so'zdan olingan?",
+   "options": [
+    "Shvedcha",
+    "Fransuzcha",
+    "Lotincha",
+    "Ingilizcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bekorchilik va maishatparastlik odobsizlik tug'diradi, ular bir vaqtda bemorlikka sabab bo'ladi\" ushbu fikrlar kimga tegishli?",
+   "options": [
+    "Al-Farg'oniy",
+    "Amir Temur",
+    "Al-Xorazmiy",
+    "Ibn Sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatning huquqi bo‘lgan munosabatiga qarab nechta turga bo‘lish mumkin?",
+   "options": [
+    "3 ta",
+    "4 ta",
+    "2 ta",
+    "5 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy davlatning asosiy belgilari qaysilar?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Huquqning ustuvorligini, inson huquq va erkinliklarini ta’minlash",
+    "Davlat va fuqarolarning bir-birlari oldida ozaro mas’uliyati, hokimiyatning qonuniyligi",
+    "Huquqni muhofaza qilish mexanizmining samarali ishlashi, yuqori darajada huquqiy madaniyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezidentimiz Shavkat Mirziyoyevning konstitutsiyaga bag‘ishlangan nutqida nimalar bayon etilgan?",
+   "options": [
+    "Ijtimoiy tenglikni ta’minlash",
+    "Davlat suverenitetini mustahkamlash",
+    "Qonun ustuvorligi, huquqiy madaniyatni yuksaltirish, fuqarolari qonunga hurmat ruhida tarbiyalash",
+    "Davlat boshqaruvini mustahkamlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prezidentning qonun ustuvorligiga ta’minlashda huquqiy madaniyatni yuksaltirish, fuqarolarni qonunga hurmat ruhida tarbiyalash muhim ekanligini ta’kidlagan nutqi Konstitutsiyaning nechinchi yilligiga bag‘ishlangan tadbirda bayon etilgan?",
+   "options": [
+    "21 yillik",
+    "27 yillik",
+    "30 yillik",
+    "24 yillik"
+   ],
+   "answer": 3
+  }
+ ]
+}

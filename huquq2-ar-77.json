@@ -1,0 +1,309 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 77-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jinoyat uchun javobgarlik va uning asoslari jk ning nechanchi moddasi",
+   "options": [
+    "2",
+    "12",
+    "17",
+    "15",
+    "16"
+   ],
+   "answer": 4
+  },
+  {
+   "q": "Jazoni o‘g‘irlash turuvchi holatlar nechinchi modda",
+   "options": [
+    "98",
+    "55",
+    "97",
+    "56"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar shaxs aliment majburiyatlari bo‘yicha qarzdorlikni to‘liq to‘lagan bo‘lsa u javobgarlikdan ozod qilinadimi",
+   "options": [
+    "Vaziyatga qarab",
+    "Bilmadim",
+    "Yo‘q",
+    "Ha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat etguniga qadar 16 yoshga to‘lgan aqli raso jismoniy shaxslar javobgarlikka tortiladilar bu jk ning nechanchi moddasi",
+   "options": [
+    "15",
+    "17",
+    "167",
+    "164",
+    "55"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh yoshi to‘g‘risidagi qonun qonun hujjatlarini buzish nechinchi modda",
+   "options": [
+    "125",
+    "125¹",
+    "47",
+    "127",
+    "43"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq ko'pchlikni tashkil etishi sababli ularning qarori hal qiluvchi ahamyat kasb etadi",
+   "options": [
+    "Muhammad Kamol Pilav",
+    "Arastu",
+    "Ibn Sino",
+    "Alisher Navoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston - boshqaruvning respublika shakliga ega bo'lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.",
+   "options": [
+    "Fuqarolik kodeksi 1modda",
+    "Mehnat kodeksi 4modda",
+    "Konstitutsiya 1modda",
+    "Konstitutsiya 2modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "'' O'zbekiston Respublikasi Konstitutsiyasi to'g'risida,, gi O'zbekiston Respublikasi Konstitutsiyaviy qonuni loyihasi bo'yicha qachon referendum o'tkazildi",
+   "options": [
+    "2022yil 8dekabr",
+    "2023yil 30aprel",
+    "2023yil 29 aprel",
+    "1992yil 8dekabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Referendumda ishtirok etgan fuqarolarning ko'pchiligi(referendumda ishtirok etgan fuqarolarning nechi %) mazkur masalaga ijobiy javob berdilar",
+   "options": [
+    "90.22",
+    "90.21",
+    "90.40",
+    "80.21"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demokratiyaning nechi xil shakli bor",
+   "options": [
+    "2xil",
+    "5xil",
+    "3xil",
+    "4xil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "......ya'ni vakillik demokratiyasi. Xalq suveren huquqlardan foydalanib, o'zi saylab qo'ygan vakillari (deputatlar va senatorlar) orqali davlat ishlarini amalga oshiradi",
+   "options": [
+    "Bilvosita",
+    "Bevosita",
+    "Demokratiya",
+    "Siyosiy tartibot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "....... ya'ni to'g'ridan to'g'ri demokratiya. Xalq davlat ishlarini vakillarsiz o'zi hal qiladi (saylov, referendum,orqali)",
+   "options": [
+    "Bilvosita",
+    "Saylov",
+    "Bevosita",
+    "Vakillar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hokimyatlar bo'linish tarixida oid adabiyotlarga angliyalik olim zamonaviy hokimyatlar bo'linishi nazaryasining muallifi sifatida kim e'tirof etiladi",
+   "options": [
+    "Jaloliddin Rumiy",
+    "Jon Lokk",
+    "Mahatma Gandi",
+    "N. Vinner"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hokimyatlar bo'linishi nazaryasining amaliy ifodasi nechinchi yilda qabul qilingan Amerika Qo'shma Shtatlari konstitutsiyada aks etadi",
+   "options": [
+    "1798",
+    "1759",
+    "1787",
+    "1786"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq nomidan faqat u saylangan........ ish olib borishi mumkin",
+   "options": [
+    "Prezident va Vazirlar Mahkamasi",
+    "Oliy Majlis Ombusdman",
+    "Oliy Majlis va Prezident",
+    "Vazirlar Mahkamasi Oliy Majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar tarbiya va jazo haqidagi qonunlar bo'lmasa,davlat faoliyati buziladi va inson huquqlari poymol bo'ladi",
+   "options": [
+    "Voiz Koshifly",
+    "Alisher Navoiy",
+    "Leonardo da Vinchi",
+    "Artur Konan Doyl"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "................ davlatning o'z chegaralardan tashaarida xalqaro hayotda ishtirok etgan holda xalqaro munosabatlardagi umumiy siyosatni amalga oshirishdan iborat faolyatdir",
+   "options": [
+    "Siyosiy tartibot",
+    "Xalqaro munosabat",
+    "Xalqaro shartnoma",
+    "Tashqi siyosat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirda dunyoning.... ga yaqin O'zbekiston mustaqil davlat sifatida tan olgan",
+   "options": [
+    "150",
+    "190",
+    "193",
+    "140"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "SHHT(SHanxay hamkorlik tashkiloti) qachon qabul qilindi",
+   "options": [
+    "2001yil 15iyul",
+    "2001yil 15iyun",
+    "1993yil 26oktyabr",
+    "1991yil 22dekabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birlashgan millatlar tashkiloti qachon tashkil topgan",
+   "options": [
+    "1992yil 2mart",
+    "1946yil 10dekabr",
+    "1979yil 20 noyabr",
+    "1945yil 24oktabr"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi xalqaro munosabatlarning to'la huquqli subyektidir. O'zbekistonning tashqi siyosati davlatlarning suveren tengligi, kuch ishlatmaslik, normalarga asoslanadi. O'zbekiston Respublikasi Konstitutsiyasi nechinchi modda",
+   "options": [
+    "19modda",
+    "20modda",
+    "18modda",
+    "17modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasida O'zbekiston Respublikasi Konstitutsiyasi va qonunlarning ustunligi so'siz tan olinadi... . O'zbekiston Respublikasi Konstitutsiyasi nechinchi modda",
+   "options": [
+    "15",
+    "25",
+    "14",
+    "16"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Referendum kuni davlat madhiyasi referendum binosida soat nechida ijro etiladi",
+   "options": [
+    "soat 8:00",
+    "soat 6:00 va 20 :00",
+    "soat 6:00",
+    "soat 8:00 va 20:00"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaviy sudda qarori qay tartib bilan qabul qilinadi",
+   "options": [
+    "Umumiy sonining yarmi",
+    "3/2",
+    "3/1",
+    "Ko'pchilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Davlat bayrog‘i binolarning asosiy kirish joyida yoki buning uchun maqbul bo‘lgan boshqa joyda, yoxud tegishli tutqichi bo‘lgan dastada old tomoni bilan ko‘pi qancha gradusli burchak hosil qiladigan tarzda ko‘tariladi.",
+   "options": [
+    "45 gradus",
+    "55 gradus",
+    "180 gradus",
+    "90 gradus"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi davlat bayrog’i to'g'risidagi qonun 5-moddasining 4-bandida nazarda tutilgan hollarda bayrog' nechiga ko‘tariladi va soat nechida tushirib qo‘yiladi",
+   "options": [
+    "Soat 8:0 da va 24:00",
+    "Soat 6:00 da va 24:00",
+    "Soat 8:00 da va 22:00",
+    "Soat 6:00 da va 22:00"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat madhiyasi televedwniye va radioeshtirish kompaniylari qay tartibda ijro etadi",
+   "options": [
+    "har kuni- ertalab soat 6:00 da va 22:00da",
+    "har kun- ertalab soat 6:00 da hamda 24:00 da",
+    "har kuni- ertalab soat 8:00 da va 24:00 da",
+    "har kuni- korsatuv va eshtirishlar boshlanishidan avvl va tugagandan keyin"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zRD bayrog’i to'g'risidagi qonunga muvofiq davlat bayrog'i chet el mansabdor shaxlari kelganda bayrog' necha soat oldin ko'tarilib necha soatdan keyin tushuriladi",
+   "options": [
+    "Kelishidan 24 soat oldin ko'tariladi va ular jo'nab ketgandan keyin 12 soat mobaynida tushuriladi",
+    "Kelishidan 24 soat oldin ko'tariladi va ular jo'nab ketgandan keyin 24 soat mobaynida tushuriladi",
+    "Ketishidan 24 soat oldin va kelishidan 12 soat keyin",
+    "Kelishidan 12 soat oldin ko'tariladi va ular jo'nab ketgandan keyin 12 soat mobaynida tushuriladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetmaganni qonun hujjatlarida nazarda tutilgan hollarda va tartibda ixtisoslashtirilgan o‘quv-tarbiya muassasasiga joylashtirish to‘g‘risida sudga ............ yuborish kerak",
+   "options": [
+    "Taqdimnoma",
+    "Ogohlantirish",
+    "Iltimosnoma",
+    "Xabarnoma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bizning iqtisodiyot nimaga asoslangab",
+   "options": [
+    "Jamiyatga",
+    "Insonlarga",
+    "Bozor munosabatlariga",
+    "Xilma xil shakllardagi mulkka"
+   ],
+   "answer": 2
+  }
+ ]
+}

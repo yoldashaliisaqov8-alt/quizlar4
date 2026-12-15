@@ -1,0 +1,308 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 9-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Voyaga yetmagan shaxs necha yoshdan to‘liq javobgar bo‘ladi?",
+   "options": [
+    "14 yoshdan",
+    "18 yoshdan",
+    "21 yoshdan",
+    "16 yoshdan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning “Inson va fuqarolarning huquq va erkinliklari” bo‘limi nechanchi",
+   "options": [
+    "II bob",
+    "III bob",
+    "I bob",
+    "IV bob"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy davlatning asosiy belgisi qaysi?",
+   "options": [
+    "Kuch ishlatish",
+    "Boylik",
+    "Harbiy kuch",
+    "Qonun ustuvorligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikoh yoshi O‘zbekistonda nechadan?",
+   "options": [
+    "16 yosh",
+    "20 yosh",
+    "18 yosh",
+    "17 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasiga o‘zgartirish kiritish huquqi kimda?",
+   "options": [
+    "Prezident",
+    "Vazirlar Mahkamasi va Sud",
+    "Oliy Majlis",
+    "Senat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq normasining tarkibiy qismlari to‘g‘ri ko‘rsatilgan javobni toping.",
+   "options": [
+    "Huquq, burch, majburiyat",
+    "Gipoteza, dispozitsiya, sanksiya",
+    "Norma, qoida, jazо",
+    "Qonun, farmon, qaror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuratura qaysi funksiyani bajaradi?",
+   "options": [
+    "Qonunlarning ijrosini nazorat qiladi",
+    "Soliq yig‘adi",
+    "Sud qiladi",
+    "Qonun chiqaradi va qonunni belgilab beradi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy madaniyatning eng yuqori darajasi qaysi?",
+   "options": [
+    "Qonunni ongli ravishda hurmat qilish va bajarish",
+    "Jazodan qo‘rqish",
+    "Qonunni bilmaslik",
+    "Qonunni bilish va unga harakatlanuvchilarni jalb etish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi asosda mulk shakillarining xilmaxilligi iqtisodiy plyuralizm erkin bozor munosabatlarning mavjudligi.",
+   "options": [
+    "Iqtisodiy asos",
+    "Ijtimoiy asos",
+    "Manaviy asos",
+    "Madaniy asos"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xobeas korpus akti dastlab qaysi davlatda qabul qilingan",
+   "options": [
+    "Fransiya",
+    "Aqsh",
+    "Germaniya",
+    "Angliya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik jamiayti qaysi asosga tayanadi",
+   "options": [
+    "Iqtisodiy asos",
+    "Hamma javob to‘g‘ri",
+    "Manaviy asos",
+    "Ijtimoiy-siyosiy asos"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimlar uchun inklyuziv ta’lim va tarbiya taminlanadi",
+   "options": [
+    "Alohida talim ehtiyojlatiga ega bo‘lgan bolalar uchun",
+    "Yetim bolalar uchun",
+    "Chekka hududlarda yashaydigan bolalar uchun",
+    "Maktab yoshidagi barcha bolalar uchun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamiyat davlat bilan kuchlidir, chunki u yetuklashgani sayin o‘z azolarini himoya ostiga oladi ushbu fikr muallif kim",
+   "options": [
+    "Abu Nasr Farobiy",
+    "Alisher Navoiy",
+    "Amir Temur",
+    "Ibn Sino"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik jamiyatining amalda yuzaga kelishida Huquqlar haqida bill Angliyada nechanchi yil qabul qililngan",
+   "options": [
+    "1678",
+    "1980",
+    "1689",
+    "1791"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik jamiyatining belgilari qaysilar",
+   "options": [
+    "Qonun va sud oldida barchaning tengligi",
+    "Jamarali ijtimliy siyosat",
+    "Siyosiy va mafkuraviy plyuralizm",
+    "Hamma javob to‘g‘ri",
+    "Milliy totuvlim, iqtisodiy erkinlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi asosda fuqarolar o‘z qadr qimmatini biladigan jamiyatning asoiy qadriyatlarini himoyalay oladigan zarurat tug‘ilganda ular uchun kurasha oladigan bo‘lishi vijdon erkinligini bildiradi",
+   "options": [
+    "Iqtisodiy",
+    "Ijtimoiy",
+    "Siyosiy",
+    "Ma’naviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi asosda o‘z manfatlarini himoya qilish uchun insonning ma’lum tashkilotlarga birlashishi mavjud",
+   "options": [
+    "Iqtisodiy",
+    "Manaviy",
+    "Ijtimoiy- siyosiy",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson va fuqaro huquqlari deklaratsiyasi Fransiyada nechanchi yil qabul qilingan",
+   "options": [
+    "1795",
+    "1902",
+    "1789",
+    "1787"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar jamiyatining amalda yuzaga kelishida Huquqlar haqida bill Aqsh da nechanchi yil qabul qilingan",
+   "options": [
+    "1789",
+    "1787",
+    "1786",
+    "1791"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirgi kunda O‘zbekistonda nechadan ortiq ommaviy axborot voaitalari faoliyat yuritmoqda",
+   "options": [
+    "2400",
+    "2500",
+    "2140",
+    "2200"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik jamiyati haqida ilk tassavurlar Aristotelning qaysi asarida bayon etiladi",
+   "options": [
+    "Siyosat",
+    "Mulkiy asarda",
+    "Huquq",
+    "Adabiy asarlarda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Siyosiy partiyalarni tuzish bosqichlari nechta",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "... Ikki jins vakillarining o‘zaro roziligi asosida tuzilgan ittifoq",
+   "options": [
+    "Munosabat",
+    "Ajrim",
+    "Kelishuv",
+    "Nikoh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik jamiyati institutlariga qaysilar kiradi",
+   "options": [
+    "Nodavlat notijorat tashkilotlar",
+    "Hamma javob to‘g‘ri",
+    "Jamoat birlashmalari",
+    "Ommaviy axborot vositalari",
+    "Fuqarolarning o‘zini o‘zi boahqarish organlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "15 yoshga to‘lgan bolalar qanday tartibda ishga qabul qilinadi",
+   "options": [
+    "Ota-onaning birini yozma roziligi bilan",
+    "15 yoshga to‘lgan shaxsning roziligi bilan",
+    "Ota-onani har ikkisini roziligi bilan",
+    "15 yoshga to‘lgan shaxs ishga qabul qilinmaydi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro huquqning qaysi fuksiyasini amalga oshirish orqali xalqaro huquqiy tartibga erishiladi?",
+   "options": [
+    "Tartibga soluvchi",
+    "Muhofaza qiluvchi",
+    "Axborot-tarbiyalovchi",
+    "Barqarorlashtiruvchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1994-yil 5-may kuni O'zbekistonda quyidagi qaysi davlat mukofoti joriy qilingan?",
+   "options": [
+    "\"Shuhrat\" medali",
+    "\"Mehnat shuhrati\" ordeni",
+    "\"O'zbekiston Qahramoni\" ordeni",
+    "\"Sog'lom avlod uchun\" ordeni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning 64-moddasini buzish JK ning nechanchi moddasi bo'yicha javobgarlikka olib keladi?",
+   "options": [
+    "127",
+    "122",
+    "141",
+    "123"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi fuqarosi bir vaqtning o'zida nechtadan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas?",
+   "options": [
+    "Bittadan",
+    "Uchtadan",
+    "To'rttadan",
+    "Ikkitadan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Haftasiga 6 kun ishlaydigan xodimlar kuniga necha soat ishlaydilar?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 2
+  }
+ ]
+}

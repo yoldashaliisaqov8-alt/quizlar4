@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 65-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Erkin bo‘lish uchun qonunlarga bo‘ysunish zarur” Ushbu so‘zlar kimga tegishli?",
+   "options": [
+    "Platon",
+    "Sitseron",
+    "Konfutsiy",
+    "Aristotel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Internet ijtimoiy tarmog‘idagi qaysi sayt orqali qonun hujjatlaridagi o‘zgarishlarni kuzatib borish mumkin?",
+   "options": [
+    "UzReport.uz",
+    "Advice.uz",
+    "Lex.uz",
+    "E-gov.uz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "......davlatlar, xalqlar va xalqaro tashkilotlar o'rtasidagi turli xil munosabatlarni tartibga soladi.",
+   "options": [
+    "Xalqaro shaxsiy huquq",
+    "Xalqaro shartnoma",
+    "Xalqaro huquq",
+    "Xalqaro odat huquqi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prokuraturasi organlarning choralari ularni to'g'ri moslashtiring?",
+   "options": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi to‘lovlar majburiy va ixtiyoriy bo‘lishi mumkin?",
+   "options": [
+    "Markazlashgan daromadlar",
+    "Soliqsiz to‘lovlar",
+    "Markazlashtirilmagan daromadlar",
+    "Mahalliy daromadlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun buzilganligini aniqlab, prokuror quyidagi qaysi choralarni ko'rishi mumkin?",
+   "options": [
+    "I, III, V",
+    "I, II, III",
+    "III, V, VI",
+    "I, IV, VI"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bugungi kunda O'zbekiston Respublikasi Bosh Prokuraturasi huzurida quyida berilgan qanday organlar faoliyat yuritadi?",
+   "options": [
+    "Iqtisodiy jinoyatlarga qarshi kurash Departamenti va Davlat Xavfsizlik xizmati",
+    "Iqtisodiyotga oid jinoyatlarga qarshi kurash Departamenti va Notarial idoralar",
+    "Ijtimoiy jinoyatlarga qarshi kurash Departamenti va Majburiy ijro byurosi",
+    "Iqtisodiyotga oid jinoyatlarga qarshi kurash Departamenti va Majburiy ijro Byurosi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi huquq oilasi Konstitutsiyaviy qonunlarni emas, sudlarning qonun yaratish kuchini tan oladi?",
+   "options": [
+    "Diniy-an‘anaviy huquq oilasi",
+    "Roman-german huquq oilasi",
+    "Ingliz-Amerika huquq oilasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi va Qoraqalpog'iston Respublikasi o‘rtasidagi nizolar......... .....yordamida hal etiladi.",
+   "options": [
+    "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "Murosaga keltiruvchi vositalar",
+    "Qoraqalpog'iston Respublikasi Vazirlar Kengasi qarori",
+    "Normativ huquqiy hujjatlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyatning quyida berilgan qaysi darajasi jinoiy oqibatda aks etadi?",
+   "options": [
+    "Ijtimoiy xavflilik",
+    "Siyosiy xavflilik",
+    "Intizomiy xavflilik",
+    "Huquqiy xavflilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat tarkibining birinchi elementi bu - ...",
+   "options": [
+    "Obyektiv tomon",
+    "Subyektiv tomon",
+    "Subyekt",
+    "Obyekt"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har kim qulay atrof-muhitga , uning holati to'g'risidagi................ega bo‘lish huquqiga ega.",
+   "options": [
+    "Ishonchli axborotga",
+    "Himoyalangan axborotga",
+    "Istalgan axborotga",
+    "Kerakli qonunlarga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh Prokurori, Qoraqalpog'iston Respublikasi prokurori, viloyat, tuman, shaharlar prokurorlari vakolat muddati necha yil?",
+   "options": [
+    "Besh yil",
+    "Ikki yil",
+    "Uch yil",
+    "Yetti yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokimiyat ustida turgan siyosiy kuchlarning davlatni boshqarishdagi qo‘llaydigan usullari va uslublarining yaxlit tizimiga nima deyiladi?",
+   "options": [
+    "Boshqaruv shakli",
+    "Demokratik tartibot",
+    "Huquqiy davlat",
+    "Siyosiy tartibot"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi berilgan Ma'muriy huquqda qaysi tamoyil inson shaxsiga uning jinsi, irqi, millati va ijtimoiy kelib chiqishidan qat'iy nazar, xolis va beg'araz munosabatda bo'lishdan iborat?",
+   "options": [
+    "Demokratiya",
+    "Ayb uchun javobgarlikning muqarrarligi",
+    "Gumanizm ( Insonparvarlik)",
+    "Adolat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "- ...bu jamiyat a‘zolari tomonidan uzoq vaqt qo‘llanilishi va doimiy takrorlanishi natijasida jamiyat tomonidan qabul qilingan xulq-atvor qoidasiga aylangan va davlat tomonidan tasdiqlangan qoidaga aytiladi.",
+   "options": [
+    "Huquqiy odat",
+    "Huquq manbayi",
+    "Normativ-huquqiy hujjat",
+    "Yuridik pretsedent"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘n olti yoshgacha bo'lgan guvoh yoki jabrlanuvchini so‘roq qilish kimning roziligi bilan o‘tkaziladi?",
+   "options": [
+    "Barcha javoblar to'g'ri",
+    "Ota-onasi",
+    "Pedagog",
+    "Qonuniy vakili"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqshunoslik fanida ajnabiylikni fuqarolikka qabul qilish qanday nomlanadi?",
+   "options": [
+    "Promulagatsiya",
+    "Emansipatsiya",
+    "Huquqiy fiksiya",
+    "Naturalizatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaharlar, tumanlar va viloyatlar prokurorlari kim tomonidan o‘z vazifasiga tayinlanadi?",
+   "options": [
+    "O‘zbekiston Respublikasi Bosh Prokurori",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "O‘zbekiston Respublikasi Bosh vaziri",
+    "O‘zbekiston Respublikasi Bosh Sudyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudlarning faoliyatini moliyalashtirish faqat ..............tomonidan amalga oshiriladi?",
+   "options": [
+    "O‘zbekiston Respublikasi Markaziy banki",
+    "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Hisob Palatasi",
+    "O‘zbekiston Respublikasi Davlat Byudjeti"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyida berilganlardan qaysi biri xususiy mulk va bozor iqtisodiyotiga asoslangan yangi ijtimoiy-siyosiy tizim poydevorini qurib berdi.",
+   "options": [
+    "Prezident farmonlari",
+    "Vazirlar Mahkamasi chiqargan qonunlari",
+    "Konstitutsiya qonunlar",
+    "Oliy Majlis qarorlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolarining konstitutsiyaviy burchlarini aniqlang?",
+   "options": [
+    "Mehnat qilish huquqi",
+    "Ta‘lim olish huquqi",
+    "Saylovlarda qatnashish huquqi",
+    "Tabiatni asrash huquqi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi vaqtlarda tergov o‘tirish taqiqlangan?",
+   "options": [
+    "20:00 dan 7:00 gacha",
+    "23:00 dan 6:00 gacha",
+    "22:00 dan 8:00 gacha",
+    "22:00 dan 6:00 gacha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘qituvchi yangi sinf rahbarligini qabul qildi. Kirib dars o‘tib tanishganidan so'ng ma'lum bo‘ldiki ayrim o‘quvchilarda eshitish qobiliyati pastlik alomatlari mavjud. O‘qituvchi sinf bilan ishlash uchun maxsus ta‘lim turiga ariza yozdi.",
+   "options": [
+    "Surdopedagogika",
+    "Barcha javoblar to'g'ri",
+    "Tiflopedagogika",
+    "Logopediya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyida berilgan qaysi organ o‘z faoliyatini doimiy professional asosda amalga oshiradi va uning tarkibi asosan qonun va boshqa huquqiy hujjatlar yaratish uchun zarur bilim, tajriba va malakaga ega yuqori saviyadagi mutaxassislardan iborat bo‘ladi?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmagan gumon qilinuvchi va ayblanuvchi kim ishtirokida so'roq qilinadi?",
+   "options": [
+    "Himoyachi",
+    "Yaqin do‘sti",
+    "O‘qituvchisi",
+    "Ota-onasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim turlarini aniqlang? 1. Individual 2. Individual-guruhli 3. Sinf-dars 4. Bahs-munozarali 5. Yakka uyda ta‘lim 6. BKM ni shakllantirish",
+   "options": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 4, 5, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi hududida...................ustidan nazoratni O‘zbekiston Respublikasining Bosh Prokurori va unga bo‘ysunuvchi prokurorlar amalga oshiradi.",
+   "options": [
+    "Mamlakatning iqtisodiy manfaatlarini himoya qilish",
+    "Qonunlarning aniq va bir xilda bajarilishi",
+    "Mamlakatni ichki va tashqi tahdidlardan himoya qilish",
+    "Mamlakat davlat chegarasini qo‘riqlash va himoya qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bir odamni sud bedarak yo‘qolgan deb topdi, keyinchalik uni vafot etgan deb e'lon qildi. Ma‘lum muddat o‘tgach u tirik holda qaytib keldi. Bu holat Huquqshunoslik fanida qanday nomlanadi?",
+   "options": [
+    "Huquqiy ortga qaytish",
+    "Yuridik akt",
+    "Huquqiy fiksiya",
+    "Huquqiy departament"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsiy va mulkiy, nomulkiy munosabatlarni qaysi huquq sohasi tartibga soladi?",
+   "options": [
+    "Oila huquqi",
+    "Fuqarolik huquqi",
+    "Jinoyat huquqi",
+    "Mehnat huquqi"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · Umumiy · 8-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Vazirlar Mahkamasi konstitutsiyaning nechanchi bobida joylashgan",
+   "options": [
+    "XII bob",
+    "XIX bob",
+    "XIII BOB",
+    "XX BOB"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarial idoralari vazifalari nechta?",
+   "options": [
+    "13 ta",
+    "10 ta",
+    "12 ta",
+    "11 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston respublikasida to'la muomala layoqati necha yoshdan boshlab vujudga keladi?",
+   "options": [
+    "18 yosh",
+    "Tug'ilgandan boshlab",
+    "13 yosh",
+    "16 yosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining 62-moddasida nima belgilab qo‘yilgan?",
+   "options": [
+    "Konstitutsiya va qonunlarga rioya qilish burchi",
+    "Atrof tabiy muhitni asrab avaylash",
+    "Tarixiy va madaniy yodgorliklarni asrab avaylash",
+    "O‘z mamlakatini himoya qiiish, harbiy yoki muqobil xizmatni o‘tash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetmagan qonunbuzarlarga nisbatan qanday jazo turlari qo‘llanishi mumkin? 1) yetkazilgan ziyonni bartaraf etish majburiyatini yuklash; 2) jarima; 3) ozodlikdan mahrum etish; 4) о‘lim jazosi",
+   "options": [
+    "2,4",
+    "1,3,4",
+    "1,2,4",
+    "1,2,3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Har kim ta’lim olish huquqiga ega va har kimning bepul umumiy ta’lim olishi kafolatlanadi» deb konstitutsiyaning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "49-modda",
+    "50-modda",
+    "59-modda",
+    "52-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to`g‘risidagi Kodeksiga muvofiq, fuqarolar necha yoshdan ma’muriy javobgarlikka tortilishi lozim?",
+   "options": [
+    "13 yoshdan",
+    "18 yoshdan",
+    "14 yoshdan",
+    "16 yoshdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi Konstitutsiyasining 63-moddasida nima belgilab qo‘yilgan?",
+   "options": [
+    "Konstitutsiya va qonunlarga rioya qilish",
+    "Soliq va yig’imlarni o’z vaqtida to’lash",
+    "Atrof tabiy muhitni muhofaza qilish",
+    "O‘zbekiston xalqining tarixiy, ma’naviy va madaniy merosini avaylab-asrash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining nechanchi bobida fuqarolarning burchlari belgilab qo‘yilgan",
+   "options": [
+    "XI bob",
+    "IX bob",
+    "VIII bob",
+    "X bob"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining 59-moddasida nima belgilab qo‘yilgan?",
+   "options": [
+    "Barcha fuqarolar Konstitutsiyada belgilab qo‘yilgan burchlarini bajaradilar",
+    "Konstitutsiya rioya etish burchi",
+    "Tabiyatni asrash",
+    "Soliq va tolovlarni undrish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish zarurati qaysi qonunda mustahkamlab qo`yilgan?",
+   "options": [
+    "A va В",
+    "Fuqarolik kodeksi (50-modda)",
+    "«O`zbekiston Respubiikasi tabiatini muhofaza qiiish to`g‘risida»gi Qonunda",
+    "Konstitutsiyada (62-modda)"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaviy burchlar va qonunlar fuqarolar tomonidan bajarilmagan hollarda, qanday choralar kuchga kiradi?",
+   "options": [
+    "ma'muriy",
+    "fuqaroviy",
+    "jinoiy",
+    "barcha javobiar to'g`ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmagan qonunbuzarlar jazoni qayerda o`taydilar?",
+   "options": [
+    "ochiq turdagi maxsus o‘quv tarbiya muassasalarida",
+    "voyaga yetmaganlar uchun mo`ljallangan koloniyalarda",
+    "В va С",
+    "yopiq turdagi maxsus o'quv-tarbiya muassasalarida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hozirgi kunda respublikamizda qanday ta’lim muassasalari faoliyat ko‘rsatmoqda? 1) oliy о‘quv yurtlari; 2) kasb-hunar ta’limi muassasalari; 3) umumiy о‘rta ta’lim maktablari",
+   "options": [
+    "2,3",
+    "1,2,3",
+    "1,2",
+    "1,3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muqobil xizmat odatda qanday amalga oshiriliadi?",
+   "options": [
+    "xalq xo‘jaligi korxonalarida alaka talab qilmaydigan ishlarni bajarishga jalb qilish",
+    "bir oylik harbiy xizmatni o‘tash",
+    "bir yarim yillik harbiy xizmatni о'tash",
+    "xalq xo‘jaligi korxonalarida malaka talab qiladigan ishlarni bajarishga jalb qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O`zbekiston Respublikasi Konstitutsiyasining 59-moddasida nima belgilab qo'yilgan?",
+   "options": [
+    "O`zbekiston xalqining tarixiy, ma’naviy va madaniy merosini avaylab-asrash",
+    "qonun bilan belgilangan soliqlar va mahalliy yig‘imlarni to`lash",
+    "Konstitutsiya va qonunlarga rioya qilish",
+    "O`z mamlakatini himoya qilish, harbiy yoki muqobil xizmatni o`tash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xizmat bo‘yicha cheklash yoki intizomiy qismga jo`natish tariqasidagi jazolar kimlarga nisbatan qo`llaniladi?",
+   "options": [
+    "voyaga yetmaganlarga",
+    "faqat harbiy xizmatchilarga",
+    "chet el fuqarolariga",
+    "fuqaroligi bo`lmagan shaxslarga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "14 yoshdan o‘smirlar qanday hollarda jinoiy javobgarlikka tortilmaydi?",
+   "options": [
+    "aybni og‘irlashtiruvchi vaziyatlarda qasddan odam o'ldirganlik uchun",
+    "transport vositalarini haydab qochganligi uchun",
+    "o‘g‘rilik uchun",
+    "yengil tan jarohati yetkazganlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekistonda kimlar harbiy xizmatni ado etmaydilar? 1) doimiy yashab turgan boshqa davlatlar fuqarolari; 2) vaqtincha yashab turgan boshqa davlatlar fuqarolari; 3) fuqaroligi bo`lmagan shaxslar",
+   "options": [
+    "1,2,3",
+    "3",
+    "1,2",
+    "1,3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Madaniyat yodgorlikiari kimning muhofazasida?",
+   "options": [
+    "hukumat",
+    "xalq",
+    "davlat",
+    "jamiyat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish zarurati fuqarolar zimmasiga qanday burchlami yuklaydi?",
+   "options": [
+    "tabiat resurslaridan oqilona foydalanish;",
+    "tabiat boyliklarini asrab-avaylash;",
+    "tabiat obyektlari bilan bog‘liq bo`lgan madaniy merosni saqlab qolish",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«O‘zbekiston Respublikasini himoya qilish - О‘zbekiston Respublikasi har bir fuqarosining burchidir» deb konstitutsiyaning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "49-modda",
+    "50-modda",
+    "64-modda",
+    "48-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuridik javobgarlikni necha turi farqlandi",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ayblilik qanday oqibatda sodir bo‘ladi",
+   "options": [
+    "Egri qasd",
+    "To'g'ri qasd va egri qasd",
+    "Qasddan va ehtiyotsizlik",
+    "To‘g‘ri qasd"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adliya vazirligining milliy huquqiy Internet portali qaysi",
+   "options": [
+    "TJY",
+    "Data.gov.uz",
+    "Advice.uz",
+    "Ijro.uz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyatda o'rnatilgan va qonunchilik orqali belgilangan tartib yoki umuman ijtimoiy yashash qoidalarini buzish bu",
+   "options": [
+    "Huquqbuzarlik",
+    "Bezorilik",
+    "Jinoyat",
+    "Ayb"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2017 yil 2018 yil may oylarida qancha fuqaro chiqindilar bilan ishlashda qonun buzilishiga yo‘l qo‘ygan",
+   "options": [
+    "571",
+    "175",
+    "517",
+    "715"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat xavfsizlik xizmati qancha vazifalarni bajaradi",
+   "options": [
+    "8 ta",
+    "5 ta",
+    "12 ta",
+    "3 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarlik odatda necha guruhga bo‘linadi",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 0
+  }
+ ]
+}

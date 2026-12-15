@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 58-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Amir Temur davlatida harbiy sud qanday nomlangan?",
+   "options": [
+    "Xizmatchilar qozisi",
+    "Lashkar qozisi",
+    "Aholi qozisi",
+    "Islom qozisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat hokimiyatining xalq manfaatlarini ko‘zlab o’z faoliyatini yo’lga qoyishi qayerda belgilab qo‘yilgan?",
+   "options": [
+    "Jinoyat kodeksida",
+    "Fuqarolik kodeksida",
+    "Konstitutsiyada",
+    "Mustaqillik Deklaratsiyasida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida \"Sudyalar mustaqildirlar, faqat qonunga bo‘ysunadilar\" deb yozib qo‘yilgan?",
+   "options": [
+    "106-modda",
+    "112-modda",
+    "113-modda",
+    "104-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qonunchilik tashabbusi huquqiga ega bo‘lmagan organi toping",
+   "options": [
+    "Agentliklar, Konsern va uyushmalar",
+    "Vazirlar Mahkamasi, Prezident",
+    "Bosh Prokuror, Konstitutsiyaviy Sud",
+    "Qonunchilik palatasi, Oliy Sud"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi sud tizimining xalqaro andozalariga mos ekanligini tasdiqlovchi jihatlardan biri nimada o‘z aksini topgan?",
+   "options": [
+    "Barcha xalqaro huqular o‘z ifodasini topgan",
+    "Yosh, mulk va jins senzlarining mavjudligi",
+    "Aybsizlik preziumsiyasini o‘zida aks etkani",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa bu holda sud hokimiyati stamlarga aylanishiga imkoniyat tug‘iladi\" yuqoridagi so‘zlar unga tegishli?",
+   "options": [
+    "Mark Tulliy",
+    "Monteksyo",
+    "Abu Bakr Xorazmiy",
+    "Jon Lokk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Vazirlar Mahkamasining tarkibiga kirmaydigan mansabdor shaxslarni aniqlang...",
+   "options": [
+    "Vazirlar, davlat qo‘mitalarining raislari",
+    "Bosh Vazir, Bosh Vazir o‘rinbosarlari",
+    "Qoraqalpog‘iston Respublikasining hukumat boshlig‘i",
+    "Oliy Majlis Senati Raisi, Qonunchilik palatasi Spikeri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston respublikasi Konstitutsiyasi Oliy Kengashning o‘n ikkinchi chaqiriq nechinchi sessiyasida qabul qilingan?",
+   "options": [
+    "11-sessiyasida",
+    "12-sessiyasini",
+    "18-sessiyasida",
+    "9-sessiyasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu qonun qachon qabul qilingan?",
+   "options": [
+    "2021 yil 4 mayda",
+    "1995 yil 18 fevral",
+    "2019 yil 1 yanvarda",
+    "2018 yil 25 may"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qachon va qaysi organ tomonidan maqullangan?",
+   "options": [
+    "2021 yil 26 iyun Qonunchilik tomonidan",
+    "2020 yil 1 aprel Oliy Majlis tomonidan",
+    "2022 yil 30 may Senat tomonida",
+    "2021 yil 26 iyun Senat tomonidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1 bob (UMUMIY QOIDALAR )nechta moddadan iborat?",
+   "options": [
+    "4 ta",
+    "7ta",
+    "3ta",
+    "5ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ushbu qonunning maqsadi nimadan iborat? (1 moddasi)",
+   "options": [
+    "vijdon erkinligini ta’minlash sohasidagi munosabatlarni tartbga solish",
+    "diniy tashkilotlar faoliyatini tartibga solish",
+    "O‘z diniga e’tiqod qilish yoki ishonish erkinligini tartbga solish",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining vijdon erkinligi va diniy tashkilotlar to‘g‘risidagi qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qanday qoidalari qollaniladi?",
+   "options": [
+    "Konstitutsiya",
+    "There is no idea",
+    "Ushbu qonun",
+    "Xalqaro shartnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuqoridagi matnga mos atama togri berilgan qatorni toping!",
+   "options": [
+    "Mahalliy diniy tashkilot",
+    "Qonunga xilof diniy faoliyat",
+    "Missionerlik",
+    "Prozelitizm"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunlar va oliy majlis qarorlari imzolangandan so‘ng qancha vaqtdan kechiktirilmasdan e’lon qilinishi lozim",
+   "options": [
+    "1 xafta",
+    "2 xafta",
+    "3 kun",
+    "1 oy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekistonda prezident lavozimi qachon joriy etilgan?",
+   "options": [
+    "1991 yil 13- Avgust",
+    "1990 yil 24- Mart",
+    "1993 yil 18- Dekabr",
+    "1992 yil 18 Noyabr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Õzbekiston Respublikasi Markaziy bank chiqaradigan qoģoz bankontlar va metall tangalar.",
+   "options": [
+    "Paritet",
+    "Patent",
+    "Obligatsiya",
+    "So‘m"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lotincha PROKUROR",
+   "options": [
+    "G‘amxo‘rlik qiluvchi",
+    "Oqlovchi",
+    "Himoya qiluvchi",
+    "Qoralovchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalq davlat idoralariga emas, davlat idoralari xalqimizga xizmat qilishi kerak",
+   "options": [
+    "SH. MIRZIYOEV",
+    "IBN SINO",
+    "AMIR TEMUR",
+    "B. KARIMOV"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratik saylov prinsiplari qaysilar",
+   "options": [
+    "OCHIQLIK YASHIRIN",
+    "TENGLIK",
+    "BARCHA JAVOBLAR TO‘G‘RI",
+    "YALPI UMUMIYLIK"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adolat- oxiratda najot,dunyoda sapdat boshi",
+   "options": [
+    "Monteskio",
+    "Abdulloh muqni",
+    "Amir temur",
+    "Abu tolib"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar hokimyat atrofida adolat hukm surmasa , u inqirozga yuz tutadi",
+   "options": [
+    "Abdulloh muqni",
+    "Shan yan",
+    "Amir temur",
+    "Abu bakr xorazmiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boshsiz mamlakat jonsiz tanaga o‘zshaydi",
+   "options": [
+    "Ibn sino",
+    "Amir temur",
+    "Mark tulliy",
+    "Shan yan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa ,u holda sud hakami sitamgarga aylanishiga imkon tug‘iladi",
+   "options": [
+    "Amir temur",
+    "Sitseron mark tulliy",
+    "Abdulloh muqni",
+    "Monteskiyo"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Podshoh o‘zlarini adolat bilan bezatishlari kerak,xalq bunday podshohga ehtirom ko‘rsatishlari zarur",
+   "options": [
+    "Abu tolib",
+    "Abdulloh muqni",
+    "Ibn sino",
+    "Mark tulliy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatu saltanat uch narsa bilan : mulk,xazina va lashkar bilan tikdir",
+   "options": [
+    "Ibn sino",
+    "Abu bakr xorazmiy",
+    "Ali ibn abu tolib",
+    "Amir temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qudratimizga shak-shubhangiz bo‘lsa biz qurgan binolarha boqing",
+   "options": [
+    "Abu bakr xorazmiy",
+    "Shan yan",
+    "Amir temur",
+    "Amir olimxon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oltin va kumushi bo‘lmagan kishi kambag‘al emas, balki es- xushi va kasb hunari bo‘lmagan kishi kambag‘aldir",
+   "options": [
+    "Abu tolib",
+    "Kamol pilav",
+    "Shan yan",
+    "Majididdin xavofiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dono vazir shudirki o‘z o‘rniga qarab ,goh qattiqqo‘llik bilan, gohida esa muloyimlik bilan ish yuritadi",
+   "options": [
+    "Abu tolib",
+    "Ibn sino",
+    "Abdulloh muqni",
+    "Amir temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi jazo turi mehnatga qodir, voyaga yetmagan shaxsni mehnatga majburan jalb qilishdan iborat?",
+   "options": [
+    "Axloq tuzatish ishlari jazosi",
+    "Ozodlikdan mahrum qilish jazosi",
+    "Jarimga solish jazosi",
+    "Qamoq jazosi"
+   ],
+   "answer": 0
+  }
+ ]
+}

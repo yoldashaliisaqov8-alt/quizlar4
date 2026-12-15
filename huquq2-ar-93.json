@@ -1,0 +1,295 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 93-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Konstitutsiyaviy huquq tomonidan kimlar ortasida munosabatlar tartibga solinadi?",
+   "options": [
+    "Davlat",
+    "Jamiyat",
+    "Shaxslar",
+    "Barcha javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mamlakatning ichki huquq tarmoqlari qaysi qismlardan iborat?",
+   "options": [
+    "Protsesual huquq tarmoqlari",
+    "Nomodiy huquq tarmoqlari",
+    "Modiy huquq tarmoqlari",
+    "A va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqining qaysi sohasi orqali tabiatni muhofaza qilish jarayonida yuzaga keladigan munosabatlar tartibga solinadi?",
+   "options": [
+    "Fuqarolik huquqi sohasi",
+    "Ekologiya huquqi sohasi",
+    "Ma’muriy predsedent",
+    "Jinoyat huquqi sohasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Protsessual huquqning qaysi turi jismoniy shaxslar o‘rtasidagi munosabatlardan iborat?",
+   "options": [
+    "Jinoyat protsesual",
+    "Fuqarolik protsesual",
+    "Oilaviy protsesual",
+    "Iqtisodiy protsesual"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquq tizimi ham mavjud bo‘lib, bu huquq tizimi normalari qaysi subyektlari o‘rtasida munosabatlarni tartibga soladi?",
+   "options": [
+    "Davlatlar",
+    "Shaxslar",
+    "Xalqaro tashkilotlar",
+    "A va C javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqning ijtimoiy munosabatlariga ta’sir ko‘rsatishga yordamlashadigan yo’llar, usullar, vositalarning yig’indisini nima tashkil qiladi?",
+   "options": [
+    "Davlatning xavfsizligini tartibga solish usuli",
+    "Davlatning iqtisodiy barqarorligini qo’llash usuli",
+    "Axloqiy tartibga solish usuli",
+    "Huquqiy tartibga solish usuli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqning qaysi sohasi orqali qanday turdagi xatti-harakatlarning jamiyat uchun xavfli ekanligi belgilanadi va ularni sodir etganlar jazolanishi kabi munosabatlar tartibga solinadi?",
+   "options": [
+    "Mehnat huquqoi sohasi",
+    "Oila huquqi sohasi",
+    "Jinoyat huquqi sohasi",
+    "Fuqarolik huquqi sohasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq sohasining tarkibiy qismi nima?",
+   "options": [
+    "Axloq tizimi",
+    "Huquq institutlari",
+    "Huquq tizimi",
+    "Qonun va qarorlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq tizimini huquq tarmoqlari deb ataluvchi alohida tarmoqlarga ajratilishida nima e’tiborga olingan?",
+   "options": [
+    "Davlatning iqtisodiy va siyosiy qatlami xilma-xilligi",
+    "Davlatdagi ijtimoiy munosabatlarning xilma-xilligi",
+    "Majburlov sanksiya turlarining ko’pligi",
+    "To’g’ri javob mavjud emas"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Protsessual huquqlari nechi turga bo‘linadi?",
+   "options": [
+    "Ikki turga",
+    "Besh turga",
+    "Uch turga",
+    "Olti turga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqning qaysi sohasida javobgarlik instituti mavjud?",
+   "options": [
+    "Oila huquqi sohasida",
+    "Konstitutsiyaviy huquq sohasida",
+    "Jinoyat huquq sohasida",
+    "Huquqning barcha sohasida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zaro bog‘langan, bir turdagi ijtimoiy munosabatlarni tartibga soluvchi huquqiy normalar guruhiga nima deyiladi?",
+   "options": [
+    "Huquqiy munosabat",
+    "Kodeks",
+    "Huquq shakli",
+    "Huquq intitutlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasi huquq tizimi qanday qismlardan iborat?",
+   "options": [
+    "Ichki huquq tizimi tarmoqlari",
+    "Xalqaro huquq tizimi tarmoqlari",
+    "Axloqiy burchlar tizimii tarmoqlari",
+    "A va B javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamiyat o’zini a’zolarining huquq va erkinliklarini ta’minlash uchun unga doim nima zarur hisoblanadi?",
+   "options": [
+    "Iqtisod tizimi",
+    "Davlat tuzumi",
+    "Axloq tizimi",
+    "Huquq tizimi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boshqaruv shakliga kora ..",
+   "options": [
+    "Monarxiya va respublika",
+    "Demoktarik va nodemokratik",
+    "Oddiy va murakkab"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cheklangan monarxiyaga misol bo'la oladigan davlat ?",
+   "options": [
+    "Daniya meksika norvegiya meksika",
+    "Italiya daniya shvetsiya germaniya",
+    "Buyuk Britaniya Daniya Norvegiya Shvetsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq funksiyalari nechta?",
+   "options": [
+    "2 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat hokimiyati nechaga bo'linadi?",
+   "options": [
+    "2 ga",
+    "5 ga",
+    "3 ga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika qanday manoni anglatadi ?",
+   "options": [
+    "Yakka hokimlik",
+    "Ittifoq uyushma",
+    "Ummiy ish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qudratimiz shak-shubhangiz bolsa, biz qurgan binolarga boqing Kimning sozlari ?",
+   "options": [
+    "Farobiy",
+    "Shavkat Mirziyoyev",
+    "Tulliy",
+    "A Temur"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa, u holda hakami sitamgarga aylanishga imkoniyat tug'iladi.",
+   "options": [
+    "Farobiy",
+    "Tulliy",
+    "Monteskiyo",
+    "A Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adolat-oxiratda najot,dunyoda saodat boshi. Bu so'zlar kimga tegishli?",
+   "options": [
+    "Farobiy",
+    "Tulliy",
+    "Abu Tolib",
+    "Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Norma so'zi qaysi tildan olingan?",
+   "options": [
+    "Arabcha",
+    "Fransuzcha",
+    "Lotincha",
+    "Yunoncha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "AQSH ,Braziliya , Argentina, Meksika qanday respublika misol bo'la oladi?",
+   "options": [
+    "Parlamentar respublika",
+    "Prezidentlik respublika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konfederativ davlat belgilari nechta?",
+   "options": [
+    "9 ta",
+    "7 ta",
+    "8 ta",
+    "5 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Faoliyat ko'rsarish muddati boyicha :",
+   "options": [
+    "Ichki va tashqi",
+    "Asosiy va asosiy bolmagan",
+    "Doimiy va vaqtinchalik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sovet ittifoqi chexoslovakiya yugoslaviya qanday davlat ?",
+   "options": [
+    "Konfederativ",
+    "Federativ",
+    "Unitar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gipoteza so'zi manosi nima ?",
+   "options": [
+    "Bayon qlish",
+    "Majburiy chora",
+    "Faraz qilish ,fikr yuritish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Federariv davlat belgilari nechta ?",
+   "options": [
+    "7 ta",
+    "8 ta",
+    "9 ta",
+    "5 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolati muddati necha yil?",
+   "options": [
+    "4 yil",
+    "5 yil",
+    "6 yil"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 12-13-mavzular · 7-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Darslikka ko‘ra, quyidagilardan qaysi biri qonun hujjatlari qatoriga kiradi?",
+   "options": [
+    "Vazirlar Mahkamasining qarorlari",
+    "Prezidentning farmonlari",
+    "vazirliklarning buyruqlari",
+    "Oliy Majlis palatalarining qarorlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. O‘zbekiston Respublikasining qonunlari eng muhim, barqaror ijtimoiy munosabatlarni tartibga solishni nazarda tutadi, ular O‘zbekiston Respublikasi Oliy Majlisi tomonidan yoki . . . yo‘li bilan qabul qilinadi.",
+   "options": [
+    "Vazirlar Mahkamasi qarori",
+    "referendum o‘tkazish",
+    "Prezident farmoni",
+    "Konstitutsiyaviy sud xulosasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Xalqaro shartnoma — ikki yoki undan ortiq . . . o‘rtasida tuziladigan, ularning huquq va majburiyatlarini o‘rnatadigan, o‘zgartiradigan yoki bekor qiladigan bitim hisoblanadi.",
+   "options": [
+    "yuridik shaxslar",
+    "jismoniy shaxslar",
+    "davlatlar",
+    "tadbirkorlik subyektlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darslikdagi sxemaga ko‘ra, xalqaro shartnomalarning qaysi turlari ko‘rsatilgan?",
+   "options": [
+    "asosiy va qo‘shimcha shartnomalar",
+    "muddatli va muddatsiz shartnomalar",
+    "ochiq va yopiq shartnomalar",
+    "ikki tomonlama va ko‘p tomonlama shartnomalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Darslikda sud pretsedentiga misol qilib keltirilgan «Donald Makferson „Buick“ka qarshi» ishiga asos bo‘lgan avtohalokat qachon va qayerda sodir bo‘lgan?",
+   "options": [
+    "1916-yilda, Nyu York shahrida",
+    "1906-yilda, Nyu York shahrida",
+    "1926-yilda, Chikago shahrida",
+    "1916-yilda, London shahrida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Donald Makferson „Buick“ka qarshi» ishi bo‘yicha Nyu York sudi jarima jazosini qo‘llash va yetkazilgan zararni qoplash to‘g‘risidagi qarorni kimga nisbatan chiqargan?",
+   "options": [
+    "avtodo‘konning sotuvchisiga",
+    "dillerlik xizmati tashkilotiga",
+    "avtomobil ishlab chiqaruvchisiga",
+    "haydovchining sug‘urtachisiga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi javobda darslikda xalqaro shartnomalarning atalishi mumkin bo‘lgan nomlari qatorida keltirilmagan nomlar berilgan?",
+   "options": [
+    "memorandum, protokol",
+    "kodeks, farmon",
+    "konvensiya, ustav",
+    "pakt, statut"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri normativ-huquqiy hujjatlarning turlari qatoriga kiradi? («Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, 6-modda, 2026-yil 1-avgust holatiga ko‘ra)",
+   "options": [
+    "Oliy sud Plenumining qarorlari",
+    "Konstitutsiyaviy sudning xulosalari",
+    "Prezident Administratsiyasi Rahbarining farmoyishlari",
+    "fuqarolar yig‘inining qarorlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Qonunosti hujjatlarida qonun hujjatlari darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanishiga . . . . («Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, 11-modda, 2026-yil 1-avgust holatiga ko‘ra)",
+   "options": [
+    "yo‘l qo‘yilmaydi",
+    "Prezident roziligi bilan yo‘l qo‘yiladi",
+    "vaqtincha tartibda yo‘l qo‘yiladi",
+    "Adliya vazirligi ruxsati bilan yo‘l qo‘yiladi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Qonun huquqning eng muhim shakli bo‘lib, unda huquqning hamma xususiyatlari qamrab olinadi. Qonun davlat . . . eng yuqori yuridik kuchga ega bo‘lgan hujjati hisoblanadi.",
+   "options": [
+    "mahalliy vakillik organlarining",
+    "oliy sud organlarining",
+    "oliy vakillik organlarining",
+    "oliy ijro etuvchi organlarining"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Haq olinur, berilmas.» Darslikda bu so‘zlar kimga tegishli deb berilgan?",
+   "options": [
+    "Aflotun",
+    "Ulpian",
+    "Jan Jak Russo",
+    "Mahmudxo‘ja Behbudiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Darslikka ko‘ra, Hammurapi qonunlarining asosiy matni nimaga o‘yib yozilgan?",
+   "options": [
+    "silindr shaklidagi loy taxtaga",
+    "konus shaklidagi qora toshga",
+    "kub shaklidagi oq marmarga",
+    "to‘rtburchak shaklidagi mis lavhaga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darslikka ko‘ra, Hammurapi qonunlari qaysi tilda va qanday yozuv ko‘rinishida saqlanib qolgan?",
+   "options": [
+    "qadimgi fors tilida, mixxat yozuvida",
+    "oromiy tilida, alifbo yozuvida",
+    "qadimgi Akkad tilida, mixxat yozuvida",
+    "shumer tilida, ieroglif yozuvida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darslikka ko‘ra, Hammurapi qonunlari qayerda va kim tomonidan topilgan?",
+   "options": [
+    "Suza shahrida, fransuz ekspeditsiyasi tomonidan",
+    "Memfis shahrida, nemis ekspeditsiyasi tomonidan",
+    "Mari shahrida, italyan ekspeditsiyasi tomonidan",
+    "Bobil shahrida, ingliz ekspeditsiyasi tomonidan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Huquq normasi — bu huquq tizimining eng asosiy, . . . elementi.",
+   "options": [
+    "yordamchi",
+    "dastlabki",
+    "yakuniy",
+    "mustaqil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darslikka ko‘ra, «faraz qilish», «fikr yuritish» degan ma’noni anglatuvchi «gipoteza» qaysi tilga oid so‘z?",
+   "options": [
+    "arabcha",
+    "yunoncha",
+    "lotincha",
+    "fransuzcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. «Dispozitsiya» lotincha so‘z bo‘lib, . . . degan ma’noni anglatadi.",
+   "options": [
+    "«joylashuv»",
+    "«boshlanish»",
+    "«namuna»",
+    "«majburiy chora»"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. «Sanksiya» so‘zi ham lotin tilidan olingan bo‘lib, . . . degan ma’noni bildiradi.",
+   "options": [
+    "«faraz qilish»",
+    "«joylashuv»",
+    "«avvalgisi»",
+    "«majburiy chora»"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq normasining qaysi tarkibiy qismida norma harakatga kelishi uchun zarur bo‘lgan shart-sharoitlar bayon etiladi?",
+   "options": [
+    "muqaddimada",
+    "sanksiyada",
+    "dispozitsiyada",
+    "gipotezada"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. . . . xulq-atvor qoidalarining o‘zi ifodalanib, huquq subyektlarining huquq va majburiyatlari hamda huquqiy tartib belgilab beriladi.",
+   "options": [
+    "Gipotezada",
+    "Sanksiyada",
+    "Dispozitsiyada",
+    "Muqaddimada"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darslikda «Voyaga yetgan, mehnatga layoqatli farzandlar o‘z ota-onalari haqida g‘amxo‘rlik qilishga majburdirlar» (Konstitutsiya, 80-modda) normasi huquq normasining qaysi elementiga misol qilib keltirilgan?",
+   "options": [
+    "gipotezaga",
+    "huquqiy odatga",
+    "sanksiyaga",
+    "dispozitsiyaga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darslik sxemasida «O‘g‘rilik, ya’ni o‘zganing mol-mulkini yashirin ravishda talon-taroj qilish ...» (Jinoyat kodeksi, 169-modda) normasi huquq normasining qaysi elementiga misol qilib keltirilgan?",
+   "options": [
+    "yuridik faktga",
+    "gipotezaga",
+    "dispozitsiyaga",
+    "sanksiyaga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darslikda sanksiyaga misol qilib keltirilgan normaga ko‘ra, transport vositasini boshqarish vaqtida haydovchilarning telefondan foydalanishi bazaviy hisoblash miqdorining necha baravari miqdorida jarima solishga sabab bo‘ladi?",
+   "options": [
+    "besh baravari",
+    "uch baravari",
+    "ikki baravari",
+    "o‘n baravari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Darslikka ko‘ra, Konstitutsiyaning 37-moddasidagi «fuqarolar davlat xizmatiga kirishda teng huquqqa egadirlar» normasida huquq normasining qaysi elementi mavjud?",
+   "options": [
+    "bitta dispozitsiya",
+    "uchala element",
+    "gipoteza va sanksiya",
+    "faqat gipoteza"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Darslikka ko‘ra, huquq normasining tarkibiy elementlariga oid to‘g‘ri fikrni aniqlang.",
+   "options": [
+    "gipoteza va dispozitsiya doimo birga keladi",
+    "sanksiyasiz norma huquq normasi hisoblanmaydi",
+    "bitta tarkibiy elementning mavjudligi ham yetarli",
+    "har bir normada uchala element bo‘lishi shart"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Darslikka ko‘ra, quyidagilardan qaysi biri huquq normasining belgisi hisoblanmaydi?",
+   "options": [
+    "davlat (xalq)ning irodasini aks ettiradi",
+    "faqat jamoatchilik fikri kuchi bilan ta’minlanadi",
+    "davlat tomonidan normativ hujjatlarda ifodalanadi",
+    "eng muhim ijtimoiy munosabatlarni mustahkamlaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Huquq normasi huquq ijodkorligi faoliyatining natijasi bo‘lib, faqat . . . qabul qilinadi.",
+   "options": [
+    "jamoat birlashmalari tomonidan ustavlarda",
+    "fuqarolar tomonidan o‘zaro shartnomalarda",
+    "sudlar tomonidan hal qiluv qarorlarida",
+    "vakolatli davlat organlari tomonidan normativ-huquqiy hujjatlarda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Darslikka ko‘ra, Hammurapi qonunlarining katta qismida nima qayd etilgan?",
+   "options": [
+    "xalqaro savdo va diplomatiya qoidalari",
+    "davlat organlarining tuzilishi va vakolatlari",
+    "jinoyatlarning tavsifi va ularga belgilangan jazolar",
+    "diniy marosimlar va ibodat tartiblari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos keluvchi javobni aniqlang. Huquqiy normalar jamiyatning ijtimoiy, iqtisodiy, siyosiy tuzilishi bilan belgilanadigan, . . . ifodalovchi, davlat tomonidan o‘rnatiladigan va muhofaza qilinadigan, ijtimoiy munosabatlarni tartibga soluvchi qoidalardir.",
+   "options": [
+    "hukmdor irodasini",
+    "diniy aqidalarni",
+    "sud irodasini",
+    "xalq irodasini"
+   ],
+   "answer": 3
+  }
+ ]
+}

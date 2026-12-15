@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 101-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Inson huquqlari Xartiyasi ko‘pincha qanday ataladi?",
+   "options": [
+    "Inson huquqlari bo‘yicha xalqaro pakt",
+    "Inson huquqlari to‘g‘risida xalqaro konvensiya",
+    "Inson huquqlari umumjahon deklaratsiyasi",
+    "Inson huquqlari to‘g‘risida xalqaro bill"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ijtimoiy munosabatlar jamiyat hayotining qaysi sohalarida namoyon bo‘ladi? 1) siyosiy; 2) iqtisodiy; 3) ijtimoiy; 4) madaniy; 5) ma’naviy",
+   "options": [
+    "2, 4, 5",
+    "2,3,4",
+    "1,2, 3,4,5",
+    "1,2,3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyada belgilab qo‘yilgan uchta asosiy qadriyatlarni toping.",
+   "options": [
+    "jamiyat, fuqaro, mamlakat",
+    "shaxs, jamiyat, davlat",
+    "huquq, majburiyat, burch",
+    "inson, xalq, millat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "«Demokratiya» so‘zi qanday ma’noni bildiradi?",
+   "options": [
+    "xalq hokimiyati",
+    "jamoat birlashmasi",
+    "umumiy ish",
+    "ozchilik hokimiyati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o`rniga mos so`zni qo`ying. …..... davlat tomonidan о‘rnatilgan va himoya qilinadigan barcha uchun majburiy bo`lgan xulqatvor qoidalarining tizimi",
+   "options": [
+    "huquq",
+    "nizom",
+    "axloq",
+    "qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o`rniga mos so`zni qo`ying. ……… har bir mamlakat milly huquq sohasining tarkibiy qismi davlat va jamiyat hayotining muhim jihatlari, asosiy ijtimoiy munosabatlartizimi hisoblanadi.",
+   "options": [
+    "konstitutsiyaviy huquq sohasi",
+    "ijtimoiy huquq sohasi",
+    "fuqarolik huquqi sohasi",
+    "konstitutsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ijtimoiy munosabatlar amalda nimalar bilan bevosita bog`liq bo‘ladi? 1) jamiyat hayotini yo'lga qo`yish 2) davlat hokimiyatini amalga oshirish 3) boshqa ijtimoiy hokimiyatlar maqomini belgilash 4) inson va fuqarolar huquq, erkinlik hamda burchlari",
+   "options": [
+    "1,2,3,4",
+    "2,4",
+    "1,2,3",
+    "1,3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT tashkil etilgan vaqtda nechta davlat dunyoda tinchlik va xavfsizlikni saqlash maqsadida BMT Ustavini imzoladi?",
+   "options": [
+    "44 ta",
+    "194 ta",
+    "51 ta",
+    "181 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nuqtalar o`rniga mos so`zni qo‘ying. O`zbekiston Respublikasi Konstitutsiyasiga muvofiq ……. davlat hokimiyatining birdan bir manbayidir.",
+   "options": [
+    "jamiyat",
+    "oila",
+    "shaxs",
+    "xalq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi Prezidentining o‘lim jazosini bekor qilish haqidagi farmoni qachon qabul qilingan?",
+   "options": [
+    "2005-yil l-yanvar",
+    "2008-yiI l-yanvar",
+    "2008-yil 1-avgust",
+    "2005-yil 1-avgust"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zni qo‘ying. ………. fanida jazoning muqarrarligi aytilgan.",
+   "options": [
+    "hujjatshunoslik",
+    "Tarbiya",
+    "huquqshunoslik",
+    "qonunshunoslik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Me’yoriy-huquqiy hujjatlar turlarini aniqlang.",
+   "options": [
+    "qonun",
+    "А, В, С",
+    "farmon",
+    "qaror"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorijiy fuqarolar hamda boshqa davlat fuqarosi ekanligini isbotlay olmaydigan fuqaroligi bo`lmagan shaxslar qanday qonunlarga bo`ysunishi va amal qilishlari kerak?",
+   "options": [
+    "А, В, С",
+    "konstitutsiyaga",
+    "xalqaro shartnomalarda belgilangan majburiyatlarga",
+    "O`zbekiston qonunlariga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT qoshidagi maslahat organi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "Ombudsman",
+    "Inson huquqlari bо‘уiсhа milliy markaz",
+    "Vasiylik Kengashi",
+    "Inson huquqlari bo‘yicha qo‘mita"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar bilan davlat o‘zaro nimalar orqali uzviy bog‘liqdir?",
+   "options": [
+    "qonunlar",
+    "majburiyatlar",
+    "A va В",
+    "huquqlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Davlai xalq irodasini ifoda etib, uning manfaatlariga xizmat qiladi» deb Konstituisiyamizning nechanchi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "15-modda",
+    "2-modda",
+    "7-modda",
+    "17-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquqning xalqaro huquqiv tartibga solish predmeti to‘g`ri ko`rsatilgan javob toping.",
+   "options": [
+    "xalqaro huquq qoidalari",
+    "xalqaro huquq funksiyalari",
+    "huquq majburiyatlari",
+    "huquq funksiyalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT ustavi qaysi shaharda imzolangan?",
+   "options": [
+    "San-Fransisko",
+    "Nyu-York",
+    "Parij",
+    "London"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’muriy majburlash bilan bog‘Iiq quyidagi likrlardan qaysi biri huquqiy jihatdan to`g‘ri emas?",
+   "options": [
+    "Ta’sir o'tkazish huquqiy ko‘rsatmalarining ijro etilishini ta’minlash maqsadida amalga oshiriladi",
+    "Ma’muriy majburlash faqat alohida shaxslarga nisbatan qo‘llaniladi",
+    "Ma’muriy majburlash nafaqat alohida shaxslarga, balki tashkilotlarga nisbatan ham qo‘llaniladi",
+    "yuqoridagi fiklaring barchasi to`g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hujjatda har bir inson ijtimoiy hayotning barcha sohalarida ega bo‘lishi lozim bo‘lgan huquq va erkinliklarning minimal hajmi keltirilgan?",
+   "options": [
+    "Inson huquqlari umumjahon deklaratsiyasida",
+    "BMT ustavida",
+    "Bola huquqlari to‘g‘risidagi konvensiyada",
+    "inson va fuqaro huquqlari deklaratsiyasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaviy huquq o‘qtish predmeti sifatida qanday xizmat qiladi?",
+   "options": [
+    "jamoatchilik munosabatlarini tartibga soladi",
+    "yuridik fan tarkibiy qismi sifatidagi mazmunini ochib beradi",
+    "davlat qurilishi, shaxs va fuqaroning huquqiy maqomi, davlatning faoliyati, tuzilishi o‘rganadi",
+    "ma’rifatchilik vazifasini bajaradi va sohada to‘plangan bilimlami tarqatadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi “Harakatlar strategiya”si necha ustuvor yo`nalishdan iborat",
+   "options": [
+    "4",
+    "7",
+    "5",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonparvarlik prinsipiga to‘g‘ri berilgan ta'rifni toping.",
+   "options": [
+    "respublikamizdagi barcha fuqarolar umumiy asosda teng huquqlardan foydalanadilar",
+    "respublikamizdagi barcha fuqarolar teng majburiyatlarga ega bo‘ladilar",
+    "respublikamizdagi barcha aholi konstitutsiyada belgilab qo'yilgan burchlarni bajaradilar",
+    "A va В"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Rcspublikasining Ma’muriy javobgariik to‘g‘risidagi kodeksi qachondan joriy etilgan?",
+   "options": [
+    "1992-yil 23-yanvar",
+    "1994-yil 22-sentabr",
+    "1995-yil 1-aprel",
+    "1995-yil 23-avgust"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Apatridlar atamasi kimlarga nisbatan qo`lanadi?",
+   "options": [
+    "fuqaroligi bo‘lmagan shaxslarga",
+    "Ozbeksiton fuqarolariga",
+    "2 davlat fuqaroligiga ega shaxslarga",
+    "chet el fuqarolariga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Ma’muriy javobgariik to‘g‘risidagi kodeksi qachon tasdiqlangan?",
+   "options": [
+    "1994-yil 22-sentabr",
+    "1992-yil 23-yanvar",
+    "1995-vil 1-aprel",
+    "1994-yil 13-yanvar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bir yoki bir necha hujjatlarda tuzilgani va qanday nomlanganidan qat`i nazar davlatlar yoki boshqa xalqaro huquq subyektlari o‘rtasida yozma ravishda tuzilgan bitim nima deb ataladi?",
+   "options": [
+    "xalqaro bill",
+    "xalqaro huquq",
+    "xalqaro pakt",
+    "xalqaro shartnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi Prezidentining o`lim jazosini bekor qilish haqidagi farmoni qachondan kuchga kirgan?",
+   "options": [
+    "2008-yil 1 -yanvar",
+    "2005-yil l-yanvar",
+    "2008-yil 1-avgust",
+    "2005-yil 1-avgust"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Barcha me`yoriy-huquqiy hujjatlar nimaga asoslanadi?",
+   "options": [
+    "C) Inson huquqlari umumjahon deklaratsiyasiga",
+    "B) kodekslarga",
+    "A) Konstitutsiyaga",
+    "D )Inson va fuqaro huquqlari deklaratsiyasiga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatlar, xalqlar va xalqaro tashkilotiar o‘rtasidagi turli xil munosabatlarni nima tartibga soldi?",
+   "options": [
+    "xalqaro huquq",
+    "xalqaro bill",
+    "xalqaro shartnoma",
+    "xalqaro pakt"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 10-11-mavzular · 4-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Vaqt bu – pul\" - ushbu jumla muallifi kim?",
+   "options": [
+    "Benjamin Franklin",
+    "Eduard Jems",
+    "Jorj Vashington",
+    "Jan Jak Russo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "intellektual mulk obyektlari ro‘yxati Fuqarolik kodeksining nechanchi moddasida berilgan",
+   "options": [
+    "594-modda",
+    "356-modda",
+    "1099-modda",
+    "1031-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qarzdor majburiyatni bajarmagan yoki lozim darajada bajarmagan taq­ dirda kreditorga to‘lashi shart bo‘lgan pul summasi nima?",
+   "options": [
+    "Penya",
+    "Neustoyka",
+    "Obligatsiya",
+    "Kredit"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan korxona, tashkilot, muassasa?",
+   "options": [
+    "Kreditor",
+    "Pudratchi",
+    "Aksept tarafdori",
+    "Sotuvchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Pora olish jinoyati nima?",
+   "options": [
+    "Mansabdor shaxsning o‘z xizmat vazifasini noqonuniy bajarishi yoki bajarmasligi evaziga pul olishi",
+    "Sudya tomonidan jarima tayinlanishi",
+    "Oddiy fuqaroning boshqa shaxsga pul berishi",
+    "Tergovchining guvohni so‘roq qilishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dilnavoz, Safarmurod va Xusrav ishtirokidagi vaziyatda nechta shaxs jinoyiy javobgarlikka tortildi?",
+   "options": [
+    "1 ta",
+    "3 ta",
+    "2 ta",
+    "4 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xurrambek vaziyatida qanday jinoyat sodir etilgan?",
+   "options": [
+    "Firibgarlik",
+    "Pora olish",
+    "Hokimiyat yoki mansab vakolatini suiiste’mol qilish",
+    "O‘g‘rilik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat ishtirokidagi tashkilot” tushunchasiga qaysi misol to‘g‘ri keladi?",
+   "options": [
+    "Davlat ulushi 50% dan ortiq bo‘lgan korxona",
+    "Chet el kompaniyasi",
+    "Oilaviy biznes",
+    "Oddiy xususiy do‘kon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat-protsessual huquqi nima bilan shug‘ullanadi?",
+   "options": [
+    "Qaysi qilmishlar jinoyat ekanligini belgilash bilan",
+    "Jinoyat ishlarini yuritish tartibini belgilash bilan",
+    "Ekologik muammolarni o‘rganish bilan",
+    "Konstitutsiya moddalarini tushuntirish bilan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aybsizlik prezumpsiyasi prinsipi nimani anglatadi?",
+   "options": [
+    "Sudya mustaqil qaror qabul qiladi",
+    "Jarayon oshkora bo‘ladi",
+    "Shaxs jinoyat sodir etgan deb hisoblanadi",
+    "Shaxs aybi qonuniy tartibda isbotlanmaguncha aybsiz hisoblanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri jinoyat-protsessual huquq prinsipi hisoblanadi?",
+   "options": [
+    "Sudyalarning mustaqilligi",
+    "Ekologik xavfsizlik",
+    "Pora olish",
+    "Yashil makon loyihasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tintuv o‘tkazish uchun asos nima bo‘lishi kerak?",
+   "options": [
+    "Guvohning og‘zaki gaplari",
+    "Faqat tergovchining xohishi",
+    "Mahalla raisining ruxsati",
+    "Sudning qarori"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "So‘roq qilishning to‘g‘ri ketma-ketligi qaysi?",
+   "options": [
+    "Guvohlarni chaqirish",
+    "Shaxsini aniqlash → huquqlarini tushuntirish → so‘roq",
+    "Faqat savollar berish",
+    "Avval so‘roq, keyin shaxsini aniqlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yashil makon” loyihasining asosiy maqsadi nima?",
+   "options": [
+    "Sud tizimini isloh qilish",
+    "Jinoyatchilikni kamaytirish",
+    "Plastik paketlarni taqiqlash",
+    "Mamlakat hududida daraxt ekish va yashil maydonlarni kengaytirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekistonda atrof-muhit muhofazasiga oid asosiy qonunlardan biri qaysi?",
+   "options": [
+    "Jinoyat kodeksi",
+    "Mehnat kodeksi",
+    "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+    "Fuqarolik kodeksi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Keniya tajribasida nima taqiqlangan?",
+   "options": [
+    "Plastik paketlardan foydalanish",
+    "Sud jarayoni",
+    "Daraxt ekish",
+    "Pora berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "UNEP qanday tashkilot?",
+   "options": [
+    "Sud tizimi",
+    "O‘zbekiston milliy agentligi",
+    "Birlashgan Millatlar Tashkilotining Atrof-muhit dasturi",
+    "Jinoyat kodeksi muallifi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning 49-moddasida nima belgilangan?",
+   "options": [
+    "Sudya mustaqil bo‘ladi",
+    "Pora olish taqiqlanadi",
+    "Himoya huquqi",
+    "Har kim qulay atrof-muhitga ega bo‘lish huquqiga ega"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat huquqi va jinoyat-protsessual huquqi o‘rtasidagi farq nima?",
+   "options": [
+    "Ikkalasi bir xil",
+    "Faqat sudyalar uchun",
+    "Ikkalasi ham faqat ekologiyaga tegishli",
+    "Jinoyat huquqi qilmish va jazoni, protsessual huquq esa ish yuritish tartibini belgilaydi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "6-vaziyatda (moddiy jihatdan ehtiyojmand shaxs) qaysi prinsip aks etgan?",
+   "options": [
+    "Oshkoralik",
+    "Himoyalanish huquqi bilan ta’minlash",
+    "Fuqarolarning tengligi",
+    "Ekologik xavfsizlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri “pora olish-berishda vositachilik qilish” jinoyatiga misol bo‘la oladi?",
+   "options": [
+    "Sudyaning mustaqil qaror qabul qilishi",
+    "Guvohni so‘roq qilish",
+    "Daraxt ekish",
+    "Safarmurod Dilnavozning pulini Xusravga yetkazib berishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ekologik muammolardan biri qaysi?",
+   "options": [
+    "Havoning ifloslanishi",
+    "Aybsizlik prezumpsiyasi",
+    "Sud jarayonining yopiqligi",
+    "Pora olish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksi 144-moddasi asosan nima haqida?",
+   "options": [
+    "Ekologik jinoyatlar",
+    "Tanqid qilgani uchun ta’qib qilish",
+    "Tintuv o‘tkazish",
+    "Yashil makon loyihasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tabiat – kelajak avlod uchun bizdagi omonatdir” degan fikr qaysi darsga tegishli?",
+   "options": [
+    "28-dars",
+    "26–27-dars",
+    "29-dars (Ekologiya huquqi)",
+    "25-dars"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chet el investitorlarida mustahkam ishonch shakllanishida muhim asos?",
+   "options": [
+    "Konstitutsiya mavjudligi",
+    "Demokratik tartibor",
+    "Huquqiy davlat",
+    "Qonun ustunligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolikka qabul qilishning umumiy tartibida shaxs qancha muddatdan beri davlat hududida uzluksiz yashayotgan bo‘lishi kerak?",
+   "options": [
+    "3 yil",
+    "5 yil",
+    "7 yil",
+    "6 oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro hujjatlarda qonun ustuvorligi elementlari ichida quyidagilardan qaysi biri mavjud emas?",
+   "options": [
+    "Mustaqil va xolis",
+    "Qonunlarning bir xilda bo‘lishi",
+    "O‘zboshimchalikning taqiqlangani",
+    "Inson huquqlari hurmat qilinishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hozirda nechta davlat O‘zbekiston mustaqilligini tan oladi?",
+   "options": [
+    "143",
+    "193",
+    "149",
+    "150"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud hokimiyatini ilk bor alohida takidlab o‘tgan olim?",
+   "options": [
+    "Avram Linkolin",
+    "Sharl de Monteskyo",
+    "Jan Boden",
+    "Jon Lokk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonunlarning asosiy maqsadi?",
+   "options": [
+    "Huquqiy ustuvorlikni taminlash",
+    "Kuchli huquqiy davlat qurish",
+    "Inson, uning huquq va erkinliklarini himoya qilish",
+    "Demokratik jamiyat barpo etish"
+   ],
+   "answer": 2
+  }
+ ]
+}

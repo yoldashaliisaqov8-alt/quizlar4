@@ -1,0 +1,106 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · 10-26-mavzular",
+ "time": 30,
+ "questions": [
+  {
+   "q": "XIII bob qanday atalgan?",
+   "options": [
+    "Ommaviy axborot vositalari",
+    "Fuqarolik jamiyati institutlari",
+    "Oila bolalar va yoshlar",
+    "Qoraqalpog‘iston Respublikasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XIII bob qaysi moddalarni o‘z ichiga oladi?",
+   "options": [
+    "69-70-71-72-73-74-75",
+    "68-69-70-71-72-73-74-75-76",
+    "69-70-71-72-73-74-75-76-77",
+    "68-69-70-71-72-73-74"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar. Davlat diniy tashkilotlarning faoliyatiga aralashmaydi... Nechanchi modda?",
+   "options": [
+    "69-modda",
+    "75-modda",
+    "73-modda",
+    "74-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Farzandlar ota-onasining nasl-nasabi va fuqarolik holatidan qat'iy nazar qonun oldida tengdirlar... Nechanchi modda?",
+   "options": [
+    "71-modda",
+    "77-modda",
+    "78-modda",
+    "76-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "XIV bob nima deb atalgan?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi",
+    "Oila bolalar va yoshlar",
+    "Fuqarolik institutlari",
+    "Ommaviy axborot vositalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ota-onalar va ularning o‘rnini bosuvchi shaxslar o'z farzandlarini voyaga yetkuniga qadar boqishi ularni tarbiyasi ta'lim olishi sog'lom to'laqonli va har tomonlama kamol topishi xususida g'amxo'rlik qilishiga majburdirlar... Nechanchi modda?",
+   "options": [
+    "70-modda",
+    "77-modda",
+    "75-modda",
+    "79-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XIV qaysi moddalarni o‘z ichiga oladi?",
+   "options": [
+    "75-76-77-78-79-80",
+    "76-77-78-79-80",
+    "76-77-78-79-80-81",
+    "76-77-78-79-80-81-82"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetgan mehnatga layoqatli farzandlar o'z ota-onalari haqida g‘amxo'rlik qilishga majburdirlar. Nechanchi modda?",
+   "options": [
+    "77-modda",
+    "80-modda",
+    "81-modda",
+    "78-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "XV-bob qanday atalgan?",
+   "options": [
+    "Ommaviy axborot vositalari",
+    "Qoraqalpog‘iston Respublikasi",
+    "Fuqarolik institutlari",
+    "Oila bolalar va yoshlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ommaviy axborot vositalari erkindir va qonunga muvofiq ish olib boradilar.. Nechanchi modda?",
+   "options": [
+    "81-modda",
+    "84-modda",
+    "82-modda",
+    "83-modda"
+   ],
+   "answer": 0
+  }
+ ]
+}

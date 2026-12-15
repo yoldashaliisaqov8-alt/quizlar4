@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 10-11-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Insonning konstitutsiyaviy huquqlari va erkinliklariga rioya etilishi bo‘yicha komissiya tuzishdan ko‘zlangan asosiy maqsad Nima? (41-modda)",
+   "options": [
+    "Ombudsmanning zimmasiga yuklatilgan vazifalarni bajarish yuzasidan uning faoliyatiga ko‘maklashish",
+    "Xalqaro shartnomalarni ratifikatsiya qilishni tezlashtirish",
+    "Siyosiy partiyalar faoliyatini nazorat qilish",
+    "Saylov jarayonlarini tashkil etishda ko‘maklashish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsman Devonining tuzilmasi va uning xodimlarining shtat birligi kim tomonidan tasdiqlanadi?",
+   "options": [
+    "Vazirlar Mahkamasi tomonidan",
+    "Oliy Majlisning Inson huquqlari bo‘yicha vakili (Ombudsman) tomonidan",
+    "O‘zbekiston Respublikasi Oliy Majlisi palatalarining qo‘shma qarori bilan",
+    "O‘zbekiston Respublikasi Prezidenti tomonidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida\"gi Qonunga ko‘ra, Ombudsman Konstitutsiyaviy sudga murojaat qilish huquqiga egami?",
+   "options": [
+    "Bunday huquqqa ega emas, faqat Oliy sudga murojaat qila oladi",
+    "Qonunga muvofiq murojaat qilish huquqiga ega",
+    "Oliy Majlis palatalari roziligi bilan murojaat qila oladi",
+    "O‘zbekiston Respublikasi Prezidenti orqali murojaat qiladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mintaqaviy vakilning majburiyatlari nechanchi moddada keltirilgan",
+   "options": [
+    "49",
+    "48",
+    "46",
+    "56"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ombudsman lavozimiga nomzodga qo‘yiladigan talablar nechanchi moddada belgilangan",
+   "options": [
+    "15",
+    "10",
+    "8",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ombudsman tomonidan kiritilgan taqdimnoma bo‘yicha ko‘rilgan choralar to‘g‘risida unga qancha muddat ichida yozma xabar qilinishi kerak?",
+   "options": [
+    "Bir oy muddat ichida",
+    "24 soat ichida",
+    "10 kundan kechiktirmay",
+    "15 kundan kechiktirmay"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) faoliyatining asosiy prinsiplari to‘g‘ri ko‘rsatilgan qatorni aniqlang?",
+   "options": [
+    "Mustaqillik, daxlsizlik, professionallik, siyosiy betaraflik, mantiqiylik",
+    "Adolatlilik, insonparvarlik, kollegiallik, intizomlilik, kamsitishga yo‘l qo‘ymaslik",
+    "Qonuniylik, iyerarxiya, maxfiylik, xolislik, ustunlik, tezkorlik",
+    "Qonuniylik, mustaqillik, adolatlilik, insonparvarlik, kamsitishga yo‘l qo‘ymaslik, xolislik ochiqlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "25-moddaga muvofiq, murojaatlarni ko‘rib chiqishda kamsitilishga yo‘l qo‘ymaslik kafolatlari kimlarga nisbatan tatbiq etiladi?",
+   "options": [
+    "Faqat davlat organlarida ishlovchi xodimlarga",
+    "Jismoniy va yuridik shaxslarga",
+    "Tjy",
+    "Faqat chet el fuqarolariga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro oila kuni",
+   "options": [
+    "15-iyun",
+    "14-may",
+    "15-iyul",
+    "15-may"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aliment jamg‘armasi tomonidan qancha muddatlik qarzdorlik to‘lanadi?",
+   "options": [
+    "4 oy",
+    "6 oy",
+    "3 oy",
+    "1 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diniy rasm-rusumlarga binoan tuzilgan nikoh... Jumlani to‘ldiring (Oila kodeksi 13-modda)",
+   "options": [
+    "Huquqiy tartibga solinmaydi",
+    "Huquqiy ahamiyatga ega emas",
+    "Qonuniy emas",
+    "Qonunan taqiqlanadi."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aliment bo‘yicha qarzdorlik nikoh tuzishga monelik qiladimi?",
+   "options": [
+    "Ha",
+    "Yo‘q",
+    "Nikoh tuziladi",
+    "Bu qarzdorlik miqdoriga bog‘liq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nechanchi yildan boshlab xalqaro oila kuni nishonlanmoqda?",
+   "options": [
+    "1995-yil",
+    "1993-yil",
+    "1994-yil",
+    "1998-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aliment to‘lovchi qancha muddatga chet elga chiqish uchun aliment to‘lovchilari bilan kelishuv tuzadi?",
+   "options": [
+    "6 oy",
+    "1 yil",
+    "10 oy",
+    "3 oy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oilalarga beriladigan nishon?",
+   "options": [
+    "Mustahkam oila",
+    "Ibratli oila",
+    "Ibratli jamiyat",
+    "Insofli oila"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Necha yoshgacha bo‘lgan shaxs bola hisoblanadi?",
+   "options": [
+    "15",
+    "16",
+    "18",
+    "14"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Farzandlar ota-onasining nasl-nasabi va fuqarolik holatidan qat’i nazar qonun oldida teng. Konstitutsiyamizning nechanchi moddasi?",
+   "options": [
+    "65-modda",
+    "76-modda",
+    "78-modda",
+    "71-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ko‘p bolali oila bo‘lish uchun nechta farzand bo‘lishi kerak?",
+   "options": [
+    "14 yoshga to‘lmagan 4 nafar",
+    "18 yoshga to‘lmagan 4 nafar",
+    "4 va undan ortiq",
+    "3 va undan ortiq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voyaga yetgan mehnatga layoqatli farzandlar o‘z ota-onalari haqida g‘amxo‘rlik qilishga majburdir. Nechanchi modda?",
+   "options": [
+    "68-modda",
+    "79-modda",
+    "81-modda",
+    "80-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekistonda Bolalar ombudsmani qachon tashkil etilgan?",
+   "options": [
+    "1998-yil",
+    "2018-yil",
+    "2021-yil",
+    "2001-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yangi O‘zbekiston Taraqqiyot strategiyasining nechanchi maqsadi yosh oilani qo‘llab-quvvatlashga bag‘ishlangan?",
+   "options": [
+    "70 maqsad",
+    "71 maqsad",
+    "41 maqsad",
+    "63 maqsad"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oila kodeksi qachon qabul qilingan?",
+   "options": [
+    "2000-yil",
+    "1998-yil",
+    "1995-yil",
+    "1994-yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bola huquqlari to‘g‘risida konvensiya qachon qabul qilingan?",
+   "options": [
+    "1992-yil",
+    "1994-yil",
+    "1998-yil",
+    "1989-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Odamlarga eng avvalo ezgu axloqqa ega bo‘lishini aytgan alloma?",
+   "options": [
+    "Geradot",
+    "Aflotun",
+    "Arastu",
+    "Pifagor"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bola bobosiga nisbatan qanday shajarada?",
+   "options": [
+    "Yon qarindosh",
+    "Ikkinchi",
+    "Yaqin qarindosh",
+    "Birinchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Er-xotinning huquq va majburiyatlari turi?",
+   "options": [
+    "A va B",
+    "Mulkiy huquq va majburiyatlar",
+    "Shaxsiy huquq va majburiyatlar",
+    "Madaniy huquqlar va iqtisodiy majburiyatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksining nechanchi moddasida ayolni erga tegishga majbur qilish jinoyat hisoblanadi?",
+   "options": [
+    "136-modda",
+    "137-modda",
+    "139-modda",
+    "149-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aliment qaysi tildan olingan?",
+   "options": [
+    "Lotincha",
+    "Yunoncha",
+    "Arabcha",
+    "Ingliz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mulk turlariga kirmaydigan javobni belgilang?",
+   "options": [
+    "jamoaviy mulk",
+    "xususiy mulk",
+    "umumiy mulk",
+    "Ommaviy mulk"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Muammolar aqlli insonlarni chora ko‘rishga, nodonlarni esa tushkunlikka tushishga undaydi. Ushbu fikr kimga tegishli?",
+   "options": [
+    "Suqrot",
+    "Yuliy Sezar",
+    "Geradot",
+    "Ibin Xaldun"
+   ],
+   "answer": 1
+  }
+ ]
+}

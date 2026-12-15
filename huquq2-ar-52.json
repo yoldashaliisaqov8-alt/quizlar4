@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 52-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kimlar harbiy sudlarning sudyasi bo‘lishi mumkin?",
+   "options": [
+    "Harbiy xizmatni o‘tayotgan",
+    "Ofitser unvoniga ega bo‘lgan",
+    "Huquqni muhofaza qiluvchi organlarda ishlagan",
+    "A va B javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudya vazifalarini boshqa bir haq to‘lanadigan ishlar bilan olib borishga haqli emasligi qaysi modda bilan belgilangan?",
+   "options": [
+    "27-moddasi",
+    "28-moddasi",
+    "136-moddasi",
+    "40-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sud tizimi prinsiplaridan qaysi birida - Konstitutsiya va qonunlarga qat’iy muvofiqlikda ishlarning ko‘rilishi va qarorlar qabul qilishi prinsipi mavjud?",
+   "options": [
+    "Obyektivlik",
+    "Qonuniylik",
+    "Majburiylik va Adolat",
+    "Har tomonlama va to‘liq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyaning vakolatlari qanday holatlarda muddatidan oldin to‘xtatilishi mumkin?",
+   "options": [
+    "Sudya qasamyodini buzganda",
+    "Yozma ariza berganda",
+    "Sudning ayblov hukmi unga nisbatan kuchga kirganda",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida jinoyati aniqlamagunga qadar shaxs aybdor hisoblanmasligi ko‘rsatilgan?",
+   "options": [
+    "28-moddasi",
+    "27-moddasi",
+    "136-moddasi",
+    "40-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud tizimi prinsiplaridan qaysi birida - ko‘rib chiqiladigan ish bo‘yicha barcha aniqlanadigan faktlarni ko‘rib chiqilishi tamoyili mavjud?",
+   "options": [
+    "Obyektivlik",
+    "Qonuniylik",
+    "Har tomonlama va to‘liq",
+    "Majburiylik va Adolat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida sudyalar mustaqildirlar, faqat qonunga bo‘ysunadilar deb ko‘rsatib o‘tilgan?",
+   "options": [
+    "127-moddasi",
+    "136-moddasi",
+    "28-moddasi",
+    "132-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyaning vakolatlari nechta holatda muddatidan avval to‘xtatilishi mumkin?",
+   "options": [
+    "9 xil",
+    "7 xil",
+    "11 xil",
+    "5 xil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston respublikasi qonunining nechanchi moddasida mahalliy vakillik va ijroiya hokimiyati boshlig’ini tayinlash va ozod etish holatlari ko‘rsatilgan?",
+   "options": [
+    "4-modda",
+    "1-modda",
+    "2-modda",
+    "3-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tumanlarga bo‘ysunuvchi shaharlarning hokimlari kim tomonidan tayinlanadi va lavozimdan ozod qilinadi?",
+   "options": [
+    "Tuman hokimi",
+    "Viloyat hokimi",
+    "Xalq deputatlari kengashi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning 125-moddasida hokimiyat organlari faoliyati qaysi tamoyillar asosida amalga oshirilishi belgilangan?",
+   "options": [
+    "Yakkaboshchilik",
+    "Demokratiya",
+    "Ochiqlik",
+    "Huquqiy davlat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Viloyatlar, shaharlar, tumanlar hududlardagi vakillik va ijroiya organlari hokimiyatlarini kim boshqaradi?",
+   "options": [
+    "Hokim",
+    "Xalq deputatlari kengashi",
+    "Viloyat hokimi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokim o‘z faoliyatini qanday asosda amalga oshiradi?",
+   "options": [
+    "Ommaviy muhokama",
+    "Yakkaboshchilik",
+    "Ochiqlik",
+    "Ijtimoiy shartnomalar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mahalliy kengash ishining asosiy tashkiliy-huquqiy shakli nima deyiladi?",
+   "options": [
+    "Komissiya",
+    "Kengash",
+    "Majlis",
+    "Sessiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tuman, shahar hokimlari kim tomonidan tayinlanadi va lavozimdan ozod qilinadi?",
+   "options": [
+    "Viloyat va Toshkent shahar hokimi",
+    "Xalq deputatlari kengashi",
+    "Prezident",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar xalq deputatlari kengashiga ijtimoiy-iqtisodiy rivojlanishga oid muhim va dolzarb masalalar bo‘yicha hisobotlar taqdim etadi?",
+   "options": [
+    "Viloyat, tuman, shahar hokimlari",
+    "Xalq deputatlari",
+    "Prezident",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Viloyatlar va Toshkent shahar hokimi kim tomonidan tayinlanadi va lavozimidan ozod etiladi?",
+   "options": [
+    "Mahalliy kengash",
+    "Oliy Majlis",
+    "Prezident",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Viloyatlar, tumanlar, shaharlar xalq deputatlari kengashi bir yilda necha marta chaqiriladi?",
+   "options": [
+    "Har oy",
+    "Bir yilda 2 martadan kam bo‘lmagan",
+    "Bir yilda 1 marta",
+    "Har ikki oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kommunal xo‘jaligini rivojlantirishga rahbarlik qilish qaysi organining muhim yo‘nalishi hisoblanadi?",
+   "options": [
+    "Mahalliy hokimiyat organlari",
+    "Tuman kengashi",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalq deputatlari kengashi faoliyati asosi nimaga yo‘naltirilgan?",
+   "options": [
+    "Mintaqadagi aholi hayotining turli tomonlariga tegishli vazifalari va muammolarni hal etishga",
+    "Ta’lim sohasida islohotlarni amalga oshirish",
+    "Ijtimoiy muammolarni hal qilish",
+    "Tashqi iqtisodiy aloqalarni rivojlantirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalq deputatlari kengashi tarkibiga qaysilar kiradi?",
+   "options": [
+    "Viloyatlar, tumanlar, shaharlardagi hokimiyat organlari",
+    "Respublika kengashlari",
+    "Oliy Majlis a’zolari",
+    "Mahalla hokimlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi qonunda hokimlar o‘z hududlaridagi kommunal xo’jaligi xizmati faoliyatini nazorat qilishi ta’kidlangan?",
+   "options": [
+    "Qonunchilik to‘g‘risida Qonun",
+    "Xalq deputatlari kengashi to‘g‘risida Qonun",
+    "“Mahalliy hokimiyat organlari to‘g‘risida”gi Qonun",
+    "O‘zbekiston Respublikasi Konstitutsiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq deputatlari kengashlari vakolatini muddati qancha?",
+   "options": [
+    "3 yil",
+    "4 yil",
+    "5 yil",
+    "6 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - xalq deputatlari kengashlari fuqarolarining manfaatlarini ko‘zlab o‘z vakolatlariga taalluqli masalalarni hal etishlari ko‘rsatilgan?",
+   "options": [
+    "115-modda",
+    "125-modda",
+    "120-modda",
+    "130-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - hokimlari o‘z vakolatlarini yakkaboshchilik asosida amalga oshirishlari ko‘rsatib o‘tilgan?",
+   "options": [
+    "121-modda",
+    "120-modda",
+    "130-modda",
+    "125-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hokimiyatlar bo‘limining rahbarini tasdiqlaydi?",
+   "options": [
+    "Xalq deputatlari kengashi",
+    "Viloyat hokimi",
+    "Kengash sessiyasi",
+    "Prezident"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida Qoraqalpog‘iston Respublikasi o‘z ma’muriy-hududiy tuzilishi masalalarini o‘zi mustaqil hal etishi ko‘rsatilgan?",
+   "options": [
+    "89-moddasi",
+    "86-moddasi",
+    "88-moddasi",
+    "90-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining federativ davlat tuzilishi alomatlari nechta?",
+   "options": [
+    "6 ta",
+    "7 ta",
+    "5 ta",
+    "8 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat o‘z hududi va chegarasiga har bir davlat qonuniy ravishda olib ketiladigan va olib kelinadigan tovarlar valyuta va shunga o‘xshash mahsulotlar ustidan nazoratni qaysi organ orqali tartibga soladi?",
+   "options": [
+    "Prokuratura (MIB)",
+    "Sud organlari",
+    "Bojxona organi",
+    "Politsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O‘zbekiston qonunlari Qoraqalpog‘iston hududida ham majburiy ekanligi ko‘rsatib o‘tilgan?",
+   "options": [
+    "88-moddasi",
+    "90-moddasi",
+    "86-moddasi",
+    "87-moddasi"
+   ],
+   "answer": 3
+  }
+ ]
+}

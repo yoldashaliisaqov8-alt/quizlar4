@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 37-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nechanchi yilda \"Bola huquqlari tõğrisida\"gi Konvensiya qabul qilingan?",
+   "options": [
+    "1989 yil 20 Dekabr",
+    "1989 yil 20- Noyabr",
+    "1988 yil 20 Oktyabr",
+    "1992 yil 9- Yanvar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT Iqlim o‘zgarishi to‘g‘risidagi Doiraviy Konvensiyasi qachon qabul qilingan?",
+   "options": [
+    "1992 yil 9 May",
+    "1995 yil 10 May",
+    "1993 yil 8. may",
+    "1994 yil 7 May"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Partiyaning maqsadi nimadan iborat?",
+   "options": [
+    "ijtimoiy-madaniy muammolarni hal qilish",
+    "iqtisodiy muammolarni hal qilish",
+    "ijtimoiy-siyosiy muammolarni hal qilish",
+    "ijtimoiy-iqtisodiy muammolarni hal qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Siyosiy partiyalar turli tabaqa va guruhlarning siyosiy irodasini ifodalaydilar va о‘zlarining demokratik yo‘l bilan saylab qo‘yilgan vakillari orqali davlat hokimiyatini tuzishda ishtirok etadilar» deb qaysi qonunda belgilab qo‘yilgan?",
+   "options": [
+    "O‘zbekiston Respublikasi Konstitutsiyasi. 74-modda",
+    "Fuqarolik va siyosiy huquqlar to'g'risidagi Pakt",
+    "O‘zbekiston Respublikasining «Siyosiy partiyalar to‘g‘risidagi Qonun",
+    "Inson huquqlari umumjahon dekloratsiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tadbirkorlar uyushmasi nima uchun tuziladi?",
+   "options": [
+    "tadbirkorlar manfaatlarini himoya qilish",
+    "kredit olish, soliqqa tortish",
+    "tashqi bozorga chiqish muammolarini hal qilish uchun",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ko‘ppartiyaviylik tizimfaing afzalligi nimada?",
+   "options": [
+    "fuqarolarga turli partiyalasdan nomzodlami tanlab olish",
+    "jamiyatni rivojlantirish borasidagi u yoki bu dasturga afzallik berishga imkon yaratish",
+    "fikrlar xilma-xilligi",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tadbirkorlar va ishbilarmonlar harakati – O`zbekiston liberal-demokratik partiyasiniug maqsadini aniqlang.",
+   "options": [
+    "ijtimoiy adolat, mamlakat taraqqiyoti va ma’naviy yangilanishini ta`minlash",
+    "o‘rta sinf, kichik biznes namoyandalari ya'ni tadbirko'rlarni himoya qilish",
+    "huquqiy demokratik davlat barpo etish, ijtimoiy adolat о‘rnatish.",
+    "davlatning umuminsoniy qadriyalar asosida milliy tiklanishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir fuqaroda o‘zining fikricha uning manfaatlarini ifodalaydigan, mamlakat taraqqiyotiga imkon yaratib beradigan demokratik huquqiy davlatda nimalar bo‘lishi kerak?",
+   "options": [
+    "kamida 2 ta siyosiy partiya",
+    "yakka partiyaviylik",
+    "jamiyat davlatning manfaatiga xizmat qilishi kerak",
+    "to‘g‘ri javob yo‘q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi partiyaning maqsadi atrof-muhitni muhofaza qilishda jamoatchilik faolligini har tomonlama oshirishdan iborat?",
+   "options": [
+    "O‘zbekiston «Milliy tiklanish» demokratik partiyasi",
+    "O‘zbekiston Ekologik partiyasi",
+    "O‘zbekiston Xalq demokratik partiyasi (XDP)",
+    "«Adolat» sotsial-demokratik partiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi siyosiy partiyalardan qaysi biri 2019-yilda tashkil etilgan?",
+   "options": [
+    "«Adolat» sotsial-demokratik partiyasi",
+    "O‘zbekiston Xalq demokratik partiyasi (XDP)",
+    "О‘zbekiston Ekologik partiyasi",
+    "O‘zbekiston «Milliy tiklanish» demokratik partiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Siyosiy partiyalar tuzish va ularning ishida ishtirok etish fuqarolarning qanday huquqlaridan biri sanaladi?",
+   "options": [
+    "madaniy huquq",
+    "iqtisodiy huquq",
+    "ijtimoiy huquq",
+    "siyosiy huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlar o‘z muammolarini hal qilish maqsadida uyushadilar? 1) pensionerlar; 2) imkoniyati cheklanganlar; 3)yoshlar; 4) о'qituvchilar; 5) shifokorlar",
+   "options": [
+    "1,2,4,5",
+    "1,2,3,4",
+    "2,3,4,5",
+    "1,2,3,4,5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Adolat» sotsial-demokratik partiyasi qachon tashkil etilgan?",
+   "options": [
+    "1995-yil",
+    "1991-yil",
+    "2003-yil",
+    "2019-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hozirgi vaqtda Oliy Majlis Qonunehilik palatasida nechta siyosiy partiya vakillari ishtirok etmoqda?",
+   "options": [
+    "to‘rtta va ekologik harakat",
+    "uchta",
+    "oltita",
+    "beshta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi partiyaning maqsadi Huquqiy demokratik davlat barpo etish, ijtimoiy adolat o‘rnatishdan iborat?",
+   "options": [
+    "«Adolat» sotsial-demokratik partiyasi",
+    "O‘zbckiston Xalq demokratik partiyasi (XDP)",
+    "O'zbekiston Ekologik partiyasi",
+    "O`zbekiston «Milliy tiklanish» demokratik paitiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi siyosiy partiyalar bir yilda tashkil etilgan?",
+   "options": [
+    "О'zbekiston Xalq demokratik partiyasi va Erk demokratik partiyasi",
+    "1) О`zbekiston «Milliy tiklanish» demokratik partiyasi; «Adolat» sotsial-demokratik partiyasi;",
+    "О`zbekiston «Milliy tiklanish» demokratik partiyasi; Tadbirkorlar va ishbilarmonlar harakati",
+    "O`zbekiston liberal-demokratik partiyasi; О`zbekiston Ekologik partiyas"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tadbirkorlar va ishbilarmonlar harakati - O‘zbekiston liberal-deraokratik (O‘zLiDeP) partiyasi qachon tashkil etilgan?",
+   "options": [
+    "1991-yil",
+    "2003-yil",
+    "1995-yil",
+    "2019-yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Xalq demokratik partiyasi (XDP) qachon tashkil etilgan?",
+   "options": [
+    "1995-yil",
+    "2019-yil",
+    "1991-yil",
+    "2003-yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Siyosiy partiyalar qanday vazifalarni bajaradilar?",
+   "options": [
+    "A) davlat hokimiyatini shakllantiradi",
+    "B) o‘z vakillari orqali davlatni boshqaradi",
+    "C) birlashmalarni tashkil qiladi",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi partiyaning maqsadi - Ijtimoiy adolat, mamlakat taraqqiyoti va ma’naviy yangilanishini ta’minlashdan iborat?",
+   "options": [
+    "O‘zbekiston Ekologik partiyasi",
+    "O‘zbekiston «Milliy tiklanish» demokratik partiyasi",
+    "«Adolat» sotsial-demokratik partiyasi",
+    "O‘zbekiston Xalq demokratik partiyasi (XDP)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«O‘z huquq va erkinliklarini amalga oshirishda fuqarolar boshqa kishilarning huquqlari, erkinliklari, sha’ni va qadr-qimmatini hurmat qilishlari lozimligi alohida ta’kidlanadi»deb konstitutsiyaning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "52-modda",
+    "49-modda",
+    "50-modda",
+    "60-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Sog‘lom avlod uchun» ordeni qachon ta’sis etilgan?",
+   "options": [
+    "1993-yil 7-mayda",
+    "2000-yil 30-avgust",
+    "1994-yil 5-may",
+    "1996-yil 26-aprel"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Barcha g‘alabalar o`z ustingdan g‘alaba qozonishdan boshlanadi. Bu eng oliy hokimiyat. O‘z ehtroslaring quliga aylanish - eng qo‘rqinchli qullikdir» yuqoridagi so‘zlar kimga tegishli?",
+   "options": [
+    "Seneka",
+    "Amir Temur",
+    "Alisher Navoiy",
+    "Aristotel"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasining «Bola huquqlari kafolatlari to‘g‘risida»gi Qonun qachon qabul qilingan?",
+   "options": [
+    "2008-yil 7-yanvar",
+    "1998-yil 15-avgust",
+    "2005-yil 1-aprel",
+    "2002-yil 6-dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Sog‘lom avlod uchun» ordeni bilan kimlar taqdirlanadilar?",
+   "options": [
+    "onalik va bolalikni muhofaza qilishda xizmat ko‘rsatgan shaxslar",
+    "Sog`lom avlod kamol topishida xizmat ko'rsatgan xizmat ko‘rsatgan shaxslar",
+    "moddiy shart-sharoitlar va ma’naviy muhitni ta’minlashda xizmat ko‘rsatgan shaxslar",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Platon menga do'st, lekin haqiqat qimmatlidir» yuqoridagi so‘zlar kimga tegishli?",
+   "options": [
+    "Seneka",
+    "Alisher Navoiy",
+    "Aristotel",
+    "Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "«Ota-onalar о ‘z farzandlarini voyaga yetgunlariga qadar boqish va tarbiyalashga majburdirlar» deb konstitutsiyamizning qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "73-modda",
+    "75-modda",
+    "72-modda",
+    "77-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Fuqarolar o‘z huquq va erkinliklarini amalga oshirishda boshqa shaxslarning, davlat va jamiyatning qonuniy manfaatlari huquqlari va erkinliklariga putur yetkazmasliklari shart» deb konstitutsiyaning qaysi moddasida belgilab qo`yilgan?",
+   "options": [
+    "19-modda",
+    "22-modda",
+    "21-modda",
+    "23-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamoat biriashmalarini tashkilqiilsh va faoliyat yuritish prinsiplariga nimailar kiradi? 1) qommiylik; 2) teng huquqlilik; 3)oshkoralik; 4) о‘zini о‘zi boshqarish; 5) ko‘ngillilik",
+   "options": [
+    "1,2,3",
+    "1,2,4",
+    "1,2,3,4,5",
+    "1,2,3,4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senzura qaysi tildan olingan va qanday ma’noni bildiradi?",
+   "options": [
+    "yunoncha, «xalq hokimiyati»",
+    "lotincha, «davlat nazorati»",
+    "lotincha, «xalq nazorats»",
+    "lotincha, «taqiqlayman»"
+   ],
+   "answer": 1
+  }
+ ]
+}

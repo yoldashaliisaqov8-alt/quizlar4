@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 4-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qaysi qatorda notijorat tashkiloti to‘g‘ri berilgan?",
+   "options": [
+    "Xayriya jamg‘armalari",
+    "Ulgurji savdo do‘konlari",
+    "Sotuv bo‘limlari",
+    "Quruvchi tashkilotlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma'lum bir axloqiy sifatlarga ega bo‘lmasdan,munosib inson bo‘lmay turib,ijtimoiy hayotda harakat qilib bo‘lmaydi. Ushbu so‘zlar kimga tegishli?",
+   "options": [
+    "Aristotel",
+    "Konfutsiy",
+    "Alisher Navoiy",
+    "Shavkat Mirziyoyev"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Umum ijtimoiy tushuncha bo‘lib,muayyan jamiyatda insoniy fazilatlarga ega ekanliginini ifoda etadi \" ushbu tarif qaysi so‘zga mos?",
+   "options": [
+    "Inson",
+    "Shaxs",
+    "Odam",
+    "Individ"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoaning barcha a’zolari mehnat bilan shug‘ullanishi zarur\" deb kim aytgan?",
+   "options": [
+    "Alisher Navoiy",
+    "Konfutsiy",
+    "Amir Temur",
+    "Abu Ali ibn Sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning davlat ishlarini boshqarishda ishtirok etishi boshqaruvning qaysi turiga mansub?",
+   "options": [
+    "Respublika",
+    "Nodemokratiya",
+    "Demokratiya",
+    "Monarxiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning mavjudligi, uning zarurligi nimada o‘z aksini topadi?",
+   "options": [
+    "Funksiyalarida",
+    "Siyosiy rejimda",
+    "Hokimiyatni amalga oshirish usulida",
+    "Boshqaruv tartibida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fransiya boshqaruvi boshqaruvning qaysi turiga mansub?",
+   "options": [
+    "Prezidentlik respublikasi",
+    "Cheklangan monarxiya",
+    "Parlamentar respublika",
+    "Aralash boshqaruv"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar umume'tirof etilgan huquq va erkinliklardan to‘la foydalanadilar, davlat esa ularni har tomonlama kafolatlaydi. Gap nima haqida?",
+   "options": [
+    "Respublika boshqaruvi",
+    "Unitar davlat",
+    "Davlat funksiyasi",
+    "Demokratiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Butun bir mamlakat miqyosida umumiy tizmga ega bo‘lgan qonunchilik, ijro va sud idoralari bo‘ladi. Gap nima haqida?",
+   "options": [
+    "Unitar davlat",
+    "Murakkab davlat",
+    "Siyosiy rejim",
+    "Davlat boshqaruvi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shvetsariya davlat tuzilish shaklining qaysi turiga mansub?",
+   "options": [
+    "Unitar",
+    "Mustamlaka",
+    "Federativ",
+    "Konfederativ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mudofa faoliyati davlatning qaysi funksiyasi hisoblanadi?",
+   "options": [
+    "Ichki",
+    "Tashqi",
+    "Aralash",
+    "Vaqtinchalik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat ishlarining to‘qqiz ulushini kengash bilan, tadbir va mashvarat, qolgan bir ulushini esa qilich bilan bajo keltirgan kim?",
+   "options": [
+    "Nasafiy",
+    "Amir Temur",
+    "Mirzo Ulug‘bek",
+    "Jaloliddin Manguberdi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi boshqaruv shaklida davlat boshqaruvi va diniy hokimiyat monarx qo‘lida to‘plangan bo‘ladi?",
+   "options": [
+    "Konstitutsiyon monarxiya",
+    "No'ananaviy monarxiya",
+    "Mutloq monarxiya",
+    "Texokratik monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qatiy tartibli mamuriy-hududiy tuzilishga egalik. Gap nima haqida?",
+   "options": [
+    "Fashistik tartibot",
+    "Totalitar tartibot",
+    "Unitar davlat",
+    "Federativ davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat shakllari nechta turga bo‘linadi?",
+   "options": [
+    "3",
+    "2",
+    "Turga bo‘linmaydi",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylovchilarning saylovda muqobil deputatlarni saylash imkoniyati bo‘lmaydi. Gap nima haqida?",
+   "options": [
+    "Monarxiya boshqaruvi",
+    "Fashistik tartibor",
+    "Totalitar tartiblr",
+    "Federativ davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tinchlikni taminlash davlatning qaysi funksiyasi hisoblanadi?",
+   "options": [
+    "Ichki",
+    "Bunday funksiya mavjud emas",
+    "Vaqtinchalik",
+    "Tashqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hokimiyat avloddan-avlodga meros qilib beriladigan boshqaruv shakli?",
+   "options": [
+    "Demokratiya",
+    "Aftokratiya",
+    "Monarxiya",
+    "Respublika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Monarx maxsus saylov bilan hokimiyatga keladigan boshqaruv shakli?",
+   "options": [
+    "Mutloq monarxiya",
+    "Cheklangan monarxiya",
+    "Texokratik monarxiya",
+    "Noan'anaviy monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatning ijtimoiy jihatlari ro‘yobga chiqadi. Gap nima haqida?",
+   "options": [
+    "Davlat funksiyasi",
+    "Siyosiy tartibot",
+    "Davlat boshqaruvi",
+    "Hokimiyatning bo‘linishi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Murakkab, ittifoqdosh davlat?",
+   "options": [
+    "Unitar davlat",
+    "Konfederativ davlat",
+    "Federativ davlat",
+    "Aralash boshqaruvli davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Biror mamlakat ishlarining orqaga ketishiga sabab–tuzuklari-yu tartibotlarining susayishidandir. Fikr kimga tegishli",
+   "options": [
+    "Amir Temur",
+    "Yusuf Xos Hojib",
+    "Farobiy",
+    "Mahmud az-Zamahshariy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatning jamiyat hayoti ustidan rahbarligini amalga oshirishga qaratilgan faoliyatning asosiy yo‘nalishlarida namoyon bo‘ladi. Nima?",
+   "options": [
+    "Hokimiyatning tuzilish tartibi",
+    "Ichki funksiyalar",
+    "Tashqi funksiyalar",
+    "Boshqaruv tartibi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Malaziya qiroli necha yilga saylanadi?",
+   "options": [
+    "Saylanmaydi",
+    "10 yilga",
+    "Mutloq monarx",
+    "5 yilga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuqori turuvchi davlat hokimiyati organlari o‘z vakolatlari doirasida qabul qilgan qarorlar quyi organlarning ijrosi uchun majburiydir. Ushbu norma \"Mahalliy davlat hokimyati organlari to‘g‘risidagi qonuning nechanchi moddasida aks etgan",
+   "options": [
+    "27",
+    "26",
+    "25",
+    "28"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudyalar korpusini shakllantirish sudyalarning qanday prinsipiga qat’iy muvofiq holda O‘zbekiston Respublikasi Sudyalar oliy kengashi tomonidan amalga oshiriladi.",
+   "options": [
+    "Mustaqillik",
+    "Qonuniylik",
+    "O'zini o'zi boshqarish",
+    "Kollegiallik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vijdon erkinligi va diniy tashkilotlar to'g'risidagi\" Qonuning 28-moddasi nima haqida?",
+   "options": [
+    "Reyestrga diniy tashkilot tugatilganligi to‘g‘risidagi yozuv kiritish",
+    "Diniy tashkilotni tugatish tartibi",
+    "O’z faoliyatini tugatgan diniy tashkilotning mol-mulkini tasarruf etish",
+    "Nizolarini hal etish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Missionerlik faoliyatining bir konfessiyaga e'tiqod qiluvchilarni boshqa konfessiyalarga o'tkazishga qaratilgan shakli nima deyiladi?",
+   "options": [
+    "Terrorizm",
+    "T.j.y",
+    "Prozelitizm",
+    "Missionerlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Diniy huquq va majburiyatlar nechinchi moddada belgilangan?",
+   "options": [
+    "13",
+    "12",
+    "110",
+    "11"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muayyan konfessiyaga mansub bo'lgan, diniy tashkilotlarning professional xizmatchilarini va ular uchun zarur bo’lgan diniy xodimlarni tayyorlash uchun diniy tashkilotlarning O’z.Res/si bo'yicha markaziy boshqaruv organi tomonidan tashkil etilgan muassasa.",
+   "options": [
+    "Diniy tashkilot",
+    "Mahalliy diniy tashkilot",
+    "Diniy ta’lim muassasasi",
+    "T.j.y"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Atamalar · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Lotincha yordam",
+   "options": [
+    "Sanksiya",
+    "Subsidiya",
+    "Kredit"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Luqma qisqa mulohaza e’tiroz javob",
+   "options": [
+    "Poshlina",
+    "Replika",
+    "Penya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Majburyatni o‘z vaqtida bajarmagani uchun beriladigan sanksiya to‘lanadigan summa",
+   "options": [
+    "Penya",
+    "Paritet",
+    "Obligatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lotincha tenglik turli mamlakatlar pul birligi yoki ig‘irlik o‘lchovlaridagi mutanisiblik",
+   "options": [
+    "Penya",
+    "Paritet",
+    "Patent"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’lum mudsat mobaynida qandaydir faoliyat bilan shug‘ullanish uchun beriladigan mutlaq hujjat",
+   "options": [
+    "Poshlina",
+    "Obligatsiya",
+    "Patent"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lotincha majlis kengash vakolatli organlarning tashkiliy huquqiy shakli",
+   "options": [
+    "Sessiya",
+    "Yig‘ilish",
+    "Majlis"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat va boshqa organlar tomonidan bajarilgan muammolar uchun undiriladigan pul yig‘imi",
+   "options": [
+    "Pora",
+    "Poshlina",
+    "Penya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Modfiy manfaatdorlik, ochko‘zlik, dunyo orttirish yo‘lida qilingan jinoiy harakat",
+   "options": [
+    "Bosqinchilik",
+    "Ta’magirlik",
+    "Firibgarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror ishni birgalikda amalga oshirish maqsadida birlashfan kishilar hamkorligi o‘rtoqlik uyushmasi",
+   "options": [
+    "Uyushma",
+    "Shirkat",
+    "Konfederatsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Korxonalarda asosiy ish bilan birgalikda boshqa pulli lavizimda ishlash",
+   "options": [
+    "Ko‘p ishlik",
+    "O‘rindoshlik",
+    "Bunday atama yo‘q"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud muhokamadi davrida hukm bilan birgalikda chiqariladigan qaror",
+   "options": [
+    "Tergov",
+    "Xususiy ajrim",
+    "Hukm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat organlari mansabdor shaxslar tomonida o‘z vakolatlari doirasida chiqarilgan farmoyish",
+   "options": [
+    "Yuridik akt",
+    "Yuriskonsul",
+    "Yuridik fakt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Korxona va muassalarda yuridil masalalar yuzasidan konsultant sifatida ishlaydigan mutaxasis yurist",
+   "options": [
+    "Obligatsiya",
+    "Advokat",
+    "Yuriskonsul"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ikki yoki bir necha shaxs o‘rtasidagi o‘xaro majburyatlarni belgilash ularni o‘zgartirish yoki bekor qilish to‘g‘risidagi bitim",
+   "options": [
+    "Yuridik faktlar",
+    "Shartnoma",
+    "Vasiyatnoma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mol mulkni merosxo‘rlariga o‘tkazish haqidagi vasiyat matni yozilgan hujjat",
+   "options": [
+    "Meros",
+    "Vafot etganlik to‘g‘risidagi guvohnoma",
+    "Vasiyatnoma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolarning konsititutsion shaxsiy huquq va erkinliklaridan biri",
+   "options": [
+    "Vijdon erkinligi",
+    "So‘z erkinligi",
+    "Shaxs daxlsizligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat xavfsizligiga qarshi, konstitutsion tuzum asoslariga qarshi qaratilgan jinoyat",
+   "options": [
+    "Yuridik akt",
+    "Agressiya",
+    "Terroristik akt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlari va asosiy erkinliklarini himoya qilish togrisidagi konvensiya qachon qabul qilingan?",
+   "options": [
+    "1950",
+    "1952",
+    "1955",
+    "1951"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiyasi qaysi xalqaro tashkilot tomonidan qabul qilingan?",
+   "options": [
+    "MDH",
+    "BMT",
+    "SHHT",
+    "BST"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir davlatning asosiy qonuni bu?",
+   "options": [
+    "Qaror",
+    "Konstitutsiya",
+    "Qonun",
+    "Protest"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu maqolni davom ettiring Xo'rlik...?",
+   "options": [
+    "O'z qo‘limda",
+    "Oxiri vayronalik",
+    "O'limdan yomon",
+    "Qo'lga Tushar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Demokratiya so'zi qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Ingiliz",
+    "Lotin",
+    "Yunon"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston xalqi nomidan kimlar ish olib borishlari mumkin?",
+   "options": [
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "PREZIDENT",
+    "A va C"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning murojaatlari mazmuniga ko‘ra quyidagi qaysi shaklda bo‘lmaydi?",
+   "options": [
+    "Ariza",
+    "Taklif",
+    "Shikoyat",
+    "Qaror"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq davlat hokimiyatining birdan bir manbaidir ushbu jumla o‘zbekiston respublikasi konstitusiyasining nechanchi moddasini o‘z aksini topgan?",
+   "options": [
+    "9",
+    "8",
+    "3",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Islohotlar islohot uchun emas avvalo inson uchun uning manfaatlari uchun\" ushbu jumlalarning muallif aniqlang?",
+   "options": [
+    "Abdulla Aripov",
+    "Islom Karimov",
+    "Shavkat Mirziyoyev",
+    "Tanzila Narbayeva"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamuriy huquq tamoyili nechta?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat hokimiyatining oliy idorasi bu?",
+   "options": [
+    "Adliya vazirligi",
+    "Sud hokimiyati",
+    "Vazirlar mahkamasi",
+    "Oliy majlis"
+   ],
+   "answer": 3
+  }
+ ]
+}

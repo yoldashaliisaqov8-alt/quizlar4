@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 20-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zining fuqarolik huquqini himoya qilish haqida sud orqali qilingan arznoma?",
+   "options": [
+    "Qasamyod",
+    "Deklaratsiya",
+    "Da’vo",
+    "Subsidiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Biror ishni birgalikda amalga oshirish maqsadida birlashgan kishilar hamkorligi, o’rtoqlik uyushmasi?",
+   "options": [
+    "Yuristkonsult",
+    "O’rindoshlik",
+    "Umumiy saylov huquqi",
+    "Shirkat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonun bilan taqiqlangan jazoga loyiq ijtimoiy xavfli qilmish (harakat yoki harakatsizlik)",
+   "options": [
+    "Sessiya",
+    "Subsidiya",
+    "Sanksiya",
+    "Jinoyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xodim mehnat vazifalarini bajarishdan holi bo‘lgan va bundan u o‘z ixtiyoriga ko‘ra foydalanish mumkin bo‘lgan vaqt?",
+   "options": [
+    "Dam olish vaqti",
+    "Emansipatsiya",
+    "Da’vo arizasi",
+    "Aliment"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tergovda, surishtiruv va sud majlisida shaxsdan ko‘rsatma hamda tushuntirish olish vositasi?",
+   "options": [
+    "O’rindoshlik",
+    "So’roq",
+    "Jazo",
+    "Xususiy ajrim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biror voqea-hodisa yoki mavjud holatini tasdiqlash, unda guvohlik berish maqsadida bir necha kishilar tomonidan tuzilgan hujjat?",
+   "options": [
+    "Replika",
+    "Farmoish",
+    "Da’vo",
+    "Dalolatnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ishtirokchilarining huquq va burchlarini belgilaydigan, qonun normalari bilan tartibga solinadigan ijtimoiy munosabat?",
+   "options": [
+    "Qidiruv",
+    "Huquq",
+    "So’roq",
+    "Huquqiy munosabat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud muhokamasi davrida hukm bilan bir vaqtda chiqariladigan qaror?",
+   "options": [
+    "Xususiy ajrim",
+    "Shirkat",
+    "Yuridik Javobgarlik",
+    "Vasiyatnoma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tomonidan belgilangan muhofaza etiladigan qonun-qoidalar tizimi?",
+   "options": [
+    "Kodeks",
+    "Penya",
+    "Huquq",
+    "Litsenziya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatni boshqarish hujjatlari turlaridan biri?",
+   "options": [
+    "Paritet",
+    "Hukm",
+    "Penya",
+    "Farmoish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozodlik, huquq, ruxsat berish. Masalan ixtiro uchun beriladigan texnik hujjat, savdo-sotiq bilan shug‘ullanish uchun beriladigan ruxsatnoma?",
+   "options": [
+    "Litsenziya",
+    "Paritet",
+    "Patent",
+    "Sessiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat xavfsizligiga qarshi, konstitutsion tuzum asoslariga qarshi qaratilgan jinoyat?",
+   "options": [
+    "Yuristkonsult",
+    "Shaxs daxlsizligi",
+    "Teroristik akt",
+    "Yuridik akt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamoat tartib-qoidalariga qasddan hurmadsizlik bildirib urush dopposladi va badanga shikast yetkazish nima deyiladi?",
+   "options": [
+    "Bosqinchilik",
+    "Jabrlanuvchi",
+    "Bezorilik",
+    "Eksternat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Majlis, kengash, vakolatli organlarning tashkiliy-huquqiy faoliyat shakli?",
+   "options": [
+    "Qonun",
+    "Kodeks",
+    "Vasiyatnoma",
+    "Sessiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moddiy manfaatdorlik, ochkozlik, dunyo orttirish yo‘lida qilingan jinoiy harakat?",
+   "options": [
+    "Shirkat",
+    "Vasiyatnoma",
+    "Vijdon erkinligi",
+    "Ta’magirlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoiy javobgarlikka daxldor shaxs qanday nomlanadi?",
+   "options": [
+    "Ayblanuvchi",
+    "Kontrabutsa",
+    "Yuristkonsult",
+    "Emansipatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qatorlardan “lotincha” so’zlardan olingan javobni aniqlang",
+   "options": [
+    "Vasiyatnoma, Avtonomiya",
+    "Replika, Yuristkonsult, Sessiya",
+    "Kontrabanda, Hadya, Jarima",
+    "Farz, Qasamyod, Obligatsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "(arabcha) burch majburiyat, hamma musulmonlar bajarishi shart bo‘lgan talablar va normalarni anglatuvchi diniy huquqiy kategoriya?",
+   "options": [
+    "Konstitutsiya",
+    "Farz",
+    "Replika",
+    "Qonun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’lum muddat mobaynida qandaydir faoliyat bilan shug‘ullanish uchun berilgan mutloq hujjat?",
+   "options": [
+    "Sanksiya",
+    "So’roq",
+    "Subsidiya",
+    "Patent"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ikki yoki bir necha shaxs o‘rtasidagi o‘zaro majburiyatlarini belgilash, ularni o‘zgartirish yoki bekor qilish to‘g‘risidagi bitim?",
+   "options": [
+    "Shirkat",
+    "Shartnoma",
+    "Patent",
+    "Dekloratsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudlanganlarning bir qismini qonun asosida to’la yoki qisman ozodlikka chiqarish?",
+   "options": [
+    "Amnitsiya",
+    "Konsultant",
+    "Avf",
+    "Sanksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Taraflari ortasidagi kelishmovchiliklarni sudsiz bartaraf etuvchi, kelishtiruvchi xolis vositachii?",
+   "options": [
+    "Kontrabanda",
+    "Hakam",
+    "Jabrlanuvchi",
+    "Patent"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muayyan masalalarni ekspertlar tomonidan tekshirib o‘rganilishi....",
+   "options": [
+    "O’rindoshlik",
+    "Farmon",
+    "Ekspertiza",
+    "Advokat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqning bir tarmog‘iga oid qonun-qoidalar to‘plami?",
+   "options": [
+    "Konstitutsiya",
+    "Vasiyatnoma",
+    "Kodeks",
+    "Advakat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aybdordan davlat daromadiga qonunda belgilangan miqdorda pul undirish?",
+   "options": [
+    "Sessiya",
+    "Jazo",
+    "Jarima",
+    "Qasd"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat hokimiyati oliy organi tomonidan belgilangan tartibda qabul qilinadigan narmativ akt?",
+   "options": [
+    "Qonun",
+    "Konvensiya",
+    "Sanksiya",
+    "Replika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aldash va boshqa yo‘llar bilan o‘zgalar mulkini g‘arazgo‘ylik maqsadida egallash?",
+   "options": [
+    "Kodeks",
+    "Patent",
+    "Firbgarlik",
+    "Guvoh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat va boshqa organlar tomonidan bajarilgan muammolar uchun undiriladigan pul yig‘imi?",
+   "options": [
+    "Qonun",
+    "Sessiya",
+    "Meros",
+    "Polshina"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarial harakatlarni amalga oshiruvchi mansabdor shaxs, davlat vakili?",
+   "options": [
+    "Notarius",
+    "Qasd",
+    "Qonun",
+    "Obligatsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qatorlardan “lotincha” so’zlardan olinmagan javobni aniqlang",
+   "options": [
+    "Konstitutsiya, Konvensiya, Kodeks",
+    "Jarima, Hadya, Patent",
+    "Eksternat, Deklaratsiya, Advokat",
+    "Litsenziya, Subsidiya, Paritet"
+   ],
+   "answer": 1
+  }
+ ]
+}

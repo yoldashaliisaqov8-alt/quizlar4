@@ -1,0 +1,266 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 21-22-mavzular · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Federatsiya subyektlari qaysilar",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "O‘lka . Respublika",
+    "Shtat",
+    "Amirliklar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hozir jahonda qanchadan ortiq federativ davlat mavjud",
+   "options": [
+    "30",
+    "20",
+    "40",
+    "25"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar monarx o‘z davlatini boshqarishda uning boshqaruvi boshqa biron bir idora bilan cheklanmasa bunday monarxiya",
+   "options": [
+    "Teokrtatik monarxiya",
+    "Cheklangan monarxiya",
+    "Hamma javob xato",
+    "Mutloq monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biron mamlakat ishlarining orqaga ketishiga sabab tuzuklari-yu tartibotlarning susayishidandir ushbu fikr mualifi",
+   "options": [
+    "Alisher Navoiy",
+    "Shan Yan",
+    "Mahmud az-Zamaxshariy",
+    "Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Measurable so‘zining ma’nosi",
+   "options": [
+    "Tegishli",
+    "Vaqt",
+    "Aniq",
+    "O‘lchovli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Uning ma’muriy hududiy tashkil etishdan iborat",
+   "options": [
+    "Tuzilish shakli",
+    "Respublika",
+    "Demokratiya",
+    "Davlat shakillari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Monarxiya turlari qaysilar",
+   "options": [
+    "Mutlaq monarxiya va cheklangan monarxiya",
+    "Teokrtatik monarxiya",
+    "Hamma javob to‘g‘ri",
+    "Noan’anaviy monarxiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika qaysi turlarga bo‘linadi",
+   "options": [
+    "Prezidentlik respublikasi",
+    "Parlamentar respublika",
+    "Aralash respublika",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Unitar davlat belgilari qaysi",
+   "options": [
+    "Hamma javob xato",
+    "Oliy qonun chiqaruvchi idora odatda ikki palatali bo‘lishi",
+    "Federatsiya hududi uning subyektlari hududi yig‘indisidan iborat bo‘ladi",
+    "Qat’iy tartibdagi ma’muriy hududiy tuzilishiga egaligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat hokimiyatini amalga oshirish usullari va uslublar tizimi .......",
+   "options": [
+    "Demokratik tartibot",
+    "Siyosiy tartibot",
+    "Davlat mexanizmi",
+    "Fashistik tartibot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ".... Davlatning boshqaruv hududiy tuzilishi va siyosiy tartiboti jihatdan qanday shakllarga bo‘linishi tushiniladi",
+   "options": [
+    "Huquqiy shakil",
+    "Monarxiya",
+    "Davlat shakillari",
+    "Tartibot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mutloq monarxiyaga qaysi davlatlar kiradi",
+   "options": [
+    "Malayziya qiroligi",
+    "Daniya. Norvegiya",
+    "Vatikan",
+    "Qatar . O‘mon sultonligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi monarxiya turida monarx maxsus saylov bilan hokimiyatga keladi",
+   "options": [
+    "Teokrtatik monarxiya",
+    "Cheklangan monarxiya",
+    "Mutloq monarxiya",
+    "Noan’anaviy monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat shakli nechiga bo‘linadi",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Totalitar davlatga qaysi davlat misol bo‘ladi",
+   "options": [
+    "Sovet Ittifoqi",
+    "Hamma javob to‘g‘ri",
+    "Italiya",
+    "Germaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi monarxiya turi davlat boshqaruvi va diniy hokimiyat monarx qo‘lida to‘planishini anglatadi",
+   "options": [
+    "Mutloq monarxiya",
+    "Cheklangan monarxiya",
+    "Noan’anaviy monarxiya",
+    "Teokrtatik monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezidentlik respublikasiga qaysi davlatlar kiradi",
+   "options": [
+    "Germaniya . Italiya",
+    "Fransiya . Janubiy Koreya",
+    "Aqsh . Rossiya",
+    "Gretsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Parlamentar respublikaga qaysi davlatlar kiradi",
+   "options": [
+    "Rosiya",
+    "Fransiya . Janubiy Koreya",
+    "Aqsh",
+    "Germaniya. Italiya. Gretsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yaxshilar mas’uliyat bilan osh qilishlari uchun qonunlariga muhtoj bo‘lmaydilar , Yomonlar qonunlarga chap berish uchun yo‘l topadilar ushbu fikr mualifi",
+   "options": [
+    "Aflotun",
+    "Rumiy",
+    "Amir Temur",
+    "Alisher Navoiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "qonunchilik hujjatlari bo‘lib , ular O‘zbekiston respublikasining qonunchiligini tashkil etadi",
+   "options": [
+    "Farmonlar",
+    "Konstutsiya",
+    "Normativ huquqiy hujjat",
+    "Qonunchilik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Normativ huquqiy hujjat nechiga bo‘linadi",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro shartnoma turlari qaysilar",
+   "options": [
+    "A. Ikki tomonlama shartnomalar",
+    "B. Ko‘p tomonlama shartnomalar",
+    "C. To‘g‘ri variant yuq",
+    "D. A va B javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq vazifalari nechiga bo‘linadi",
+   "options": [
+    "4",
+    "7",
+    "2",
+    "3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Manba qaysi so‘zdan olingan",
+   "options": [
+    "Arab",
+    "Inglizcha",
+    "Lotin",
+    "Fransuz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuridik pretsedentga qaysi davlatlar misol bo‘ladi",
+   "options": [
+    "Kanada va Avstraliya",
+    "AQSh",
+    "Buyuk Britaniya",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat tomonidan belgilangan muhofaza qilinadigan o‘zida erkinlik tenglik va adolat tamoyillarini ifodalaydigan ijtimoiy munosabatlarni tartibga solishga qaratilgan umummajburiy qoidalar yig‘indisi",
+   "options": [
+    "Axloq",
+    "Huquq",
+    "Tamoyil",
+    "Manaviyat"
+   ],
+   "answer": 1
+  }
+ ]
+}

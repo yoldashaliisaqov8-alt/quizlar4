@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 109-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Nikohni tugatish uchun asos bo'lib xizmat qilmaydigan holatni belgilang.",
+   "options": [
+    "Er-xotindan birining yo'qolgan deb e'lon qilinishi",
+    "Er-xotindan birining vafot etishi",
+    "Sud er yoki xotinni vafot etgan deb e'lon qilishi natijasida",
+    "FHDY/sud organlari orqali nikohni tugatish oqibatida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qarindoshlar o'rtasida nikohga yo'l qo'yilmasligi oila kodeksining nechanchi moddasida belgilangan?",
+   "options": [
+    "112-modda",
+    "23-modda",
+    "57-modda",
+    "63-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekiston hududida nechta fuqarolik mavjud?",
+   "options": [
+    "1 ta O’zbekiston fuqaroligi",
+    "14 ta: O’zbekiston, Qoraqolpig’iston, viloyatlar",
+    "2 ta : O’zbekiston, Qoraqolpog’iston",
+    "3 ta: O’zbekiston, Qoraqolpog’iston, Toshkent shahri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaga ko’ra shaxsni sud qarorisiz qanchadan ortiq ushlab turish mumkin emas?",
+   "options": [
+    "28 soat",
+    "48 soat",
+    "48 kun",
+    "72 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarga beriladigan imtiyozlar qanday prinsipga asoslanishi kerak?",
+   "options": [
+    "insoparvarlik",
+    "ijtimoyi adolat",
+    "o’zbek millati ustunligi",
+    "qarindosh-urug’chilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston Respublikasi Konstitutsiyasining ikkinchi bo’limiga kiruvchi boblarni belgilang 1) Fuqarolik 2) xalq hokimiyatchiligi, 3) shaxsiy huquq va erkinlikla, 4) fuqarolik jamiyati institutlari",
+   "options": [
+    "1, 3",
+    "2, 3",
+    "2, 4",
+    "1, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qaysi moddalar “Fuqarolik” deb atalgan bob tarkibiga kiradi?",
+   "options": [
+    "21-26-moddalar",
+    "19-21-moddalar",
+    "22-24-moddalar",
+    "25-29-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning qaysi moddasida e’tiqod erkinligi a) va vijdon erkinligi b) huquqi mavjud ekanligi belgilab qo’yilgan?",
+   "options": [
+    "a) 35-modda va b) 34-modda",
+    "a) 33-modda va b) 31-modda",
+    "a) 34-modda va b) 35-modda",
+    "a) 33-modda va b) 35-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat sodir etganlikda ayblanayotgan shaxs uning aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha aybsiz deb hisoblanadi”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "26-modda",
+    "27-modda",
+    "28-modda",
+    "29-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi qaysi normada xatolik bor?",
+   "options": [
+    "Hibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat prokurorning qaroriga ko’ra mumkin",
+    "Shaxsning sudlangan va uning huquqiy oqibatlari uning qarindoshlari huquqlarini cheklamaydi",
+    "Qonunda nazarda tutilgan hollarda yuridik yordam davlat hisobidan ko’rsatilishi mumkin",
+    "Aybdorlikka oid shubhalar gumon qilinuvchi, ayblanuvchi, sudlanuvchi foydasiga hal qilinadi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuqoridagi qaysi qatorda shaxsiy huquq va erkinliklar berilgan?",
+   "options": [
+    "1, 3, 5",
+    "1, 4, 6",
+    "2, 3, 6",
+    "2, 4, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi normalar va uning moddalarini aniqlang: a) Hech kim o’ziga va qarindoshlariga qarshi guvohlik berishga majbur emas, b) shaxsni ushlash chog’ida unga tushunarli tilda uning huquqlari va ushlab turilishi asoslari tushuntirilishi shart",
+   "options": [
+    "a) 28-modda va b) 27-modda",
+    "a) 27-modda va b) 28-modda",
+    "a) 29-modda va b) 27-modda",
+    "a) 28-modda va b) 26-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi qaysi norma Konstitutsiyaning 28-moddasidan o’rin olgan?",
+   "options": [
+    "Har kim erkinlik va shaxsiy daxlsizlik huquqiga ega",
+    "Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o’tkazilishi mumkin emas",
+    "Gumon qilinuvchi, ayblanuvchi, yoki sudlanuvchi o’zining aybsizligini isbotlashi shart emas",
+    "Qonunni buzgan holda olingan dalillardan odil sudlovda foydalanishga yo’l qo’yilmaydi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaga ko’ra, har bir insonning ajralmas huquqi bu..?",
+   "options": [
+    "mulkdor bo’lish",
+    "so’z erkinligi",
+    "yashash",
+    "oila qurish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning shaxsiy huquq va erkinliklari har kimga qachondan boshlab tegishli bo’ladi?",
+   "options": [
+    "16 yoshda",
+    "1 yoshdan boshlab",
+    "tug’ilgandan boshlab",
+    "18 yoshga to’lganda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi qaysi norma “Umumiy qoidalar” deb atalgan bob tarkibiga kiradi?",
+   "options": [
+    "Inson hayotiga suiqasd qilish eng og’ir jinoyatdir",
+    "O’zbekiston Respublikasi o’z hududida va uning tashqarisida o’z fuqarolarini himoya qiladi",
+    "O’zbekistonning butun hududida yagona fuqarolik o’rnatiladi",
+    "Insonning huquq va erkinliklari bevosita amal qiladi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Insonning Konstitutsiya va qonunlarda mustahkamlab qo‘yilgan huquq va erkinliklari qanday holatda cheklab qo‘yish mumkin?",
+   "options": [
+    "Prezident farmoni bilan",
+    "Prokuratura qarori asoda",
+    "Sud qarori bilan",
+    "Oliy Majlis qonuni bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxslarga quyidagi qaysi huquqni amalga oshirishda qonunda nazarda tutilgan cheklov mavjud emas?",
+   "options": [
+    "yashash huquqi",
+    "O’zbekistonda tashqariga erkin chiqish huquqi",
+    "yozishmalar, telefon orqali so’zlashuvlar, pochta, elektron xabarlarni sir saqlanishi huquqi",
+    "Mamlakat bo’ylab harakatlanish huquqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekiston Respublikasi fuqarosi Ozbekistonga to’sqinliksiz qaytish huquqiga ega”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "34-modda",
+    "31-modda",
+    "32-modda",
+    "33-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekiston Konstitutsiyasining II bo’limi qaysi moddalarni o’z ichiga oladi?",
+   "options": [
+    "19-60-moddalar",
+    "20-53-moddalar",
+    "19-64-moddalar",
+    "18-46-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O’zbekistonda o’lim jazosi taqiqlanadi”. ushbu norma qaysi modda bilan tartibga solinadi?",
+   "options": [
+    "26-modda",
+    "28-modda",
+    "25-modda",
+    "29-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning sha’ni va qadr-qimmati daxlsizdir. Hech narsa ularni kamsitish uchun asos bo’lishi mumkin emas”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "25-modda",
+    "27-modda",
+    "28-modda",
+    "26-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekistonda insonning huquq va erkinlari nima asosida kafolatlanadi?",
+   "options": [
+    "BMT va SHHT nizomiga ko’ra",
+    "Prezident farmoni va Oliy Majlis qarorlari",
+    "Umumxalq referendumi",
+    "xalqaro huquqning umue’tirof etilgan normalari va Konstitutsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston hududida yashovchi chet el fuqarolari va fuqaroligi bo’lmagan shaxslar O’zbekiston Konstitutsiyasi, qonunlari va xalqaro shartnomalari bilan belgilangan burchlarni ado etadilar”. Ushbu norma Konstitutsiyaning qaysi moddasida berilgan?",
+   "options": [
+    "22-modda",
+    "23-modda",
+    "24-modda",
+    "26-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday turdagi axborotlar tarqatish taqiqlanadi?",
+   "options": [
+    "O’zbek futboli haqida axborot",
+    "qanday qilib boyish, pul orttirish va shunga o’xshash yolg’on xabarlar",
+    "Prezident haqida",
+    "ijtimoiy axloqqa zid bo’lgan xabarlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston fuqarosi va davlat birbiriga nisbatan o’zaro huquq va majburiyatlar bilan bog’liqdir”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "22-modda",
+    "19-modda",
+    "21-modda",
+    "20-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat organlari har kimga o‘z huquqlari hamda qonuniy manfaatlariga daxldor bo‘lgan hujjatlar, qarorlar va boshqa materiallar bilan tanishish imkoniyatini ta’minlashi shart”. Ushbu norma fuqaroning qaysi huquqlariga qatoriga kiradi?",
+   "options": [
+    "iqtisodiy-ijtimoiy huquqlar",
+    "siyosiy huquqlar",
+    "fuqarolarning burchlari",
+    "shaxsiy huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekistonda tug’ilgan O’zbekistonda fuqarosi huquqlari ustunmi yoki boshqa davlatda tug’ilib, keyinchalik fuqarolikni olgan fuqaro huquqlari ustunmi?",
+   "options": [
+    "O’zbekistonda tug’ilgan O’zbekistonda fuqarosi ustun",
+    "huquqlari teng",
+    "keyinchalik fuqarolikni olgan fuqaro huquqlari ustun",
+    "millati o’zbek bo’lgan fuqaro huquqlari ustun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri O’zbekiston fuqarolarining shaxsiy huquq va erkinligi qatoriga kirmaydi?",
+   "options": [
+    "istalga axborot tarqatish",
+    "oilaviy sirga ega bo’lish",
+    "bitta jinoyat uchun jazolanmaslik",
+    "Internet jahon tarmog’idan foydalanish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kim xohlagan dinga e’tiqod qilish huquqiga ega”. Ushbu norma Konstitutsiyaning qaysi moddasida belgilab qo’yilgan?",
+   "options": [
+    "33-modda",
+    "35-modda",
+    "32-modda",
+    "34-modda"
+   ],
+   "answer": 1
+  }
+ ]
+}

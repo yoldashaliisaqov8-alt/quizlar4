@@ -1,0 +1,288 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Hukumat so‘zlovchi qonun qonun esa gung xukumatdir",
+   "options": [
+    "Aristotel",
+    "Sitseron mark Tuliy",
+    "Mahmud Zamaxshariy",
+    "Alisher Navoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jaxling chiqanda so‘zlaringa diqat qil Kattalardan oldin yurma .Birov gapirayotganda oraga gap suqma ( Test bo‘layotganda yozma 😄)",
+   "options": [
+    "Hikmat",
+    "Luqmon hakim",
+    "Alisher Navoiy",
+    "O‘zbek Halq maqoli"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar Sud hokimyati ijro hokimyati bilan birlashsa u xolda Sud hakami sitomarga aylanishiga tog‘ri keladi",
+   "options": [
+    "Monteskyo",
+    "N viner",
+    "Sitseron mark Tuliy",
+    "Gyote"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yaxshi ishlarning yana bir afzalligi shundaki u qalbni yuksaltiradi va yana ezgu ishlarga moyil qiladi",
+   "options": [
+    "Alisher Navoiy",
+    "Hikmat",
+    "O‘zbek Xalq maqoli",
+    "Jan jak ruso"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning konstitutsion shaxshiy huquq va erkinliklaridan biri",
+   "options": [
+    "Yuridik fakt",
+    "Shaxs daxlsizligi",
+    "Orindoshlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnatga yaroqsiz bolib, alohida rozgor yuritayotgan oila azolariga yaqin kishilari tomonidan tolab turiladigan nafaqa",
+   "options": [
+    "Aliment",
+    "Kredit",
+    "Hadya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ayblanuvchiga jazo berish yoki uni oqlash togrisida chiqarilgan sud qarori",
+   "options": [
+    "Farmon",
+    "Ayb",
+    "Hukm"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoiy harakati natijasida zarar korgan shaxs",
+   "options": [
+    "Guvoh",
+    "Ayblanuvchi",
+    "Jabrlanuvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat tomonidan belgilangan va muhofaza etiladigan qonun-qoidalar tizimi",
+   "options": [
+    "Kodeks",
+    "Konstitutsiya",
+    "Huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lotincha ozodlik, huquq, ruxsat berish",
+   "options": [
+    "Litsenziya",
+    "Obligatsiya",
+    "Konvensiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Aybdordan davlat daromatiga qonunda belgilangan miqdorda pul undirish",
+   "options": [
+    "Jazo",
+    "Patent",
+    "Jarima"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lotincha huquqshunos, korxona va muassasalarda yuridik masalalar yuzasidan konsultant sifatida ishlaydigan mutaxassis, yurist",
+   "options": [
+    "Yuridik shaxs",
+    "Yuriskonsult",
+    "Orindoshlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aybning shakllaridan biri. Bunda jinoyatchi oz qilmishining ijtimoiy xavfli ekanligini anglaydi, zararli oqibatlarini koradi va unga ongli ravshda qol uradi",
+   "options": [
+    "Qasd",
+    "Qotillik",
+    "Jinoyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamoat tartib-qoidalariga qasddan hurmatsizlik bildirib, urish, dopposlash, badanga shikast yetkazish",
+   "options": [
+    "Bezorilik",
+    "Bosqinchilik",
+    "Jinoyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Arabcha ayblanuvchining himoyachisi, sudda biror shaxsni ishini olib boruvchi, huquqiy masalalar boyicha maslahatlar beruvchi",
+   "options": [
+    "Sudiya",
+    "advokat",
+    "Guvoh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lotincha bayonot, daromadi, boyliklari haqida soliq tolashga tortilgan shaxsning arizasi",
+   "options": [
+    "Deklaratsiya",
+    "Ariza",
+    "Davo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lotincha huquqning biror tarmogiga oid qonun-qoidalar toplami",
+   "options": [
+    "Huquq",
+    "Konstitutsiya",
+    "Kodeks"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lotincha majlis, kengash, vakolatli organlarning tashkiliy-huquqiy faoliyat shakli",
+   "options": [
+    "Sessiya",
+    "Replika",
+    "Yuriskonsult"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Roy bergan hodisani shaxsan ozi kozi bilan korgan, bilganlarini aytib berish uchun sudga chaqirilgan kishi",
+   "options": [
+    "Jabrlanuvchi",
+    "Guvoh",
+    "Davohar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq buzarlarga nisbatan davlat tomonidan qollanadigan ehtiyot chorasi",
+   "options": [
+    "Replikq",
+    "Sanksiya",
+    "Subsidiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lotincha tuzilish, davlatning asosiy qonuni. U davlatning ijtimoiy-siyosiy, davlat tuzilishi, organlari sistemasi, fuqarolarning asosiy huquq va burchlarini ifodalaydi",
+   "options": [
+    "Huquq",
+    "Kodeks",
+    "Konstitutsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sudlanganlarning bir qismini qonun asosida tola yoki qisman ozodlikka chiqarish",
+   "options": [
+    "Amnistiya",
+    "Apellatsiya",
+    "Auditor"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Soliq huquqining ilk yozma meyorlari Hammurappi qonunlarida nechinchi asrda keltirilgan",
+   "options": [
+    "MIL AV XVIII",
+    "MIL AV XVII",
+    "MIL.AVV XV",
+    "MIL.AVV XIX"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat daromadlaru yuridik xususiyati va shakliga kõra qanday tushumlarga bõlinadi",
+   "options": [
+    "Respublika va Mahalliy",
+    "Markazlashgan va markazlashmagan",
+    "Majburiy va ixtiyoriy",
+    "Soliq to‘lovlari va soliqsiz to‘lovlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•| 🎯Xalqaro huquqda qaysi hujjat 5 qism, 53 moddani o‘z ichiga oladi?",
+   "options": [
+    "Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro Pakt",
+    "Dunyoning madaniy va tabiiy merosini himoya qilish to‘g‘risidagi Konvensiya",
+    "Inson huquqlari umujahon deklaratsiyasi",
+    "BMT Ustavi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "|•⚖️📚•| 🎯«Oltin va kumushi bo‘lmagan odam kambag‘al emas, balki es-xushi va kasb-hunari bo‘lmagan kishi kambag‘aldir». Ushbu fikr kim tomonidan aytilgan?",
+   "options": [
+    "Abu Nasr Farobiy",
+    "Amir Temur",
+    "Majiddin Xovafiy",
+    "Muhammad Kamol Pilav"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "|•⚖️📚•|🎯Mehnat qonunchiligiga ko‘ra ish vaqti 15 yodan 16 yoshgacha bo‘lgan o‘quvchilar uchun haftasiga ... soatdan oshmaydigan qilib belgilangan.",
+   "options": [
+    "o‘ttiz olti soatdan",
+    "yigirma to‘rt soatdan",
+    "qirq ikki soatdan",
+    "o‘n ikki soatdan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "|•⚖️📚•|🎯Bayram (ishlanmaydigan) kunlar noto‘g‘ri ko‘rsatilgan qatorni toping.",
+   "options": [
+    "9-aprel",
+    "1-oktabr",
+    "1-yanvar",
+    "8-dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "|•⚖️📚•|🎯«Muvofiqlik sertifikati» — bu ...",
+   "options": [
+    "sertifikatlangan mahsulotning amal qilish muddatini muvofiqlaydigan hujjat",
+    "sertifikatlangan mahsulotning raqobatga muvofiqligini tasdiqlaydigan hujjat",
+    "sertifikatlangan mahsulotning xalqaro bozor talablariga muvofiqligini tasdiqlaydigan hujjat",
+    "sertifikatlangan mahsulotning belgilangan talablarga muvofiqligini tasdiqlaydigan hujjat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "|•⚖️📚•|🎯O‘z. Res.Konsining alomatlari qaysi qatorda to‘g‘ri berilgan? 1) Joriy qonunchilikning asosiy manbayi, negizi; 2) Oliy yuridik kuchga ega; 3) Jamiyatning asosiy bo‘g‘ini; 4) Davlat hokimiyatining birdan-bir manbayi; 5) Davlatning asosiy qonuni.",
+   "options": [
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 2, 5",
+    "1, 2, 3"
+   ],
+   "answer": 2
+  }
+ ]
+}

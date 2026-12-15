@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 78-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Ko‘tarib qo‘yilgan O‘zbekiston Respublikasi Davlat bayrog‘ining matosi yer sathidan kamida qancha metr balandlikda bo‘lishi kerak.",
+   "options": [
+    "2.0 metr",
+    "2.5 metr",
+    "1.5 metr",
+    "2.4 metr"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har qanday davlat jahondagi boshqa davlatlar bilan qanday turdagi aloqalar yo‘lga qo‘yishi mumkin?",
+   "options": [
+    "Madaniy aloqalar",
+    "Harbiy aloqalar",
+    "Barcha javoblar to‘g‘ri",
+    "Diplomatik aloqalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat ishlarida qaysi alloma ajralib turgan",
+   "options": [
+    "ALISHER NAVOIY",
+    "AL-XORAZMIY",
+    "ZAMAXSHARIY",
+    "IBN SINO"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudlarning bo‘linishi nima deyiladi",
+   "options": [
+    "Sud hokimyati",
+    "Sud organlari",
+    "Sudga tegishlilik",
+    "Sud idoralari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prezident qasamyodi qaysi modda",
+   "options": [
+    "92",
+    "113",
+    "108",
+    "107"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamma sudlarning ishlari ochiq ko‘riladi",
+   "options": [
+    "140",
+    "132",
+    "130",
+    "137"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "OLIY MAJLIS DEPUTADLARINING VAKOLATLARI NECHA YIL",
+   "options": [
+    "3",
+    "6",
+    "5",
+    "10"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hokimyat bo‘linishida qanday prinsiplar qo‘llaniladi",
+   "options": [
+    "TJY",
+    "Huquqiy",
+    "Qonuniy",
+    "Kanstitutsiyaviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Amir Temur davlatida fuqarolik sudiga kim boshchilik qilgan",
+   "options": [
+    "Islom qozisi",
+    "Bosh qozi",
+    "Aholi qozisi",
+    "TJY"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonunchilik tashabbusiga ega davlat organlari qaysi moddada korsatilgan",
+   "options": [
+    "90",
+    "103",
+    "76",
+    "98"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezident o‘z vazifasini bajarib turgamda boshqa haq to‘lanadigan ishda ishlasga haqlimi",
+   "options": [
+    "Yoq",
+    "Faqat tadbirkorlik",
+    "TJY",
+    "Oliy Majlis Senat raisi va Bosh vazir bilan almashib"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qoraqalpogiston Respublikasi boshligi O‘zbekistonda qaysi lavozimda ishlardi",
+   "options": [
+    "Oliy majlish Senat raisi",
+    "Vazir",
+    "Bosh vazir",
+    "Vazirlar mahkamasi rais"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar prezidentga qo‘yilgan talablarning bittasi bajarilmasa u davlat boshligi bo‘la oladimi",
+   "options": [
+    "Yoq",
+    "Oliy Majlis qaror chiqarguncha",
+    "Ha",
+    "Shartli ravishda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlisning tashkiliy shakli nima",
+   "options": [
+    "TJY",
+    "Sessiya",
+    "Qonunlarni chiqarish",
+    "Majlisni tashkil etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud hokimyati qonun chiqaruvchi va ijro etuvchi organlaridan mustaqil nechinchi modda",
+   "options": [
+    "106",
+    "100",
+    "130",
+    "109"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi davlat orinining raisi faqat bir marta satlanadi",
+   "options": [
+    "Bosh vazir",
+    "TJY",
+    "Kanstitutsiyaviy sud",
+    "Mahalla oq soqoli"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar mahkamasi nechinchi modda",
+   "options": [
+    "114",
+    "118",
+    "115",
+    "117"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kanstitutsiyaviy sud vakolatlari",
+   "options": [
+    "130",
+    "132",
+    "131",
+    "108"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa u holda sud hakamibsitamgarga aylanishiga imkoniyat tug‘uladi",
+   "options": [
+    "Sitseron",
+    "Monteskiyo",
+    "Viner",
+    "Gyote"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Boshsiz mamlakat jonsiz tanaga oxshaydi . Bejon tananing ahvoli vayronalikka yaqindir",
+   "options": [
+    "A Navoiyb",
+    "Amir temur",
+    "Yusuf Xos hojib",
+    "Al-Xorazmiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlis palatasi deputatlari jinoiy javobgarligga tortishga kim haqli",
+   "options": [
+    "Hech kim",
+    "Bosh prokror",
+    "Kanstitutsiyaviy sud",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Redpublika organlari qaysi organlar bilan chambarchas bogliklikda ish ko‘radi",
+   "options": [
+    "Mahalliy",
+    "Vazirlar mahkamasi",
+    "Viloyat",
+    "Sud"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "AQSh konstitutsiyasi qachon qabul qilingan",
+   "options": [
+    "1889",
+    "1787",
+    "1788",
+    "1987"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaga necha usulda o‘zgartirish va qo‘shimchalar kiritish mumkin",
+   "options": [
+    "3",
+    "4",
+    "Hohlagan usulda",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": ".... Huquqa qonunlarga salbiy ularni inkor qiluvchi hurmatsiz munosabatda bo‘lish",
+   "options": [
+    "Huquqbuzariik",
+    "Huquqiy niglizm",
+    "Huquq",
+    "Huquqiy ong"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zgartirish tartibiga ko‘ra qaysilarga bo‘linadi",
+   "options": [
+    "Yozilmagan",
+    "Hadiya qilingan yozilgan",
+    "Yumshoq va qattiq",
+    "Monarxiya va Respublika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yozilmagan konstitutsiyaga qaysi davlatlar kiradi",
+   "options": [
+    "Buyuk Britaniya va yangi Zelandiya",
+    "O‘zbekiston",
+    "Qatar va Saudiya",
+    "AQSh va Fransiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "ADVOKATLIK FAOLYATINI LITSENZIYALASH TARTIBI KIM TOMONIDAN AMALGA OSHIRILADI",
+   "options": [
+    "BOSH VAZIR",
+    "PREZIDENT",
+    "ADLIYA VAZIRLIGI",
+    "VAZIRLAR MAHKAMASI"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Unitar davlat konstutsiyaga qaysi davlatlar kiradi",
+   "options": [
+    "Germaniya",
+    "Fransiya va Italiya",
+    "Rossiya",
+    "Hindiston"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya qanday ma’nolarni anglatadi",
+   "options": [
+    "Belgilash",
+    "Tuzilish",
+    "Barcha javoblar to‘g‘ri",
+    "Tartib o‘rnatish"
+   ],
+   "answer": 2
+  }
+ ]
+}

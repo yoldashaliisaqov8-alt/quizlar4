@@ -1,0 +1,314 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 69-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Quydagilardan qaysi biri xalqaro huquq subyektlari qatoriga kirmaydi?",
+   "options": [
+    "Millatlar",
+    "Jamoat birlashmalari",
+    "Xalqaro tashkilotlar",
+    "Davlatlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Diniy an'anaviy huquqiy oila?",
+   "options": [
+    "Sud pretsedentini",
+    "Hukumat qarorlari",
+    "Diniy qoidalar",
+    "Konstitutsiya va qonunlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hozirgi kunda nechta davlat BMT ga azo hisoblanadi?",
+   "options": [
+    "123",
+    "163",
+    "193",
+    "194"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "IX-bob nima deyiladi?",
+   "options": [
+    "Iqtisodiy ijtimoiy madaniy va ekologik huquqlar",
+    "Siyosiy huquqlar",
+    "Inson hamda fuqaroning huquq va erkinliklari kafolatlari",
+    "Shaxsiy huquq va erkinliklar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "VII bob qaysi moddalarni o'z ichiga oladi?",
+   "options": [
+    "26;27;28;29;30;31;32",
+    "25;26;27;28;29;30;31;32;33;34;35",
+    "25;26;27;28;29;30;31;32;33",
+    "25;26;27;28;29;30;31;32;33;34"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro bola yili?",
+   "options": [
+    "1989",
+    "1979",
+    "1946",
+    "1959"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har kimga malakali yuridik yordam olish huquqi kafolatlanadi qonunda nazarda tutilgan hollarda yuridik yordam davlat hisobidan ko'rsatiladi\"... Nechanchi modda?",
+   "options": [
+    "33-modda",
+    "28-modda",
+    "27-modda",
+    "31-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "IX bob qaysi moddalarni o‘z ichiga oladi?",
+   "options": [
+    "41;42;43;44;45;46;47;48;49;50",
+    "41;42;43;44;45;46;47;48;49;50;51;52;53",
+    "41;42;43;44;45;46;47;48;49;50;51",
+    "41;42;43;44;45;46;47;48;49;50;51;52"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi mustaqil davlat sifatida qanday huquqga ega emas?",
+   "options": [
+    "Daxlsizlik huquqi",
+    "Xalqaro huquq subyekti sifatida xorijiy mamlakatlar bilan aloqalar o‘rnatish",
+    "Shaxslarni fuqarolikka qabul qilish va mahrum etish",
+    "Qo‘shni mamlakatlarning soliq va moliya tizimini belgilashga ko‘maklashish",
+    "A va D"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatning ibtidoiy urug‘chilik jamiyatidan ajratib turadigan belgilariga qaysilar kirmaydi?",
+   "options": [
+    "Davlat paydo bo‘lgan jamiyatda fuqarolar malum hududga birlashadi",
+    "Davlat hokimiyatni to‘laqonli amalga oshirish uchun qonunlar qabul qiladi",
+    "Davlat o‘z faoliyatini yuritishga kerak bo‘ladigan moliyaviy manbalarga ega bo‘ladi",
+    "Yuqoridagilarning barchasi kiradi",
+    "A va C"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Monarxiyaning asosiy belgilariga kirmaydiganni belgilang",
+   "options": [
+    "Shaxsning iqtisodiy jihatdan erkin bo‘lishi",
+    "Umrbod boshqaruv",
+    "Monarx tashqi siyosatda davlat bishlig‘i sifatida maydonga chiqadi",
+    "A va C"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konfederatsiya belgilariga kiradiganni belgilang",
+   "options": [
+    "Yagona fuqarolikning mavjudligi",
+    "Oliy qonun chiqaruvchi idora odatda ikki palatali bo‘ladi",
+    "Vakolatiga uncha ko‘p bo‘lmagan masalalarni hal etish kiradi",
+    "Umumiy konstitutsiyasi uning subyektlari va uning o‘zi o‘rtasidagi huquqiy munosabatlarni belgilaydi",
+    "C va D"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning vakillik organlari tarkibiga kiradiganni belgilang",
+   "options": [
+    "Mahalliy xalq deputatlar kengashlari",
+    "Huquqni muhofaza qiluvchi idoralar",
+    "Davlat qo‘mitalari",
+    "Konstitutsiyaviy sud",
+    "A va C"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik jamiyatining asosiy belgilariga kirmaydiganni belgilang",
+   "options": [
+    "Tadbirkorlikka keng imkoniyatlar yaratilganligi",
+    "Erkin mehnat qilish va kasb tanlash imkoniyati",
+    "Davlat organlariga haddan tashqari ko‘p vakolatlar berilishi",
+    "Yuqoridagilarning barchasi kiradi",
+    "B va C"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Etatik davlatning belgilari qaysilar",
+   "options": [
+    "Mansabdor shaxslarga haddan tashqari ko‘p vakolatlar berilishi",
+    "Qonun o‘rnini ko‘pincha qatiy buyruq va farmoyishlar egallashi",
+    "Hokimiyat vakolatlarining taqsimlanishi",
+    "Yuqoridagilarning barchasi to‘g‘ri",
+    "A va B"
+   ],
+   "answer": 4
+  },
+  {
+   "q": "Qonunchilik palatasi va Senatni tashkil toptirishdan ko‘zlangan asosiy maqsadlar qaysilar",
+   "options": [
+    "Qonun ijodkorligining sifatini taminlash",
+    "Umumdavlat va hududiy manfaatlarning mutanosibligiga erishish",
+    "Oliy majlis faoliyati jarayonida manfaatlar muvozanati tizimini shakllantirish",
+    "Yuqoridagilarning barchasi to‘g‘ri",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar mahkamasi amalga oshirmaydigan vazifani belgilang",
+   "options": [
+    "Davlat budjetini ishlab chiqadi",
+    "Xususiy mulk va jamoat tartibini muhofaza qiladi",
+    "Prezident farmonlarini tasdiqlaydi",
+    "Yagona moliya, pul kredit siyosati yuritilishini taminlaydi",
+    "B va C"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining sud tizimi nechiga bo‘linadi?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "8"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir jamiyatning asosiy mezoni bu-",
+   "options": [
+    "Inson kapitali",
+    "Inson huquqlari",
+    "Inson manfaatlari",
+    "Yuqoridagilarning barchasi to‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning ma'naviy boyligi qaysilar-",
+   "options": [
+    "Dunyoqarashi, xulqi",
+    "Odobi, tajribasi",
+    "Madaniyati, dini",
+    "A va B"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning ijtimoiy vazifalariga kirmaydiganni belgilang.",
+   "options": [
+    "Aholining yordamga muhtoj qismini himoyalash",
+    "Ilm-fan, ta'limni rivojlantirish",
+    "Sog‘liqni saqlash va ta'lim tizimini qo‘llab quvvatlash",
+    "Aholini ijtimoiy ne'matlar bilan ta'minlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning Xafvsizlik va himoyalash borasidagi vazifalariga kirmaydiganni toping.",
+   "options": [
+    "Huquqiy tartibotni o‘rnatish",
+    "Tinchlik va millatlararo totuvlikni saqlash",
+    "Mulk daxlsizligini ta'minlash",
+    "Tabiat muhofazasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat qachon jahon hamjamiyati tomonidan tan olinadi?",
+   "options": [
+    "Xalqaro tashkilotlar bilan o‘zaro aloqalarni yo‘lga qo‘ysa",
+    "Boshqa davlatlar bilan turli aloqalarni yo‘lga qo‘ymasa",
+    "Boshqa davlatlar bilan doimiy tarzda valyuta almashib tursa",
+    "A va B"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik jamiyatining asosiy belgilariga kirmaydiganni belgilang.",
+   "options": [
+    "Turli mulkchilik shakllarining mavjudligi",
+    "Adolatli huquqiy hokimiyatning mavjudligi",
+    "Siyosiy erkinliklarning mavjudligi",
+    "Yuqoridagilarning barchasi fuqarolik jamiyatining asosiy belgilaridir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy davlatning asosiy belgilariga kirmaydiganni belgilang.",
+   "options": [
+    "Yuqori darajadagi huquqiy madaniyat",
+    "Davlat organlari va mansabdor shaxslarga haddan tashqari ko‘p vakolatlar berilishi",
+    "Hokimiyatning qonuniyligi",
+    "A va B"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy majlis qaysi ishni amalga oshirishini belgilang.",
+   "options": [
+    "Markaziy bank raisi nomzodlarini taqdim qiladi",
+    "O‘zbekiston Respublikasi qonunlarini ko‘rib chiqish va qabul qilish",
+    "Mamlakat mustaqilligi va xavfsizligini ta'minlash bo‘yicha choralar ko‘radi",
+    "Bosh prakurorni lavozimga qo‘yadi va ozod qiladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur davlatidagi sud tizimiga ko‘ra Taxt vorislari uchun hukmni qaysi sud chiqargan.",
+   "options": [
+    "Amaldorlar oliy sudi",
+    "Shariat sudi",
+    "Fuqarolik sudi",
+    "To‘g‘ri javob mavjud emas"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq normasining qanday belgilari mavjud?",
+   "options": [
+    "Davlatning irodasini aks ettiradi",
+    "Davlat tomonidan muhofaza qilinadi",
+    "Sud tomonidan normativ hujjatlarda aks ettiriladi",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moddiy huquq tarmoqlariga kirmaydiganni belgilang.",
+   "options": [
+    "Konstitutsiyaviy huquq",
+    "Oila huquqi",
+    "Ma'muriy huquq",
+    "Iqtisodiy protsessual"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Reyestrga yozuv kiritish haqidagi qaror ro‘yxatdan o‘tkazuvchi organ rahbarining ... tarzida qabul qilinadi. Boshliqni to‘ldiring",
+   "options": [
+    "Qaror",
+    "Farmoyish",
+    "Farmon",
+    "Xulosa"
+   ],
+   "answer": 3
+  }
+ ]
+}

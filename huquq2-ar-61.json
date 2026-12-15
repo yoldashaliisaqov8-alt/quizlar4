@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 61-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Bojxona organlarining asosiy maqsadi nima?",
+   "options": [
+    "Davlat chegarasini himoya qilish",
+    "Iqtisodiy manfaatlarni himoya qilish",
+    "Boj va to’lovlar belgilash",
+    "Soliq siyosatini amalga oshirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bojxona organlarining asosiy vazifalari qaysilar?",
+   "options": [
+    "Chegara daxlsizligini himoya qilish va mudofa",
+    "Bojxona haqidagi qonun hujjatlariga rioya etilishini nazorat qilish",
+    "Bojxona to‘lovlarini undirish, bojxona sohasidagi huquqbuzarliklarni oldini olish",
+    "B va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi so’zni lotinchadan tarjima qilganda “g‘amxo‘rlik qilish” degan ma’nosi bor?",
+   "options": [
+    "Prokuror",
+    "Advokat",
+    "Penya",
+    "Sessiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Majburiy ijro byurosiga yuklatilgan vazifalar qaysi?",
+   "options": [
+    "Energiya resurslari uchun to‘lovlarning o‘z vaqtida va to‘liq undirish",
+    "Elektr va gaz tarmoqlariga noqonuniy ulanish hamda talon-torojlikni oldini olish",
+    "Sud hujjatlari va boshqa hujjatlarni ijrosini so‘zsiz ta’minlash",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining konstitutsiyon tizimi, suvereniteti, hududiy yaxlitligi, manfaatlarini tashqi va ichki tahdidlaridan himoya qiluvchi vakolatli organi qaysi?",
+   "options": [
+    "Davlat xavfsizlik xizmati",
+    "Mudofa vazirligi",
+    "Ichki ishlar vazirligi",
+    "Prokuratura"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prokuratura organlarini tashkil etish, ularni faoliyat yuritish tartibi va vakolatlari qaysi qonun asosida belgilangan?",
+   "options": [
+    "“Prokuratura to’g’risidagi qonun”da",
+    "Konstitutsiya",
+    "Jinoyat protsessual kodeksi",
+    "A va B javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozbekiston Respublikasida yagona bojxona siyosatini amalga oshirishda mas’ul organ qaysi?",
+   "options": [
+    "Davlat bojxona qo’mitasi",
+    "Tashqi ishlar vazirligi",
+    "Davlat xavfsizlik xizmati",
+    "Davlat soliq qo’mitasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prokuratura organlari va ularning xodimlari hisoblangan prokurorlarning vazifalari nimalardan iborat?",
+   "options": [
+    "Davlat budjeti to’g’risida hisobot berish",
+    "Fuqarolarning huquqlari va manfaatlarini himoya qilish",
+    "Konstutsiyaviy tuzimini himoya qilish",
+    "B va C javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘z yo’nalishi bo’yicha ish olib borayotgan prokuratura tizimining bugungi kundagi tarkibiga qaysilar kiradi?",
+   "options": [
+    "O‘zbekiston Respublikasi Bosh prokuraturasi, Qoraqalpogiston Respublikasi Bosh prokuraturasi",
+    "Toshkent shahar prokuraturasi va viloyat prokuraturalari",
+    "Shaharlar va tumanlar prokuraturalari, shuningdek boshqa ixtisoslashtirilgan prokuraturalar",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bojxona organlari o‘z faoliyatini amalga oshirishda nimaga tayanadilar?",
+   "options": [
+    "Moliya vazirligi qarorlari va Soliq kodeksi",
+    "Konstitutsiya, “Davlat bojxona xizmati to’g’risida”gi qonun",
+    "Xalqaro shartnomalar",
+    "B va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida “O‘zbekiston Respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni O‘zbekiston Respublikasining Bosh Prokurori, prokurorlar amalga oshiradi” deb yozib qo‘yilgan?",
+   "options": [
+    "118-moddasida",
+    "124-moddasida",
+    "121-moddasida",
+    "112-moddasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqni muhofaza qiluvchi davlat organlar tarkibiga qaysilar kiradi?",
+   "options": [
+    "Prokuratura, Adliya vazirligi",
+    "Ichki ishlar vazirligi",
+    "Davlat soliq qo‘mitasi va Davlat bojxona qo‘mitasi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat soliq qo‘mitasi o‘z vazifalarini bajarishda qaysi normadan og‘ishmay amal qiladi?",
+   "options": [
+    "Iqtisod kodeksi",
+    "Soliq kodeksi",
+    "Jinoyat kodeksi",
+    "Mehnat kodeksi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prokuror nazorati davlat nomidan ya’ni davlatni qaysi organi nomidan amalga oshiriladi?",
+   "options": [
+    "Bosh Prokuror",
+    "Vazirlar Mahkamasi",
+    "Oliy Sud",
+    "Oliy Majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat soliq qo‘mitasining asosiy vazifalari qatoriga kirmaydigani qaysilar?",
+   "options": [
+    "Soliqlarning to’g’ri va o‘z vaqtida hisoblanishi, soliq obyekti va subyektini aniqlash",
+    "Soliq sohasida huquqbuzarlikka qarshi kurashish bo‘yicha chora-tadbirlar amalga oshirish",
+    "Davlat budjeti to’g’risida Oliy Majlisga hisobot berish",
+    "Soliq sohasida davlat siyosatini amalga oshirish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlis sessiyasining asosini nima tashkil etadi?",
+   "options": [
+    "Uning vazifalari",
+    "Uning deputatlari",
+    "Uning majlislari",
+    "Uning vakolatlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati nechi yil?",
+   "options": [
+    "Besh yil",
+    "Uch yil",
+    "Ikki yil",
+    "Umrbod"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy Majlis deputatlari qonunchilik asosida nimalarga birlashadilar?",
+   "options": [
+    "Fraksiyalar",
+    "Barcha javoblar to‘g‘ri",
+    "Deputatlik guruhlari",
+    "Bloklar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bir shaxs bir paytning o‘zida O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senatida faoliyat ko‘rsatishi mumkin?",
+   "options": [
+    "Erkak jinsiga mansub bo‘lsagina",
+    "Mulk sezni bo‘lsagina",
+    "Ha",
+    "Yo‘q"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Senati xududiy vakillik palatasi hisoblanib, nechi nafar senatordan iborat?",
+   "options": [
+    "Yuz nafar",
+    "Bir yuz o‘n nafar",
+    "Bir yuz ellik nafar",
+    "Sakson to‘rt nafar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Senati tarkibi shakllantirilishi qoidalari qaysi javobda xatto ko‘rsatilgan?",
+   "options": [
+    "84 nafardan tashqari qolgan 16 nafar Respublika Prezidenti tomonidan tayinlanadi",
+    "16 nafar nomzod fan, san’at, adabiyot, ishlab chiqarish, jamiyat faoliyatidan tayinlanadi",
+    "Deputatlar orasidan yashirin ovoz berish yo‘li bilan 14 nafar ma’muriy birlikdan olti kishidan",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik palatasi deputatlarining saylanish tartibi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+   "options": [
+    "Hududiy bir mandatli saylov okruglari bo‘yicha ko‘ppartiyaviylik asosida",
+    "Umumiy teng va to‘g‘ridan to‘g‘ri saylov huquqi asosida",
+    "Yashirin ovoz berish yo‘li bilan saylanadi",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati a’zosi bo‘lish uchun kamida nechi yil O‘zbekiston Respublikasi hududida muqim yashayotgan bo‘lishi kerak?",
+   "options": [
+    "Uch yil",
+    "Sakkiz yil",
+    "Besh yil",
+    "O‘n yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan O‘zbekiston Respublikasi Oliy Majlisining amalga oshiradigan ishlari xatto ko‘rsatilgan javobni aniqlang?",
+   "options": [
+    "O‘zbekiston Respublikasi qonunlarini ko‘rib chiqish va qabul qilish",
+    "Konstitutsiyaviy va Oliy sudlarni saylash",
+    "Prezident farmonlarini tasdiqlash",
+    "Bosh Vazir nomzodini ko‘rsatish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O‘zbekiston Respublikasining Oliy Majlisi Qonunchilik palatasi deputatlari soni belgilab qo‘yilgan?",
+   "options": [
+    "72-moddasida",
+    "76-moddasida",
+    "77-moddasida",
+    "82-moddasida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat va jamiyat boshqaruvi qaysi yo‘l orqali demokratik asosda tashkil topishi mumkin?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Saylov yo‘li orqali",
+    "Manarxiya yo‘li orqali",
+    "Amirlik hokimiyati orqali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechanchi moddada \"O‘zbekiston Respublikasi Oliy Majlisi oliy vakillik organi bo‘lib qonun chiqaruvchi hokimiyatni amalga oshiradi, Oliy majlis ikki palatada iborat, vakolati muddati besh yil\" deb ko‘rsatib o‘tilgan?",
+   "options": [
+    "81-moddasida",
+    "72-moddasida",
+    "74-moddasida",
+    "76-moddasida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy Majlisining Qonunchilik palatasi va Senati daxlsizlik huquqidan foydalangan holda, kimlarning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi, mumkin emas?",
+   "options": [
+    "Oliy Sud Raisining",
+    "Qonunchilik palatasi va Senatining",
+    "Prezidentning",
+    "Vazirlar Mahkamasining"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlisning Senati Raisi qaysi palatada faoliyat ko‘rsatadi?",
+   "options": [
+    "Qonunchilik",
+    "Senat",
+    "Hech qaysi",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlisning Qonunchilik palatasi va Senati deputatlarining umumiy soni qancha?",
+   "options": [
+    "250 ta",
+    "150 ta",
+    "200 ta",
+    "300 ta"
+   ],
+   "answer": 0
+  }
+ ]
+}

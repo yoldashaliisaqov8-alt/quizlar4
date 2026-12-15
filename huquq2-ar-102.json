@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 102-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Davlat boshqaruvi jarayonida vujudga keladigan jamoatchilik munosabatlarini tartibga soladigan huquq tarmog‘iga nima deb ataladi?",
+   "options": [
+    "siyosiy huquq",
+    "iqtisodiy huquq",
+    "ma’muriy huquq",
+    "ijtimoiy huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ikkinchi jahon urnshi qaysi yillarda bo‘lib ’o‘tgan?",
+   "options": [
+    "1939-1945-yillar",
+    "1929-1933-yillar",
+    "1914-1918-yillar",
+    "1941-1945-yillar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hozirgi kunda BMTga nechta davlat a’zo bo`lgan?",
+   "options": [
+    "193 ta",
+    "143 ta",
+    "55 ta",
+    "220 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro huquq qachon paydo bo`lgan?",
+   "options": [
+    "urug-qabila munosabatlari parchalanib, birinchi davlatlar yuzaga kelganida",
+    "kapitalizm tuzumida",
+    "ibtidoiy jamoa tuzumida",
+    "feodalizm tuzumida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kimlar konstitutsiyaga amal qilishga majburdirlar?",
+   "options": [
+    "davlat",
+    "fuqarolar",
+    "davlat organlari",
+    "А, В, С"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi hujjatni «Tinchlik konstitutsiyasi» deb nomlash mumkin?",
+   "options": [
+    "BMT ustavi",
+    "Bola huquqlari to‘g‘risidagi konvensiya",
+    "Inson huquqlari umumjahon deklaratsiyasi",
+    "Bola huquqlari deklaratsiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMTning umumiy, huquqiy qamrov darajasi bo‘yicha universal hujjatlar to‘g‘rl ko‘rsatilgan javobni aniqlang. 1) Inson huquqlari umumjahon deklaratsiyasi; 2) Bola huquqlari to‘g‘risidagi konvensiva; 3)Fakultativ bayonnoma; 4) 2 ta Pakt; 5) BMT ustavi",
+   "options": [
+    "2,3,4,5",
+    "1,3,4",
+    "1, 2, 3",
+    "1,2, 3,4, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaviy huquqning asosi to‘g‘ri ko‘rsatilgan javobni aniqlang. 1) inson; 2) fuqaro; 3) davlat; 4) sud; 5) jamiyat; 6) hokimiyat",
+   "options": [
+    "l,2,3,5",
+    "1,2,3",
+    "1,2, 3,4, 5, 6",
+    "2, 3, 5,6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’muriy huquq normalari va institutlarini birlashtiradigan huquq tizimini toping.",
+   "options": [
+    "ma’muriy huquq tizimi",
+    "ijtimoiy huquq tizimi",
+    "siyosiy huquq tizimi",
+    "iqtisodiy huquq tizimi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir davlatning asosiy qonuni to`g`ri ko`rsatilgan javobni aniqlang.",
+   "options": [
+    "sud qarorlari",
+    "hukumat qarorlari",
+    "Konstitutsiya",
+    "davlat rahbari farmоnlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday qoidalar bugungi kuuda konstitutsionalizmning asosi sifatida qaralmoqda?",
+   "options": [
+    "Konstitutsiya va qonunlaming ustuvorligi",
+    "ularda inson huquq va erkinligining eng oliy sifatida mustamkamlanishi",
+    "xalqaro huquqning umum e’tirof etilgan normalarining tan olinishi",
+    "barcha javoblar to‘g`ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq iqtisodiyotga qanday ta’sir o‘tkazadi?",
+   "options": [
+    "qonunlar shakllangan iqtisodiy munosabatlarni mustahkamlaydi",
+    "huquq mamlakat iqtisodiy rivojlanishi barqarorligini tan oladi va kafolatlaydi",
+    "huquq yangi iqtisodiy munosabatlar yaratilishi va rivojlantirilishiga ko‘mak berishi mumkin",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Odil sudlovni amalga oshirishdagi asosiy talablar to‘g‘ri ko'rsatilgan javobni aniqiang, 1) obyektivlik; 2) har tomonlama va to`liq; 3)qonuniylik; 4) majburiylik va adolat",
+   "options": [
+    "1,2,3,4",
+    "1,2,4",
+    "1,3",
+    "2,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolar yig‘ini raisi (oqsoqol) va uning maslahatchilari qancha muddatga saylanadi?",
+   "options": [
+    "2 yil",
+    "2,5 yil",
+    "3 yil",
+    "5 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi ijro etuvchi hokimiyatni qaysi organ amalga oshiradi?",
+   "options": [
+    "Oliy sud",
+    "Adliya vazirligi",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasining Konstitutsiyaviy sudi konstitutsiyamizning nechanchi moddasida belgilab qo`yilgan?",
+   "options": [
+    "132-modda",
+    "134-modda",
+    "133-modda",
+    "136-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qacon O`zbekiston Prezidenti Shavkat Mirziyayev mamlakat kontitutsiyasiga sud tizimini yangilashni nazarda tutuvchi o‘zgartirishlar va qo‘shimchalar kiritilishi to‘g‘risidagi Qonunni imzoladi?",
+   "options": [
+    "2015-yil 25-avgustda",
+    "2018-yil 6-sentabrda",
+    "2017-yil 6-aprelda",
+    "2019-yil 18-iyunda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokurorini lavozimiga tayinlash va lavozimidan ozod qilish to`g‘risidagi Farmon qaysi organ tomonidan tasdiqlanadi?",
+   "options": [
+    "O‘zbekiston Respublikasi Oliy Majlis Qonunchilik palatasi",
+    "Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Oliy Majlis Senati",
+    "Adliya vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasida sud hokimiyati qanday sudlar orqali amalga oshiriladi? 1) konstitutsiyaviy; 2) ma’muriy; 3)fuqarolik; 4)iqtisodiy; 5)jinoyat sudlovi",
+   "options": [
+    "1",
+    "2, 3,4,5",
+    "1,2, 3,4, 5",
+    "3,5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O`zbekiston Respublikasi Konstitutsiyasining nechanchi moddasida Konstitutsiyaviy sud vakolatlari belgilab qo`yilgan?",
+   "options": [
+    "131-modda",
+    "133-modda",
+    "132-modda",
+    "136-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining saylov qonunlariga muvofiq saylov jarayonlarining 5-bosqichi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "saylov sanasini belgilash",
+    "Markaziy saylov komissiyasini tashkil etish",
+    "saylov kampaniyasi boshlanganligini e’lon qilish.",
+    "deputatlarni ro‘yxatga olish va saylov natijalarini e’lon qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuratura organlari haqidagi quyidagi fikrlardan xato berilgan javobni toping.",
+   "options": [
+    "Prokuratura organlari sud tizimiga kirmaydi",
+    "Prokuratura organlari suddan mustaqildir",
+    "Prokuratura organlari sud tizimiga kiradi",
+    "Prokuror - qonun himoyachisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kimlar saylanishi mumkin emas va saylovda qatnashmaydilar?",
+   "options": [
+    "Fuqaroligi bo`lmagan shaxslar",
+    "O`zbekiston Respublikasi fuqarolari",
+    "chet el fuqarolari",
+    "A va C"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odil sudlovni amalga oshirishga haqli birdan bir davlat hokimiyati organi - bu ……...",
+   "options": [
+    "qonun chiqaruvchi",
+    "ijro etuvchi",
+    "sud",
+    "prokuratura"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Viloyatlar, shaharlar, tumanlar hududlaridagi vakillik va ijro hokimiyatini kim boshqaradi?",
+   "options": [
+    "tuman xalq deputatlari kengashi",
+    "shahar xalq deputatlari kengashi",
+    "viloyat xalq deputatlari kengashi",
+    "hokim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolar yig`inining organlariga quyidagilardan qaysilari kiradi? 1) fuqarolar yig`ini kengashi; 2) fuqarolar yig`inining asosiy yo`nalishlari bo`yicha komissiya; 3) taftish komissiyasi; 4) tahliliy komissiya.",
+   "options": [
+    "1,2,3",
+    "2,4",
+    "l,3",
+    "1,2,3,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moliya tizimiga nimalar kiradi?",
+   "options": [
+    "A va В",
+    "omonat kassalari",
+    "soliq qo‘mitasi",
+    "banklar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning moliya tizimi nima uchun mavjud bo‘ladi? 1) davlat pul mablag‘larii jamg‘armalarini yaratish; 2) davlat pul mablag'larini taqsimlash; 3)davlat pul mablag‘laridan foydalanish",
+   "options": [
+    "2",
+    "1,2,3",
+    "1,2",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasida sud tizimi qanday sudlardan iboratligi qaysi qonunda belgilab qo‘yilgan?",
+   "options": [
+    "«Sudlar to‘g'risida»gi Qonunning 10-moddasi",
+    "«Sudlar to‘g‘risida»gi Qonunning 1-moddasi",
+    "O‘zbekiston Respublikasi Konstitutsiyasining 131-moddasi",
+    "A va В"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O`zbekiston Respublikasi Konstitutsiyasida Konstitutsiyaviy sud vakalotlari soni to`g`ri ko`rsatilgan javobni aniqlang?",
+   "options": [
+    "9 ta",
+    "4 ta",
+    "8 ta",
+    "14 ta"
+   ],
+   "answer": 2
+  }
+ ]
+}

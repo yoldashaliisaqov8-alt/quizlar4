@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 50-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Bugungi kunda oilani mustahkamlash maqsadida qanday g'oya asosida islohotlar olib borilmoqda?",
+   "options": [
+    "Oila sog'lom ekan jamiyat mustahkam, jamiyat mustahkam ekan mamlakat barqarordir",
+    "T.j.y",
+    "Sog'lom oila sog'lom jamiyat",
+    "Oila jamiyatning tayanch tuzilmasidir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikoh qaysi tildan olingan?",
+   "options": [
+    "Lotin",
+    "Arab",
+    "Fransuz",
+    "Yunon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Erkak va ayolning fuqarolik holati dalolatnomalarini yozish organlarida tuzilgan o'z aro hurmat muhabbat va ishonchga asoslangan ixtiyoriy kelishuv",
+   "options": [
+    "Shartnoma",
+    "Nikoh",
+    "T.j.y",
+    "Bitim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi qaysi hujjatda bugungi kunda har bir inson ijtimoiy hayotning barcha sohalarida ega bo‘lishi lozim bo‘lgan huquq va erkinliklarning minimal hajmi keltirilgan?",
+   "options": [
+    "Konstitutsiya",
+    "Inson huquqlari umumjahon deklaratsiyasi",
+    "Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro pakt",
+    "Xalqaro huquq prinsiplari to‘g‘risidagi deklaratsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yuqoridagi belgi qanday ma’noni anglatadi?",
+   "options": [
+    "Malakali tibbiy xizmatdan foydalanish huquqi",
+    "Og'ir mehnatdan himoya qilish huquqi",
+    "tanlash huquqi",
+    "uy-joy, dam olish, oziqlanish huquqi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Moslashtiring.1) Toza ichimlik suvi bilan ta’minlash; 2) Baxtli bolalikni taminlash a-Inson huquqlari umumjahon deklaratsiyasi; b- Bola huquqlari haqidagi konvensiya; c-Bola huquqlari deklaratsiyasi: d-Unisef; e-BMT",
+   "options": [
+    "1-d; 2-c",
+    "1-d; 2-b",
+    "1-e; 2-b",
+    "1-e; 2-c"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy muammolarni o‘rganish hamda huquqiy hujjatlar ijrosini ta’minlash qaysi organning vazifasiga kiradi?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Notarius",
+    "Adliya",
+    "Oliy majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biri to‘g‘ri? 1.paritet-majburiyatni o‘z vaqtida bajarmaganlik uchun to‘lanadigan summa 2. Poshlina-tenglik , turli davlatlarning pul birligi 3.deklaratsiya-daromadi va boyliklari haqida soliq to‘lashga tortilgan kishi arizasi",
+   "options": [
+    "1,2",
+    "3",
+    "barchasi",
+    "3,2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Foyda olishni o‘z faoliyatining asosiy maqsadi qilib olmagan notijorat tashkilotlar to‘g‘ri berilgan qatorni toping.",
+   "options": [
+    "matbuot kooperativlari, fondlar, mas’uliyati cheklangan jamiyatlar",
+    "to‘liq va komandit shirkatlar, cheklangan va qo‘shimcha mas’uliyatli jamiyatlar",
+    "aksiyadorlik jamiyatlari, unitar korxonalar",
+    "matbuot kooperativlari, jamoat birlashmalari, fondlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning o‘z-o‘zini boshqarish organlari huzuridagi komissiyalar to‘g‘ri berilgan qatorni toping. 1. voyaga yetmaganlar, yoshlar va sport masalalari bo‘yicha; 2. tadbirkorlik faoliyatini rivojlantirish 3. Madaniyat-marifat ishlari bo‘yicha komissiya",
+   "options": [
+    "1",
+    "1,2",
+    "1,2,3",
+    "1,3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pora berishning obyektiv tomoni nimalarda ifodalanadi?",
+   "options": [
+    "Davlat hokimiyati va boshqaruv organlari faoliyatining o‘rnatilgan tartibida",
+    "O‘rtacha yoki og'ir tan jarohat yetkazishda",
+    "Davlat organi, davlat ishtirokidagi tashkilot mansabdor shaxsi o‘z xizmat mavqeidan foydalanishi",
+    "Mansabdor shaxsga bevosita yoki vositachi orqali pora berishda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mamlakatimizda iste’molchilar huquqlarini davlat tomonidan himoya qilinishini ta’minlaydigan idoralarni sanab bering. 1.O'zdavstandart 2. Sog‘liqni saqlash vazirligi 3. Davlat arxitektura va qurilish qo‘mitasi 4. Qishloq xo‘jaligi vazirligi",
+   "options": [
+    "1,2,3",
+    "1,2,4",
+    "1,2,3,4",
+    "1,3,4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar mahkamasi huzurida tashkil topgan organni belgilang.",
+   "options": [
+    "O'zdavstandart",
+    "Majburiy Ijro byurosi",
+    "O‘zdavstandart va Inson huquqlari bo‘yicha milliy markaz",
+    "Inson huquqlari bo‘yicha milliy markaz"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tumanga bo‘ysunadigan shaharlarning hokimlari lavozimiga tasdiqlash masalasi kim tomonidan hal etiladi?",
+   "options": [
+    "xalq deputatlari tuman kengashi tomonidan",
+    "xalq deputatlari viloyat kengashi tomonidan",
+    "tuman hokimi tomonidan",
+    "shaharlar hokimi tomonidan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat kimlarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan to‘laqonli foydalanishi uchun shart-sharoitlar yaratadi?",
+   "options": [
+    "ehtiyojmand toifa vakillarining",
+    "yoshlarning",
+    "yolg'iz keksalarning",
+    "nogironligi bo‘lgan shaxslarning"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining saylov tizimini tanlashda nimalar inobatga olingan?",
+   "options": [
+    "mamlakatda shakllangan an’analar va siyosiy tizim rivoji darajasi",
+    "siyosiy, konstitutsiyaviy, hududiy tizimning shakllanganlik darajasi",
+    "ananalar bilan uzviy bog‘liq xalqaro-siyosiy rivojlanganlik darajasi",
+    "mamlakatda shakllangan boshqaruv apparati va hokimiyat rivoji darajasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi keltirgan qaysi prinsip ham saylovchilar uchun ham, nomzodlar uchun ham ro‘yxatdan o‘tishning ochiqligini ta’minlashga xizmat qiladi?",
+   "options": [
+    "Umumiylik prinsipi",
+    "yashirinlik prinspi",
+    "ochiqlik prinsipi",
+    "tenglik prinsipi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolar hamda fuqarolik jamiyati institutlari atamalari quyidagi qaysi moddada keltirib o‘tilgan?",
+   "options": [
+    "136-modda",
+    "148-modda",
+    "76-modda",
+    "75-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamiz muqadimasida qanday g'oyalarga sadoqatimizni namoyon qilgan holda ushbu Konstitutsiyani qabul qilganimiz keltirib o‘tilgan? 1.demokratiya 2. birdamlik 3. Tenglik 4.oshkoralik 5. Ijtimoiy adolat 6. Erkinlik 7.O'z o‘zini boshqarish",
+   "options": [
+    "2,3,5,6,7",
+    "1,2,3,4,5",
+    "1,2,3,5,6",
+    "1,3,4,6,7"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalq qonunlarga ehtiyoj sezishi va ularni o‘rganishi zarur, chunki ular keyinchalik xalqning o‘ziga foyda keltiradi\".Ushbu so‘zlar muallifi to‘g‘ri keltirilgan qatorni toping.",
+   "options": [
+    "Amir Temur",
+    "Abu Nasr Farobiy",
+    "Abu Ali Ibn Sino",
+    "Sitseron Mark Tuliy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Majburiyat yuklovchi, meros bo‘lib o‘tuvchi, uy-joy kabi mulkiy munosabatlarga ham tajovuz qiladigan ijtimoiy xavfli qilmishni aniqlang?",
+   "options": [
+    "Bezorilik",
+    "Firibgarlik",
+    "Bosqinchilik",
+    "Tovlamachilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi sud huzurida Ilmiy-maslahat kengashi tashkil etilgan?",
+   "options": [
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "Harbiy sud",
+    "Iqtisodiy sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turli davlatlarga tegishli firmalar o‘rtasidagi munosabatlar xalqaro huquqning qaysi qismi orqali tartibga solinadi?",
+   "options": [
+    "mulkiy huquq",
+    "shaxsiy huquq",
+    "mamuriy huquq",
+    "ommaviy huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi qaysi holatda bitim haqiqiy emas deb tan olinadi?",
+   "options": [
+    "yuridik shaxs huquqiy layoqatidan tashqariga chiqadigan",
+    "bitta shaxsning xohish-irodasi bilan tuzilgan",
+    "muomala layoqati cheklangan fuqaro tomonidan homiysining yozma roziligi bilan tuzilgan",
+    "14 yoshga to‘lgan shaxsning homiysining roziligisiz tuzilgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan qaysi biri siyosiy tartibotni aniqlovchi belgilardan hisoblanadi?",
+   "options": [
+    "aholining ijtimoiy faolligi",
+    "yuqori darajadagi huquqiy madaniyat",
+    "demokratik usullardan foydalanganlik",
+    "fuqarolarning davlat boshqaruvida ishtiroki"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mamlakatimiz suvereniteti xalqaro demokratik qadriyatlarga uzviy bog'liqligini namoyon etgan modda Konstitutsiyamizning nechanchi bobida joylashgan?",
+   "options": [
+    "2-bobida",
+    "7-bobida",
+    "4-bobida",
+    "1-bobida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "©️Asrorbek \"Qonuniylik, fuqarolarning huquqlari va erkinliklarini ta’minlash, xususiy mulk va jamoat tartibini muhofaza qilish, jinoyatchilikka qarshi kurash bo‘yicha chora-tadbirlarni amalga oshirish\" qaysi organ vakolatiga kiradi?",
+   "options": [
+    "Prokratura",
+    "Vazirlar Mahkamasi",
+    "Davlat Xavfsizlik Xizmati",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qalbaki pul tayyorlaganlik uchun 24yoshli S.sh va 24 yoshli B.T.lar Jinoyat kodeksining qaysi moddasiga asosan javobgarlikka tortiladi?",
+   "options": [
+    "176-modda",
+    "123-modda",
+    "128-modda",
+    "175-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rnini to‘ldiring. Xodimga intizomiy jazo qo‘llashdan avval....",
+   "options": [
+    "tafsilotlar aniqlanadi",
+    "buyruq chiqariladi",
+    "tushuntirish xati talab qilinadi",
+    "tilxat olinadi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatga inson uchun uning qadr qimmatini va or nomusini kamsitmaydigan sharoit yaratib berishni taqozo etuvchi tushuncha(shaxsga tegishli huquq)?",
+   "options": [
+    "Fikrlash sòz va e'tiqod erkinligi huquqi",
+    "Shaxsiy daxlsizlik huquqi",
+    "Turar joy daxlsizligi huquqi",
+    "Shaxs qadr qimmati huquqi"
+   ],
+   "answer": 3
+  }
+ ]
+}

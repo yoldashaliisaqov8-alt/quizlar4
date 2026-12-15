@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 105-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Fuqarolik huquqida \"subrogatsiya\" nima?",
+   "options": [
+    "Nikoh shartnomasini bekor qilish jarayoni",
+    "Qarzdorning majburiyatini boshqa shaxs o'z zimmasiga olishi",
+    "Erkinlikdan mahrum qilish",
+    "Jinoiy ish bo'yicha guvohni almashtirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro huquqda \"jus cogens\" normalari qanday xususiyatga ega?",
+   "options": [
+    "Ularni davlatlar o'z xohishiga ko‘ra bekor qila oladi",
+    "Ular faqat xalqaro shartnomalar orqali qo'llaniladi",
+    "Faqat BMT Xavfsizlik Kengashi tomonidan qabul qilinadi",
+    "Ular universal va majburiy hisoblanadi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi organ prezident impichmentini e'lon qilishi mumkin?",
+   "options": [
+    "Oliy sud",
+    "Konstitutsiyaviy sud",
+    "Parlament",
+    "Bosh prokuratura"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Habeas Corpus\" tamoyili nimani anglatadi?",
+   "options": [
+    "Shaxsning noqonuniy hibsga olinishi oldini oluvchi huquqiy himoya",
+    "Sud protsessining sir saqlanishi kerakligini",
+    "Harbiy holat e'lon qilish tartibini",
+    "Har qanday shaxs sud qarorisiz hibsga olinishi mumkin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaviy nazoratni amalga oshirish shakllari qaysilar?",
+   "options": [
+    "Oldindan va keyingi nazorat",
+    "Bevosita va bilvosita nazorat",
+    "Umumiy va maxsus nazorat",
+    "Parlament va sud nazorati"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksiga ko'ra, yengil jinoyatlar uchun belgilangan maksimal jazoning muddati qancha bo'lishi mumkin?",
+   "options": [
+    "7 yil",
+    "3 yil",
+    "10 yil",
+    "5 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolik huquqida shartnoma qanday shakllarda tuzilishi mumkin?",
+   "options": [
+    "Og'zaki, yozma va notarial tasdiqlangan",
+    "Faqat notarial tasdiqlangan",
+    "Elektron va og'zaki",
+    "Faqat yozma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasiga muvofiq Prezident lavozimiga nomzod qo'yish uchun minimal yosh chegarasi qancha?",
+   "options": [
+    "35 yosh",
+    "30 yosh",
+    "45 yosh",
+    "40 yosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Medeni huquqda zarar yetkazgan shaxs qanday shartlarda javobgarlikdan ozod etilishi mumkin?",
+   "options": [
+    "Agar zarar muqarrar holatlar natijasida yuzaga kelgan bo'lsa",
+    "Agar zarar davlat tomonidan qoplab berilsa",
+    "Agar yetkazilgan zarar katta bo'lmasa",
+    "Agar jabrlanuvchi rozilik bildirsa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi nechta deputatdan iborat?",
+   "options": [
+    "200",
+    "120",
+    "150",
+    "100"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaga binoan, sud hokimiyatining mustaqilligi qanday ta'minlanadi?",
+   "options": [
+    "Parlament nazorati bilan cheklanadi",
+    "Sudyalarning mustaqilligi va o'z vakolat muddatida almashtirilmasligi bilan",
+    "Prezident tomonidan kafolatlanadi",
+    "Faqat xalq tomonidan belgilangan qoidalar asosida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi shartnomalar notarial tasdiqlanishi shart?",
+   "options": [
+    "Avtotransport vositasini sotish shartnomasi",
+    "Ijara shartnomasi",
+    "Og'zaki tuzilgan har qanday shartnoma",
+    "100 ming so'mdan ortiq barcha shartnomalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasi Konstitutsiyasiga ko'ra, hokimiyat qanday bo'linadi?",
+   "options": [
+    "Davlat va mahalliy hokimiyatga",
+    "Ijro, qonun chiqaruvchi va sud hokimiyatlariga",
+    "Ichki va tashqi hokimiyatga",
+    "Markaziy va hududiy hokimiyatga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday shartlarda shaxsga nisbatan o'lim jazosi qo'llanilishi mumkin?",
+   "options": [
+    "Jinoyat kodeksi maxsus moddalarida nazarda tutilgan holatlarda",
+    "Faqat Konstitutsiyaviy sud roziligi bilan",
+    "Faqat harbiy jinoyatlar uchun",
+    "O'zbekiston qonunchiligida o'lim jazosi bekor qilingan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti qanday hujjatlarni qabul qiladi?",
+   "options": [
+    "Tartib va reglamentlar",
+    "Bayonnoma va deklaratsiyalar",
+    "Qonun va kodekslar",
+    "Qaror, farmon va farmoyishlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik kodeksiga ko'ra, shaxsning huquqiy layoqati nechadan boshlanadi?",
+   "options": [
+    "10 yoshdan",
+    "18 yoshdan",
+    "16 yoshdan",
+    "Tug'ilgan paytdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat sodir etishda sheriklikning qaysi shakli mavjud emas?",
+   "options": [
+    "Ishonchli shaxs",
+    "Yordamchi",
+    "Ijrochi",
+    "Tashkilotchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy norma qanday tarkibiy qismlardan iborat?",
+   "options": [
+    "Normativ, rasmiy, hujjatli",
+    "Gipoteza, argument, xulosa",
+    "Gipoteza, dispozitsiya, sanksiya",
+    "Jazo, majburiyat, javobgarlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqaro huquqga ko'ra, suverenitet nimani anglatadi?",
+   "options": [
+    "Davlatning xalqaro tashkilotlarga a'zo bo'lish huquqi",
+    "Davlatning o'z hududida mustaqil ravishda ichki va tashqi siyosat yuritish huquqi",
+    "Davlatning o'z konstitutsiyasini mustaqil qabul qilish huquqi",
+    "Davlatning iqtisodiy mustaqilligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud hokimiyatining mustaqilligi qanday ta'minlanadi?",
+   "options": [
+    "Sudyalarning daxlsizligi va qonuniy asosda tayinlanishi bilan",
+    "Prezident tomonidan nazorat qilinishi bilan",
+    "Sudyalar faqat Oliy Majlis oldida hisobdor bo'lishi bilan",
+    "Sudyalar umrbod tayinlanishi bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ta'lim faqat so'z va o'rgatish bilan bo'ladi. Tarbiya esa amaliy ish tajriba bilan bo'ladi. Ushbu fikr kimga tegishli?",
+   "options": [
+    "Abu Nasr Forobiy",
+    "Aristotel",
+    "Umar Hayyom",
+    "Alisher Navoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ongli ravishda o'z faoliyatini boshqarish imkoniyatiga ega bo'lgan huquqiy munosabat ishtirokchisi sifatida muayyan huquq va majburiyatlarga ega inson. To'g'ri javobni toping?",
+   "options": [
+    "Odam",
+    "Individ",
+    "Apatrid",
+    "Shaxs"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Odamiy ersang demagil odami Onikim yo'q xalq g'amidin g'ami. Ushbu fikr kimga tegishli?",
+   "options": [
+    "Burhoniddin Marg'inoniy",
+    "Alisher Navoiy",
+    "Abu Nasr Forobiy",
+    "Umar hayyom"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jismoniy shaxslar kimlar?",
+   "options": [
+    "Fuqaroligi bo'lmagan shaxslar",
+    "O'zbekiston Respublikasining fuqarolari",
+    "Xorijiy davlatlarning fuqarolari",
+    "Barchasi to'gri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biror mamlakat ishlarining orqaga ketishiga sabab tuzuklari-yu tartibotlarining susayishidandir. Ushbu fikr kimga tegishli?",
+   "options": [
+    "Amir Temur",
+    "Mahmud az-Zamaxshariy",
+    "Konfutsiy",
+    "Jaloliddin Rumiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Monarxiyaning nechta turi bor?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat boshqaruvi va diniy hokimiyat monarx qo'lida to'planishi monarxiyaning qaysi turi hisoblanadi?",
+   "options": [
+    "Noan'anaviy monarxiya",
+    "Cheklangan monarxiya",
+    "Mutlaq monarxiya",
+    "Teokratik monarxiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Teokratik monarxiyaga qaysi davlat misol bo'la oladi?",
+   "options": [
+    "Daniya",
+    "Qatar",
+    "Vatikan",
+    "O'mon sultonligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika boshqaruvining nechta turi mavjud?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika boshqaruvining turlarini to'g'ri toping?",
+   "options": [
+    "Teokratik, parlamentar",
+    "Prezidentlik, parlamentar",
+    "Noan'anaviy, mutlaq",
+    "Prezidentlik, parlamentar, aralash"
+   ],
+   "answer": 3
+  }
+ ]
+}

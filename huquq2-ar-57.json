@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 57-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiyasining 70 yilligi qachon nishonlandi",
+   "options": [
+    "2019 yil",
+    "2018 yil",
+    "2017 yil",
+    "2020 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun bo‘yicha vorislik necha navbatdagi vorislikka bo‘linadi",
+   "options": [
+    "5 ta",
+    "3 ta",
+    "4 ta",
+    "7 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jamiyat qaysi so‘zdan olingn",
+   "options": [
+    "Arab",
+    "Yunon",
+    "Fors",
+    "Lotin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikoh qaysi organda tuziladi",
+   "options": [
+    "Sud organlari",
+    "Notarial idoralari",
+    "FHDYO",
+    "Adliya organlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2010 yilda O‘zbekistonga tashrif buyurgan BMT Bosh kotibi kim edi",
+   "options": [
+    "TJY",
+    "Pan Gi Mun",
+    "Kofi Annan",
+    "Nelson Mandela"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechanchi yilda AQShda mudhish terrorchilik harakati amalga oshirildi",
+   "options": [
+    "2001 yil 11 sentabr",
+    "2004 yil 24 sentabr",
+    "2003 yil 11 sentabr",
+    "2003 yil 5 yanvar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi inson huquqlari bo‘yicha nechtadan ortiq xalqaro hujjatlarni imzolagan",
+   "options": [
+    "Mingdan ortiq",
+    "100 dan ortiq",
+    "80 dan ortiq",
+    "60 dan ortiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq ustuvorligining indeksi bo‘yicha 2021 yilga ko‘rs O‘zbekiston necha bosqichga ko‘tarildi",
+   "options": [
+    "14",
+    "19",
+    "12",
+    "17"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT Bosh Kotibi Kofi Annan nechanchi yillarda faoliyat yuritgan",
+   "options": [
+    "1997-2004 yillar",
+    "1996-2006 yillar",
+    "1998-2004 yillar",
+    "1997-2006 yillar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "BMT nechanchi yilda O‘zbekistonda o‘z vakolatxonasininochdi",
+   "options": [
+    "1990 yil",
+    "1993 yil",
+    "1992 yil",
+    "1991 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tinchlik va urush huquqi\" asari kimga tegishli",
+   "options": [
+    "Uilyam Shekspir",
+    "Hyugo Grotiyus",
+    "Uinston Charchiil",
+    "Pifagor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hayotning yagona mazmuni insoniyatga xizmat qilish ushbu so‘zlar kimga tegishli",
+   "options": [
+    "Lev Tolstoy",
+    "Shavkat Mirziyoyev",
+    "Kofi Annan",
+    "Hyugo Grotiyus"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gender tengligi O‘zbekiston Respublikasi konstitutsiyasining nechanchi moddasida berilgan",
+   "options": [
+    "56 modda",
+    "36 modda",
+    "75 modda",
+    "58 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirda mamlakatimizda necha mingga yaqin mahallalar faoliyat yuritmoqda",
+   "options": [
+    "20 mingga",
+    "15 mingga",
+    "5 mingga",
+    "10 mingga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Eng xavfsiz mamlakatlar ro‘yxatida 3-o‘rinni qaysi davlat egallaydi",
+   "options": [
+    "Singapur",
+    "Islandiya",
+    "Finlandiya",
+    "O‘zbekiston"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro shartnomaning ichki huquqidagi shartnomalardan farqi nechta",
+   "options": [
+    "5 ta",
+    "4 ta",
+    "3 ta",
+    "2 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yolg‘izlik halokatga olib keladi bu so‘zlar kimga tegishli",
+   "options": [
+    "Amir Temur",
+    "Abu Ali Ibn Sino",
+    "Xorazmiy",
+    "TJY"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisi qanday hokimiyatni amalga oshiradi?",
+   "options": [
+    "Qonun chiqaruvchi hokimiyatni",
+    "Ijro etuvchi hokimiyatni",
+    "Sud hokimiyatini",
+    "Barcha hokimiyatni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekiston Respublikasining Prezidenti qaysi paytdan boshlab o‘z lavozimiga kirishgan hisoblanadi?",
+   "options": [
+    "Sudyalar oliy kengashi tomonidan tasdiqlangandan so‘ng",
+    "Adliya vazirligi tasdiqlangandan so‘ng",
+    "Konstitutsion sud zalida qasamyod qabul qilgan paytdan boshlab",
+    "Oliy majlisi yig‘ilishida qasamyod qabul qilgan paytdan boshlab"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonun chiqaruvchi Ijro etuvchi va Sud hokimiyatining muvofiqlashtiruvchisi kim?",
+   "options": [
+    "Bosh Prokuror",
+    "Prezident",
+    "Bosh Vazir",
+    "Senat Raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida \"Sud ishlarini yuritish o‘zbek va qoraqalpoq tilida yoki muayyan joydagi ko‘pchilik aholi so‘zlashadigan tilda olib borilishi\" aytib o‘tilgan?",
+   "options": [
+    "113-modda",
+    "106-modda",
+    "115-modda",
+    "112-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy Majlis sessiyasi bir yilda nechi marta chaqiriladi?",
+   "options": [
+    "Bir martadan kam bo‘lmagan holda",
+    "Ikki martadan kam bo‘lmagan holda",
+    "Prezident chaqiqi bilan",
+    "Uch martadan kam bo‘lmagan holda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasida \"xalq - hokimiyatining birdan bir manbai ekanligi qayerda belgilab qo‘yilgan?",
+   "options": [
+    "Konstitutsiyada",
+    "Mustaqillik Deklaratsiyasida",
+    "Fuqarolik kodeksida",
+    "Inson huquqlari umumjahon deklaratsiyasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir temur davlatidagi odil sudlovni amalga oshiruvchi sudlari qaysilar?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Xizmatchilar qozisi",
+    "Lashkar qozisi",
+    "Aholi qozisi, Islom qozisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezident zarur paytlarda butun mamlakat bo‘yicha yoki ayrim hududlarda favqulodda vaziyat yoki urush holatini joriy qilish huquqiga ega. Bunday yechim yuzasidan nechi kun ichida Oliy Majlis tasdiqlashi uchun taqdim etishi kerak?",
+   "options": [
+    "5 kun",
+    "2 kun",
+    "3 kun",
+    "1 hafta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy majlislar ikki palatali tarzda Qonun chiqaruvchi va Senatdan iborat qilib tashkil toptirishdan ko‘zlagan asosiy maqsad nima?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Oliy Majlis faoliyati jarayonida manfaatlar muvozanati tizimini shakllantirish",
+    "Umumdavlat va hududiy manfaatlarning mutanosibligiga erishish",
+    "Qonun ijodkorligi tizimini ta’minlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O’zbekiston Respublikasi davlat boshqaruvining mohiyatini belgilab beradigan hujjat qaysi?",
+   "options": [
+    "Davlat tartiboti va jamoat osoyishtalikiga oid farmon",
+    "O‘zbekiston Respublikasi Konstitutsiyada",
+    "Inson huquqlari umumjahon deklaratsiyasi",
+    "O‘zbekiston Respublikasi Fuqarolik Kodeksi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasi Bosh Vaziri nomzodi kim tomonidan tasdiqlanadi?",
+   "options": [
+    "Bosh Vazir",
+    "Prezident",
+    "Oliy Sud",
+    "Oliy Majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti taqdimiga binoan Senat Raisi va uning o‘rinbosarlarini kimlar saylaydi?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Oliy Sud",
+    "Xalq",
+    "Oliy Majlis Senati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Vazirlar Mahkamasining tarkibi kim tomonidan tasdiqlanadi?",
+   "options": [
+    "Prezident",
+    "Oliy Majlis",
+    "Bosh Vazir",
+    "Oliy Sud"
+   ],
+   "answer": 0
+  }
+ ]
+}

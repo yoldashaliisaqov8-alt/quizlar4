@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 4-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti qonunni o'z e'tirozlari bilan O'zbekiston Respublikasi Oliy Majlisiga qaytariahga haqli. Qaysi modda?",
+   "options": [
+    "100 modda",
+    "98 modda",
+    "101 modda",
+    "99 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi o'z tarkibidan Qonunchilik palatasining Spikeri va uning o'rinbosarlarini saylaydi. Qaysi modda?",
+   "options": [
+    "99 modda",
+    "98 modda",
+    "100 modda",
+    "101 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining Senati o'z tarkibidan Senat Raisi va uning o'rinbosarlarini saylaydi. Qaysi modda?",
+   "options": [
+    "103 modda",
+    "100 modda",
+    "102 modda",
+    "101 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'z faoliyatini tashkil va palataning ichki tartib qoidalari bilan bog'liq masalalar yuzasidan qarorlar qabul qilish. Qaysi birinig vakolati?",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Senat",
+    "Prezident",
+    "Qonunchilik palatasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti qonunni necha kun ichida imzolaydi va e'lon qiladi?",
+   "options": [
+    "7 kun",
+    "60 kun",
+    "50 kun",
+    "30 kun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasi Prezidenti qonunni oltmish kun ichida imzolaydi va e'lon qiladi. Qaysi modda?",
+   "options": [
+    "98 modda",
+    "101 modda",
+    "99 modda",
+    "100 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi mutloq vakolatlari nechta?",
+   "options": [
+    "14 ta",
+    "12 ta",
+    "13 ta",
+    "15 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning kirish qismi \"fransuz\" qanday nomlanadi?",
+   "options": [
+    "Suverenitet",
+    "Prinsipat",
+    "Preambula",
+    "Muqaddima"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muqaddimaning muhimligi nimada?",
+   "options": [
+    "Konstitutsiya matnida bayon etilgan barcha vakolatli shaxslarning vazifalari va majburiyatlari",
+    "Matnida bayon etilgan barcha qoidalar unda e’lon qilingan asos va prinsiplarga mos olib boriladi",
+    "Taraqqiyot yo‘lining maqsadlari, vazifalari va prinsiplari va asosiy maqsadlari",
+    "Oila va jamiyat, davlat boshqaruv organining huquq va burchlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning oltinchi bo‘limi qanday nomlanadi?",
+   "options": [
+    "Jamiyat va shaxs",
+    "Konstitutsiyaga o’zgartirish kiritish tartibi",
+    "Qoraqalpog’iston Respublikasi",
+    "Ommaviy axborot vositalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi huquqiy hujjat fuqaro va davlatni o‘zaro huquqlar va burchlar bilan bog‘lovchi norma hisoblanadi?",
+   "options": [
+    "Buyruqlar",
+    "Konstitutsiya",
+    "Farmonlar",
+    "Fuqarolik kodeksi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning ikkinchi bo‘limi qaysi boblardan iborat emas?",
+   "options": [
+    "Umumiy qoidalar, Fuqarolik, Shaxsiy huquq va erkinliklar",
+    "Ommaviy axborot vositalari, Konstitutsiyaga o’zgartirish kiritish tartibi",
+    "Inson huquq va erkinliklarining kafolatlari, Fuqarolarning burchlari",
+    "Siyosiy huquqlar, Iqtisodiy va ijtimoiy huquqlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning birinchi bo‘limi qaysi boblardan iborat?",
+   "options": [
+    "Siyosiy huquqlar, Iqtisodiy va ijtimoiy huquqlar",
+    "Konstitutsiya va qonunning ustunligi, Davlat suvereniteti",
+    "Jamiyat va shaxs, Oila",
+    "Asosiy prinsiplar, Tashqi siyosat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Takliflarni inobatga olgan holda komissiya tomonidan tayyorlangan konstitutsiya loyihasi qaysi organ muhokamasiga qo‘yilgan?",
+   "options": [
+    "Oliy Majlis",
+    "Konstitutsiyaviy Sud",
+    "Vazirlar Mahkamasi",
+    "Oliy Kengash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyani ishlab chiqish loyihasi kimlar tomonidan amalga oshirilgan?",
+   "options": [
+    "Oliy Majlis deputatlari va Senatorlari va boshqa jamoat namoyondalari",
+    "O’qituvchi, murabbiy va boshqa ta’lim muassasa namoyondalari",
+    "Olim, jamoat namoyondalari va davlat boshqaruv organi mutaxassislari",
+    "Vazirlar, qo’mita raislari va boshqaruv o’rgani namoyondalari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyada fikrlar xilma-xilligini ko‘zda tutuvchi qanday asos mustahkamlab qo‘yilgan?",
+   "options": [
+    "Yuridik predsedent",
+    "Ijodiy faoliyat",
+    "Siyosiy va iqtisodiy",
+    "Siyosiy plyuralizm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiya loyihasini umumxalq muhokamasi jarayoni qancha muddat davom etadi?",
+   "options": [
+    "5 oy",
+    "2 oy",
+    "3 oy",
+    "7 oy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Umumxalq muhokamasi natijasida kelib tushgan takliflar yuzasidan qancha tuzatishlar kiritilgan?",
+   "options": [
+    "50 ga yaqin",
+    "80 dan ortiq",
+    "10 dam ortiq",
+    "100 dan ortiq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning muqaddima qismida nimalar qisqacha sanab o‘tilgan?",
+   "options": [
+    "Prezident vakolat va vazifalari",
+    "Taraqqiyot yo‘lining maqsadlari, vazifalari va prinsiplari",
+    "Inson huquq va erkinliklari",
+    "Bosh vazir vakolat va vazifalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Asosiy qonun qabul qilinishiga sabab bo‘lgan prinsiplar to‘g‘risida xalqning tantanali bayonoti bu...",
+   "options": [
+    "Konstitutsiya Muqaddimasi",
+    "Asosiy prinsiplari",
+    "Jamiyat va shaxs",
+    "Davlat suvereniteti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida O’zbekiston Respublikasining Konstitutsiyasi va qonunlari ustunligi so‘zsiz tan olinishi ko‘rsatib o‘tilgan?",
+   "options": [
+    "15-moddasi",
+    "16-moddasi",
+    "11-moddasi",
+    "18-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaning kirish qismi nima deb nomlanadi?",
+   "options": [
+    "Xulosa",
+    "Kirish",
+    "Asosiy prinsiplar",
+    "Muqaddima"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat va mamlakat aholisi o‘rtasidagi shartnoma bu...",
+   "options": [
+    "Fuqarolik huquqi",
+    "Mamuriy huquq",
+    "Konstitutsiya",
+    "Qonunlar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning birinchi bo‘limi nechta moddadan iborat?",
+   "options": [
+    "17 ta",
+    "51 ta",
+    "22 ta",
+    "19 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyaning jiddiy va e’tiborli xususiyati nimada?",
+   "options": [
+    "O‘zbek xalqi qadimiy madaniyati",
+    "Milliy qadriyatlariga asoslangan",
+    "Xalqaro tajribalarga asoslangan",
+    "A va B javob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning beshinchi bo‘limi qanday nomlangan?",
+   "options": [
+    "Jamiyat va shaxs",
+    "Davlat hokimyatining tashkil etilishi",
+    "Konstitutsiyaga o’zgartirish kiritish tartibi",
+    "Asosiy prinsiplar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi tursiya muqaddimasi ning asoslari va prinsiplari qaysilar?",
+   "options": [
+    "Insonparvar demokratik huquqiy davlat barpo etish, fuqarolar tinchligi va totuvligini ta’minlash",
+    "Inson huquqlariga rioya etish, suvereniteti, tarixiy tajribalariga tayanib rivojlantirish",
+    "Demokratiya va ijtimoiy adolat ideallarini tan olish, xalqaro e’tirof etilgan normalari",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning beshinchi bo‘limi nechta moddadan iborat?",
+   "options": [
+    "42 ta",
+    "51 ta",
+    "49 ta",
+    "14 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning birinchi bo‘limi nechta bobni o‘z ichiga oladi?",
+   "options": [
+    "17 ta",
+    "4 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning birinchi bo‘limi qanday nomlanadi?",
+   "options": [
+    "Oila va Jamiyat",
+    "Asosiy prinsiplar",
+    "Ommaviy axborot vositalari",
+    "Konstitutsiyaga o’zgartirish kiritish tartibi"
+   ],
+   "answer": 1
+  }
+ ]
+}

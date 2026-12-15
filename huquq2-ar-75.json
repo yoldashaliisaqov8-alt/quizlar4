@@ -1,0 +1,300 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 75-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "OAV o‘zi chiqaradigan ma’lumotlarning ishonchliligi O‘RKning nechanchi moddasida belgilangan?",
+   "options": [
+    "82-modda",
+    "81-modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamoat birlashmalari qaysi hujjat bo‘yicha faoliay yuritadi?",
+   "options": [
+    "O‘z ustaviga ko‘ra",
+    "Konstitutsiya va \"Jamoat birlashmasini tashkil etish prinsiplari to‘g‘risida\"gi qonun",
+    "O‘z ustavi va qonun hujjatlari bo‘yicha",
+    "\"Jamoat birlashmalarini tashkil etish prinsiplari to‘g‘risida\"gi qonun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tergov materiallarini Tergov va Prokuratura organlari roziligisiz e’lon qilish ta’qiqlanishi OAV to‘g‘risidagi qonunning nechanchi moddasida belgilangan?",
+   "options": [
+    "6-modda",
+    "8-modda",
+    "4-modda",
+    "5-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bo‘hton qilish qanday javobgarlikka sabab bo‘ladi?",
+   "options": [
+    "Ma’muriy",
+    "Fuqarolik",
+    "Intizomiy",
+    "Jinoiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning a)siyosiy-ijtimoiy va b) iqtisodiy-ijtimoiy manfaatlarini ifodalaydigan jamoat birlashmalarini belgilang.",
+   "options": [
+    "a)kasaba uyushmalari b)Oav",
+    "a) siyosiy partiyalar b) kasaba uyushmasi",
+    "a)OAV b) kasaba uyushmasi",
+    "Barcha javoblar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoiy adolatni o‘rnatish(a) shuningdek ijtimoiy adolatni ta’minlash(b) qaysi partiyaning vazifasi?",
+   "options": [
+    "XDP b) \"Adolat\" sotsial demokratik partiyasi",
+    "\"Adolat\" sotsial demokratik partiyasi b)XDP"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Onalik bolalik otalik davlat muhofazasiga olinganligi Konstitutsiyaning nechanchi moddasida belgilangan?",
+   "options": [
+    "77-modda",
+    "76-modda",
+    "78-modda",
+    "79-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Moslashtiring",
+   "options": [
+    "a)1 b)2",
+    "a2) b)1"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bola huquqlar to‘g‘risidagi konvensiya BMT Boah Assambleyasining nechanchi sessiyada qabul qilingan?",
+   "options": [
+    "43-sessiya",
+    "44-sessiya",
+    "42-sessiya",
+    "41-sessiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi hududi qanday subyektlardan iborat? 1)viloyat 2)shahar 3)tuman 4) shaharcha 5)qishloq 6)ovul",
+   "options": [
+    "2;3;5;6;",
+    "1;2;3;4;6;",
+    "2;3;4;6;",
+    "1;2;3;4;5;6;"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Federatsiya subyektlari qanday nomlanmaydi?",
+   "options": [
+    "Respublika Birlik",
+    "O‘lka amirlik",
+    "Provinsiya Yer",
+    "Shtat davlat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstruktiv atamasiga maqbul javobni belgilang",
+   "options": [
+    "Qonuniy",
+    "Vayron etuvchi",
+    "Yaratuvchi",
+    "Amalga oshiruvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy Majlisning qonunchilik sohasidagi Vakolatini belgilang.",
+   "options": [
+    "Davlat byudjetiga o‘zgartirish va qo‘shimchalar kiritish",
+    "Soliqlarni joriy etish",
+    "Bojxona valyuta kredit ishlarini tartibga solish",
+    "Strategik dasturlarni qabul qilish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidentining vakolatlari nechta yo‘nalishga bo‘linadi?",
+   "options": [
+    "3ta",
+    "2ta",
+    "4ta",
+    "Bo‘linmaydi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Harbiy Sud Raisini lavozimiga qaysi subyekt qo‘yadi?",
+   "options": [
+    "O‘zbekiston Respublikasi Oliy Sud Raisi",
+    "Prezident",
+    "Senat",
+    "Sudyalar Oliy Kengashi raisi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezidentni saylash tartibi qaysi normativ-huquqiy hujjatlarda belgilangan?",
+   "options": [
+    "O‘zbekiston Respublikasi Prezidenti saylovi to‘g‘risidagi qonun",
+    "Konstitutsiya va Saylov kodeksi",
+    "Konstitutsiya va Prezident saylovi to‘g‘risidagi qonun",
+    "Konstitutsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidenti xizmat ko‘rsatgan fuqarolarga qanday unvonlar beradi?",
+   "options": [
+    "Faxriy",
+    "Faxriy va harbiy",
+    "Harbiy Malakaviy Faxriy",
+    "Faxriy Malakaviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat qasddan yoki ehtiyotsizlik sababli sodir etiladi\". Ushbu norma huquqbuzarlikning qaysi belgisining tarkibiga kiradi?",
+   "options": [
+    "Huquqqa zidlik",
+    "Jazoga loyiqlik",
+    "Ayblilik",
+    "Ijtimoiy xavflilik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "To'la hajmdagi muomala layoqati fuqarolik kodeksini nechinchi moddasida belgilangan?",
+   "options": [
+    "22-modda",
+    "3-modda",
+    "10-modda",
+    "18-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "MIB qachon tashkil etildi?",
+   "options": [
+    "2018-yil 29-may",
+    "2018-yil 4-oktabr",
+    "2017-yil 29-may",
+    "2019-yil 29-may"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuridik javobgarlik qay tartibda amalga oshirilmaydi? 📊 Kanal:",
+   "options": [
+    "Jinoiy",
+    "Ma’muriy",
+    "Intizomiy",
+    "Sud"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat kodeksda aybni yengillashtiruvchi holat nechanchi muddati belgilangan?",
+   "options": [
+    "87-modda",
+    "56-modda",
+    "Ellik beshinchi modda",
+    "Bir yuzi yigirma yettinchi modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokatlarga litsenziya berish qaysi organning vakolatiga taalluqli?",
+   "options": [
+    "Advokatura rahbariyati",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "Adliya vazirligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sodir etilgan jinoyat uchun to‘la moddiy va ma’naviy javobgarlikka qanday huquqbuzarlik uchun tortiladi? 📊 Kanal:",
+   "options": [
+    "Ma’muriy",
+    "Intizomiy",
+    "Fuqarolik",
+    "Jinoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Voyaga yetmagan shaxslar yetkazgan zarar uchun kimlar javobgar bo'ladi?",
+   "options": [
+    "Ota-onasi",
+    "Homiylari",
+    "Ularni nazorat qiluvchi uyqu tarbiya yoki davolash muassasalari",
+    "Barcha javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Olib borilayotgan islohotlar haqida ko‘rgazmalar orqali tanishtirish konsepsiyaning nechanchi bosqichida belgilangan?",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetmagan shaxslarga nisbatan majburiy jamoat ishlari qancha muddatga tayinlanadi?",
+   "options": [
+    "60 soatdan 240 soatgacha",
+    "Bir yuzi soatdan 260 soatgacha",
+    "Ikki yuz qirq soatdan 360 soatgacha",
+    "90 soatdan 120 soatgacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy ongda nimalar mujassam etadi? 1)Bilimlar 2)Baholar 3)Tajribalar 4)Mulohazalar 📄manba:10-sinf huquqshunoslik darsligi 1-mavzusi",
+   "options": [
+    "1;2;",
+    "2;3;",
+    "1;2;3;",
+    "1;2;4;"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy tizimning yetuklik ko‘rsatkichi berilgan javobni aniqlang.",
+   "options": [
+    "Huquqiy madaniyat",
+    "Huquqiy ta’limot",
+    "Huquqiy ong",
+    "Huquqiy ong va huquqiy madaniyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsion tuzumni himoya qilish qaysi organning vazifasi? 📊Kanal:",
+   "options": [
+    "Mudofaa vazirligi",
+    "Prokuratura",
+    "IIV",
+    "DXX"
+   ],
+   "answer": 1
+  }
+ ]
+}

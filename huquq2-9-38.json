@@ -1,0 +1,267 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 21-22-mavzular · 5-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Mamlakatning ichki huquq tizimi tarmoqlariga qaysilar kiradi",
+   "options": [
+    "B .Xalqaro huquq tizimi",
+    "A.Moddiy huquq tarmoqlari",
+    "D. A va C javob to‘g‘ri",
+    "C. Protsessual huquq tarmoqlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq ezgulik va adolatlilik san’atidir ushbu gap muallifi kim",
+   "options": [
+    "Hyugo Gratiyus",
+    "Konfutsiy",
+    "Ulpain",
+    "Alisher Navoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatlar xalqaro tashkilotlar o‘rtasidagi xalqaro huquqiy munosabatlarni tartibga soladi",
+   "options": [
+    "Xalqaro huquq",
+    "Ommaviy huquq",
+    "Moliyaviy huquq",
+    "Fuqarolik huquqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi huquq sohasi mulk bilan aloqador hamda nomulkiy munosabatlarni tartibga soladi",
+   "options": [
+    "Fuqarolik",
+    "Mehnat",
+    "Ekologiya",
+    "Jinoyat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi huquq ish beruvchi va xodimlar o‘rtasidagi mehnat munosabatlarini tartibga soladi",
+   "options": [
+    "Mehnat",
+    "Ekologiya",
+    "Jinoyat",
+    "Oila"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tenglik hukm surgan joyda sotqin, aldamchi ehtiroslar, g‘am - g‘ussa bo‘lmaydi. Ushbu fikr muallifi kim",
+   "options": [
+    "Ibn Sino",
+    "Amir Temur",
+    "Alisher Navoiy",
+    "Abu Rayhon Beruniy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Siyosiy huquqlarga qaysilar kiradi",
+   "options": [
+    "Davlat xizmatlariga kirish huquqi",
+    "Hamma javob to‘g‘ri",
+    "Saylash va saylanish",
+    "Ommaviy harakatlarda ishtirok etish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir shaxs mulkdor bo‘lishga haqli konstutsiyaning nechanchi moddasi",
+   "options": [
+    "41",
+    "62",
+    "54",
+    "37"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma'lum bir shaxslar va tashkilotlarning xatti - harakatlari ijtimoiy siyosiy voqealarga nisbatan munosabatini oshkora ifodalash maqsadidagi fuqarolarning tinch yig‘ini",
+   "options": [
+    "Miting",
+    "Yig‘ilish",
+    "Namoyish",
+    "Hammasi to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Merosga nisbatan vorislik necha xil usulda vujudga keladi",
+   "options": [
+    "2",
+    "4",
+    "7",
+    "Cheksiz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolarning o‘z huquqlari erkinliklari va qonuniy manfaatlarini amalga oshirish uchun ko‘mak so‘rab qilingan murojatlari",
+   "options": [
+    "Shikoyat",
+    "Ariza",
+    "Yig‘ilish",
+    "Taklif"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Siyosiy partiyalarga qaysilar kiradi",
+   "options": [
+    "O‘zbekiston xalq demokratik partiyasi",
+    "5 ta partiyani hammasi",
+    "Milliy tiklanish",
+    "Adolat sotsial demokratik partiyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi qonunchiligiga ko‘ra saylash huquqidan necha yoshga yetgan fuqarolar foydalanish mumkin",
+   "options": [
+    "16",
+    "18",
+    "22",
+    "30"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolar o‘z ijtimoiy faoliklarini O‘zbekiston Respublikasi qonlariga muofiq mitinglar, yig‘ilishlar va namoyishlar shaklida amalga oshirish huquqiga ega konstutisiyaning nechanchi moddasi",
+   "options": [
+    "128",
+    "23",
+    "38",
+    "37"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Iqtisodiy huquqlarga qaysilar kiradi",
+   "options": [
+    "Hamma javob to‘g‘ri",
+    "Tadbirkorlik erkinligi",
+    "Mulkdor bo‘lish huquqi",
+    "Meros huquqi",
+    "Iqtisodiy faoliyat erkinligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Biron bir muhim jamoatchilik masalasini birgalikda muhokama qilish uchun fuqarolar ishtiroki",
+   "options": [
+    "Namoyish",
+    "Yig‘ilish",
+    "Taklif",
+    "Ariza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma'lum bir siyosiy talablarni bildirish maqsadida ommaviy yurish",
+   "options": [
+    "Namoyish",
+    "Yig‘ilish",
+    "Miting",
+    "Ariza"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolarning davlat va jamoatchilik faoliyatini takomillashtirish bo‘yicha tavsiyalarnini ifodalovchi murojatlar",
+   "options": [
+    "Ariza",
+    "Shikoyat",
+    "Hujjat",
+    "Taklif"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Murojaatlar nechiga bo‘linadi",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining fuqarolari davlat hokimiyati vakillik organlariga saylash va saylanish huquqiga egadirlar konstutsiyaning nechanchi moddasi",
+   "options": [
+    "37",
+    "56",
+    "43",
+    "128"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ishbilarmon mardlik va shijoat sohibi , azmi qat'i, tadbirkor va hushyor bir kishi minglab tadbirsiz loqayd kishilardan yaxshidir ushbu fikr muallifi kim",
+   "options": [
+    "Ibn Sino",
+    "Amir Temur",
+    "Alisher Navoiy",
+    "Beruniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mulkdor bo‘lish huquqiga qaysilar mansub",
+   "options": [
+    "Mulkni tasarruf etish",
+    "Mulkka egalik qilish",
+    "Hamma javob to‘g‘ri",
+    "Mulkdan foydalanish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasinjng fuqarolari jamiyat va davlat ishlarini boahqarishda bevosita hda o‘z vakillari orqali ishtirok etish huquqiga ega konstutsiyaning nechanchi moddasi",
+   "options": [
+    "32",
+    "48",
+    "26",
+    "36"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning buzilgan huquqlari erkinliklari va qonuniy manfaatlarini tiklashni talab qiluvchi murojatlar",
+   "options": [
+    "Ariza",
+    "Nulifikatsiya",
+    "Hujjatlar",
+    "Shikoytat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bank sirini tashkil etuvchi malumotlarning muhofaza qilinishi bank tomonidan kafolatlanadi. O‘zbekiston Respublikasining Bank siri to‘g‘risidagi qonuni nechanchi moddasi",
+   "options": [
+    "12",
+    "7",
+    "9",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demoratiyanig necha shakli bor",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 0
+  }
+ ]
+}

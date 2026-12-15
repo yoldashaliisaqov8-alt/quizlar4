@@ -1,0 +1,287 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · 19-20-mavzular · 5-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "XVII bob",
+   "options": [
+    "Fuqarolarning burchlari",
+    "Ommaviy axborot vositalari",
+    "Jamiyatning iqtisodiy negizlari",
+    "Qoraqalpog‘iston Respublikasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mulkdor o‘ziga tegishli bo‘lgan mol-mulkka o‘z xohishicha egalik qiladi , undan foydalanadi va uni tasarruf etadi. Nechinchi modda",
+   "options": [
+    "87",
+    "98",
+    "66",
+    "32"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yer , yerosti boyliklari , suv o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir. Nechinchi modda",
+   "options": [
+    "62",
+    "68",
+    "75",
+    "29"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi viloytalar Toshkent shahrining chegaralarini o‘zgartirish shuningdek viloyatlar shaharlar tumanlar tashkil qilish va ularni tugatish kimning roziligi bilan amalga oshiriladi",
+   "options": [
+    "Sud",
+    "Vazirlar Mahkamasi",
+    "Prezident",
+    "Oliy majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Soliq va yig‘imlar adolatli bo‘lishi hamda fuqarolarning konstitutsiyaviy huquqlarini amaga oshirishiga to‘sqinlik qilmasligi kerak. Nechinchi modda",
+   "options": [
+    "63",
+    "61",
+    "42",
+    "56"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "XV bob . nima deb nomlanadi",
+   "options": [
+    "Ommaviy axborot vositalari",
+    "Jamiyatning iqtisodiy negizlari",
+    "Mamuriy hududiy tuzilish",
+    "Oila bolalar va yoshlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voyaga yetgan mehnatga layoqatli farzandlar o‘z ota onalari haqida g‘amxo‘rlik qilishga majburdirlar. Nechinchi modda",
+   "options": [
+    "82",
+    "84",
+    "68",
+    "80",
+    "76"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "X bob nima deb nomlanadi",
+   "options": [
+    "Inson hamda fuqaroning huquq va erkinliklari kafolatlari",
+    "Shaxsiy huquq va erkinliklar",
+    "Jamiyat va shaxs",
+    "Qonun ustuvorligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi viloyatlar tumanlar shaharlar shaharchalar qishloqlar ovullar shuningdek __ Respublikasidan iborat",
+   "options": [
+    "Toshkent",
+    "Qoraqalpog‘iston",
+    "Qirg‘iziston",
+    "Hokimlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasining Konstitutsiyasi O‘zbekiston Respublikasining Konstitutsiyasiga zid bo‘lishi mumkin emas nechinchi modda",
+   "options": [
+    "85",
+    "88",
+    "86",
+    "79"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Siyosiy partiyalar o‘z faoliyatining moliyalashtirilishi manbalari haqida O‘zbekiston Respublikasi Oliy majlisining ___palatasiga yoki u vakolat bergan organga belgilangan tartibda oshkora hisobotlar taqdim etadilar",
+   "options": [
+    "Bilmayman",
+    "Senat",
+    "Hamma javob xato",
+    "Qonunchilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetgan, mehnatga layoqatli farzandlar o‘z ota-onalariga g‘amxo‘rlik qilishga majbur\" – huquq normalaridan qaysi biri mavjud?",
+   "options": [
+    "Sanksiya",
+    "Blanket dispozitsiya",
+    "Gipoteza",
+    "Dispozitsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "To‘ra-tuzuklar so‘zin \"qonun\" ma'nosida ilk bor qayerda qayt etilgan?",
+   "options": [
+    "Temur tuzluklarida",
+    "Avestoda",
+    "Xitoy salnomalarida",
+    "Siyosatnomada"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy munosabat ishtirokchilarining diqqati qaratilgan aniq narsa?",
+   "options": [
+    "Huquqiy munosabat",
+    "Huquq predmeti",
+    "Obyekt",
+    "Subyekt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xulq-atvor qoidasi?",
+   "options": [
+    "Qonun",
+    "Jamiyat nizomi",
+    "Huquqiy odat",
+    "Huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nimaning qabul qilinishi natijasida unga oid masalada u umummajburiy qoidaga aylanadi?",
+   "options": [
+    "Huquqiy odat",
+    "Yuridik president",
+    "Huquq",
+    "Axloq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi qonunchiligini tashkil etuvchi huquq manbasi?",
+   "options": [
+    "Xalqaro shartnoma",
+    "Huquqiy odat",
+    "Normativ-huquqiy hujjat",
+    "Yuridik president"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq normalari bilan tartibga solinadigan ijtimoiy munosabatlar?",
+   "options": [
+    "Huquq",
+    "Huquqiy munosabatlar",
+    "Axloq",
+    "Protsessula huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq nirmalarining yig‘indisis?",
+   "options": [
+    "Huquq",
+    "Norma",
+    "Nizom",
+    "Ommaviy huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qanday harakatlarni sodir etish lozimligini ko‘rsatuvchi normalar huquq normalarining xususiyatlaridan kelib chiqqan holda qaysi guruhga mansub?",
+   "options": [
+    "Man qiluvchi",
+    "Majburiyat yuklovchi",
+    "Vakolat beruvchi",
+    "Huquq beruvchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gipoteza so‘zinining manosi?",
+   "options": [
+    "Tushuntirish",
+    "Majburiy chora",
+    "Faraz qilish",
+    "Fikr bildirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining xalqaro shartnomalar tuzish turi berilmagan javobni toping?",
+   "options": [
+    "Jamoalararo shartnomalar",
+    "Davlatlararo shartnomalar",
+    "Idoralararo shartnomalar",
+    "Hukumatlararo shartnomalar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Joylashuv manosini bildiruvchi so‘z?",
+   "options": [
+    "Gipoteza",
+    "Yuridik president",
+    "Dispozitsya",
+    "Sanksiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qoida, namuna?",
+   "options": [
+    "Axloq",
+    "Qonun",
+    "Norma",
+    "Konstitutsiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq institutlari va huquq sohalarining izchillikda joylashgan tartibi?",
+   "options": [
+    "Huquqiy tartibot",
+    "Huquq tizimi",
+    "Huquq manbasi",
+    "Xalqaro huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Butun dunyoni qidirib, go‘zal xulqdan yaxshiroq layoqatni topmagan shaxs?",
+   "options": [
+    "Alisher Navoiy",
+    "Nizom ul-Mulk",
+    "Amir Temur",
+    "Jaloliddin Rumiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Butun jamiyat tomonidan yaratiladigan normalar?",
+   "options": [
+    "Axloq normalari",
+    "Huquq normalari",
+    "Davlat tartiboti",
+    "Jamoat normalari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqqa nisbatan \" Ezgulik va adolatlilik sanat\", deb kim tarif bergan",
+   "options": [
+    "Mahmudxo‘ja Bexbudiy",
+    "Farobiy",
+    "Ulpian",
+    "Nizom ul-Mulk"
+   ],
+   "answer": 2
+  }
+ ]
+}

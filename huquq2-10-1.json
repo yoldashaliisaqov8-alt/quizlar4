@@ -1,0 +1,206 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · 6-10-mavzular",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kofi Annan kim bo‘lgan ?",
+   "options": [
+    "Tilshunos",
+    "Huquqshunos",
+    "BMT bosh kotibi",
+    "Prakuror"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Biznes ombudsmanning asosiy vazifasi nima?",
+   "options": [
+    "Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish",
+    "Bola huquqlariga oid qonunchilik hujjatlarini ishlab chiqish",
+    "Qonu chiqarish",
+    "Ijro etish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsiy huquqlarga kiradi?",
+   "options": [
+    "Yashash",
+    "BJT",
+    "Turar joy daxlsizligi",
+    "So‘z va e'tiqod"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat organi nechaga bo‘linadi?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq davlat idoralariga emas,davlat idorlari xalqqa xizmat qilishi k.k\" kimni gapi?",
+   "options": [
+    "I. Karimov",
+    "Sh.Mirziyoyev",
+    "A.Guterrish",
+    "Alisher Navoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bola huquqlari to‘g‘risidagi konvensiya nechinchi yil qabul qilingan ?",
+   "options": [
+    "1989",
+    "2008",
+    "1998",
+    "2007"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Insonparvarlik qanday ma'moni anglatadi ?",
+   "options": [
+    "Inson",
+    "Insoniylik",
+    "Insonni sevish",
+    "Insonga yordam"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kim o‘z huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli\"konstitutsiyaning nechinchi moddasida aytilgan?",
+   "options": [
+    "55",
+    "57",
+    "56",
+    "50"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston BMT Ning nechta protokoliga qo‘shilgan?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Gender tenglik to‘g‘risida konstitutsiyaning qaysi moddasida aytilgan?",
+   "options": [
+    "59",
+    "57",
+    "58",
+    "56"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi inson huquqlari bo‘yicha nechta xalqaro hujjatga qo‘shilgan ?",
+   "options": [
+    "4ta",
+    "7ta",
+    "80dan ortiq",
+    "90dan ortiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nogironlar huquqlari to‘g‘risidagi konvensiya nechinchi yil qabul qilingan?",
+   "options": [
+    "1989",
+    "2006",
+    "1996",
+    "1966"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoiy iqtisodiy va madaniy huquqlar to‘g‘risidagi xalqaro paktga nechinchi yil qabul qilingan?",
+   "options": [
+    "1956",
+    "1989",
+    "1967",
+    "1966"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nechta mahalla hozirda faoliyat yuritadi ?",
+   "options": [
+    "10mingga yaqin",
+    "10mingta",
+    "10mingdan ortiq",
+    "11mingta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kichkintoy ishlar to‘g‘risidagi qonun nechinchi yil qabul qilingan?",
+   "options": [
+    "2007",
+    "2008",
+    "2006",
+    "2009"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hozir nechta nodavlat notijorat tashkilot faoliyat yuritadi?",
+   "options": [
+    "9900",
+    "9809",
+    "9800",
+    "9008"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy Majlisning inson huquqlari bo‘yicha vakili ..?",
+   "options": [
+    "Ombudsman",
+    "Milliy markaz",
+    "BJT",
+    "Biznes ombudsman"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yashash huquqi har bir insonning ajralmas huquqi konstitutsiya nechinchi moddasida aytilgan?",
+   "options": [
+    "27",
+    "25",
+    "26",
+    "24"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bu dunyoda abadiy qolmoq mumkin emas ,biroq yaxshi nom qoldirmoq katta saodatdir? Deb kim aytgan?",
+   "options": [
+    "Farobiy",
+    "Ibn Sino",
+    "Amir Temur",
+    "Alisher Navoiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Siyosiy huquqlarga qaysilar kiradi?",
+   "options": [
+    "BJT",
+    "Saylash va saylanish",
+    "Yashash huquqi",
+    "Mulk huquqi"
+   ],
+   "answer": 1
+  }
+ ]
+}

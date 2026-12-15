@@ -1,0 +1,236 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · 19-20-mavzular · 6-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qaysi manbada sud ishlarini yuritish, mulkning turli shakllari, nikoh va oila, shuningdek jinoyat-huquqiy munosabatlarni tartibga solinuvchi normalar bor?",
+   "options": [
+    "Hammaurapi qonunlari",
+    "Xitoy Salnomalari",
+    "Avesto",
+    "O‘rxun-Enasoy bitiktoshlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi javoblardan “siyosiy munosabatlar” XATO berilganini aniqlang!",
+   "options": [
+    "Turli jamoat birlashmalariga uyushish",
+    "Ilmiy-texnikaviy na’munaalar yaratish",
+    "Davlat organlariga murojaat qilish",
+    "Jamiyat ishlarini boshqarish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxs tushunchasini mohiyatini anglatuvchi buyuk shaxslar deb ulug‘la¬ygigan ajdodlarimiz XATO berilgan qatorni aniqlang!",
+   "options": [
+    "Alisher Navoiy va Mirzo Ulug’bek",
+    "Abu Nasr Forobiy va Burhoniddin Marg‘inoniy",
+    "Jon Look va Sharl Monteksiyo",
+    "Jaloliddin Manguberdi va Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuridik shaxslarning turlari to’g’ri ko’rsatilgan javobni belgilang!",
+   "options": [
+    "Ikki ma’noda, ya’ni tijoratchi va notijoratchi shaxs",
+    "Ikki ma’noda, ya’ni inson va huquqshunos sifatida",
+    "Ikki ma’noda, ya’ni jismoniy va yuridik shaxs",
+    "Uch ma’noda, ya’ni Fuqaro, chet-el fuqarosi va fuqaroligi yo’q shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tijoratchi tashkilot XATO berilgan javobni aniqlang!",
+   "options": [
+    "Savdo do'koni",
+    "Komandit shirkat",
+    "Xayriya fondi",
+    "MCHJ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxs uchun qadriyat hisoblangan obyektlar TO’G’RI qatorni aniqlang! I. O‘z uyi — sinfdoshlari; II. Mamlakati — vatani; III. O’quv darsliklari — kitoblari; IV. Mahallasi — qo‘ni-qo‘shnisi; V. O‘quv dargohi — qarindoshlari; VI. Ishxonasi — hamkasblari.",
+   "options": [
+    "I, V va VI",
+    "II, IV va VI",
+    "I, III va IV",
+    "III, IV va VI"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odam” - tushunchasini quyida berilgan to’g’ri ta’rifini aniqlang!",
+   "options": [
+    "Ongli o‘z faoliyatini boshqarish imkoniyatiga ega bo‘lgan, huquqiy munosabat ishtirokchisi",
+    "Umumijtimoiy tushuncha bo‘lib, muayyan jamiyatda insoniy fazilatlarga ega ekanlikni ifoda etadi",
+    "Biologik jihatdan fikrlash, so‘zlash qobiliyatiga ega bo‘lgan, hammadan ustun turuvchi bir qismi.",
+    "Ijtimoiy tushuncha bo‘lib, undan kundalik so‘zlashuvda keng foydalaniladi."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning shaxs sifatida shakllanishida qaysi institutlar katta ahamiyatga ega bo’ladi? I. Oila; II. Maktab; III. Qonun; IV. Mahalla; V. Huquq; VI. Do‘stlar",
+   "options": [
+    "I, II, IV va VI",
+    "III, IV, V va VI",
+    "II, III va V",
+    "I, IV va V"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxs\" - tushunchasini quyida berilgan to'g'ri ta'rifini aniqlang!",
+   "options": [
+    "ljtimoiy tushuncha bo'lib, undan kundalik so'zlashuvda keng foydalaniladi.",
+    "Biologik jihatdan fikrlash, so'zlash qobiliyatiga ega bo'lgan, hammadan ustun turuvchi bir qismi.",
+    "Umumijtimoiy tushuncha bo'lib, muayyan jamiyatda insoniy fazilatlarga ega ekanlikni ifoda etadi",
+    "Ongli o'z faoliyatini boshqarish imkoniyatiga ega bo'lgan, huquqiy munosabat ishtirokchisi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zaro suhbatlarda “kishi”, “kimsa” so‘zlarini ham qo‘llab turamiz. Biroq huquqshunoslik fanida hamda yuridik adabiyotlarda qaysi tushunchadan foydalaniladi?",
+   "options": [
+    "“Fuqaro",
+    "“Shaxs",
+    "“Inson",
+    "“Individ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odamiy ersang, demagil odami, Onikim, yo‘q xalq g‘amidin g‘ami” Ushbu hikmatli so’z mualifi kim?",
+   "options": [
+    "Sa’diy Sheroziy",
+    "Is’hoqxon Ibrat",
+    "Alisher Navoiy",
+    "Umar Hayyom"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Alisher Navoiy Samarqandda bir necha yil qaysi mashhur faqih (huquqshunos)dan fiqh (huquq) ilmidan dars olgan?",
+   "options": [
+    "Xoja Fazlulloh Abullays",
+    "Xoja Nazlulloh Abullays",
+    "Amir ibn Lays",
+    "Abdurahmon Jomiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ma’lum bir axloqiy sifatlarga ega bo‘lmasdan, munosib inson bo‘lmay turib, ijtimoiy hayotda harakat qilib bo‘lmaydi” Ushbu hikmatli so’z mualifi kim?",
+   "options": [
+    "Platon (Aflotun)",
+    "Alisher Navoiy",
+    "Burxoniddin Marg’inoniy",
+    "Arastu (Aristotel)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fiqh (huquq)dan ilm olganligi haqida shoir qaysi asarida: “Faqir ikki yil alarning qoshida saboq o‘qub erdim, ancha iltifotlari bor erdi¬ kim, “farzand” der erdilar” deb yozgan?",
+   "options": [
+    "“Layli va Majnun",
+    "“Majolis un-nafois",
+    "“Mahbub-ul Qulub",
+    "“Muntaxab ut-tavorix"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqshunos Burhoniddin Marg‘inoniyning mashhur kitobi qanday nomlanadi?",
+   "options": [
+    "“Adab al-Qozi” (“Qozining oboblari”)",
+    "“Sharh al-Viqoya” (“Himoya haqida sharh”)",
+    "“Faqih al-joriy” (“Hikmat kaliti”)",
+    "“Kitob al-Hidoya” (“To‘g‘ri yo‘l”)"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxs uchun qadriyatlarning qanday ahamiyati mavjud?",
+   "options": [
+    "Unga erishish, ularni saqlash va e’zozlash uning hayotini maqsadi, mazmuni bo‘lib xizmat qiladi.",
+    "Shaxs faqat o‘z-o‘zi bilan ovora emas",
+    "U atrofdagilar, hayot, mahalla, mamlakat, vatan haqida o‘ylaydi, qayg‘uradi, g‘amxo‘rlik qiladi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi tushunchalarga - huquqiy munosabatlarning ishtirokchisi sifatida qaralmaydi, hamda ular shaxs maqomidan tashqari holatda huquqiy munosabatlarning to‘la ishtirokchisi bo‘la olmaydi?",
+   "options": [
+    "“Odam” yoki “inson",
+    "“Fuqaro” yoki “apatrid",
+    "“Individ” yoki “kishi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kitob al-Hidoya” kitobi qanday munosabatlarni tartibini BELGILAMAYDI?",
+   "options": [
+    "Oilaviy munosabatlarga oid, mulkchilikka oid munosabatlar",
+    "Insonning burch va mas’uliyatlariga taalluqli",
+    "Savdo-sotiq, jinoyat va jazoga oid munosabatlar",
+    "Davlat, jamiyat va xalqaro munosabatlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqshunoslik fanida “shaxs” tushunchasi nechi xil va qanday sifatlarga bo’linib o’rganiladi?",
+   "options": [
+    "Uch ma’noda, ya’ni Fuqaro, chet-el fuqarosi va fuqaroligi yo’q shaxs",
+    "Ikki ma’noda, ya’ni davlat va huquq sifatida",
+    "Ikki ma’noda, ya’ni jismoniy va yuridik shaxs",
+    "Ikki ma’noda, ya’ni tijoratchi va notijoratchi shaxs"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Alisher Navoiy nechanchi yillar Samarqandda bo‘lgan?",
+   "options": [
+    "1441-1456-yillarda",
+    "1446–1489-yillarda",
+    "1454–1464-yillarda",
+    "1464–1469-yillarda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har bir inson tabiatan shunday tuzilganki, u yashash va oliy darajadagi yetuklikka erishmoq uchun ko‘p narsalarga muhtoj bo‘ladi, u bir o‘zi bunday narsalarni qo‘lga kirita olmaydi, ularga ega bo‘lish uchun insonlar jamoasiga ehtiyoj tug‘iladi…” kim?",
+   "options": [
+    "Abu Nasr Forobiy, “Fozil odamlar shahri” kitobidan",
+    "Amir Temur, “Temur tuzuklari” kitobidan",
+    "Abu Rayxon Beruniy, “Hindiston” kitobidan",
+    "Alisher Navoiy, “Mahbub-ul Qulub” kitobidan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson\" - tushunchasini quyida berilgan to'g'ri ta'rifini aniqlang!",
+   "options": [
+    "Biologik jihatdan fikrlash, so'zlash qobiliyatiga ega bo'lgan, hammadan ustun turuvchi bir qismi.",
+    "Umumijtimoiy tushuncha bo'lib, muayyan jamiyatda insoniy fazilatlarga ega ekanlikni ifoda etadi",
+    "ljtimoiy tushuncha bo'lib, undan kundalik so'zlashuvda keng foydalaniladi.",
+    "Ongli o'z faoliyatini boshqarish imkoniyatiga ega bo'lgan, huquqiy munosabat ishtirokchisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jismoniya shaxslar qatoriga kirmaydiganini aniqlang!",
+   "options": [
+    "Chet-el fuqarosi",
+    "Fuqarolar",
+    "Fuqaroligi yo’q shaxslar",
+    "Yuridik shaxslar"
+   ],
+   "answer": 3
+  }
+ ]
+}

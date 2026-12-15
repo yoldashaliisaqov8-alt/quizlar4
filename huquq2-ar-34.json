@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 34-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kibrnitika fanining asoschilaridan birini ko'rsating.",
+   "options": [
+    "A. Smet",
+    "Mantiskyo",
+    "N. Vener",
+    "Gustov Yanoux"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hindiston tuzilish shakliga kòra qanday davlat??",
+   "options": [
+    "Parlamentar Respublika",
+    "Federativ",
+    "Unitar",
+    "Konfederativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat organlari va tashkilotlarida ijro intizomini yanada mustahkamlash chora-tadbirlari tòģrisida\" gi???",
+   "options": [
+    "Farmoyish",
+    "Qonun",
+    "Qaror",
+    "Farmon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bola huquqlari to‘g‘risidagi\" deklaratsiya qachon qabul qilingan ?",
+   "options": [
+    "1989",
+    "1959",
+    "1979",
+    "1969"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Òz xatti-harakatini tushunadigan va unga javob beraoladigan insonning huquqqa zid, qonjn talablariga qarshi xatti-harakatidan kelib chiquvchi aybi??",
+   "options": [
+    "Ijtimoiy xavflilik",
+    "Ayblilik",
+    "Huquqqa zidlik",
+    "Huquqbuzarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoiy jazolar tizimi Jinoyat kodeksining qaysi moddasida belgilangan?",
+   "options": [
+    "46 modda",
+    "44 modda",
+    "41 modda",
+    "43 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalq qonunlarga ehtiyoj sezishi ba ularni òrganishi zarur, chunki ular keyinchalik xalqning òziga foyda keltiradi??",
+   "options": [
+    "Aflotun",
+    "Beruniy",
+    "Ibn Sino",
+    "Farobiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Insonning eng katta dushmani bu uning nafsi\". Ushbu so‘zlar kimga(nimaga) tegishli?",
+   "options": [
+    "Yusuf xos Hojib",
+    "A. Temur",
+    "M. Zamaxshariy",
+    "Hikmat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud tizimida qanday yangi institut Joriy etildi?",
+   "options": [
+    "O'zbekiston Respublikasi Sudyalar kotibiyati",
+    "O'zbekiston Respublikasi Sudyalar quyi kengashi",
+    "O'zbekiston Respublikasi Sudyalar kollegiyasi",
+    "O'zbekiston Respublikasi Sudyalar oliy kengashi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi biri Abu Ali ibn Sinoga taalluqli emas?",
+   "options": [
+    "Hammasi taalluqli",
+    "Qomusiy olim, tarjimon, musiqashunos, tilshunos, huquqshunos, matematik",
+    "Tabib, agronom, tabiyatshunos, tibbiyotshunos, shoir, yozuvchi,",
+    "Matematik, huquqshunos, faylasuf, tabib, agronom"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatning iqtisodiy manfaatlari va mulkiy huquqlari himoyasini taminlash qaysi organning asosiy maqsadi??",
+   "options": [
+    "Soliq",
+    "Adliya",
+    "Vazirlar mahkamasi",
+    "Bojxona"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Òzbekiston Respublikasida qonunlar nechiga bòladi??",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyatdagi ijtimoiy munosabatlarni va alohida shaxs xulq-atvorini kerakli yo‘nalishga solish\" qaysi huquqiy vazifalarga kiradi?",
+   "options": [
+    "Qo‘riqlash",
+    "Tarbiyalash",
+    "Tartibga solish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuror nazorati qaysi organ nomidan amalga oshiriladi??",
+   "options": [
+    "Huquqni muhofaza qiluvchi",
+    "Vazirlar mahkamasi",
+    "Davlat nomidan",
+    "Oliy majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Har bir jamiyatning asosiy mezoni hisoblanadi...?",
+   "options": [
+    "Xalqaro huquq obyekti",
+    "Fuqarolik jamiyati qurish",
+    "\"Inson huquqlari umumjahon deklaratsiyasi\"",
+    "Inson huquqlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston respublikasi milliy internet portali?",
+   "options": [
+    "Pm_gov_uz",
+    "Lex_uz",
+    "Gov_uz",
+    "Advice_uz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik jamiyatining belgilari qaysilar: 1-Siyosiy partiya va ijtimoiy siyosiy harakatlar, 2-Jamoat tuzilmalari, 3-Nodavlat notijorat tashkilotlar, 4-Talim tarbiya muassasalari, 5-Madaniyat-marifat markazlari, 6-Diniy tashkilotlar, 7-Ommaviy axbborot..",
+   "options": [
+    "1,2,3,4,5,6",
+    "1,2,3,4,5,6,7",
+    "1,2,3,4,6,7",
+    "2,3,5,6,7"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni Bosh prokuror va unga bo‘ysunuvchi prokurorlar amalga oshiradi\" O‘zb.Res.Kons. nechinchi moddasida keltirib o‘tilgan?",
+   "options": [
+    "144 modda",
+    "141 modda",
+    "143 modda",
+    "147 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adliya so’zining ma’nosi?",
+   "options": [
+    "Ruxsat berish",
+    "Bayonot qilish",
+    "Adolat to’grilik",
+    "Majlis kengash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konvensiya nima?",
+   "options": [
+    "Davlatni boshqarish hujjatlari turlaridan biri",
+    "Bitim ko’p tomonlama xalqaro shartnoma turlaridan biri",
+    "Davlat boshlig‘i tomonidan chiqariladigan hujjat",
+    "Shikoyat qilish, norozilik bildirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Farz ... Ni anglatadi",
+   "options": [
+    "Takrorlayman javob beraman",
+    "Tenglik, bitim",
+    "Ozodlik , huquq",
+    "Burch majburiyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi xalqaro munosabatlarning to‘la huquqli ... Konstitutsiyaning 17-moddasi.",
+   "options": [
+    "Obyektidir",
+    "Subyektidir",
+    "Ishtirokchisidir",
+    "Hamkoridir"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston xalqini millatidan qat'i nazar, O‘zbekiston Respublikasining ... tashkil etadi Konstitutsiyaning 8-moddasi.",
+   "options": [
+    "Jismoniy va yuridik shaxslari",
+    "Millati",
+    "Mansabdor shaxslari",
+    "Fuqarolari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyaning asosiy prinsiplar bo‘limi nechta bob va moddalarni o‘z ichiga oladi?",
+   "options": [
+    "4 bob va 18 modda",
+    "4 bob va 17 modda",
+    "5 bob va 17 modda",
+    "5 bob va 18 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat o‘z faoliyatini inson farovonligini va jamiyatning barqaror rivojlanishini ta'minlash maqsadida ... prinsiplari asosida amalga oshiradi Konstitutsiyaning 14-moddasi.",
+   "options": [
+    "Konstitutsiyaviylik, ijtimoiy adolat va javobgarlikning muqarrarligi",
+    "Qonuniylik va ijtimoiy adolat",
+    "Qonuniylik, plyuralizm va oshkoralik",
+    "Qonuniylik, ijtimoiy adolat va birdamlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekistonning davlat chegarasi va hududi ... va bo‘linmasdir Konstitutsiyaning 3-moddasi.",
+   "options": [
+    "Doimiy",
+    "To‘g'ri javob yo‘q",
+    "Daxlsiz",
+    "O‘zgaruvchan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Farmon nima?",
+   "options": [
+    "Shikoyat qilish, norozilik bildirish",
+    "Davlatni boshqarish hujjatlari turlaridan biri",
+    "Davlat boshlig‘i tomonidan chiqariladigan hujjat",
+    "Bitim ko’p tomonlama xalqaro shartnoma turlaridan biri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasida demokratiya umuminsoniy prinsiplarga asoslanadi, ularga ko‘ra inson, uning hayoti, erkinligi, sha'ni, qadr-qimmati va boshqa ... huquqlari oliy qadriyat hisoblanadi Konstitutsiyaning 13-moddasi.",
+   "options": [
+    "Ajralmas",
+    "Siyosiy",
+    "Ijtimoiy",
+    "Shaxsiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston xalqi nomidan faqat u saylagan O‘zbekiston Respublikasi ... ish olib borishi mumkin Konstitutsiyaning 10-moddasi.",
+   "options": [
+    "Tashqi ishlar vaziri",
+    "Oliy Majlisi va Prezidenti",
+    "Oliy Majlisi",
+    "Prezidenti"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasida referendum o‘tkazish tartibi ... bilan belgilanadi Konstitutsiyaning 9-moddasi.",
+   "options": [
+    "Nizom",
+    "Qaror",
+    "Qonun",
+    "Ustav"
+   ],
+   "answer": 2
+  }
+ ]
+}

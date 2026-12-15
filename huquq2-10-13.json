@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 7-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Adliya organlarining asosiy vazifalari qaysilar?",
+   "options": [
+    "Huquqiy normalarni organish hamda huquqiy hujjatlar ijrosini ta’minlash",
+    "Qabul qilingan qonunlar boshqa normativ-huquqiy hujjatlarning mazmuni ahamiyatini ijrochilarga ye",
+    "Advokatlik tuzilmalari, O‘zbekiston Respublikasi Advokatlar palatasi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mamlakatimiz huquqni muhofaza qiluvchi organlari tarkibida qaysi biri alohida o‘rin tutadi?",
+   "options": [
+    "Soliq qo’mitalari",
+    "Milliy madaniy markazlar",
+    "Adliya organlari",
+    "Ichki ishlar organlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Adliya organlarining faoliyatiga kim rahbarlik qiladi?",
+   "options": [
+    "Bosh vazir",
+    "Prezident",
+    "Adliya vaziri",
+    "Senat Raisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokatlar qanday turdagi yuridik xizmatlarni ko‘rsatadilar?",
+   "options": [
+    "Fuqarolik hamda ma’muriy huquqbuzarlik ishlari",
+    "Yuridik masalalar bo‘yicha maslahat berish va tushuntirish qonunlar bo‘yicha og‘zaki",
+    "Dastlabki tergov va sudda jinoyat ishlari bo‘yicha himoyachi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozbekiston Respublikasida advakat bo’lishning qanday talablari bor?",
+   "options": [
+    "Oliy yuridik ma’lumotga ega bolishi va litsenziyaga ega bolishi",
+    "Respublika fuqarosi bo’lishi",
+    "35 yoshdan kichik bo’lmasligi",
+    "A va B javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekistonda notorial harakatlar qaysi qonun asosida amalga oshiriladi?",
+   "options": [
+    "“Jismoniya va Yuridik shaxslar murojaatlari to’g’risida”gi Qonun",
+    "“Notariat to’g’risida”gi Qonun",
+    "“Advakatura to’g’risida”gi Qonun",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi holatlar advokatlik faoliyati bilan shugullanishni taqiqlaydi?",
+   "options": [
+    "Muomala layoqatisiz va muomala layoqati cheklangan",
+    "3 yil stajga ega bo’lgan",
+    "Sudlanganlik muddati tugatilmagan va sudlanganlik olib tashlanmagan",
+    "A va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalq davlat idoralariga emas, davlat idoralari xalqqa xizmat qilish kerak” Yuqoridagi so’zlar muallifi kim?",
+   "options": [
+    "Ruslanbek Davletov",
+    "Shavkat Mirziyoyev",
+    "Islom Karimov",
+    "Tanzila Norboyeva"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Adliya vaziri kimning taqdimiga binoan tayinlanadi?",
+   "options": [
+    "Prokuror",
+    "Prezident",
+    "Vazirlar Mahkamasi",
+    "Senat Raisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Farmonga asoslanib qanday maqsadda tumanlar, shaharlar, adliya bo‘limlari tashkil etish belgilandi?",
+   "options": [
+    "Gorizontal boshqaruvni takomalashtirih maqsadida",
+    "Vertikal boshqaruvni takomalashtirish maqsadida",
+    "Davlatchilik asoslarini isloh qilish maqsadida",
+    "Hukumat qarorlarining bevosita ijrosini ta’minlash maqsadida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Natarus lavozimida ishlash uchun qanday talablarga yo‘lga qo‘yilgan?",
+   "options": [
+    "3-yillik yuridik stajiga ega bo‘lishi, malakali imtihon topshirgan bo‘lishi",
+    "O‘zbekiston fuqarosi bo’lishi",
+    "25 yoshdan kichik bo‘lmasligi, oliy yuridik ma’lumotga ega bo’lishi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Adliya vaziri kim tomonidan tayinlanib hukumat a’zosiga aylantiriladi?",
+   "options": [
+    "Prezident",
+    "Senat Raisi",
+    "Bosh vazir",
+    "Sud Raisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Adliya vazirligi huzurida tashkil etilgan idora qaysi?",
+   "options": [
+    "Davlat xizmatlari agentligi",
+    "Yoshlar ittifoqi",
+    "Majburiy ijro byurosi",
+    "Kambag’allikni qisqartirish byurosi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidentining qaysi farmoni asosida adliya bo‘limlari tashkil etish belgilangan?",
+   "options": [
+    "O’zbekistonni rivojlantirish yuzasidan “Harakatlar strategiyasi",
+    "O‘zbekiston Respublikasi yoshlarga oid davlat siyosati",
+    "\"Davlat huquqiy siyosatini amalga oshirishda adliya organlari va muassasalari faoliyatini oshir",
+    "\"Yoshlarni har tomonlama qo‘llab-quvvatlash va ularning ijtimoiy faolligini\""
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Advokatlik faoliyatini litsenziyalash tartibi qaysi organ tomonidan belgilangan?",
+   "options": [
+    "Senat",
+    "Qonunchilik",
+    "Vazirlar Mahkamasi",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi huquqiy institut advokatlik faoliyati bilan shug‘ullanuvchi yuridik shaxslar hamda xususiy advokatlik faoliyati bilan shug‘ullanuvchi ayrim jismoniy shaxslarning mustaqil ko’ngilli kasbiy birlashmasi hisoblanadi?",
+   "options": [
+    "Davlat xizmatlari markazi",
+    "Prokuratura",
+    "Notarius",
+    "Advakatura"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarial idoralar qaysi organ tomonidan tashkil etilib tugatiladi?",
+   "options": [
+    "Adliya vazirligi",
+    "Senat",
+    "Ichki ishlar",
+    "Bosh Prokuratura"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Notarial harakatlarni amalga oshirayotganda fuqaro va mansabdor shaxslar tomonidan qonuniylik buzilgani aniqlanganda qaysi organiga xabar beriladi?",
+   "options": [
+    "Notarial palataga",
+    "Ichki ishlarga",
+    "Sudga",
+    "Prokuraturaga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notarial idoralarda faoliyat yurituvchilar qanday nomlanadi?",
+   "options": [
+    "Notarius",
+    "Senator",
+    "Prokuror",
+    "Advakat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mamlakatimiz adliya organlari tizimi qaysilardan iborat?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar adliya boshqarmalari",
+    "O‘zbekiston Respublikasi Adliya vazirligi",
+    "Toshkent shahar adliya boshqarmasi va tuman, shahar adliya boshqarmalari",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Prezidentining “Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to’g’risida”gi farmonni qachon tasdiqlangan?",
+   "options": [
+    "2018-yil, 21-oktyabr",
+    "2019-yil, 9-yanvar",
+    "2018-yil, 14-fevral",
+    "2019-yil, 5may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Advokatlik faoliyati bo‘yicha belgilangan tartibda litsenziya olgan shaxs nimalarga haqli?",
+   "options": [
+    "Advakatlar buyurosini ochish yoki sheriklar bilan advokatlar firmasini (hay’atini) tuzish",
+    "Advakatlik firmasi tuzilmalariga a’zolikka kirishga haqli",
+    "Oliy Va Konstitutsyaviy Sud vakiligini olish va faoliyat olib borish",
+    "A va B javob to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Femida nimani ifodalaydi?",
+   "options": [
+    "Odil sudlov ilohasi va ramzi",
+    "Sudning davlat siyosati",
+    "Fuqarolik masalalari bo‘yicha qonunchilik",
+    "Oliy davlat rahbari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Apatrid so’zi qaysi holatni ifodalaydi?",
+   "options": [
+    "Hech qanday davlatga tegishli bo’lmaslik",
+    "O’z davlati fuqarosi bo’lish",
+    "Xorijiy davlat fuqarosi bo’lish",
+    "Xalqaro huquq targ’iboti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Budjet nima?",
+   "options": [
+    "Maxsus davlat sarmoyasi",
+    "Davlatning muayyan muddatga daromad va xarajatlar ro‘yxati",
+    "Mulk egalarining daromadlari hisoboti",
+    "Xalqaro tashkilotlar daromadlari ro’yxati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kvorum deganda nimani tushunasiz?",
+   "options": [
+    "Saylovlarda barcha fuqarolarning ishtiroki",
+    "Qarorlar haqiqiyligini tasdiqlovchi ishtirokchilar kam soni",
+    "Yangi qonun loyihasini ma’qullash jarayoni",
+    "Parlamentning yuqori palatasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Naturallashtirish nimani anglatadi?",
+   "options": [
+    "Ijtimoiy xavfsizlikni ta’minlash",
+    "Ajnabiyni fuqarolikka qabul qilish",
+    "Inson huquqlari himoyasi",
+    "Harbiy xizmat majburiyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Viza qanday hujjat?",
+   "options": [
+    "Xalqaro savdo shartnomasi",
+    "Davlat hududiga kirishga yoki unda yashashga maxsus ruxsatnoma",
+    "Inson huquqlarini himoya qilish hujjati",
+    "Diplomat maqomini tasdiqlovchi hujjat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Impichment deganda nima tushuniladi?",
+   "options": [
+    "Davlat rahbarini lavozimga tayinlash",
+    "Davlat mansabdor shaxslarini javobgarlikka tortish tartibi",
+    "Xalqning referendum o’tkazish talabi",
+    "Davlat rahbarining vakolatlarini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Federatsiya qanday davlat tuzilishidir?",
+   "options": [
+    "Mustaqillikka ega davlatlar ittifoqi",
+    "Bir butun yagona davlat",
+    "Xalqaro tashkilot vakolatxonasi",
+    "Shahar hokimiyatiga asoslangan tizim"
+   ],
+   "answer": 1
+  }
+ ]
+}

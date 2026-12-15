@@ -1,0 +1,304 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 46-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Huquqiy davlat asosiy belgilari",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "8"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Demakratiya qaysi so'zdan olungan",
+   "options": [
+    "Fransuscha",
+    "Ingliz",
+    "Lotincha",
+    "Yunoncha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Parlamentar Respublikasifa Misol",
+   "options": [
+    "Qozog'iston, germaniya",
+    "Irlandiya, argentina",
+    "Fransiya, Buyuk Biritaniya",
+    "Italiya, germaniya, Hindiston"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fozil davlat uning aholisi haqida Farobiyning qanaqa fikri bor",
+   "options": [
+    "Mehr-oqibatga, yaxshilashga",
+    "Yordam berishga, insonparvarlikka",
+    "A B C",
+    "Uning eng Oliy boylik ekanligini payqab olishga"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fashistik taribotga Misol",
+   "options": [
+    "Kuba",
+    "AQSH",
+    "SSR",
+    "Germaniya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Adolat oxiratda najot, dunyoda saodat boshi kim so'zlari",
+   "options": [
+    "Muqni",
+    "Abu Tolib",
+    "Amir Temur",
+    "Ibn Sino"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ombudsman qanaqa tashkilot",
+   "options": [
+    "Inson huquqlari buyicha milliy markaz",
+    "Jamoatchilik fikrini urganish",
+    "Bola huquqlarini himoya qilish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqorolik jamiyat inustitutlari soni 2018 yil holatiga kura",
+   "options": [
+    "8192",
+    "9273",
+    "9478",
+    "7382"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Respublika nechta belgisi bor",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hayotning yagona mazmuni insoniyatga xizmat qilish. Ushbu so'zlar muallifi berilgan qatorni aniqlang.",
+   "options": [
+    "L. Tolstoy",
+    "A. Pushkin",
+    "S. Gogol",
+    "A. Lermontov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".... deganda shaxsning huquqi erkinligi va burchlari tushuniladi. Nuqtalar o'rniga mos keladigan javobni qo'ying.",
+   "options": [
+    "Shaxsning huquqiy ongi",
+    "Shaxsning huquqiy maqomi",
+    "Shaxsning huquqiy madaniyati",
+    "Huquqiy ta'limi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Millati, tili, dini, irqi, jinsi, tilidan qat’iy nazar o'z yurisdiksiyasida turgan fuqarolarni huquq va manfaatlarini himoya qilishi shart deya qaysi qonun hujjatida ma'lumot keltirilgan?",
+   "options": [
+    "Inson huquqlari umumjahon deklaratsiya",
+    "O'zbekiston Respublikasi Konstitutsiyasi",
+    "Fuqarolik va siyosiy huquqlar to'g'risidagi xalqaro pakt",
+    "Ijtimoiy, iqtisodiy va madaniy huquqlar to'g'risida pakt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ayol va erkakning teng huquqligi qonun hujjatlarida nima deb yuritiladi?",
+   "options": [
+    "Umumiy huquq",
+    "Gender tenglik",
+    "Huquqiy tenglik",
+    "Xususiy huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi davlatlarda ayollarga harbiy xizmatni o'tash majburiyati yuklatiladi?",
+   "options": [
+    "Germaniya va Fransiya",
+    "Finlandiya va Yaponiya",
+    "Norvegiya va Isroil",
+    "Afg'oniston va Eron"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Gender tenglik to'g'risida O'RKning nechanchi moddasida belgilangan?",
+   "options": [
+    "68-modda",
+    "62-modda",
+    "58-modda",
+    "52-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsning huquq erkinliklarini cheklash yoxud ulardan mahrum qilish, huquqbuzarlik fanida nima deb yuritiladi?",
+   "options": [
+    "Diskriminatsiya",
+    "Genotsid",
+    "Gender tengsizlik",
+    "Zo'ravonlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi davlatda o'z joniga qasd qilish ko'p uchraydi?",
+   "options": [
+    "Xitoy",
+    "Ispaniya",
+    "Italiya",
+    "Yaponiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxsga nisbatan jismoniy zo'rlik ishlatib yoki ruhiy tazyiq o'tkazish huquqshunoslik fanida nima deb yuritiladi?",
+   "options": [
+    "Tamagirlik",
+    "Tovlamachilik",
+    "Zo'ravonlik",
+    "Qo'pollik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat byudjeti asosan qaysi tushumlardan shakllanadi?",
+   "options": [
+    "Kredit summasidan",
+    "Jarimalardan",
+    "Soliqlardan",
+    "Tashqi kredit obyektlaridan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Erkaklar va xotin-qielarning teng huquqligi to'g'risida quyidagi qaysi hujjatda ma'lumot keltirilmagan?",
+   "options": [
+    "Fuqarolik kodeksi",
+    "\"Teng huquqlilik va barcha imkoniyatlardan foydalanish kafolatlari to'g'risida\"gi qonun",
+    "Konstitutsiya",
+    "Oila kodeksi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston Respublikasida imtiyozlar qaysi tamoyilga asoslanishi zarur?",
+   "options": [
+    "Ochiqlik",
+    "Ijtimoiy adolat",
+    "Mutanosiblik",
+    "Qonuniylik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Myqobil yoki harbiy xizmat o'tash tartibi qonun bilan belgilanadi. Ushbu norma O'RKning nechanchi moddasida belgilangan?",
+   "options": [
+    "58-modda",
+    "65-modda",
+    "64-modda",
+    "62-moda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hindistonda qaysi tushuncha teng huquqlilikni buzilishiga misol bo'ladi?",
+   "options": [
+    "Kasta",
+    "Kshatriy",
+    "Shudra",
+    "Sanskrit"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kazus: \"B ismli shaxs ishga kirayotganda uning qora tanlilar irqiga mansubligi sabab ishga qabul qilishmadi.\" Ushbu holatga xato berilgan huquqiy bahoni aniqlang.",
+   "options": [
+    "B diskriminatsiyaga uchradi.",
+    "Shasning O'RK 19-mddasidagi huquq buzildi.",
+    "B ning Gender tengligiga oid huquqi buzildi."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlarini himoya qilish mexanizmi to`g‘ri ko‘rsatilgan javobni aniqlang",
+   "options": [
+    "sudlar, prokuratura, advokatura",
+    "sudlar, adliya, militsiya, advokatura",
+    "sudlar, prokuratura, militsiya, notarius",
+    "prokuratura, militsiya, advokatura"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsmanning huquqlari to‘g‘ri ko‘rsatilgan javobni aniqlang",
+   "options": [
+    "shikoyatlami ko‘rib chiqmaslik",
+    "ariza beruvchini huquq va qonuniy manfaatlariga daxldor bo‘lmagan hujjatlar bilan ishlash",
+    "shikoyat arizasini mohiyat yuzasidan hal qilish vakolati bo'lgan tashkilotga berish",
+    "qonunchilikka xilof bo‘lgan boshqacha choralar qollash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat organlari tomonidan inson huquqlariga rioya etilishi ustidan parlament nazoratini kim amalga oshiradi",
+   "options": [
+    "Ombudsman",
+    "Bosh vazir",
+    "Oliy sud raisi",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsman atamasi qaysi tildan olingan",
+   "options": [
+    "inglizchadan",
+    "shvedchadan",
+    "yunonchadan",
+    "lotinchadan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi qaysi hokimiyat tizimi tarkibida tashkil qilingan",
+   "options": [
+    "prokuratura",
+    "sud",
+    "qonun chiqaruvchi",
+    "ijro etuvchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining 57-moddasida nima belgilab qo‘yilgan",
+   "options": [
+    "xotin-qizlar va erkaklar teng huquqlidirlar",
+    "har bir shaxsga o‘z huquq va erkinliklarini sud orqali himoya qilish",
+    "voyaga yetmaganlar, mehnatga layoqatsizlar va yolg‘iz keksalaming huquqlari davlat himoyasidadir",
+    "yer-yerosti boyliklari davlat muhofazasidadir"
+   ],
+   "answer": 2
+  }
+ ]
+}

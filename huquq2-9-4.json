@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 1-10-mavzular · 4-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Prezident imzolagan Qonunga ko‘ra konstitutsiyaning qaysi moddalariga o‘zgartirildi?",
+   "options": [
+    "10, 20, 30, 40, 50, 110 va 112-moddalar",
+    "40, 41, 43, 50, 60 va 112-moddalar",
+    "80, 81, 83, 93, 107, 110, 111 va 112-moddalar",
+    "70, 71, 73, 75, 90, 111 va 112-moddalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy instansiya sudi sifatida ishlarni ko‘rib chiquvchi sud qaysi?",
+   "options": [
+    "Ma’muriy sudlar",
+    "Jinoyat sudlari",
+    "Oliy sud",
+    "Fuqarolik sudlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlari himoyasidagi asosiy bo’g’in bu",
+   "options": [
+    "Sud himoyasi",
+    "Oliy Majlis",
+    "Inson huquqlari komissiyasi",
+    "Adliya vazirligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi sud tizimining bosh vazifalari nimadan iborat?",
+   "options": [
+    "A) Konstitutsiya va qonunlar, xalqaro hujjatlar asosida fuqarolarning huquq va erkinliklarini ta'min",
+    "B) Qonun ustuvorligini, ijtimoiy adolat, fuqarolar tinchligi va totuvligini ta’minlaydi",
+    "C) Korxona, tashkilot, muassasa huquqlarini sudda himoya qiladi",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud jarayonida tilni bilmaydigan sud ishtirokchilarini qanday huquqlari tan olinadi?",
+   "options": [
+    "Sudda qatnashish huquqi",
+    "Tarjimon orqali sud materiallari bilan tanishtiriladi",
+    "O‘z ona tilida so‘zga chiqish huquqi",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy sud plenumi tushuntirishlarini quyi sudlar ustidan nazoratini qaysi sud olib boradi?",
+   "options": [
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "Ma’muriy sud",
+    "Fuqarolik sudlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi organ qonunlar asosida odil sudlovni amalga oshiradi?",
+   "options": [
+    "Oliy Kengash",
+    "Konstitutsiyaviy sud",
+    "Sud organlari",
+    "Adliya vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tomonlar shikoyati yoki protestiga ko‘ra Oliy sud instansiyasi tomonidan hukmni bekor qilish haqidagi ariza nima?",
+   "options": [
+    "Apellatsiya",
+    "Protest",
+    "Kassatsiya",
+    "Da’vo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Apellatsiya tartibida ko‘rib chiqiladigan ishlar kassatsiya tartibida ko‘riladimi?",
+   "options": [
+    "Faqat sud tomonidan",
+    "Yo‘q",
+    "Ha",
+    "Faqat qonuniy asosda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud organlarining asosiy maqsadi nima?",
+   "options": [
+    "Fuqarolarni himoya qilish",
+    "Inson huquq va erkinliklarini himoya qilish",
+    "Jamiyatda qonuniylik va adolatni qaror toptirish",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlar hal qiluv qarorlari va hukumlarni davlat nomidan chiqaradi?",
+   "options": [
+    "Oliy Majlis",
+    "Hukumat",
+    "Prezident",
+    "Sudyalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shikoyat qilish (protest berish) huquqiga ega shaxslar qanday tartibda yuqori instansiya sudiga murojaat qiladilar?",
+   "options": [
+    "Ajrim va qaror",
+    "Faqat kassatsiya",
+    "Xususiy protest",
+    "Apellatsiya va kassatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud hokimiyati qanday turdagi sudlarni amalga oshiradi?",
+   "options": [
+    "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+    "Oliy sud va Konstitutsiyaviy sud",
+    "Oliy va Ma’muriy sudlar",
+    "Jinoyat, fuqarolik, iqtisodiy va ma’muriy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud ishida tilni bilmaydigan qatnashuvchilarning qanday protsessal huquqlari inobatga olinadi?",
+   "options": [
+    "Asosiy manfaatlarini ifodalash",
+    "Tarjomon yollash",
+    "O’z ona tilida so’zlash",
+    "B va C javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi sud tizimining asosiy prinsiplari qaysilar?",
+   "options": [
+    "Adolat va oshkoralik",
+    "Obyektivlik va qonuniylik",
+    "A va B javob",
+    "Insonparvarlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yangi qabul qilingan qonun bo’ycha qaysi yangi institut joriy etildi?",
+   "options": [
+    "Fuqarolik sudlari",
+    "Oliy sud",
+    "Sudyalar Oliy Kengashi",
+    "Sud hokimiyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonunda muvofiq sud majlislarida birinchi bo‘lib ish holatini aniqlovchi va ish yuzasidan qarorlar yoki hukm chiqaruvchi sud qaysi?",
+   "options": [
+    "Oliy sud",
+    "Konstitutsiyaviy sud",
+    "Birinchi instansiya sudi",
+    "Oliy Kengashi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolik, jinoiy, iqtisodiy va ma’muriy sud ishlarini yuritish sohasida sud hokimiyatining oliy organi qaysi?",
+   "options": [
+    "Qoraqalpog‘iston Respublikasi sudi",
+    "Harbiy sud",
+    "Oliy sud",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sud ishlarini yuritish qaysi tillarda olib boriladi?",
+   "options": [
+    "Faqat Qoraqalpoq tilida",
+    "O‘zbek, Qoraqalpoq va muayyan hududda aholi so‘zlashadigan tilda",
+    "Faqat rus tilida",
+    "Faqat O‘zbek tilida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi Konstitutsiyasining nechinchi moddasida Qoraqalpog‘iston Respublikasi konstitutsiyaviy nazorat qo‘mitasi ko‘rsatilgan?",
+   "options": [
+    "60-modda, 5-band",
+    "40-modda, 1-band",
+    "70-modda, 8-band",
+    "50-modda, 3-band"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Birinchi instansiya sudlari tarkibiga qaysilar kiradi?",
+   "options": [
+    "Viloyatlar va Toshkent shahar",
+    "Tumanlararo, tuman va shahar sudlari",
+    "Harbiy sudlar",
+    "Oliy sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudlar orasidagi taqsimot qanday ataladi?",
+   "options": [
+    "Uchunchi hokimyat",
+    "Sudga tegishlilik",
+    "Sud hukumatligi",
+    "Ijtimoiy adolat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyalar Oliy Kengashi nima ish qiladi?",
+   "options": [
+    "Sud hokimiyati mustaqilligiga oid konstitutsiyaviy tamoyilga rioya etilishini ta’minlaydi",
+    "Barcha sudlar ustidan nazorat olib boradi",
+    "Faqat Oliy sudda ishlaydi",
+    "Faqat fuqarolik ishlarini ko’radi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy sudi plenumi majlislarida kimlar ishtirok eta oladi?",
+   "options": [
+    "Bosh prokuror",
+    "Sudyalar Oliy Kengashi raisi",
+    "Adliya vaziri",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi turdagi sudlarni tashkil qilishga yo‘l qo‘yilmaydi?",
+   "options": [
+    "Oliy sud",
+    "Konstitutsiyaviy sud",
+    "Favqulodda",
+    "Ma’muriy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sudlar to‘g‘risida”gi Qonunning nechanchi moddasida sud tizimiga kiruvchi sudlar ko‘rsatilgan?",
+   "options": [
+    "1-moddasi",
+    "2-moddasi",
+    "4-moddasi",
+    "3-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘z vakolatlari, maqsadlari va vazifalariga muvofiq ish ko‘radigan davlatning butun sudlov organi nima?",
+   "options": [
+    "Oliy sud",
+    "Sud tizimi",
+    "Adliya vazirligi",
+    "Qoraqalpog‘iston Respublikasi sudlari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi sud tizimi tarkibiga kiruvchi sudlar qaysilar?",
+   "options": [
+    "Tumanlararo iqtisodiy va ma’muriy sudlar",
+    "Fuqarolik va jinoyat sudlari",
+    "Oliy sud va harbiy sudlar",
+    "Qoraqalpog‘iston Respublikasi sudi, viloyatlar va Toshkent shahar sudlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Odamzod tarixida sayyoramizda jami urushlarda qancha aholi halok bo‘lgan",
+   "options": [
+    "3.5 mlrd ga yaqin",
+    "3 mlrd ga yaqin",
+    "3.5 mlrd DAN ortiq",
+    "2.5 mlrd DAN ortiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": ".......... jamoatchilik ongining bir sohasi bo‘lib unda bilimlar mulohazalar baholar odamlarnik huquqqa munosabati shakllanadi",
+   "options": [
+    "Huquqiy munosabatlar",
+    "Huquqiy madaniyat",
+    "Huquq",
+    "Huquq ong"
+   ],
+   "answer": 3
+  }
+ ]
+}

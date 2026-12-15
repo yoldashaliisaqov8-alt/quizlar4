@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 22-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Monarxiya qanday shakllarda bo`ladi?",
+   "options": [
+    "mutlaq va parlamentar",
+    "doimiy va vaqtincha",
+    "mutlaq va cheklanmagan",
+    "demokratik va nodemokratik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Amir Temur davlatida taxt vorisi uchun hukmni kim chiqargan?",
+   "options": [
+    "Qozi",
+    "Amir",
+    "Bosh vazir",
+    "Shayxulislom"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezident oz vazifasini bajarib turgan vaqtda boshqa haq tolanadigan lavozimni egallashi .... mumkin emas . Konstitutsiyamizning qaysi moddasi ?",
+   "options": [
+    "92",
+    "91",
+    "107",
+    "108"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ma’muriy javobgarlik necha yoshdan belgilanadi?",
+   "options": [
+    "17 yoshdan",
+    "15 yoshdan",
+    "16 yoshdan",
+    "14 yoshdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat kodeksi 43 noddasiga binoan jioiy jazolar qaysi qatorda togri berilmagan ?",
+   "options": [
+    "muayyan huquqdan mahrum qilish , intizomiy qismga jonatish",
+    "jarima ,maxsus huquqdan mahrum qilish",
+    "ozodlikni cheklash , axloq tuzatish ishlari",
+    "ozodlikdan mahrum qilish , majburiy jamoat ishlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaviy huquq sohasida qanday institutlar mavjud ?",
+   "options": [
+    "Konstitutsiya",
+    "Prezidentlik",
+    "Fuqarolar huquq va erkinliklari",
+    "A va C"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Davlat ishlarining to'qqiz ulushi kengash, tadbir va mashvarat qolgan bir ulushini esa qilich bilan bajo keltirilishini angladim» ushbu so`zlar kimga tegishli?",
+   "options": [
+    "Abu Bakr Xorazmiy",
+    "Majiddin Xavofiy",
+    "Amir Temur",
+    "Sitseron Mart Tulliy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mikrokredit tashkilotlari to'g'risidagi \" qonunga qachon qo'shimcha va o'zgartirishlar kiritilgan ?",
+   "options": [
+    "15.09.2006",
+    "20.09.2006",
+    "20.09.2016",
+    "25.05.2006"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq normalari va sohalarini muayyan izchillikda , o'zaro uzviy aloqadorlikda joylanishi nima deb yuritiladi ?",
+   "options": [
+    "Huquq tizimi",
+    "Huquq tarmoqlari",
+    "Huquq institutlari",
+    "TJY"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarlikning qanday shakllari mavjud ?",
+   "options": [
+    "Nojo'ya harakat",
+    "BJT",
+    "Intizomni buzish",
+    "Jinoyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqning ijtimoiy munosabatlarga tasir korsatishga yordamlashadigan usullari , yollari , vositalarining yigindisi nima ?",
+   "options": [
+    "Huquqiy tartibga solish ( boshqarish)",
+    "Huquq tarmoqlari ( sohalari )",
+    "Huquq normasi",
+    "Huquq institutlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy davlat belgilari xato berilgan variantni toping .",
+   "options": [
+    "To‘g‘ri javob yo‘q",
+    "Hokimiyat vakolatlarining taqsimlanmasligi",
+    "Sudning mustaqilligi",
+    "Huquqning ustuvorligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qonun shaxsga nisbatan amal qiladi ammo istisno mavjud . Qaysi qonunchilik hujjati talablari faqat O'zbekiston fuqarolariga tegishli ?",
+   "options": [
+    "Jinoyat kodeksi",
+    "Fuqarolik kodeksi",
+    "Oila kodeksi",
+    "Saylov kodeksi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonun yo‘li bilan tashkil etiluvchi, o‘z tuzilishiga,ijtimoiy hayotda qonuniylik va huquqiy tartibotni ta’minlash be‘yicha aniq belgilangan vakolatga ega bo‘lgan davlat organi nima deb ataladi?",
+   "options": [
+    "jamiyatni muhofaza qiluvchi davlat organi",
+    "axloq muhofaza qiluvchi davlat organi",
+    "intizomni muholaza qiluvchi davlat organi",
+    "huquqni muhofaza qiluvchi davlat organi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qudratimizga shak - shubha qilsangiz biz qurgan binolarga boqing . Muallifni aniqlang .",
+   "options": [
+    "Sh. Mirziyoyev",
+    "Farobiy",
+    "A. Temur",
+    "Farg‘oniy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakatimiz Adliya organlari tizimiga qaysi organlar kiradi? 1) 0‘zb Res Adliya vazirligi; 2) Qoraqalpog‘iston Res Adliya vazirligi; 3)Viloyatlar adliya boshqarmalari; 4) Toshkent shahar adliya boshqarmasi; 5) tuman (shahar) adliya bo'limlari",
+   "options": [
+    "1, 2, 3,4",
+    "3,4,5",
+    "1,2",
+    "1, 2, 3, 4,5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Adliya organlari faoliyatiga kim rahbarlik qiladi? A) Bosh vazir B) Bosh prokuror C) Adliya vaziri D) Ichki ishlar vaziri",
+   "options": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixiy va madaniy yodgorliklarni muhofaza qilish sohasidagi huquqbuzarlik qaysi huquqbuzarlik turiga kiradi ?",
+   "options": [
+    "Intizomiy",
+    "Ma'muriy",
+    "Fuqarolik",
+    "Jinoiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aholi fikrini o‘rganishni shakllantirish va ifoda etish uchun shart sharoitlarni mavjudligi fuqarolik jamiyatining qaysi sohasidagi xususiyatlariga oid?",
+   "options": [
+    "Siyosiy",
+    "Ma’naviy",
+    "Ijtimoiy-siyosiy",
+    "Iqtisodiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq normasining asosiy vazifasi nima?",
+   "options": [
+    "Ijtimoiy-iqtisodiy munosabatlarni tartibga solish.",
+    "Ijtimoiy munosabatlarni tartibga solish.",
+    "Axloqiy siyosiy munosabatlarni tartibga solish.",
+    "Axloqiy-huquqiy munosabatlarni tartibga solish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi organ qarorlari xo'jalik va ijtimoiy hayotning eng muhim masalalari bo'yicha qabul qilinadi ?",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Oliy Majlis",
+    "Senat",
+    "Qonunchilik palatasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sud idoralarining mustaqilligi kim(nima)tomonidan kafolatlanadi?",
+   "options": [
+    "Oliy Majlis",
+    "Hukumat",
+    "Davlat",
+    "Bosh vazir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Axloqiy normalarni toping.",
+   "options": [
+    "jamoat joylarida tatib saqlash",
+    "soliqlarni o‘z vaqtida to’lash",
+    "saylovda qatnashish",
+    "mulkiy daxlsizlikni ta’minlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezidentning birlamchi vakolati qaysi ?",
+   "options": [
+    "Fuqarolar farovonligi uchun tashqi siyosat yuritish",
+    "Davlat organlari faoliyatini muvofiqlashtirish",
+    "Gumanizmga etibor qaratish",
+    "Xalq nomidan ish yuritish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni kim amalga oshiradi?",
+   "options": [
+    "Ichki ishlar vazirligi",
+    "Oliy sud va viloyat sudlari",
+    "Bosh prokuror va unga bo‘ysunuvchi prokuroriar",
+    "Bosh vazir va unga bo‘ysunuvchi vazirliklar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sud hokimiyati deganda nima tushuniladi?",
+   "options": [
+    "Fuqarolarni himoyalovchi",
+    "Davlat hokimiyatining bir bo‘g‘ini",
+    "Xalq hokimiyatining bir bo‘g‘ini",
+    "Oliy Majlisning bir bo‘g‘ini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Boshsiz mamlakat jonsiz tanaga oxshaydi ... Ushbu jumla davomini aniqlang .",
+   "options": [
+    "Farg‘oniy",
+    "Amir Temur",
+    "Farobiy",
+    "Bejon tananing ahvoli vayronalikka yaqindir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xalq qonunlarga ehtijoy sezishi va ularni o‘rganishi zarur chunki keyinchalik xalqning o‘ziga foyda keltiradi\" Ushbu fikr kimga tegishli?",
+   "options": [
+    "Ibn Sino",
+    "Zamaxshariy",
+    "Beruniy",
+    "Aflotun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Demokratik jamiyat poydevori va huquqiy tizimning yetuklik korsatkichi - ?",
+   "options": [
+    "Yashash huquqini ta'minlash",
+    "Yuksak huquqiy madaniyat",
+    "Huquqiy davlat barpo etish",
+    "Inson huquqlari himoyasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat budjetini qaysi organ ishlab chiqadi?",
+   "options": [
+    "Oliy Majlis",
+    "Oliy Sud",
+    "Vazirlar Mahkamasi",
+    "Qonunchilik palatasi deputatlari"
+   ],
+   "answer": 2
+  }
+ ]
+}

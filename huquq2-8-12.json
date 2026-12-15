@@ -1,0 +1,287 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · 19-20-mavzular · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Referendum kuni ovoz berish soat nechada o‘tkaziladi va uchastka komissiyasi ovoz berish vaqti hamda joyi haqida fuqarolarni kamida necha kun oldin xabardor qilishi shart? (32-modda)",
+   "options": [
+    "Soat 7:00 dan 21:00 gacha; kamida 15 kun oldin",
+    "Soat 8:00 dan 20:00 gacha; kamida 10 kun oldin",
+    "Soat 9:00 dan 18:00 gacha; kamida 5 kun oldin",
+    "Soat 8:00 dan 19:00 gacha; kamida 7 kun oldin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolari referendum o‘tkazish tashabbusi bilan chiqishlari uchun kamida necha foiz ovoz berish huquqiga ega fuqarolar imzosini to‘plashlari lozim? (12-modda)",
+   "options": [
+    "1 foiz",
+    "5 foiz",
+    "10 foiz",
+    "3 foiz"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi qonunchiligiga ko‘ra, referendum o‘tkazish tashabbusi bilan chiqish huquqiga ega bo‘lgan subyektlar to‘g‘ri ko‘rsatilgan javobni toping (11-modda)",
+   "options": [
+    "Mahalliy Kengashlar, Ombudsmanning mintaqaviy vakillari va jamoat birlashmalari",
+    "Faqatgina O‘zbekiston Respublikasi Prezidenti va Markaziy saylov komissiyasi",
+    "O‘zbekiston Respublikasi fuqarolari, Oliy Majlis palatalari va O‘zbekiston Respublikasi Prezidenti",
+    "Vazirlar Mahkamasi, Siyosiy partiyalar va Oliy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Referendumda ovoz berish yakunlarini haqiqiy emas deb topish to‘g‘risidagi qaror qaysi organ tomonidan qabul qilinadi va bu qaror ustidan qaysi muddatda shikoyat qilish mumkin? (38-modda)",
+   "options": [
+    "Bosh prokuratura tomonidan; qaror qabul qilingan kundan boshlab 15 kun ichida",
+    "Konstitutsiyaviy sud tomonidan ovoz berish yakunlangandan keyin 3 kun ichida",
+    "Oliy Majlis palatalari tomonidan qaror e’lon qilingan kundan boshlab 10 kun ichida",
+    "Markaziy saylov komissiyasi referendum yakunlari e’lon qilingan kundan e’tiboran 5 kun ichida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi qaysi masalalar referendum predmeti bo‘lishi mumkin emas. (2-modda)",
+   "options": [
+    "O‘z Res/ning xalqaro shartnomalaridan kelib chiqadigan majburiyatlarni bajarish",
+    "O‘zbekiston Respublikasining hududiy yaxlitligini o‘zgartirish",
+    "Bjt",
+    "mansabdor shaxslarni tayinlash va vazifasidan ozod etish",
+    "O‘zbekiston Respublikasi Davlat budjeti va soliqlar; amnistiya va afv etish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining butun hududida qanday holat joriy etilgan sharoitda referendum o‘tkazish taqiqlanadi? (3-modda)",
+   "options": [
+    "Konstitutsiyaviy islohotlar o‘tkazilayotgan vaqtda",
+    "Harbiy vaqt yoki favqulodda holat sharoitlarida",
+    "Davlat byudjeti tanqisligi yuzaga kelgan davrda",
+    "Iqtisodiy inqiroz yoki yalpi ishsizlik davrida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Referendumda ovoz beruvchi fuqaro o‘zi tanlagan variant ro‘parasidagi bo‘sh kvadratga qaysi belgilardan birini qo‘yishi qonunan belgilangan? (35-modda)",
+   "options": [
+    "Faqatgina \"✔️\" belgisini",
+    "\"+\" \"✔️\" yoxud \"✖️\" belgilaridan birini",
+    "Faqatgina \"+\" belgisini",
+    "Faqatgina \"✖️\" belgisini"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Referendum o‘tkazishda hududiy komissiyalar qaysi organ tomonidan va qanday tartibda tuziladi? (19-modda)",
+   "options": [
+    "O‘zbekiston Respublikasi Prezidenti tomonidan palatalar bilan kelishilgan holda",
+    "O‘zbekiston Respublikasi Markaziy saylov komissiyasi tomonidan Saylov kodeksida belgilangan tartibda",
+    "Oliy Majlis Senati tomonidan referendum o‘tkazish sanasi e’lon qilinganidan so‘ng",
+    "Mahalliy Kengashlar tomonidan tegishli hududiy adliya boshqarmalari tavsiyasiga ko‘ra"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasining 5-moddasiga ko‘ra, referendum o‘tkazishning asosiy prinsiplari to‘g‘ri ko‘rsatilgan javobni aniqlang",
+   "options": [
+    "Ixtiyoriy, davriy, ochiq va teng huquqli ovoz berish",
+    "Umumiy, teng va to‘g‘ridan-to‘g‘ri xohish-iroda bildirish, yashirin ovoz berish",
+    "Faqat ma'lum bir guruhlar ishtirokidagi maxfiy va bilvosita ovoz berish",
+    "Umumiy, majburiy, ochiq va bilvosita ovoz berish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Referendumni moliyalashtirish bo‘yicha quyidagi mulohazalardan qaysi biri to‘g‘ri? (42-modda)",
+   "options": [
+    "Referendum xarajatlari chet el investitsiyalari hisobidan moliyalashtirilishi mumkin",
+    "Xarajatlar referendum tashabbuskorlari tomonidan to‘lanadi",
+    "Referendum o‘tkazish xarajatlari uchun budjetdan tashqari jamg‘armalar mas’uldir",
+    "Referendumga tayyorgarlik ko‘rish xarajatlari ushbu maqsadlar Davlat budjeti mablag‘lari hisobidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Referendum qaysi organ tomonidan tayinlanadi?(13-modda)",
+   "options": [
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi",
+    "Adliya vazirligi",
+    "Prezident Administratsiyasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisi palatalarining referendumni o‘tkazish to‘g‘risidagi qarori e’lon qilinganidan keyin, ovoz berish kuni qaysi vaqt oralig‘ida tayinlanishi kerak? (14-modda)",
+   "options": [
+    "Qaror e’lon qilingan kundan e’tiboran bir yarim oydan uch oygacha bo‘lgan davrda",
+    "Qaror e’lon qilingan kundan e’tiboran bir oydan ikki oygacha bo‘lgan davrda",
+    "Qaror e’lon qilingan kundan boshlab 60 kun ichida istalgan kunda",
+    "Qaror e’lon qilingan kundan boshlab 15 kundan 30 kungacha bo‘lgan davrda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Referendum o‘tkazuvchi komissiyalarning qarorlari ustidan fuqarolar va kuzatuvchilar tomonidan sudga shikoyat qilishning qonuniy muddati qancha? (25-modda)",
+   "options": [
+    "Qaror qabul qilinganidan keyin 3 kun ichida",
+    "Qaror e'lon qilingan kundan boshlab bir oy ichida",
+    "Qaror qabul qilinganidan keyin 10 kun ichida",
+    "Qaror qabul qilinganidan keyin 5 kun ichida"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Referendumda ovoz berish byulletenida referendumga qo‘yilayotgan masalaning matni qanday aks ettirilishi va ovoz beruvchi xohish-irodasining variantlari qanday ko‘rsatilishi kerak? (29-modda)",
+   "options": [
+    "Faqat qonun loyihasining nomi yoziladi va \"ma'qul\" yoki \"nomuofiq\" deb ko'rsatiladi",
+    "Masalaning matni aniq aks ettiriladi va \"ha\" yoki \"yo‘q\" yoxud \"rozi\" yoki \"qarshi\" deb ko‘rsatiladi",
+    "Masalaning matni yozilmaydi, faqat raqamlar orqali \"✖️\" yoki \"✔️\" deb ko'rsatiladi",
+    "Masalaning qisqacha mazmuni aks ettiriladi va \"qo'shilaman\" yoki \"rad etaman\" deb ko'rsatiladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq konstitutsiyiga qaysi davlatlar kiradi",
+   "options": [
+    "Rossiya",
+    "Xitoy",
+    "AQSh",
+    "O‘zbekiston"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Respublika konstitutsiyasiga qaysi davlatlar kiradi",
+   "options": [
+    "AQSh",
+    "Hamma javob to‘g‘ri",
+    "Germaniya",
+    "Fransiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "AQSh konstitutsiyasi qabul qilinganiga 200 yildan oshgan unga hozirgi kungacha nechadan ortiq o‘zgartirishlar kiritilgan",
+   "options": [
+    "176",
+    "Hamma javob xato",
+    "27",
+    "30"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yozilmagan konstitutsiya turiga qaysi davlat kiradi",
+   "options": [
+    "Hindiston",
+    "AQSh va Kanada",
+    "Buyuk Britaniya va Yangi Zelandiya",
+    "Xitoy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiya qaysi suzdan olingan",
+   "options": [
+    "Arabcha",
+    "Lotincha",
+    "Fransuzcha",
+    "Inglizcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat tuzilish shakliga ko‘ra qanday konstitutsiya turlariga bo‘linadi",
+   "options": [
+    "Yozilgan va yozilmagan",
+    "Monarxiya va Respublika",
+    "Yumshoq va qattiq",
+    "Federal va Unitar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Dunyo tarixidagi dastlabki AQSh konstitutsiyasi qachon qabul qilingan",
+   "options": [
+    "1798",
+    "1787",
+    "1991",
+    "1878"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Federal konstitutsiyasiga qaysi davlatlar kiradi",
+   "options": [
+    "AQSh va Hindiston",
+    "Hamma javob to‘g‘ri",
+    "Germaniya",
+    "Rossiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Unitar davlat konstitutsiyasiga qaysi davlatlar kiradi",
+   "options": [
+    "AQSh va Xitoy",
+    "Rossiya va Ispaniya",
+    "Germaniya va Portugaliya",
+    "Fransiya va Italiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zgartirish tartibga ko‘ra konstitutsiya qaysi turlarga bo‘linadi",
+   "options": [
+    "Hadiya qilingan",
+    "Monarxiya va Respublika",
+    "Yozilgan va Yozilmagan",
+    "Yumshoq va Qattiq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qabul qilish tartibiga ko‘ra konstitutsiya qaysi turlarga bo‘linadi",
+   "options": [
+    "Hadya qilingan konstitutsiya va xalq konstitutsiya si",
+    "Qattiq konstitutsiya",
+    "Monarxiya va Respublika",
+    "Yumshoq konstitutsiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ifoda qilish shakliga ko‘ra konstitutsiya qaysi turlarga bo‘linadi",
+   "options": [
+    "Hadiya qilingan",
+    "Hamma javob xato",
+    "Yozilgan va yozilmagan",
+    "Yumshoq va qattiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hadiya qilingan konstitutsiyaga qaysi davlatlar kiradi",
+   "options": [
+    "Rossiya, Xitoy",
+    "Buyuk Britaniya",
+    "Qatar, Yaponiya",
+    "O‘zbekiston"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiya turlari nechiga bo‘linadi",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer": 1
+  }
+ ]
+}

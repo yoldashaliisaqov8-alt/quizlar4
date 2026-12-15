@@ -1,0 +1,286 @@
+{
+ "title": "Huquq 2 · Konstitutsiya · 26-27-boblar · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘z Res konstitutsiyasi va qonunlari normalariga sharh berish qaysi organnning vakolatiga kiradi",
+   "options": [
+    "Prezident",
+    "Oliy sud",
+    "Konstitutsiyaviy sud",
+    "Senat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaviy sudning qarori rasmiy elon qilingan kundan e’tiboran kuchga kiradi",
+   "options": [
+    "133",
+    "134",
+    "138",
+    "132"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oliy sud raisini qaysi organ saylaydi",
+   "options": [
+    "Senat",
+    "Qonunchilik.palatasi",
+    "Oliy majlis",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudyalar qaysi organga bo‘ysunadi",
+   "options": [
+    "Prezident",
+    "Oliy sud",
+    "Qonunga",
+    "Oliy majlis"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sudyalar daxlsizdir",
+   "options": [
+    "135",
+    "133",
+    "136",
+    "134"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hamma sudlarda ishlar ochiq ko‘riladi.",
+   "options": [
+    "136",
+    "137",
+    "135",
+    "138"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasida sudlar qaysi tillarda amalga oshiriladi",
+   "options": [
+    "O‘zbek,qoraqalpoq",
+    "Ingliz",
+    "Qoraqalpoq",
+    "Rus"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudlarning eng yuqori organi",
+   "options": [
+    "Oliy sud",
+    "Fuqarolik sudi",
+    "Konstitutsiyaviy sud",
+    "Xo‘jalik sudi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratik jamiyat poydevori va huquqiy tizimning yetuklik ko‘rsatkichi nima?",
+   "options": [
+    "Yuksak huquqiy ong",
+    "Yuksak huquqiy madaniyat",
+    "Yuksak huquq odat",
+    "Yuksak huquqiy targ‘ibot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Barcha ijtimoiy munosabatlarni tartibga soladi.",
+   "options": [
+    "HUQUQ NORMALARI",
+    "JAZO CHORALARI",
+    "HUQUQIY AKTLAR",
+    "AXLOQ QOIDALARI"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "«Aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo’llash tahdidi bilan jinoyat deb topiladi» ushbu jumla Jinoyat Kodeksining qaysi moddasida belgilab qo‘yilgan?",
+   "options": [
+    "15- modda",
+    "13- modda",
+    "14- modda",
+    "18- modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqaroning o‘z haq-huquqlarini huquqiy ongiga tayangan holda o`zgalar manfaatiga zid kelmaydigan tarzda amalga oshirish nima deb ataladi",
+   "options": [
+    "Huquqiy madaniyat",
+    "Muomila layoqati",
+    "Huquqiy munosabat",
+    "Huquqiy ong"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarlik odatda nechta guruhga bo‘lanadi?",
+   "options": [
+    "5 ta",
+    "4 ta",
+    "2 ta",
+    "3 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xizmat burchini bajarib turganda har qanday mehnatda majburiy bo‘lgan mehnat tartib-qoidalarining va rahbarlikka bo‘ysunish tamoyillarining buzilishi huquqbuzarlikning qaysi turiga kiradi?",
+   "options": [
+    "Jinoiy HUQUQBUZARLIK",
+    "Mamuriy huquqbuzarlik",
+    "Intizomiy huquqbuzarlik",
+    "Fuqarolik huquqbuzarlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning o`z ma’rifat va ma’naviyat darajasiga tayangan holda jamiyatda amal qilayotgan huquqiy talab va normalarning mazmunini tushunish va mohiyatini anglashi nima deb ataladi?",
+   "options": [
+    "Muomila layoqati",
+    "Huquqiy madaniyat",
+    "Huquqiy ong",
+    "Huquqiy munosabat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odamlar ijtimoiy hayotda bir-birlari bilan o‘zaro munosabatga kirishishiga nima deyiladi?",
+   "options": [
+    "Muomila layoqatiga egalik",
+    "Huquqiy munosabat",
+    "Axloqiy munosabat",
+    "Ijtimoiy munosabat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunga binoan ma’muriy javobgarlikka tortish nazarda tutilgan, fuqarolarga, tabiiy muhitga nisbatan (qasddan yoki ehtiyotsizlikdan) sodir etilgan harakat yoki harakatsizlik huquqbuzariikning qaysi turiga kiradi?",
+   "options": [
+    "Fuqarolik huquqbuzarligi",
+    "Mamuriy huquqbuzarlik",
+    "Jinoiy huquqbuzarlik",
+    "Intizomiy huquqbuzarlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respubiikasi Prezidenti farmoniga binoan jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish sohasida muvofiqlashiruvchi davlat organi deb…... belgilangan.",
+   "options": [
+    "O‘zbekiston Respublikasi ichki ishlar vazirligi",
+    "O‘zbekiston Respublikasi Bosh prokuraturasi",
+    "O‘zbekiston Respublikasi ADLIYA vazirligi",
+    "O‘zbekiston Respublikasi XALQ ta’limi vazirligi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyatda huquqiy ong va huquqiy vamadaniyatni yuksaltirib borish qonun ustuvorligini ta’minlash va qonuniylikni mustahkamlashning eng muhim shartlaridan biri hisoblanadi» ushbu so‘zlarning muallifini aniqlang",
+   "options": [
+    "Shavkat Mirziyoyev",
+    "Abdulla Oripov",
+    "Islom Karimov",
+    "Behzodjon Karimov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tushirib qoldirilgan so'ziarni «o'rniga qo‘ying, ... huquqbuzarlik sodir etgan shaxsga nisbatan qo‘llaniladigan, huquqbuzarni muayyan huquq va erkinliklardan mahrum qilishdan iborat majburlov chorasidir.",
+   "options": [
+    "HUQUQQA ZIDLIK",
+    "JAZO",
+    "JARIMA",
+    "AYBSIZLIK"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to ‘g`risida»gi farmonda qanday ko‘krak nishon ta’sis etisli to‘g‘risidagi taklif ma’qullangan?",
+   "options": [
+    "Huquqiy targ‘ibot ishlari a’lochisi",
+    "Huquqiy ongni oshirish ishlari alochisi",
+    "Huquqiy munosabatlar ishlari a’lochisi",
+    "Huquqiy madaniyat ishlari a’lochisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqiy ong insonning o‘z ma’rifat va ma’naviyat darajasiga tayangan holda jamiyatda amal qilayotgan .... Mazmunini tushunish va mohiyatini anglashdir.",
+   "options": [
+    "Axloq qoidalarining",
+    "Huquq talab va Normalarning",
+    "Konstitutsiya va qonunlarning",
+    "Qonunlarning"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquq bilan tartibga solinadigan va muhofaza qilinadigan ijtimoiy munosabatlarga nima deyiladi?",
+   "options": [
+    "HUQUQBUZARLIK OBYEKTI",
+    "Jinoiy HUQUQBUZARLIK",
+    "Fuqarolik huquqbuzarligi",
+    "Huquqbuzarlik subyekti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsnmg huquqiy madaniyati deganda fuqaroning o‘z haq-huquqlarini huquqiy ongiga tayangan holda ….. tarzda amalga oshirilishi tushuniladi.",
+   "options": [
+    "O‘z ehtiyojlarini qondirishda axloq qoidalarga amal qilgan",
+    "Konstitutsiya moddalariga rioya qilgan",
+    "O‘zgalar manfaatiga zid kelmaydigan",
+    "Qonunchilik talablariga zid kelmaydigan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyatda o‘rnati!gan huquqiy normalarning buzilishiga nima deb ataladi?",
+   "options": [
+    "QONUNBUZARLIK",
+    "TARTIBSIZLIK",
+    "HUQUQBUZARLIK",
+    "TARBIYASIZLIK"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prezidentimiz tomonidan «Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida»gi farmon qachon imzolangan?",
+   "options": [
+    "2009- yil 9- Aprel",
+    "2019- yil 9- yanvar",
+    "2018- yil 21- mart",
+    "2005 yil 6- Aprel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqbuzariikning qaysi turlari eng og‘ir",
+   "options": [
+    "Ma’muriy",
+    "Iqtisodiy",
+    "Fuqarolik",
+    "Jinoiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasi konstitutsiyasi qachon qabul qilingan",
+   "options": [
+    "1990 14 dekabr",
+    "1992 8 dekabr",
+    "1993 9 Aprel",
+    "1993 24 dekabr"
+   ],
+   "answer": 2
+  }
+ ]
+}

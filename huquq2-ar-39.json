@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 39-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Hokimyatnig birdan bir manbai nima",
+   "options": [
+    "Davlat",
+    "Hokimyat",
+    "Xalq",
+    "Prezdent"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kimlar daxlsizlik huquqga ega",
+   "options": [
+    "Senatorlar",
+    "Prezdent",
+    "Qonunchilik palatasi",
+    "A B C"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining farminlari, qarorlar, farmoyishlarini ijrosini kim taminlaydi",
+   "options": [
+    "Bosh vazir",
+    "Prezdent",
+    "Vazrlar mahkamasi",
+    "Sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqiy davlatning asosiy belgilari nechta?",
+   "options": [
+    "8",
+    "4",
+    "9",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning huquqa bo'lgan munosabatiga qarab qanday turlarga bo'lamiz?",
+   "options": [
+    "Oraliq",
+    "Avtolitar",
+    "A B",
+    "Etatik, huquqiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasi nechanchi chaqiriq nechanchi sesiya qabul qilingan",
+   "options": [
+    "11 chaqiriq, 12 sesiya",
+    "12 chaqiriq, 11 sesiya",
+    "12 chaqiriq, 9 sesiya",
+    "9 chaqiriq 6 sesiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy majlisi sesiyasi bir yilda necha martadan kam utkazilmasligi kerak",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazrlar mahkamasi kim oldida javobgar",
+   "options": [
+    "A B",
+    "Oliy majlis",
+    "Bosh vazr",
+    "Prezdent"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat hokimiyatida oliy vakilik organi qaysi?",
+   "options": [
+    "Qonunchilik palatasi",
+    "Vazrlar mahkamasi",
+    "Senat",
+    "Oliy majlis"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezdent kim bilan bamaslaxat Oliy majlisni tarqatib yuborishga haqli",
+   "options": [
+    "Prezdent",
+    "Oliy sud",
+    "Bosh vazr",
+    "Konustitutsiyaviy sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Boshsiz mamalakat jonsiz tanaga uxshaydi. Bejon tanning ahvoli vayronalikka yaqindir",
+   "options": [
+    "Mark Tulliy",
+    "Xozrazmiy",
+    "Amir Temur",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar sud hokimiyati ijro hokimiyati bilan birlashsa, u holda sud hakami sitamgarga aylanishga imkoniyat tug'uladi kumga tegishli bu gaplar",
+   "options": [
+    "Mark Tulliy",
+    "Xorazmiy",
+    "Monteskiyo",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy majlis qonunchilik palatasi va Senatining vakolat muddati necha yil",
+   "options": [
+    "3",
+    "7",
+    "4",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy majlis qonunchilik palatasi va Senati a'zolari nechi nafar",
+   "options": [
+    "A B",
+    "100 senator, 65 deputat",
+    "150 deputat, 100 senator",
+    "150 deputat, 65 nafar senator"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunda sud vakolat muddati necha yil",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Prezdent qachondan lavozimga kirishgan hisoblanadi",
+   "options": [
+    "Natijalari e'lon qilingandan 10 kun utb",
+    "Qasamyod qabul qilingan vaqtdan",
+    "Saylov natijalari e'lon qilingandan",
+    "A B C"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hukumat - So'zlovchi qonun, qonun esa gung hukumatdir kimni so'zlari",
+   "options": [
+    "Ibn Sino",
+    "Mark Tulliy",
+    "Abu Bakr Xorazmiy",
+    "Abu Rayhon Beruniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sud idoralarining mustaqilligiga oid asosiy tamoyillar qaysi tashkilot tomonidan qabul qilingan",
+   "options": [
+    "BMT",
+    "YUNESKO",
+    "SHHT",
+    "MDH"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qudratimizga shak-shubhangiz bo'lsa, biz qurgan binolarga boqing kimni so'zlari?",
+   "options": [
+    "Amir Temur",
+    "I. Karimov",
+    "Ibn Sino",
+    "Jaloliddin Manguberdi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prezdent so'zi qaysi tildan olingan",
+   "options": [
+    "Yunoncha oldinda o'tiruvchi",
+    "Lotin g'amxurlik qiluvchi",
+    "Lotincha oldinda o'tiruvchi",
+    "Yunoncha umumiy ish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat huquqbuzarlikning ---ga kiradi",
+   "options": [
+    "Shakliga",
+    "Belgisiga",
+    "Guruhiga",
+    "Sohasiga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Asosiy ish faoliyati mamlakat iqtisodiy faoliyatini himoya qilish bo‘lgan davlat organi",
+   "options": [
+    "Bojxona",
+    "Soliq",
+    "Prokuratura"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagilardan qaysi biri qonun loyihasini qonunchilik palatasiga kiritishga haqli emas",
+   "options": [
+    "10ming nafar fuqaro",
+    "Markaziy saylov komissiyasi",
+    "100ming nafar fuqaro",
+    "Prezident",
+    "Ombudsman",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Onalik va bolalikni muhofaza qilishda yosh avlod kamol topishi uchun moddiy va ma’naviy muhitni ta’minlash alohida shaxslar uchun qanday orden bilan taqdirlandi",
+   "options": [
+    "Ekosan",
+    "Sog‘lom avlod uchun",
+    "Qizil yarim oy",
+    "Shuhrat ordeni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har kim erkinlik va shaxsiy daxlsizlik huquqiga ega",
+   "options": [
+    "72",
+    "82",
+    "27",
+    "28"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tovarning sotib olinganligi yoki ish (xizmat)ning haqi to‘langanligini tasdiqlovchi, tovarning bahosi,haq to‘langan sana hamda sotuvchining nomi va joylashgan manzili haqidagi ma’lumot ko‘rsatilgan bo‘ladi???",
+   "options": [
+    "Kassa cheki",
+    "Tovar raqami",
+    "Kassa raqami",
+    "Tovar cheki"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi prinsipda nomzodlar uchun ro‘yxatdan o‘tishning ochiqligi taminlaydi va 18 yoshga yetganda saylovda ishtirok etishiga ruxsat beriladi",
+   "options": [
+    "Umumiylik prinsip",
+    "Ochiqlik prinsip",
+    "Oshkoralik prinsip"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dastlab odamlar nimaga birlashgan",
+   "options": [
+    "Qabila",
+    "Ittifoq",
+    "To‘da",
+    "Uyushma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakatda voyaga yetmagan fuqarolarning asosiy majburiyatlaridan biri",
+   "options": [
+    "Armiyada xizmat qilish",
+    "Pul ishlash",
+    "Talim olish",
+    "Tkj"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Asosiy faoliyati tadbirkorlikni qo‘llab quvvatlash, davlat va fuqarolarning mulklarini turli jinoyatlardan himoya qiluvchi organ",
+   "options": [
+    "Soliq",
+    "Prokuratura",
+    "Dxx"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 42-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Axborot bu bizning tashqi dunyoga moslashish jarayonida undan oladigan ma’lumotlarni o'zida ifoda etadigan tushuncha\" kimni fikrlari?",
+   "options": [
+    "Alisher Navoiy",
+    "Vinner",
+    "Zamaxshariy",
+    "Smit"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iste'molchi qaysi organga murojaat qilib huquqlarni himoya qilishi mumkin?",
+   "options": [
+    "Oliy majlis",
+    "Vazirlar mahkamasi",
+    "Prezident",
+    "Sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qoraqalpogiston respublikasining konstitutsiyasi qachon qabul qilingan?",
+   "options": [
+    "1994-yil 10-may",
+    "1994-yil 9-aprel",
+    "1993-yil 10-may",
+    "1993-yil 9-aprel"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi organ jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish uchun belgilangan?",
+   "options": [
+    "Prokuratura",
+    "Oliy majlis",
+    "Soliq",
+    "Adliya vazirligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xaql deputatlari Kengashlari va hokimlarning vakolat muddati.........",
+   "options": [
+    "4yil",
+    "5 yil",
+    "7 yil",
+    "3yil",
+    "10 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar umumta'lim maktablarida o'qiyotgan bolalar haftasiga olti kun ishlasalar ularga o'quv yili davomida kamida qancha miqdorda ta'til berilishi kerak bo'ladi?",
+   "options": [
+    "36 ish kuni",
+    "24 ish kuni",
+    "10 ish kuni",
+    "30 ish kuni"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Byudjet qaysi so‘zdan olingan?",
+   "options": [
+    "Ingilizcha",
+    "Lotincha",
+    "Fransuz",
+    "Arabcha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tashqi muhitga chiqariladigan CO2 ning 18 %i qaysi davlatga tõģri keladi",
+   "options": [
+    "Fransiya",
+    "MDH davlatlari",
+    "Germaniya",
+    "AQSH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat organlarining kundalik faoliyatida inson huquq va erkinliklarini ustuvorligiga oid konstitutsiyaviy tamoyil so'zsiz ta'minlashi shart\" Kimni so'zlari?",
+   "options": [
+    "Shavkat Mirziyoyev",
+    "Amir Temur",
+    "Farobiy",
+    "Islom Karimov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moliya qayerda paydo bo‘lgan?",
+   "options": [
+    "Yunon",
+    "Italiya",
+    "Fransiya",
+    "Germaniya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qurolli kuchlar tarkibiga kirmaydiganini toping?",
+   "options": [
+    "Prokuratura",
+    "Davlat xavfsizlik xizmati (DXX)",
+    "Favqulodda vaziyatlar vazirligi",
+    "Ichki ishlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik va siyosiy huquqlar to'g'risidagi xalqaro pakt nechta qismdan iborat",
+   "options": [
+    "3 qism",
+    "7 qism",
+    "6 qism",
+    "5 qism"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moliya qaysi so'zdan olingan?",
+   "options": [
+    "Yunoncha",
+    "Arabcha",
+    "Lotincha",
+    "Fransuzcha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bolalar mehnatining og‘ir shakllarini taqiqlash va yo'q qilishga doir shoshilinch choralar konvensiya qachon qabul qilingan",
+   "options": [
+    "2008",
+    "2005",
+    "1973",
+    "1999"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mulkchilik to‘g‘risidagi qonun qachon qabul qilingan?",
+   "options": [
+    "1993",
+    "1995",
+    "1992",
+    "1994"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oiladagi oila va nikoh bilan bogliq munosabatlarni nima tartibga solinadi?",
+   "options": [
+    "Oila huquq sohasi orqali",
+    "Fuqarolik huquq sohasi orqali",
+    "Jinoyat huquq sohasi orqali",
+    "Mehnat huquq sohasi orqali"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Adliya qaysi so'zdan olingan?",
+   "options": [
+    "lotincha",
+    "yunoncha",
+    "fransuzcha",
+    "arabcha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sudyalar hal qiluvchi qarorlar va hukmlarni kim nomidan chiqaradi",
+   "options": [
+    "Prezident",
+    "Xalq",
+    "Konstitutsiya",
+    "Davlat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozbekistonda prezident lavozimi qachon joriy etilgan?",
+   "options": [
+    "1992 18-noyabr",
+    "1990 24-mart",
+    "1993 18-dekabir",
+    "1991 13-avgust"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mualliflik huquqining muddati qancha vaqt?",
+   "options": [
+    "1 yil",
+    "50 yil",
+    "20 yil",
+    "100 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Notarial idoralarda ishlovchi mansabdor shaxslar nima deb ataladi?",
+   "options": [
+    "Notarius",
+    "Advokat",
+    "notarial ichlar",
+    "Notarial"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunlarni qo‘llash ishining majburiy sharti nima?",
+   "options": [
+    "Togri javob yuq",
+    "Ommaviy axborot vositalarida e’lon qilinishi",
+    "Prezidentga imzolashga yuborilishi",
+    "Qonunning senat tomonidan ko‘rib chiqilishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iste'molchilarning huquqlarini himoya qilish to'g'risidagi qonunga muvofiq xaridor necha pulning muddatda tovarni xuddi shunday tovarga almashtirishga haqli?",
+   "options": [
+    "7 kun",
+    "3 kun",
+    "5 kun",
+    "10 kun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Soliq kodeksi qachon qabul qilingan!",
+   "options": [
+    "1997",
+    "2000",
+    "1999",
+    "1998"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Intellektual mulk konvensiyasi qachon joriy etilgan?",
+   "options": [
+    "1967",
+    "1977",
+    "1957",
+    "1987"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Sudya nechta holatda muddatidan avval vakolatlari tuxtatilishi mumkin",
+   "options": [
+    "10",
+    "9",
+    "6",
+    "8",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ishga qabul qilish uchun eng kichik yosh to'g'risidagi konvensiya qachon qabul qilingan?",
+   "options": [
+    "1973",
+    "2005",
+    "1999",
+    "2008"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquqbuzarligi uchun aybdor shaxsning to'liq moddiy va ma'naviy javob berishidir",
+   "options": [
+    "Intizomiy",
+    "jinoyat",
+    "Fuqaroviy",
+    "Ma'muriy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bõlishga majburdirlar. Konstitutsiyaning qaysi moddasida keltirilgan",
+   "options": [
+    "61 modda",
+    "62 modda",
+    "64 modda",
+    "63 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqarolarning õzini õzi boshqarish organlari huzuridagi kommissiyalar nechta",
+   "options": [
+    "4",
+    "10",
+    "9",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 5
+  }
+ ]
+}

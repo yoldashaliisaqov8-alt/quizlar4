@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 90-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "157-modda",
+   "options": [
+    "Xodimni ishdan chetlashtirish",
+    "Mehnat shartnomasini taraflarning kelishuviga ko’ra bekor qilish",
+    "Mehnat shartnomasini bekor qilishni rasmiylashtirish",
+    "Mehnat shartnomasini bekor qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ish beruvchilar sifatida ish yuritishi mumkin?",
+   "options": [
+    "Mulkchilik shaklidan va idoraviy mansubligidan qat’iy nazar, tashkilotlar",
+    "Barchasi",
+    "Jismoniy shaxslar",
+    "Tashkilot filiallari, vakolatxonalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat Kodeksining tarkibiy tuzilishi qanday?",
+   "options": [
+    "6 bo’lim 71 bob 1199 modda",
+    "7 bo’lim 34 bob 581 modda",
+    "5 bo’lim 31 bob 348 modda",
+    "11 bo’lim 14 bob 141 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "46-modda",
+   "options": [
+    "Xodimlarning vakilligi",
+    "B va C",
+    "Xodimlar vakillarining huquqlari",
+    "Ish beruvchining vakillari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamoa kelishuvlari imzolangan kundan e’tiboran necha kundan kechiktirmay ommaviy axborot vositalarida yoki ular taraflarining rasmiy veb-saytlarida e’lon qilinishi lozim.",
+   "options": [
+    "7",
+    "3",
+    "10",
+    "15"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat organlari va mansabdor shaxslar kimlar oldida mas'uldirlar ?",
+   "options": [
+    "Jamiyat va fuqarolar",
+    "Davlat va xalq",
+    "Davlat va jamiyat",
+    "Davlat va fuqarolar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "6. Konstitutsiya va u asosida qabul qilingan qonunlar vakolat bergan organlar tomonidan hokimiyatning boshqarilishi qaysi moddada keltirilgan ?",
+   "options": [
+    "10 modda",
+    "7 modda",
+    "11 modda",
+    "1 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozbekiston oz hududida yashovchi millat va.elatlarning qanday qadriyatlarini hurmat qilinishiga mas'ul ?",
+   "options": [
+    "Tillari , urf-odatlari va an'analari",
+    "An'ana va urf - odatlari",
+    "Urf - odatlari va tillari",
+    "An'ana va odatlari , tillari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O'zbekiston boshqaruvning respublika shakliga ega bolgan ... ... ... davlat .",
+   "options": [
+    "Suveren , demokratik, huquqiy , ijtimoiy va dunyoviy",
+    "Suveren , huquqiy , ijtimoiy va dunyoviy",
+    "Suveren , demokratik , ijtimoiy va huquqiy",
+    "Demokratik , huquqiy , dunyoviy va ijtimoiy , suveren"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "... davlat hokimiyati organlarning tizimini belgilaydi ... Ushbu jumla qaysi moddadan olingan ?",
+   "options": [
+    "2 modda",
+    "9 modda",
+    "3 modda",
+    "7 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Bildirilishi shart bolgan narsa \" so'ziga togri keluvchi fikr qaysi moddada keltirilgan ?",
+   "options": [
+    "9 modda",
+    "Referendum",
+    "11 modda",
+    "Umumiy ovoz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "8 sinf darsligidagi \"huquq normasining bir tarkibiy elementi \" ifodalangan moddadagi asosiy ma'lumot nima haqida?",
+   "options": [
+    "Poytaxt",
+    "Til",
+    "Davlat chegarasi",
+    "Xalq hokimiyatchiligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat ramzlari ... himoyasidadir .",
+   "options": [
+    "Davlat",
+    "Jamiyat",
+    "Fuqarolar",
+    "Xalq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ozbekiston xalqi nomidan kimlar ish olib borishga haqlimas ?",
+   "options": [
+    "Oliy Majlis va Prezident",
+    "Alohida shaxs , Oliy Kengash",
+    "Oliy sud Bosh vazir",
+    "Siyosiy partiya , jamoat birlashmasi , ijtimoiy harakat yoki alohida shaxs"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi biri federativ davlat?",
+   "options": [
+    "Kanada",
+    "Italiya",
+    "Finlandiya",
+    "Yaponiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Fuqarolik muomala layoqati nima?",
+   "options": [
+    "O'z harakatlari asosida u yoki bu ishni bajarish",
+    "Harakatlari bilan huquqiy munosabatda bo'lish",
+    "O'z harakatlari bilan oldi-sotdi ishlarini bajarish",
+    "O'z harakatlari bilan fuqarolik huquqlarini olish va amalga oshirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mehnat shuhrati\" orderi qachon qabul qilingan?",
+   "options": [
+    "1996-yil 10-dekabr",
+    "1995-yil 30-avgust",
+    "1994-yil",
+    "1994-yil 5-may"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi Kostitutsiyasining 15-bobi nechta moddadan iborat?",
+   "options": [
+    "4ta",
+    "2ta",
+    "1ta",
+    "12ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "BMT ni barpo etish haqidagi qaror qachon qabul qilingan?",
+   "options": [
+    "1943-yil",
+    "1939-yil",
+    "1950-yil",
+    "1945-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dunyoning eng xavfsiz mamlakatlari ro'yxatida 1-o'rinda turuvchi davlat qaysi?",
+   "options": [
+    "Avstriya",
+    "Islandiya",
+    "Singapur",
+    "Shveytsariya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jahon bo'yicha inson huquqlari kuni qachon?",
+   "options": [
+    "10-dekabr",
+    "20-aprel",
+    "12-fevral",
+    "22-dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMTning Korrupsiyaga qarshi kurashish Konvensiyasi qaysi shaharda qabul qilingan?",
+   "options": [
+    "Jeneva",
+    "London",
+    "Nyu-York",
+    "Washington"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oliy Majlis sessiyasi bir yilda necha martadan kam bo'lmagan tarzda chiqariladi?",
+   "options": [
+    "1 marta",
+    "4marta",
+    "3marta",
+    "2marta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi qaysi davlat unitar davlat?",
+   "options": [
+    "Avstriya",
+    "Pokiston",
+    "Belgiya",
+    "Shvetsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "BMTni barpo ertish haqidagi qaror qaysi shaharda qabul qilingan?",
+   "options": [
+    "Jeneva",
+    "Moskva",
+    "Nyu-York",
+    "Washington"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston dunyoning eng xavfsiz mamlakatlari ro'yxatida nechinchi o'rinni egalladi?",
+   "options": [
+    "2-o'rin",
+    "1-o'rin",
+    "4-o'rin",
+    "3-o'rin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nima murakkab tirik tuzulma hisoblanadi",
+   "options": [
+    "davlat",
+    "jamiyat",
+    "huquqiy davlat",
+    "siyosiy tartibot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ko'rsatilganlardan qasi biri insonning siyosiy huquqlari jumlasiga kiradi",
+   "options": [
+    "davlat ishlarida ishtirok etish huquqi",
+    "erkin kasb tanlash huquqi",
+    "malakali tibbiy yordamdan foydalanish huquqi",
+    "fikrlash, so'z va e'tiqod erkinligi huquqi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasi fuqaroligi to'g'risida\"gi Qonun qachon qabul qilingan?",
+   "options": [
+    "1992-yil 2-may",
+    "1994-yil 2-iyul",
+    "1993-yil 2-iyun",
+    "1992-yil 2-iyul"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yuridik normaning davlat jazosi me'yorini belgilab beradigan tarkibiy qismini ko'rsating?",
+   "options": [
+    "Dispozitsiya",
+    "Sanksiya",
+    "Prezumptsiya",
+    "Gipoteza"
+   ],
+   "answer": 1
+  }
+ ]
+}

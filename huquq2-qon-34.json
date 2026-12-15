@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 34-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Moliya yili",
+   "options": [
+    "1 yanvardan 30 dekabrgacha",
+    "1 dekabrdan 31 yanvargacha",
+    "1 yanvardan 31 dekabrgacha",
+    "1 yanvardan 26 dekabrgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi jinoyatning obyektiv tomonidan jinoyat odamlarning ommaviy kasallanishiga yoki zaharlanishiga olib kelgan?",
+   "options": [
+    "T.j.y",
+    "Sanitariyaga oid qonun hujjatlarini yoki epidemiyaga qarshi kurash qoidalarini buzish",
+    "Mehnatni muhofaza qilish qoidalarini buzish",
+    "Yong’in xavfsizligi qoidalarini buzish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Axborotdan foydalanish qoidalarini buzish Ma’muriy javobgarlik to‘g‘risidagi kodeksining nechinchi moddasi?",
+   "options": [
+    "155",
+    "159",
+    "10",
+    "332"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Moliya atamasi nechinchi asrda va qayerda paydo bo'lgan?",
+   "options": [
+    "XII-XV VENETSIYA",
+    "XII-XV ITALIYA",
+    "XII-XV FRANSIYA",
+    "XII-XV FLORENSIYA"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi huquq mustaqil huquq tarmog'i hisoblanadi?",
+   "options": [
+    "Moliya",
+    "Mulk",
+    "Fuqarolik",
+    "Yashash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Byudjetning asosiy vazifalari",
+   "options": [
+    "Milliy daromadni qayta taqsimlash",
+    "Iqtisodiyotni tartibga solish",
+    "Byudjet tizimining yagonaligi",
+    "A va B"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ma’lum bir hududdagi ko’p sonli kishilarning ma’lum bir vaqt ichida kasallanishini tushunish nima deyiladi?",
+   "options": [
+    "Ommaviy kasallanish",
+    "Mehnatni muhofaza qilish qoidalarini buzish",
+    "T.j.y",
+    "Yong‘in xavfsizligi qoidalari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bildirilishi shart bo‘lgan narsa ma’nosini bildiruvchi atama qaysi?",
+   "options": [
+    "Referendum",
+    "Shartnoma",
+    "Kodeks",
+    "Qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Prolongatsiya qilish qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Ingliz",
+    "Yunon",
+    "Lotin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Femida qaysi mifologiyada odil sudlov ilohasi hisoblanadi?",
+   "options": [
+    "Yunon",
+    "Misr",
+    "Rim",
+    "Grek"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Aholi ayrim guruhlarining milliy,irqiy,diniy bahonalar bilan qirib tashlanishi nima?",
+   "options": [
+    "Urush",
+    "Genotsid",
+    "Diskriminatsiya",
+    "Kamsitish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Impichment so‘zi qanday ma’no anglatadi?",
+   "options": [
+    "Haqorat qilish",
+    "Badnom qilish",
+    "Ishdan bo‘shatish",
+    "Qamoqqa olish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ombudsman so‘zi qaysi tildan olingan?",
+   "options": [
+    "Grek",
+    "Yunon",
+    "Lotin",
+    "Shved"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Insonning yalpi huquqlari kafolatlanadigan mafkuraviy plyuralizm ta’minlanadigan jamiyat tuzilishi?",
+   "options": [
+    "Mustaqil jamiyat",
+    "Huquqiy jamiyat",
+    "Istemolchilar jamiyati",
+    "Fuqarolik jamiyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Demokratiya yunonchada qanday ma’noni anglatadi?",
+   "options": [
+    "Yakka hokimlik",
+    "Umumiy ish",
+    "So‘z erkinligi",
+    "Xalq hokimiyati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Naturallashtirish so‘zi qaysi tildan olingan?",
+   "options": [
+    "Fransuz",
+    "Lotin",
+    "Ingliz",
+    "Yunon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Budjet so‘zi inglizchada qanday ma’no anglatadi?",
+   "options": [
+    "Moliya",
+    "Karmon",
+    "Tizim",
+    "Soha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lotincha ommaga e’lon qilish ma’nosini bildiruvchi so‘z qaysi?",
+   "options": [
+    "Prolongatsiya",
+    "Promulgatsiya",
+    "Kvorum",
+    "Legitimlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Diplomatik vakilning maqomini rasman guvohlantiruvchi hujjat nima?",
+   "options": [
+    "Kvorum",
+    "Shartnoma",
+    "Argument",
+    "Ishonch yorlig‘i"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Argument so‘zi qaysi tildan olingan?",
+   "options": [
+    "Yunon",
+    "Lotin",
+    "Ingliz",
+    "Grek"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi atama davlat nazorati degan ma’noni anglatadi?",
+   "options": [
+    "Qo‘mita",
+    "Senzura",
+    "Komissiya",
+    "Taftish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agressiya so‘zi lotinchada qanday ma’no anglatadi?",
+   "options": [
+    "Tajovuz",
+    "Hujum",
+    "Urush",
+    "Bosqinchilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inauguratsiya so‘zi qaysi tildan olingan?",
+   "options": [
+    "Shved",
+    "Yunon",
+    "Lotin",
+    "Ingliz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lotinchada taqiqlayman degan ma’noni anglatuvchi atama qaysi?",
+   "options": [
+    "Veto",
+    "Kvorum",
+    "Impichment",
+    "Standart"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lotinchada qurollantirish ma’nosini anglatuvchi so‘z qaysi?",
+   "options": [
+    "Armiya",
+    "Hujum",
+    "Agressiya",
+    "Fashist"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlatning rasmiy ramzi nima?",
+   "options": [
+    "Gerb",
+    "Madhiya",
+    "Konstitutsiya",
+    "Bayroq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Apatrid so‘zi qaysi tildan olingan?",
+   "options": [
+    "Grek",
+    "Yunon",
+    "Lotin",
+    "Arab"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Majoritar so‘zi qaysi tildan olingan?",
+   "options": [
+    "Lotin",
+    "Fransuz",
+    "Ingliz",
+    "Yunon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yig‘ilish qatnashchilari uning qarorlari haqiqiy deb hisoblanadigan eng kam soni nima?",
+   "options": [
+    "Kvorum",
+    "Legitimlik",
+    "Inauguratsiya",
+    "Impichment"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lotinchada elchi,vakil ma’nosini anglatuvchi so‘z qaysi?",
+   "options": [
+    "Konsul",
+    "Senator",
+    "Prezident",
+    "Deputat"
+   ],
+   "answer": 3
+  }
+ ]
+}

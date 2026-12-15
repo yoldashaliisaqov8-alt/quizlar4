@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 8-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yo‘l xaritasi\" qachon tasdiqlangan?",
+   "options": [
+    "2019- yil",
+    "2017-yil",
+    "2020-yil",
+    "2018-yil"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekistonda qachondan boshlab o‘lim jazosi bekor qilingan?",
+   "options": [
+    "2005-yil 1- avgust",
+    "2008-yil 1-avgust",
+    "2008-yil 1- yanvar",
+    "2005-yil 1-yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nechanchi yilda Majburiy ijro byurosi tashkil etildi?",
+   "options": [
+    "2019-yil 29-may",
+    "2017-yil 29-may",
+    "2019-yil 27-may",
+    "2017-yil 29- mart"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechanchi yilda O‘zbekiton Respublikasi Milliy xavfsizlik xizmati O‘zbekiston Respublikasi Davlat xavfsizlik xizmatiga aylantirildi ?",
+   "options": [
+    "2018-yil 5-aprel",
+    "2018-yil 14-mart",
+    "2019- yil 14-mart",
+    "2017-yil 5-aprel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati qachon qabul qilingan?",
+   "options": [
+    "2018-yil 15-aprel",
+    "2017- yil 5-aprel",
+    "2018- yil 5-aprel",
+    "2017-yil 14-mart"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mamlakatimizda amalga oshirilayotgan soliq islohoti natijasida nechanchi yildan boshlab yangilangan , xalqaro e’tiborga olingan holda yaratilgan soliq tizimi amalga kiritildi",
+   "options": [
+    "2018- yil 1-yanvar",
+    "2019-yil 1- yanvar",
+    "2019- yil 9 - yanvar",
+    "2018- yil 9- yanvar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yoshlarni harbiy vatanparvarlik ruhida tarbiyalash to‘g‘risida\"gi Vazirlar Mahkamasi qarori qachon qabul qilindi?",
+   "options": [
+    "2018- yil 5-aprel",
+    "2018- yil 23 - fevral",
+    "2019- yil 1-yanvar",
+    "2018-yil 18- fevral"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jamiyat- mavqei, ... , qiziqish lariga ko’ra birlashgan kishilar doirasi ? Nuqtalar o’rniga mos keluvchi so’zni toping",
+   "options": [
+    "Maqsadi",
+    "Ehtiyoji",
+    "Ijtimoiy kelib chiqishi",
+    "Madaniyati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonda nima kuchli?",
+   "options": [
+    "Aql",
+    "Mehr",
+    "Ong va iroda",
+    "Ehtiyot"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday davlatgina shaxs huquq va erkinliklarini ustuvor qilib qo’yilgan qonunchilikni yarata oladi?",
+   "options": [
+    "Chet elliklar ko’p bo’lgan",
+    "C va D javoblar to’gri",
+    "Fuqarosi kam bo’lgan",
+    "Haqiqiy Mustaqil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tabiat dagi eng rivojlangan ongi mavjudot ...",
+   "options": [
+    "Robot",
+    "Kit",
+    "Inson",
+    "To’gri javob yo’q"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mustaqilligimizning tub mohiyatini anglatuvchi g’oya",
+   "options": [
+    "Sportni rivojlantirish",
+    "Inson huquqlari ilgari surish",
+    "Davlat manfaatlari hissa qo’shish",
+    "Xalqaro munosabatlarni kuchaytirish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O’zbekiston Respublikasi mustaqil davlat sifatida quyidagi qaysi huquqga ega emas?",
+   "options": [
+    "Milliy valutasini joriy qilish",
+    "Referendum o’tkazish",
+    "Budjet, soliq, va moliya tizimlarini tashkil qilmaslik",
+    "Davlat tiliga egalik qilishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yurtimizda amalga oshirilayotgan islohotlarning bosh maqsadi aynan nimani rivojlantirish?",
+   "options": [
+    "Biznesni",
+    "Xalqaro Shartnomalar",
+    "Inson kapitali",
+    "Qurilish ishlari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxs o’z nimasini jilovlay oladi?",
+   "options": [
+    "Mablag‘larini",
+    "Ehtiyot",
+    "His-hayajon",
+    "A va B javoblar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«...» siyosiy qarashlari, jinsi millati, tili va diniy e’tiqodidan qat’iy nazar, qonun oldida barcha fuqarolarning tengligini taminlashdir?",
+   "options": [
+    "Ijtimoiy adolat",
+    "Mustaqil davlat",
+    "Mustaqil insob",
+    "Qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Insonning manaviy boyligi bu",
+   "options": [
+    "Dunyoqarashi",
+    "Odobi va madaniyati",
+    "Xulqi",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Abu Ali ibn Sinoning ... boshqaruviga oid bo’lmagan g’oyalari javobni aniqlang",
+   "options": [
+    "Jamiyat",
+    "Fuqarolik",
+    "Xalq",
+    "Davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mustaqillik sharofati bilan O’zbekistonda ... imkoniyatlar mavjud Notog’ri javobni toping",
+   "options": [
+    "Dam olishingiz",
+    "O’grilik qilish",
+    "Sport bilan shug‘ullanish",
+    "Ta’lim olishingiz"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Murakkab ijtimoiy tuzilma bu ?",
+   "options": [
+    "Jamiyat",
+    "Jahon Ittifoqi",
+    "Birlashgan do’stlar",
+    "Qabilalar ittifoqi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bizning faoliyatimiz eng muhim konstitutsiyaviy qoidaga ijtimoiy adolat tamoyilini ta’minlashga qaratilishi shart",
+   "options": [
+    "Shohrux Mamadiyev",
+    "Islom Karimov",
+    "Amir Temur",
+    "Shavkat Mirziyoyev"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Notog’ri javobni toping",
+   "options": [
+    "Har qanday istalgan jamiyat jamoa bo’ladi",
+    "Jamiyat o’z ehtiyot , manfaatlariga ko’ra birlashmagan kishilardan iborat jamoa",
+    "Jamiyat murakkab ijtimoiy tuzilma",
+    "Jamiyat biror maqsad yo’lida doimiy harakatdagi tashkilot"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiyasi qaysi Tashkilot tomonidan qabul qilindi?",
+   "options": [
+    "Ichki ishlar vazirligi",
+    "BMT Bosh Assambleyasi",
+    "YUNESKO",
+    "MDH"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har qanday jamoa jamiyat bo’laverdimi?",
+   "options": [
+    "Taxminan ha",
+    "To’gri javob yo’q",
+    "Yo’q",
+    "Ha albatta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiyasi rasman qachon qabul qilindi?",
+   "options": [
+    "1948",
+    "1848",
+    "1846",
+    "1856"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Insonning shaxs sifatida shakllanishi da ... ta’siri katta emas?",
+   "options": [
+    "Maktab",
+    "Universitet",
+    "Oila",
+    "Mahalla"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Abu Ali Ibn Sino haqida noto‘g‘ri malumotni toping!",
+   "options": [
+    "Uning huquqshunoslikka oid jamiyat fuqarolik davlat boshqaruvi ga oid g’oyalari qimmmatlidir.",
+    "980 -1037 yillarda yashab o’tgan",
+    "Shayx ur rais (Olimlar rahbari)",
+    "Ilmiy adabiy merosi 460 dan ortiq bo’lib 160ta yaqini bizgacha yetib kelgan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasi mustaqil davlat sifatida nechta huquqga ega ekanligi ko’rsatilgan kitob bo’yicha",
+   "options": [
+    "14",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’z yurtida erkin va baxtiyor hayot kechirish uchun barcha zarur huquqlarga ega bo’lgan, ulardan bemalol foydalana oladigan ... kim?",
+   "options": [
+    "A va B javoblar to’gri",
+    "Davlat",
+    "Mustaqil inson",
+    "Chet el fuqarosi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonun ustuvorligini ta’minlash va sud huquq tizimini yanada isloh qilish Harakatlar strategiyasi nechanchi yo’nalishi",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 0
+  }
+ ]
+}

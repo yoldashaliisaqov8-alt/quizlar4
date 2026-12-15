@@ -1,0 +1,293 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 81-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jinoyat qonuni bilan qo‘riqlanadigan ijtimoiy munosabatlarning umumiy yigindisi bu",
+   "options": [
+    "Umumiy subyektiv",
+    "Umumiy subyekt",
+    "Umumiy obyekt tomon",
+    "Umumiy obyekt"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxs uchun u sodir etilgan qilmish qanday ma’no va ahamiyatga ega ekanligini nimaga bogliq",
+   "options": [
+    "Maqsadga",
+    "Aybga",
+    "Obyektiv tomonga",
+    "Motivga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Voyaga yetmaganlarga nisbatan asosiy jazo sifatida ozodlikdan mahrum qilish qancha muddatga saylanadi?",
+   "options": [
+    "6 oydan 10 yilgacha",
+    "5 oydan 2 yilgacha",
+    "4 oydan 12 yilgacha",
+    "10 oydan 12 yilgacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoiy huquq normalari o‘z mazmuniga ko‘ra necha qismga bo‘linadi",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat tushunchasi birinchi marotaba qaysi davlatda nechanchi yildagi jinoyat kodeksiga uchraydi",
+   "options": [
+    "Germaniya 1790",
+    "Rossiya 1919",
+    "Fransiya 1791",
+    "Angliya 1761"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyatning birinchi elementi berilgan javobni toping?",
+   "options": [
+    "Barcha javoblar to‘g‘ri",
+    "Jinoyat qonuni bilan qo‘riqlanadigan ijtimoiy munosabatlar bo‘lib jinoiy tajovuzlar shularga qarati",
+    "Jinoyat sodir etgan jismoniy shaxs",
+    "Shaxsning sodir etayotgan jinoyatiga nisbatan ruhiy munosabati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "13 yoshdan 16 yoshgacha bo‘lgan vaqtda jinoyat sodir etganlik gan shaxslarga nisbatan jinoyatlar majmui tariqasida jazo tayinlab uncha ozodlikdan mahrum qilishning eng ko‘p muddati qancha etib belgilanadi?",
+   "options": [
+    "12",
+    "10",
+    "16",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat tarkibi tuzilishi buyicha nechta elementlardan iborat",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha bo‘lgan vaqtda jinoyat sodir etgan jinoyatchilarning bittasi o‘ta og‘ir jinoyat sodir etgan bolsa necha yilgacha ozodlikdan mahrum qilish jazosi qo‘llaniladi",
+   "options": [
+    "16",
+    "10",
+    "15",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "16 yoshdan 18 yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida jazoni ozodlikdan mahrum qancha etib belgilanadi",
+   "options": [
+    "10",
+    "16",
+    "15",
+    "12"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyatga oid qonunlarda jinoyat subyektiga nisbatan qanday tushunchalar qo‘llanilmaydi",
+   "options": [
+    "Jinoyatchi",
+    "Mahkum",
+    "Aybdor",
+    "Jinoyat sodir etishda aybdor bo‘lgan shaxs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har qanday bilan boshqarilgan qilinish ichki va tashqi mohiyat dan iborat bo‘lib uning ichki va tashqi mohiyati tomoni nima deb ataladi",
+   "options": [
+    "Tashqi va ichki obyektiv",
+    "Ichki va tashqi subyektiv",
+    "Ichki subyekti tashqi obyekt",
+    "Ichki obyektiv tashqi subyektiv"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "13 yoshdan 16 yoshgacha bo‘lgan vaqtda jinoyat sodir etgan jinoyatchilarning bittasi o‘ta og‘ir jinoyat sodir etgan bo‘lsa necha yilgacha ozodlikdan mahrum etish jazosi qo‘llaniladi?",
+   "options": [
+    "12",
+    "16",
+    "15",
+    "10"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bir qiz ishdan qaytayotgan paytda noma’lum shaxs qolidagi sumkani yulib olib qochib sumka ichida oziq-ovqatlar va uyali telefon bo‘lgan berilgan vaziyatning obyektini toping",
+   "options": [
+    "Ish va oziq ovqat",
+    "Sumka oziq ovqat va uyali telefon",
+    "Nomalum shaxs va qiz",
+    "Qiz va Sumka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi keltirilgan qaysi jinoyat har doim ma’lum bir shaxsga qaratilgan bo‘ladi",
+   "options": [
+    "Fuqarolarning turar joyi daxlsizligi",
+    "Haqorat qilish",
+    "Tuhmat",
+    "Odam o‘g‘irlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoyat-huquqiy bilan qo‘riqlanadigan ijtimoiy munosabatlarni tartibga uning buzilishi huquqshunoslikka nima deb ataladi",
+   "options": [
+    "Jinoyat",
+    "Huquqbuzarlik",
+    "Ayblilik",
+    "Ijtimoiy xavflilik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Jinoyat tushunchasi ilk marotaba qayerda vujudga kelgan",
+   "options": [
+    "Sharqiy yevropa",
+    "G‘arbiy yevropa",
+    "Yunoniston",
+    "Shimoliy afrika"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Assalomu alaykum",
+   "options": [
+    "Alik",
+    "Va alaykum assalom",
+    "Salom"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yaxshimisizlareee sizlarni gruhimizga taklif qilamiz",
+   "options": [
+    "Ho‘pda",
+    "Qanday ekan",
+    "Hoz qo‘shilaman"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har kuni test bo‘ladi",
+   "options": [
+    "Zo‘rku",
+    "Qo‘shilamanda",
+    "Ha yaxshi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kirasizmuuuuu",
+   "options": [
+    "Ha albatta",
+    "Ho‘pdaa",
+    "Hoz qo‘shildim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Aytgancha tablo ham bo‘ladi",
+   "options": [
+    "Oo zo‘ru",
+    "Kirsammikin",
+    "Qo‘shildim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘ylanmasdan kirinee",
+   "options": [
+    "Yo‘q shartmas",
+    "Ho‘pda",
+    "Qo‘shildim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuqorida silkasi bor",
+   "options": [
+    "Ha ko‘rdim",
+    "Kirdim",
+    "Nima qipti emas kirin jon bolam"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kirmasayiz alamda qolasz",
+   "options": [
+    "Nega",
+    "Vooy kirdim",
+    "Alamim qolmaydi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tablo ham bo‘ladi",
+   "options": [
+    "Zo‘r savol javoblar",
+    "Ballar",
+    "Kirdim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sertifikatli testlar ham bo‘ladi",
+   "options": [
+    "Ooo",
+    "Hoz kiramaneee",
+    "Mazzami"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kirdizgizmuuu",
+   "options": [
+    "Yooo endida",
+    "Qo‘shilishim keremi",
+    "Haa allaqachon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kim kirmasa rozimasman",
+   "options": [
+    "Ho‘p",
+    "Rozi bo‘ling kirganman",
+    "Ho‘p kiraman"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hoz test bo‘lyapti kirin tez",
+   "options": [
+    "Kirib bo‘ldim ujee",
+    "Ho‘p hoz mana",
+    "Ketyapman"
+   ],
+   "answer": 0
+  }
+ ]
+}

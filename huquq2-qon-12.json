@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 12-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kishilarning huquqiy bilim darajasi huquqni hurmat qilish va unga rioya qilishi",
+   "options": [
+    "Huquqiy davlat",
+    "Huquqiy tartibot",
+    "Huquqiy nigilizm",
+    "Huquqiy madaniyat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning davlatni boahqarishda ishtirok etish usullari orqali davlatni boshqarish",
+   "options": [
+    "Kelishuv",
+    "Demomratiya",
+    "Deputat",
+    "Bitm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyat sodir etganlikda ayblanayotgan har bir shaxs uning aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha a sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha aybsiz deb hisoblaniashi.",
+   "options": [
+    "Deputat",
+    "Demokratiya",
+    "Aybsizlik prezumpsiyasi",
+    "Fraksiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquqqa, qonunlarga salbiy ularni inkor qiluvchi hurmatsiz munosabatda bo‘lish",
+   "options": [
+    "Huquqiy tartibot",
+    "Huquqiy nigilzm",
+    "Qonun ustuvorligi",
+    "Fuqarolik jamiyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ixtirolar ilmiy kashfiyotlar adabiy musiqiy asarlarni yaratish kabi ijodiy faoliyat natijalari",
+   "options": [
+    "Intellektual mulk",
+    "Mulkdor bo‘lish huquqi",
+    "Madaniy huquqlar",
+    "Konstitutsiyaviy huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat tomonidan o‘rnatilgan va u tomonidan himoya qilinadigan barcha uchun majburiy bo‘lgan xulq atvor qoidalar tizimi",
+   "options": [
+    "Qonun",
+    "Huquq",
+    "Hokimiyat",
+    "Fuqarolim jamiyati"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Diniy tashkilotlar va birlashmalar davlatdan hamda davlat hokimiyati dindan ajratilgan, davlat boahqaruvi Konstitutsiya va qonun hujjatlari bilan tartibga solinadigan davlat",
+   "options": [
+    "Demokratiya",
+    "Huquqiy davlat",
+    "Dunyoviy davat",
+    "Ijtimoiy savlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hokimiyatni amalga oshirishda mamlakat ichkarisi va tashqarisida to‘la to‘kis mustaqillik",
+   "options": [
+    "Davlat suvirenieti",
+    "Funksiya",
+    "Erkinlik",
+    "Fraksiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquq ustuvorligi taminlangan inson va fuqarolarning huquq va erkinliklari kafolatlangan qonunlar oldida barcha teng bo‘lgan hech kim qonundan ustun turmaydigan davlat",
+   "options": [
+    "Fuqarolik jamiyati",
+    "Dunyoviy davlat",
+    "Huquqiy davlat",
+    "Ijtimoiy davlat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning ijtimoiy hayotdagi qonunlarda belgilab qo‘yilgan vakolatlari va imkoniyatlari",
+   "options": [
+    "Qonun ustuvorligi",
+    "Inson huquqlari",
+    "Imtiyoz",
+    "Siyosiy huquqlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘z huquqlari erkinliklarini hamda siyosat iqtisodiyot ijtimoiy rivojlanish, fan madaniyat ekologiya va hayotning boshqa sohalaridagi qonuniy manfatlarjni birgalikda ro‘yobga chiqarish",
+   "options": [
+    "Fuqarolik jamiyati",
+    "Qonun ustuvorligi",
+    "Jamoat birlashmasi",
+    "Madaniy huquq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yuridik kuchga ega bo‘lgan rasmiy hujjat bo‘lib unda inson va fuqarolarining huquq va erkinliklari belgilanadi, davlat boshqaruvi va hududiy tuzilishi davlat organlarining vakolatlari belgilab qo‘yiladi",
+   "options": [
+    "Muqaddima",
+    "Kknstitutsiyaviy huquq",
+    "Konstitutsiya",
+    "Miting"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shaxsning madaniy boyliklaridan foydalanish va yaratish madaniy hayotda ishtirok etish erkinligi tamknlaydigan huquqlar",
+   "options": [
+    "Obudsman",
+    "Madaniy huquqlar",
+    "Reglament",
+    "Miting"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respublikasida viloyat tuman shaharda oliy mansabdor shaxs. Mahalliy vakillik va ijro etuvchi hokimiyta boshlig‘i",
+   "options": [
+    "Huquqiy tartibot",
+    "Hokim",
+    "Prezident",
+    "Jamoat birlashmalari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turli xil afzaliklar yengiliklar berish",
+   "options": [
+    "Referendum",
+    "Qonun",
+    "Miting",
+    "Imtiyoz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nikohdan ajralish ariza beruvchilarning yashash joyidagi Fuqarolik holati dalolatnomalarini yozish organiga ariza berilgan kundan boshlab qancha muddat o‘tgach qayd etiladi",
+   "options": [
+    "3 yil",
+    "3 oy",
+    "6 oy",
+    "1 oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston – suveren demokratik respublika. Davlatning «O‘zbekiston Respublikasi» va «O‘zbekiston» degan nomlari bir ma’noni anglatadi.O‘zbekiston Respublikasining Konstitutsiyasi nechanchi moddasi",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikohni qayd etishda guvohlarning soni necha kishidan kam bo‘lmasligi kerak",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Erkak bilan ayolning teng huquqli, erkin va ixtiyoriy ittifoqi bo‘lib, u fuqarolik holati dalolatnomalarini qayd etish organlarida tuziladi va oila tuzish maqsadiga xizmat qiladi",
+   "options": [
+    "Qarindoshlik",
+    "Nikoh",
+    "Oila",
+    "Tjy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jahling chiqqa-nida so‘zlaringga diqqat qil... Kattalardan oldin yurma. Birov gapirayotganida oraga gap suqma. Fikr muallifi kim",
+   "options": [
+    "Yusuf Xos Hojib",
+    "Luqmoni Hakim",
+    "Alisher Navoiy",
+    "Farobiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quydagilardan qaysi biri ota-ona huquqidan mahrum qilishga doir ishlarni ko‘rib chiqishda ishtirok etadi a) prokuror b) Ichki Ishlar c) vasiylik organi d) homiylik organ e) fdhy",
+   "options": [
+    "A B D",
+    "A C E",
+    "B D E",
+    "A C D"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'z.Res/da O‘zbekiston Respublikasi Konstitutsiyasi va qonunlarining ustunligi so‘zsiz tan olinadi. Davlat, uning organlari, mansabdor shaxslar, jamoat birlashmalari, fuqarolar Konstitutsiya va qonunlarga muvofq ish ko'radilar. Nechanchi modda",
+   "options": [
+    "16",
+    "14",
+    "17",
+    "15"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Oila a’zolarining o‘z huquqlarini amalga oshirishlari hamda o‘z majburiyatlarini bajarishlari oilaning boshqa a’zolari va o‘zga shaxslarning huquqlari, erkinliklari va qonuniy manfaatlarini buzmasligi shart. Oila kodeksining nechanchi moddasi",
+   "options": [
+    "51",
+    "15",
+    "10",
+    "31"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Zarurat bo’lanida nikoh yoshini kim qisqartirishi mumkin",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Tuman shahar hokimi",
+    "FDHY",
+    "Sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nizo tug‘ilgan hollarda er va xotinning umumiy mol-mulkini bo‘lish shuningdek er va xotin bu mol-mulkdagi ulushini aniqlash qanday tartibda amalga oshiriladi",
+   "options": [
+    "Notarial",
+    "O'z aro kelishuv",
+    "Tjy",
+    "Sud"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar bir mamlakat aholisi axloqsizlik va johillik bilan oilaviy munosabatlarni zaiflashtirib yuborsa va intizomsizlikka yo‘l qo‘ysa, shunda bu millatning saodati va hayoti shubha ostida qoladi» Fikr muallifi kim",
+   "options": [
+    "Paulo Koelyo",
+    "Aristotel",
+    "Fitrat",
+    "A. Smit"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Oila kodeksi jahon hamjamiyatida umumiy e’tirof etilgan huquqiy normalarga to‘la mos ravishda tuzilgani holda g‘oyaga asoslangan",
+   "options": [
+    "Sog'lom oila - sog'lom jamiyat",
+    "Oila sog'lom ekan - jamiyat mustahkam, jamiyat mustahkam ekan - mamlakat barqarordir",
+    "Oila - jamiyatning tayanch tuzilmasidir",
+    "Oila jamiyatning asosiy bo'g'inidir"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nikohlanuvchi shaxslar tibbiy ko‘rikdan o‘tishi va tibbiy ko‘rikdan o‘tish hajmi va tartibi kim tomonidan belgilanadi.",
+   "options": [
+    "FDHYO",
+    "Adliya Vazirligi",
+    "Sud",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Birlashgan Millatlar Tashkiloti Bosh Assambleyasining qachon bo’lib o’tgan bo‘lib o‘tgan yig‘ilishida Xalqaro Oila kuni nishonlashga qaror qilingan",
+   "options": [
+    "1995 20 sentyabr",
+    "1993 20 sentabr",
+    "1992 20 noyabr",
+    "1994 15 may"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaviy davlatda qonun ustunligi prinsipining mantiqiy davomi sifatida kimlar uchun “qonun bilan taqiqlanmagan barcha narsaga ruxsat etiladi\".",
+   "options": [
+    "Mansabdor shaxslar",
+    "Davlat organlari",
+    "Yuridik shaxslar",
+    "Fuqarolar"
+   ],
+   "answer": 3
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 45-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "16 yoshdan 18 yoshgacha voyaga yetmaganlar haftasiga necha soatdan kop bolmagan ishda ishlashlari mumkin",
+   "options": [
+    "32 soat",
+    "36 soat",
+    "24 soat",
+    "48 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mulk Bilan aloqador hamda nomulkiy munosabatlarni nima tartibga soladi?",
+   "options": [
+    "Ekologiya huquqiy sohasi orqali",
+    "Fuqarolik huquqi sohasi orqali",
+    "Mehnat huquqiy sohasi orqali",
+    "Oila huquqiy sohasi orqali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kundalij dam olish kamida necha soat",
+   "options": [
+    "4 soat",
+    "15 soat",
+    "12 soat",
+    "8 soat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "15 yoshdan 16 yoshgacha voyaga yetmaganlar haftasiga necha soatdan kop bolmagan ishlada ishlashlari mumkin",
+   "options": [
+    "32 soat",
+    "36 soat",
+    "48 soat",
+    "24 soat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Intizomiy jazo bevosita nojõya xatti harakat aniqlanganidan keyin ammo bu harakat aniqlangan kundan boshlab uzoģi bn qancha muddat ichida qõllanishi kerak",
+   "options": [
+    "1 oy",
+    "3 oy",
+    "10 kun",
+    "2 oy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat daromadlari hududiylik xususiyatiga qarab necha turga bõlinadi",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat obyektiv qaysi qatorda berilgan?",
+   "options": [
+    "Mehnat muhofazasi",
+    "Texnika xavfsizligi",
+    "To‘g‘ri javob yuq",
+    "Sanitariya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "To'rtinchi bosqichi necha yoshdan necha yoshgacha?",
+   "options": [
+    "16-18 yosh",
+    "16-30 yosh",
+    "18-30 yosh",
+    "15-30 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Soliqlar va boshqa majburiy tõlovlarning elementlari nechta",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ikkinchi bosqichi necha yoshdan necha yoshgacha?",
+   "options": [
+    "3-17 yosh",
+    "16-18 yosh",
+    "18-30",
+    "7-6 yosh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Totalitar tartibga Misol",
+   "options": [
+    "SSR",
+    "Kuba",
+    "Germaniya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Unitar qanday so'zdan olingan",
+   "options": [
+    "Grekcha",
+    "Inglizcha",
+    "Yunoncha",
+    "Lotincha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirda jahondagi nechta davlat federativ",
+   "options": [
+    "35",
+    "20",
+    "30",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Podsho o'zlarini adolat bilan bezatishlri kerak, xalq bunday podshohga ehtirom kursatishi lozm kimning so'zlari",
+   "options": [
+    "Ibn Sino",
+    "Mark Tulliy",
+    "Abdulloh Muqni",
+    "Xozrazmiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat tuzilsh jihatidan nechiga bulinadi",
+   "options": [
+    "Unitar, federativ",
+    "Ichki va tashqi",
+    "Federativ, konfederativ",
+    "Oddiy, murakkab"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat organlari nechta turga bulinadi",
+   "options": [
+    "A B C",
+    "Sud va konustitutsiyaviy nazorat idoralari",
+    "Vakillik, ijroiya",
+    "Mahaliy ijroiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Monarxiya qanaqa so'zdan olingan",
+   "options": [
+    "Lotincha",
+    "Fransuscha",
+    "Grekcha",
+    "Yunoncha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqorolik jamiyat asosiy belgilari nechta",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "10"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Agar hokimiyati otrofida Adolat hukm surmasa, u inqirozga yuz tutadi kim so'zari",
+   "options": [
+    "Amir Temur",
+    "Abu Bakr xorazmiy",
+    "Ibn Sino",
+    "Mark Tulliy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bur necha davlatlarning birlashuvidan qanaqa davlat hosil buladi",
+   "options": [
+    "Jamiyat",
+    "Konfederativ",
+    "Unitar",
+    "Federativ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat huquqqa bulgan munosabatiga qarab nechta bulinadi",
+   "options": [
+    "Huquqiy",
+    "A B",
+    "Etatk",
+    "Federativ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Monarxiyaning nechta belgisi mavjud",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Demakratik belgilari nechta",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cheklangan monarxiyaga misollar",
+   "options": [
+    "A B",
+    "Rossiya",
+    "Buyuk biritaniya",
+    "Daniya, Norvegiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konfederatsiya qanaqa so'zsan olingan",
+   "options": [
+    "Yunoncha ittifoq",
+    "Lotincha, uyishma",
+    "Lotincha, oddiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat qanaqa turlarga bulinadi",
+   "options": [
+    "Boshqaruv shakli buyicha",
+    "Hududiy tuzilishi",
+    "Siyosiy rejm",
+    "Hamma javob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Federativ davlat belgilari nechta",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Monarxiya qanaqa shakllarga bulinadi",
+   "options": [
+    "Mutloq va cheklangan",
+    "Parlamentar va prezdent",
+    "Oddiy va murrakab",
+    "Barcha javob"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Respublika qanaqa so*z'dan olingan",
+   "options": [
+    "Yunoncha",
+    "Fransuscha",
+    "Inglizcha",
+    "Lotincha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekistonda fuqorolik jamiyat quyidagi belgilari mavjud",
+   "options": [
+    "11",
+    "9",
+    "7",
+    "13"
+   ],
+   "answer": 0
+  }
+ ]
+}

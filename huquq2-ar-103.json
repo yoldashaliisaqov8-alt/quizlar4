@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 103-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zini o‘zi boshqarish organlarining strukturasi va huquqiy maqomi qaysi Qonun(lar)da belgilab qo‘yilgan?",
+   "options": [
+    "Konstitutsiya 129-modda",
+    "Konstitutsiya 128-modda",
+    "Konstitutsiya 126-modda",
+    "Konstitutsiya 127-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Moliya so‘zi qaysi tildan olingan?",
+   "options": [
+    "nemis",
+    "yunon",
+    "lotin",
+    "fransuz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vazirlar Mahkamasi o‘z ish faoliyatida kimning oldida javobgardir ?",
+   "options": [
+    "О‘zbekiston Respublikasi Bosh prokuratura",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "O‘zbekiston Respublikasi Oliy Majlisi",
+    "A va С"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlar o‘zi boshqarayotgan hududlar bo`yicha qabul qilgan qarorlari va faoliyati natijalari uchun shaxsan javobgar bo`ladi?",
+   "options": [
+    "viloyat xalq deputatlari kengashi",
+    "hokim",
+    "shahar xalq deputatlari kengashi",
+    "tuman xalq deputatlari kengashi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Viloyatlar, tumanlar va shaharlardagi hokimiyat vakillik organlari nima deb ataladi?",
+   "options": [
+    "xalq deputatlari kengashi",
+    "shahar hokimligi",
+    "tuman hokimligi",
+    "viloyat hokimligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylov tizimiga oid modda O'zbekiston Respublikasi Konsitutsiyasining nechanchi bobida belgilab qo‘yilgan?",
+   "options": [
+    "25-bob",
+    "22-bob",
+    "24-bob",
+    "21-bob"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Konstitutsiyasi va qonunlari normalariga qaysi sud sharh berish huquqiga ega?",
+   "options": [
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "O‘zbekiston Respublikasi Oliy sudyalar Kengashi",
+    "Oliy xo‘jalik sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tuman va shahar hokimlari qanday hollarda lavozimidan ozod etiladilar?",
+   "options": [
+    "Konstitutsiyani buzgan bo`lsa",
+    "qonunlarni buzgan bo`lsa",
+    "o‘z sha’ni va qadr-qimmatiga dog‘ tushiradiganxatti-harakat sodir etgan bo‘lsa",
+    "barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ijro etuvchi hokimiyat organlari tuzilmaviy bo`linmalari yaqin hamkorligini ta’minlash maqsadida Oliy Majlisda qanday lavozimi ta’sis etilgan?",
+   "options": [
+    "O‘zbekiston Respublikasi Bosh prokurorining Vakili",
+    "О‘zbekiston Respublikasi Vazirlar Mahkamasi Vakili",
+    "Ombudsman",
+    "O‘zbekiston Respublikasi Prezident Vakil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Moliya atamasiga to‘g‘ri berilgan ta’rifni aniqlang.",
+   "options": [
+    "bankrot",
+    "foyda",
+    "naqd, daromad",
+    "boylik, tijorat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar yig‘inida necha yoshga yetgan va tegishli hududda doimiy yashaydigan shaxslar ishtirok etadi?",
+   "options": [
+    "16 yosh",
+    "25 yosh",
+    "18 yosh",
+    "21 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasining qaysi qonunlarida saylov jarayonlari bosqichlari belgilab qo‘yilgan?",
+   "options": [
+    "A va В",
+    "«O‘zbekiston Respublikasi mustaqillik asoslari to‘g‘risida»gi qonun",
+    "«Viloyat, tuman va shahar kengashiga saylov to‘g‘risida»gi qonun",
+    "«O‘zbekiston Respublikasi Oliy Majlisiga saylovlar to‘g‘risida»gi qonun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "saylov jarayonlarining Ovoz berish va saylov natijalarini aniqlash nechanchi bosqichi hisblanadi?",
+   "options": [
+    "1-bosqich",
+    "12-bosqich",
+    "7-bosqich",
+    "10-bosqich"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demokratik huquqiy davlatning muhim alomatlaridan biri to‘g‘ri ko`rsatilgan javobni aniqlang.",
+   "options": [
+    "tayinlash yo`li bilan davlar hokimiyati organlarini shakllantirish",
+    "Prezident davlat hokimiyati organlarini shakllantirish",
+    "umumxalq saylovlari yo‘li bilan davlat hokimiyati organlarini shakllantirish",
+    "Oliy Majlis tomonidan davlat hokimiyati organlarini shakllantirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Viloyatlar, tumanlar va shaharlar hokimlari hokimiyatning bo‘linish prinsipi asosida ajratilganda qay biriga kiradi?",
+   "options": [
+    "ijro etuvchi, sud hokimiyati",
+    "sud hokimiyati",
+    "faqat ijro etuvchi",
+    "qonun chiqaruvchi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kimlar saylanishi mumkin emas va saylovda qatnashmaydilar?",
+   "options": [
+    "sud hukmi bilan ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar",
+    "В va С",
+    "sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar",
+    "Chet eldagi O`zbekiston fuqarolari"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaharchalar, qishloqlar va ovullardagi o‘zini o‘zi boshqarish organlari qanday nomlanadi?",
+   "options": [
+    "shahar xalq deputatlari kengashi",
+    "tuman xalq deputatlari kengashi",
+    "fuqarolar yig‘ini",
+    "viloyat xalq deputatlari kengashi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odil sudlovni amalga oshirishdagi asosiy talablardan qonuniylik turi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "B) ishlarning xolis va beg'araz ko‘rib chiqilishi",
+    "C) dalil-isbotlarni ishonarli faktlar bilan tasdiqlash va ishning hamma tomonlarini hisobga olish",
+    "konstitutsiya va qonunlarga qat`iy muvofiqlikda ishlarning ko`rilishi va qarorlar qabul qilinishi",
+    "ko'rib chiqilayotgan ish boyicha baicha aniqlangan faktlarning har tomonlama ko‘rib chiqilishi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Odil sudlovni amalga oshirishdagi asosiy talablardan obyektivlik turi to‘g`ri ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "D) ko‘rib chiqilayotgan ish bo‘yicha barcha aniqlangan faktlarning har tomonlama ko‘rib chiqilishi",
+    "B) ishlarning xolis va beg‘araz kо‘rib chiqilishi",
+    "konstitutsiya va qonunlarga qat’iy muvofiqlikda ishlarning ко riiishi va qarorlar qabul qilinishi",
+    "C) dalil-isbotlami ishonarli faktlar bilan tasdiqlash va ishning hamma tomonlarini hisobga olish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Odil sudlovni amalga oshirishdagi asosiy talablardan majburiylik va adolat turi to‘g‘ri ko‘rsalilgan javobni aniqlang.",
+   "options": [
+    "B) ishlarning xolis va beg‘araz ko'rib chiqilishi",
+    "C) dahl-isbotlarni ishonarli faktlkar bilan tasdiqlash va ishning hamma tomonlarini hisobga olish",
+    "D) ko'rib chiqilayotgan ish bo‘yicha barcha aniqlangan faktlarning har tomonlama ko‘rib chiqilishi",
+    "konstitutsiya va qonunlarga qat`iy muvofiqlikda ishlarning ko`rilishi va qarorlar qabul qilinishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Saylov tizimiga ta’rif to`gri ko`rsatilgan javobni aniqlang.",
+   "options": [
+    "davlat hokimiyati vakillik organlariga va mamlakat Prezidentini tayinlash tartibi",
+    "davlat hokimiyati vakillik organlariga saylash tartibi",
+    "В va С",
+    "mamlakat Prezidentini saylash tartibi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Konstitutsiyasining nechanchi moddasida «O‘zbekiston Respublikasi о‘z moliya va pul-kredit tizimiga ega» deb belgilab qo`yilgan?",
+   "options": [
+    "141-modda",
+    "140-modda",
+    "143-modda",
+    "147-modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Bosh prokurori kim tomonidan tayinlanadi va lavozimidan ozod qilinadi?",
+   "options": [
+    "O‘zbekiston Respublikasi Oliy Majlisining Senat",
+    "O‘zbekiston Respublikasi Adliya vaziri",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "O‘zbekiston Respublikasi Bosh vaziri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nomzodlar saylovni o‘tkazish uchun O‘zbekiston Respublikasining «O‘zbekiston Respublikasi Oliy Majlisiga saylov to‘g‘risida»gi Qonunga muvofiq necha guruhga bo‘linadi?",
+   "options": [
+    "4 guruhga",
+    "5 guruhga",
+    "2 guruhga",
+    "3 guruhga"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarosi bo‘lgan, biri chet davlat fuqarosi, boshqasi esa O‘zR fuqarosi bo‘lgan er-xotin tomonidan farzandlikka olingan bolaga farzandlikka olganlarning nimasiga ko‘ra O‘z Res fuqaroligidan chiqishga ruxsat berilishi mumkin.",
+   "options": [
+    "Iltimosnoma",
+    "Ariza",
+    "Taqdimnoma",
+    "Talabnoma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasining fuqaroligi tugatishlishi belgilari fuqarolik to'g'risidagi qonunning nechanchi moddasida qayd etilgan",
+   "options": [
+    "25",
+    "23",
+    "24",
+    "22"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iste’molchilar o‘z huquqlari va manfaatlarini himoya qilish maqsadida ixtiyoriy ravishda iste’molchilar birlashmalarini tuzishlari mumkin ushbu norma Iste’molchilar huquqlarini himoya qilish to‘g‘risidagi qonuning nechanchi moddasida aks etgan",
+   "options": [
+    "31",
+    "28",
+    "29",
+    "30"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolik kodeksida Nodavlat notijorat tashkilotlarining necha turi haqida so'z borgan",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kim Vazirlar Mahkamasi majlislarida raislik qilish huquqiga ega?",
+   "options": [
+    "Senat",
+    "Prezident",
+    "Oliy Majlis",
+    "Bosh Vazir"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozbekiston Respublikasi Prezidenti vakolatlari va vazifalari qaysi moddada keltirilgan?",
+   "options": [
+    "110",
+    "118",
+    "109",
+    "113"
+   ],
+   "answer": 2
+  }
+ ]
+}

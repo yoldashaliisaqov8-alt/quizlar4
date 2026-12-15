@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 73-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "So'roqning umumiy vaqti davom etish bir kunda qancha soatdan oshmasligi zarur?",
+   "options": [
+    "8 soat",
+    "6 soat",
+    "3 soat",
+    "12 soat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "JPKning VI bobi qanday nomlanadi?",
+   "options": [
+    "Jinoyat protsessida ishtirok etuvchi boshqa shaxslar",
+    "Dalillar",
+    "Jinoyat protsessida ishtirok etishga monelik qiladigan holatlar",
+    "Isbot qilishning umumiy shartlari"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "JPKning 81-moddasi nima haqida?",
+   "options": [
+    "Dalillar",
+    "Reabilitatsiya uchun asoslar",
+    "Ayblash va hukm qilish uchun asoslar",
+    "Dalillarning turlari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat ishi bo'yicha aniqlanishi lozim bo'lgan biror bir holatni bilish mumkin bo‘lgan har qanday shaxs ... sifatida ko‘rsatuv berish uchun chaqirilishi mumkin.",
+   "options": [
+    "Ayblanuvchi",
+    "Guvoh",
+    "Ekspert",
+    "Jabrlanuvchi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sertifikatlangan mahsulotning belgilangan talabga muvofiqligini tasdiqlovchi hujjat?",
+   "options": [
+    "Tovar cheki",
+    "Kafolat muddati",
+    "Shartnoma",
+    "Muvofiqlik sertifikati"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Iste'molchilar huquqlarini himoya qilish agentligi qaysi organ huzurida tuzilgan?",
+   "options": [
+    "O'zbekiston respublikasi Qurilish vazirligi huzurida",
+    "Monopoliyaga qarshi kurashish qo'mitasi huzurida",
+    "Investitsiyalar va tashqi savdo vazirligi huzurida",
+    "Sog‘liqni saqlash vazirligi huzurida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iste’molchilar huquqlarini himoya qilish to'g'risidagi\" Qonun neshta moddadan iborat?",
+   "options": [
+    "60 modda",
+    "30 modda",
+    "35 modda",
+    "55 modda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekiston Respublikasining \"Iste’molchilar huquqlarini himoya qilish to'g'risidagi\" Qonun qachon qabul qilingan?",
+   "options": [
+    "26.04.1996",
+    "17.05.1996",
+    "26.05.1996",
+    "17.04.1996"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste'molchilar huquqlarini himoya qilish to'g'risidagi\" Qonunning 30-moddasi nima haqida?",
+   "options": [
+    "Iste'molchilarning huquqlarini sud orqali himoya qilish",
+    "Moliyaviy xizmatlar sohasida iste'molchilarning huquqlarini himoya qilish",
+    "T.j.y",
+    "Iste'molchilarning jamoat birlashmalari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Iste’molchilarning asosiy huquqlari qaysi qatorda to'g'ri berilgan?",
+   "options": [
+    "Tovarni erkin tanlash va uning tegishli darajada sifatli bo’lishi",
+    "Barchasi",
+    "Iste'molchilarning jamoat birlashmalarini tuzish",
+    "Tovar haqida shuningdek ishlab chiqaruvchi haqida to‘g‘ri va to‘liq ma’lumot olish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oldi-sotdi shartnomalarining ayrim turlari to‘g‘risidagi qoidalar shuningdek ayrim turdagi tovarlarni realizatsiya qilish qoidalari O'zbekiston Respublikasi hukumati tomonidan tasdiqlanadi. Nechinchi modda?",
+   "options": [
+    "9",
+    "8",
+    "10",
+    "11"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Foyda chiqarib olish bilan bog`liq bo'lmagan holda shaxsiy iste'mol yoki boshqa maqsadlarda tovar sotib oluvchi ish, xizmatga buyurtma beruvchi yoxud shu niyatda bo'lgan fuqaro nima deyiladi?",
+   "options": [
+    "Sotuvchi",
+    "Ishlab chiqaruvchi",
+    "Iste’molchi",
+    "Ijrochi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tovarda kafolat muddati topilgan nuqsonlarni sotuvchi iste'molchi talab qo‘ygan paytdan e’tiboran yigirma kun ichida, ishlab chiqaruvchi esa o’n kun ichida bepul bartaraf etishi lozim. Nechinchi modda?",
+   "options": [
+    "14",
+    "15",
+    "10",
+    "17"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qoraqalpog‘iston Respublikasida iste'molchilarning huquqlarini himoya qilish Qoraqalpog‘iston Respublikasi qonunchiligi bilan ham tartibga solinadi. \"Iste’molchilar huquqlarini himoya qilish to'g'risidagi\" Qonunning nechinchi moddasi?",
+   "options": [
+    "5",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iste'molchi maqbul sifatli nooziq-ovqat tovarini xarid qilgan kundan e'tiboran necha kun ichida ushbu tovar sotib olingan joyidagi sotuvchidan uni ayni shunday tavarga almashtirib olishga agar bunday tovar sotuvda bo'lmasa, pulini qaytarib olishga haqli?",
+   "options": [
+    "10",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tovarlarni axborot tizimlaridan foydalangan holda realizatsiya qilishda iste'molchilarning huquqlarini himoya qilish. Iste’molchilar huquqlarini himoya qilish to'g'risidagi Qonunning nechinchi moddasida keltirilgan?",
+   "options": [
+    "28¹",
+    "27¹",
+    "27",
+    "28"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste'molchi tovarning ishlab chiqarilishiga tuzilishiga tarkibiga doir kamchiliklarni yoki boshqa nuqsonlarni aniqlagan taqdirda sotuvchi uni aynan shunday markali tovarga necha kun muddatda almashtirib berishi shart?",
+   "options": [
+    "20",
+    "15",
+    "5",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Iste’molchilar huquqlarini himoya qilish to'g'risidagi Qonunning 22-moddasiga muvofiq ma’naviy zarar uchun to‘lanadigan haq miqdori qaysi organ tomonidan belgilanadi?",
+   "options": [
+    "Sud",
+    "Prokuratura",
+    "Ichki ishlar",
+    "Barchasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste'molchilar huquqlarni himoya qilish uchun mahalliy hokimiyat organlarining vakolatlari qaysi variantda to'g'ri berilgan?",
+   "options": [
+    "Barchasi",
+    "Iste'molchilarning huquqlarini himoya qilish sohasidagi qonunchilik bajarilishini tashkil etadilar",
+    "Iste'molchilarning shikoyatlari arizalari va takliflarini ko'rib chiqadilar",
+    "Iste'molchilarning huquqlarini himoya qilib sudlarga murojaat etadilar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste'molchilar huquqlarini himoya qilish to'g'risidagi qonunning 17-moddasi nima haqida?",
+   "options": [
+    "Iste'molchiga nuqsonli tovar sotilgan taqdirda u bilan hisob-kitob qilish",
+    "Iste'molchining maqbul sifatifli tovarni almashtirib olish huquqi",
+    "Tovarning nuqsonlari tufayli yetkazilgan zarar uchun mulkiy javobgarlik",
+    "Shartnomaning iste'molchi huquqlarini cheklab qo'yadigan shartlari haqiqiy emasligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Iste'molchilar huquqlarini himoya qilish to'g'risidagi\" Qonun qachon kuchga kirgan?",
+   "options": [
+    "26.05.1996",
+    "17.04.1996",
+    "26.04.1996",
+    "17.05.1996"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Iste'molchilarning huquqlari davlat tomonidan himoya qilinishini davlat hokimiyati va boshqaruv organlari shuningdek, sudlar ta'minlaydilar. \"Iste'molchilar huquqlarni himoya qilish to'g'risidagi\" Qonunning nechinchi moddasi?",
+   "options": [
+    "24",
+    "23",
+    "22",
+    "25"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xorijiy jismoniy va yuridik shaxslar qatnashgan fuqarolik huquqiy munosabatlarini tartibga soluvchi xalqaro huquq bu-?",
+   "options": [
+    "XALQARO SHAXSIY HUQUQ",
+    "XALQARO OMMAVIY HUQUQ",
+    "XALQARO SHARTNOMALAR",
+    "XALQARO TASHKILOTLAR HUQUQI"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro huquqning xalqaro-huquqiy tartibga solish predmenti bo'lgan munosabatlarga ta'sirining asosiy yo'nalishlar bu-?",
+   "options": [
+    "Xalqaro huquq funksiyalari",
+    "Xalqaro huquq",
+    "Xalqaro ommaviy huquq",
+    "Xalqaro shaxsiy huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro huquq manbalari nechta?",
+   "options": [
+    "4 ta",
+    "2 ta",
+    "5 ta",
+    "3 ta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nimanining qo'llanilishi orqali xalqaro tartibga erishiladi,tegishli ravishda ijtimoiy munosabatlar tartibga solinadi.X.huquqning qaysi funksiyasi orqali?",
+   "options": [
+    "BARQARORLASHTIRUVCHI",
+    "MUHOFAZALOVCHI",
+    "TARTIBGA SOLISH",
+    "AXBOROT TARBIYALOVCHI"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqaro munosabatlar subyektlarning davlatlar tomonidan xalqaro.munosabatlar sohasida ishlab chiqilgan xalqaro hayotning dolzarb munosabatlari bo'yicha eng muhim deb tan olingan normalari hu-?",
+   "options": [
+    "XALQARO HUQUQ PRINSIPLARI",
+    "XALQARO RASM RUSM",
+    "XALQARO SHARTNOMA",
+    "XALQARO BIRLASHUV"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Roman-german va kontinental huquqiy oilasi tarkibiga kiruvchi davlatlar XATO berilgan javobni toping.",
+   "options": [
+    "GERMANIYA ITALIA",
+    "ITALIYA FRANSIYA",
+    "ISPANIYA ANGLIYA",
+    "GERMANIYA VA FRANSIYA"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Zamonaviy xalqaro huquq nechiga bo'linadi va ular qaysilar?",
+   "options": [
+    "2 ga bo‘linadi xalqaro erkinlik va majburiyatlar",
+    "2 ga bo‘linadi xalqaro shaxsiy huquq va tashkilotlar huquqi",
+    "2 ga bo‘linadi xalqaro ommaviy huquq va shaxsiy huquq",
+    "2 ga bo‘linadi xalqaro diplomatik huquq va shartnoma"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqaro huquqiy munosabatlarning tegishli ravishda muhofaza etilishi bu-?",
+   "options": [
+    "AXBOROT TARBIYALOVCHI",
+    "TARTIBGA SOLISH",
+    "MUXOFAZA ETUVCHI",
+    "BARQARORLASHTIRUVCHI"
+   ],
+   "answer": 2
+  }
+ ]
+}

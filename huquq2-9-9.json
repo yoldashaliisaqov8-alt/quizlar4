@@ -1,0 +1,105 @@
+{
+ "title": "Huquq 2 · 9-sinf (mavzulashgan) · 2-3-mavzular",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Jinoiy jazo turlariga qaysilar kiradi",
+   "options": [
+    "Axloq tuzatish ishlari . Ozodlikdan mahrum etish",
+    "Hamma javob to‘g‘ri",
+    "Ozodlikni cheklash . Xizmat bo‘yicha cheklash",
+    "Jarima. Intizomiy qismga jo‘natish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ish beruvchi hayfsan va mehnat shartnomasini bekor qilishdan boshqa jazo chorasini qo‘llashga haqlimi ???",
+   "options": [
+    "Ha",
+    "Bo‘lishi mumkin",
+    "Yuq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jinoiy jazo turlariga qaysi biri kirmaydi",
+   "options": [
+    "Majburiy jamoat ishlari",
+    "Ahloq tuzatish ishlari",
+    "Ozodlikdan mahrum qilish",
+    "Ma’muriy qammoqa olish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jarima bazaviy hisoblash miqdorining necha baravaridan necha baravargacha miqdorda belgilanadi",
+   "options": [
+    "5 dan 600 baravargacha",
+    "5 dan 100 baravargacha",
+    "Hamma javob xato",
+    "2 dan 20 baravarigacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Intizomiy jazoning amal qilish muddati u qo‘llanilgan kundan e’tiboran qancha muddatdan oshmasligi kerak",
+   "options": [
+    "3 oy",
+    "3 yil",
+    "1 yil",
+    "1 oy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kishi farosatdan qancha nogiron Aybini oqlashda shuncha bilag‘on Ushbu fikr mualifi kim",
+   "options": [
+    "Alisher Navoiy",
+    "Ibn Sino",
+    "Gyote",
+    "Xusrav Dehlaviy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarga solinadigan jarimaning eng ko‘p miqdori bazaviy hisoblash miqdorining necha baravaridan mansabdor shaxslarga esa necha baravaridan oshmasligi kerak",
+   "options": [
+    "5 va 8 baravar",
+    "5 va 10 baravar",
+    "2 va 5 baravar",
+    "2 va 10 baravar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqbuzarlik sodir etishda aybli deb topilgan shaxsga nisbatan sud hukmi bilan qo‘llaniladigan majburlov chorasidir",
+   "options": [
+    "Ijtimoiy xavflilik",
+    "Jazo",
+    "Ayblilik",
+    "Sanksiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ma’muriy jazo turlari qaysilar",
+   "options": [
+    "Jarima . Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish",
+    "Ma’muriy qammoqa olish",
+    "Ma’muriy huquqbuzarlik sodir etish qurolini musodara qilish",
+    "Hamma javob to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Intizomiy jazo turlari qaysilar",
+   "options": [
+    "Hayfsan",
+    "Hamma javob to‘g‘ri",
+    "Jarima",
+    "Mehnat shartnomasini bekor qilish"
+   ],
+   "answer": 1
+  }
+ ]
+}

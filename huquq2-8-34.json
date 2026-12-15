@@ -1,0 +1,296 @@
+{
+ "title": "Huquq 2 · 8-sinf (mavzulashgan) · Umumiy · 3-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Obligatsiya?",
+   "options": [
+    "Bayon",
+    "Subsidiya",
+    "Hujjat",
+    "Obligatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Replika?",
+   "options": [
+    "Tenglik",
+    "Majburiyat",
+    "Majlis",
+    "Luqma, qisqa mulohaza"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qandaydir faoliyat bilan shug'ullanish uchun berilgan mutloq hujjat",
+   "options": [
+    "Litsenziya",
+    "Patent",
+    "Penya",
+    "Poshlina"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Da'vo bu?",
+   "options": [
+    "Davlat boshqarish hujjati",
+    "Fuqarolik huquqini himoya qilish haqida sud orqali qilingan ariza",
+    "Shikoyat qiliah",
+    "Daromadlari va boyliklar haqida soliq to‘lashga tortilgan shaxsni arizasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat tomonidan qo'llaniladigan ehtiyot chorasi?",
+   "options": [
+    "Sanksiya",
+    "Dispozitsiya",
+    "Gipoteza",
+    "Qamoq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Yuridik va jismoniy shaxslar beriladigan yordam?",
+   "options": [
+    "Subsidiya",
+    "Ehson",
+    "Patent",
+    "Poshlina"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vafot etgan shaxsni mulkini o‘z qarindoshlari va boshqa kishilar ixtiyoriga o'tishi",
+   "options": [
+    "Vasiyatnoma",
+    "Meros",
+    "Mulk",
+    "Vasiyat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zgalar mulkini g‘arazgo‘ylik yo'li bilan o'zlashtirish?",
+   "options": [
+    "Tuxmat",
+    "Firibgarlik",
+    "Ta'magirlik",
+    "Bosqinchilik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlat organlari,mansabdor shaxslar tomonidan o‘z vakolatlari doirasida chiqarilgan farmoyish",
+   "options": [
+    "Farmoyish",
+    "Farmon",
+    "Yuridik akt",
+    "Yuridik fakt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sud muhokamasi vaqtida hukm bilan bir vaqtda chiqarilgan qaror?",
+   "options": [
+    "Yuridik akt",
+    "Farmon",
+    "Hukm",
+    "Xususiy ajrim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Burch ,majburiyat",
+   "options": [
+    "Vasiyat",
+    "Hukm",
+    "Penya",
+    "Farz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Biror voqea sababi va aybdorini aniqlashga qaratilgan faoliyat?",
+   "options": [
+    "Qidiruv",
+    "So‘roq",
+    "Surishtiruv",
+    "Tergov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tashqi, begona?",
+   "options": [
+    "Eksternat",
+    "Emansipatsiya",
+    "Naturallashtirish",
+    "Apatrid"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Apellyatsiya?",
+   "options": [
+    "Ayblash",
+    "Qarshilik",
+    "Shikoyat qilish",
+    "Ariza berish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Avdovat qaysi tildan olingan?",
+   "options": [
+    "Lotin",
+    "Arab",
+    "Fransuz",
+    "Yunon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Biror voqea haqida guvohlik berish uchun bir necha kishilar tomonidan tuzilgan hujjat",
+   "options": [
+    "Javobgarlik",
+    "Guvohlik",
+    "Dalolatnoma",
+    "Da'vo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘rtoqlik uyushmasi",
+   "options": [
+    "Shirkat",
+    "O‘rindoshlik",
+    "Jamoa",
+    "Auditor"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konvensiya qaysi tildan olingan?",
+   "options": [
+    "Yunoncha",
+    "Shvedcha",
+    "Arabcha",
+    "Lotincha"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Shaxslar o'rtasidagi o'zaro majburiyatlarni belgilash, ularni o'zgartirish yoki bekor qilish?",
+   "options": [
+    "Hukm",
+    "Bitim",
+    "Vasiyatnoma",
+    "Shartnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qasamyod",
+   "options": [
+    "Burchini bajarish",
+    "Qabul qilish",
+    "So‘z berish",
+    "Ont ichish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nojo‘ya harakati uchun javob berishni talab qiluvchiga holat",
+   "options": [
+    "Gumondor",
+    "Firibgar",
+    "Da'vogarlik",
+    "Javobgarlik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kimlar qonunlar tayyorlaydi, tasdiqlaydi, ularga rioya etish ustidan nazoratni amalga oshiradi?",
+   "options": [
+    "Oliy Kengash a’zolari",
+    "Prezident",
+    "Deputatlar",
+    "Qonun loyihalari mualliflari"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qonunga muvofiq saylov jarayonlari qanday bosqichlardan iborat emas?",
+   "options": [
+    "Saylovchilar bulletenini tayyorlash",
+    "Qonun kuchga kirishini belgilash",
+    "Saylov okruglari, uchastkalarini tuzish",
+    "Ovoz berish va saylov natijalarini aniqlash"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Saylov jarayonlarining bosqichlarining qaysi biri mavjud emas?",
+   "options": [
+    "Saylovchilar ro‘yxatini tuzish",
+    "Saylov uchastkasiga birinchi bo‘lib OAVni taklif qilish",
+    "Deputatlarni ro‘yxatga olish va saylov natijalarini e’lon qilish",
+    "Saylov kampaniyasi boshlanganligini e’lon qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlis deputatlari va senatorlari saylovi qaysi qonunlarga muvofiq amalga oshiriladi?",
+   "options": [
+    "“O‘zbekiston Respublikasi viloyat, tuman va shahar kengashlariga saylov to‘g‘risida”gi Qonun",
+    "“O‘zbekiston Respublikasi Oliy Majlisiga saylovlar to‘g‘risida”gi Qonun",
+    "“O‘zbekiston Respublikasi saylov to‘g‘risida”gi Qonun",
+    "A va B javob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bizning faoliyatimiz eng muhim konstitutsiyaviy qoidaga - ijtimoiy adolat tamoyilini taminlashga qaratilishi shart\" ushbu so‘zlar muallifi kim?",
+   "options": [
+    "Shavkat Mirziyoyev",
+    "Abdulla Oripov",
+    "Rasul Kusherbayev",
+    "Islom Karimov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ibn Sino jahonda \"Avicenna\" nomidan tashqari yana qanday nom bilan ham tanilgan?",
+   "options": [
+    "Adolat yo‘lining sarboni (Val-milla)",
+    "Ikkinchi mualim (Mualim us soniy)",
+    "Olimlar rahbari (Shayx ur Rais)",
+    "Allohning qo‘shnisi (Jorulloh)"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xorazm davlatining poytaxti qadimgi qaysi shahar bo‘lgan?",
+   "options": [
+    "Afrosiyob",
+    "Ko’zaliqir",
+    "Xo‘jand",
+    "Nautaka"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Birgalikdagi hayotiy jarayonlari asosida birlashgan odamlarning murakkab tuzilmasi qanday ataladi?",
+   "options": [
+    "To‘da",
+    "Jamiyat",
+    "Urug‘",
+    "Qabila"
+   ],
+   "answer": 1
+  }
+ ]
+}

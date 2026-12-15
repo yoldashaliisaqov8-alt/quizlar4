@@ -1,0 +1,114 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 22-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qonunchilik palatasining kamida necha nafar deputati fraksiya tuzish huquqiga ega.",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qonunchilik palatasi Kengashining tarkibiga Qonunchilik palatasi Spikeri, uning o‘rinbosarlari, fraksiyalar rahbarlari, Qonunchilik palatasi qo‘mitalarining raislari kiradi. Yuqorida berilgan kengash tarkibi to'g'rimi",
+   "options": [
+    "Albatda to'g'ri",
+    "Xato berilgan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qonunchilik palatasining faoliyatini samarali tashkil etish maqsadida Qonunchilik palatasi nima tuziladi.",
+   "options": [
+    "Qo'mita",
+    "Fraksiya",
+    "Palata",
+    "Kengash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qishloqga nom berish hamda ularning nomini o‘zgartirish fuqarolar o‘zini o‘zi boshqarish organlarining iltimosnomalari asosida mahalliy davlat hokimiyati organlari tomonidan O‘zbekiston Respublikasi qaysi organ belgilagan tartibda amalga oshiriladi.",
+   "options": [
+    "Bosh vazir",
+    "Vazir Mahkamasi",
+    "Oliy Majlis",
+    "Prezident"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Markaziy saylov komissiyasi boshqa a’zolarining guvohnomasi kimlar tomonidan imzolanadi.",
+   "options": [
+    "Prezident tomonidan",
+    "Konstitutsiyaviy sud tomonidan",
+    "Markaziy saylov komissiyasi raisi tomonidan",
+    "Speaker va Senat raisi tomonidan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Markaziy saylov komissiyasi Raisining va uning o‘rinbosarining guvohnomasi O‘zbekiston Respublikasi kim tomonidan",
+   "options": [
+    "Senat",
+    "Qonunchilik palatasi",
+    "Prezident",
+    "Vazirlar mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Markaziy saylov komissiyasiga saylangan shaxsga kim tomonidan saylanganligi to‘g‘risida guvohnoma topshiradi;",
+   "options": [
+    "Oliy Majlis",
+    "Konstitutsiyaviy sud",
+    "Prezident",
+    "Markaziy saylov komissiyasi raisi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Okrug saylov komissiyasi tegishli hududiy saylov komissiyasi tomonidan saylovga kamida yetmish kun qolganida komissiya raisi, rais o‘rinbosari, kotibidan va komissiyaning necha nafar boshqa a’zolaridan iborat tarkibda tuziladi.",
+   "options": [
+    "5/9",
+    "5/8",
+    "6 /9",
+    "6/8"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qachon notariusning litsenziyasi amal qilishi to'xtatib turiladi. Notarial palataga a’zolik badallarini qancha muddatga tolamansa qancha oydan ortiq muddat davomida to‘lamaganda — uch oygacha, a’zolik badallarini to‘laguniga qadar.",
+   "options": [
+    "3 oy muddatda",
+    "1 oy muddatda",
+    "4 oy muddatda",
+    "2 oy muddatda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Notarius O‘zbekiston Respublikasi qaysi organ komissiyasining majlisida qasamyod qabul qiladi",
+   "options": [
+    "Oliy Majlis",
+    "Konstitutsiyaviy sud",
+    "Oliy malaka",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshqa davlatlarning hududida notarial harakatlarni O‘zbekiston Respublikasi qaysi organi amalga oshiradi.",
+   "options": [
+    "Tashqi ishlar vaziri",
+    "Adliya vazirining chet elda gi o'rinbosari",
+    "Vazirlar Mahkamasi",
+    "Respublika konsullari"
+   ],
+   "answer": 3
+  }
+ ]
+}

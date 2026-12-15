@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 48-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Davlat saltanati uch narsa bilan: mulk, xazina va lashkar bilan tikdir. Dono vazir bularning har uchalasini tadbirkorlik bilan yaxshi ahvolda, saranjom tutadi.",
+   "options": [
+    "Alisher Navoiy",
+    "Amir Temur",
+    "Burhoniddin Marg‘inoniy",
+    "Abdulloh Muqni"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bekorchilik va maishatparastlik nafaqat odobsizlikni tug'diradi, ular bar vaqtda bemorlikka ham sabab bo'ladi.",
+   "options": [
+    "Farobiy",
+    "Seneka",
+    "Ibn Sino",
+    "Navoiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har bir insonning tabiiy huquqlariga, ana shu davlatning fuqarosi ekanligi yoki aksinchaligidan qat'iy nazar, rioya ertilishini qonunlashtirish yoki ta'minlash zarurligi to'g'risida g'oyani yoqlab chiqqan.",
+   "options": [
+    "Aristotel",
+    "Ibn Sino",
+    "Burhoniddin Marg‘inoniy",
+    "Abu Nasr Farobiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oltin va kumushi bo'lmagan odam kambag'al emas, balki es-xushi va kasb-hunari bo'lmagan kishi kambag‘aldir.",
+   "options": [
+    "Sitseron Mark Tulliy",
+    "Muhammad Kamol Pilaf",
+    "Abdulloh Muqni",
+    "Majiddin Xavofiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat ishlarining 9 ulushi kengash, tadbir va mashvarat, qolgan bir ulishini esa qilich bilan bajo keltirilishini angladim.",
+   "options": [
+    "Ibn Sino",
+    "Amir Temur",
+    "Mark Tulliy",
+    "Majiddin Xavofiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nega yer yuzida yovuzlik bu qatar ko‘p. Sababchisi sizu biz.",
+   "options": [
+    "Alisher Navoiy",
+    "Seneka",
+    "Abu Nasr Forobiy",
+    "Abu Ali Ibn Sino"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hukumat – so'zlovchi qonun qonun, esa gung hukumatdir.",
+   "options": [
+    "Monteskiyo",
+    "Seneka",
+    "Aristotel",
+    "Mark Tulliy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fozil davlat, uning aholisi o'zaro yordam berishiga, insonparvarlikka, insonning mehr-oqibatga, uning eng oliy boylik ekanini payqab olishga, yaxshilikka asoslanishi kerak.",
+   "options": [
+    "Alisher Navoiy",
+    "Xorazmiy",
+    "Farobiy",
+    "Xavofiy"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ozod bo'lish uchun qonunlarning quliga aylanishiga to'g'ri keladi.",
+   "options": [
+    "Aristotel",
+    "Seneka",
+    "Sitseron Mark Tulliy",
+    "Monteskiyo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Barcha g'alabalar o'z ustingdan g'alaba qozonishdan boshlanadi. Bu eng oliy hokimiyat. O'z ehtiroslaring quliga aylanish - eng qo'rqinchli qullikdir.",
+   "options": [
+    "Ibn Sino",
+    "Seneka",
+    "Gyote",
+    "Burhoniddin Marg‘inoniy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Agar hokimiyat atrofida adolat hukm surmasa, u inqirozga yuz tutadi.",
+   "options": [
+    "Abdulloh Muqni",
+    "Abu Bakr Xorazmiy",
+    "Amir Temur",
+    "Muhammad Kamol Pilaf"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Huquqning qaysi tarmog‘i mamlakatda har bir fuqaro huquq va erkinliklarini ta’minlaydi?",
+   "options": [
+    "Tadbirkorlik huquqi",
+    "Inson huquqlari",
+    "Davlat huquqlari",
+    "Xalqaro huquq"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Fuqaro tomonidan qonuniy asosda doimiy yoki vaqtinchalik yashash joyi tariqasida egallab turgan har qanday bino qanday nomlanadi?",
+   "options": [
+    "Katorga",
+    "Kazarma",
+    "Choyxona",
+    "Turar joy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - Hech kim qonunda nazarda tutgan hollardan va tartibdan tashqari birovning turar joyiga kirishi, tintuv o‘tkazishi yoki uni ko‘zdan kechirishi mumkin emasligi\" ko‘rsatib o‘tilgan?",
+   "options": [
+    "28-moddasi",
+    "17-moddasi",
+    "25-moddasi",
+    "27-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida \"turar joyi daxlsizligi huquqi\" asoslab berilgan?",
+   "options": [
+    "25-moddasi",
+    "17-moddasi",
+    "28-moddasi",
+    "27-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson xatti-harakatlari asosini nima tashkil qiladi?",
+   "options": [
+    "Ijtimoiy holati",
+    "Mol-mulkiga",
+    "Millati va dini",
+    "Fikri va e’tiqodi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - \"Hamma uchun vijdon erkinligi kafolatlanadi. Diniy qarashlarga majburan singdirishga yo‘l qo‘yilmaydi\" deb aytib o‘tilgan?",
+   "options": [
+    "33-moddasi",
+    "34-moddasi",
+    "31-moddasi",
+    "25-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning \"yashash huquqini ta’minlash\" kafolatlari qaysi?",
+   "options": [
+    "Ursuhda qatnashishdan vos kechish",
+    "Atrof muhitni muhofaza qilish",
+    "Malakali tibbiy yordam olish imkonini yaratish",
+    "Barcha javoblar to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qanday davlatda rasmiy davlatda mavjud bo‘lmagan va birorta diniy ta’limot majburiy sanalmaydigan tuzum mavjud bo‘ladi?",
+   "options": [
+    "Manarxiya davlatda",
+    "Diniy davlatda",
+    "Dunyoviy davlatda",
+    "Kapitalistik davlatda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonga ma’naviy ziyon yetkazishi mumkin bo‘lgan yozishmalar, telefon orqali so‘zlashuvlar va boshqalar huquqbuzarlikning qaysi ko‘rinishida namoyon bo‘ladi?",
+   "options": [
+    "Shaxsiy hayotga aralashish",
+    "Moliyaviy daromadi va mulkiga tajovuz",
+    "Sha’ni va obro‘siga putur yetkazish",
+    "A va C javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechinchi moddasida - \"Sudda ayblanayotgan shaxsga o‘zini himoya qilish uchun barcha sharoitlar ta’minlab berilishi\" ko‘rsatib berilgan?",
+   "options": [
+    "22-moddasi",
+    "21-moddasi",
+    "26-moddasi",
+    "18-moddasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - \"Fikr yuritish va uni ifodalash erkinligi faqat davlat siri va boshqa sirlarga taalluqli bo‘lgan taqdirdagina qonun bilan cheklanishi\" aytib o‘tilgan?",
+   "options": [
+    "17-moddasi",
+    "29-moddasi",
+    "14-moddasi",
+    "28-moddasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘lim jazosi bekor qilingandan so‘ng o‘rniga qaysi jazolar belgilab qo‘yilgan?",
+   "options": [
+    "Uzoq muddatli uy qamog’i va ma’muriy qamoq",
+    "Umrbod qamoq, uzoq muddatga ozodlikdan mahrum qilish",
+    "Ma’muriy tartibda surgun qilish va jarima",
+    "Umrbod jamoat ishlariga jalb qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘z g‘oyalari va fikr-mulohazalarini og‘zaki, balki matbuotda, tasviriy san’at asarlari, badiiy adabiyotda va boshqalarda ham bayon etish imkoniyati qanday nomlanadi?",
+   "options": [
+    "Daxlsizlik huquqi",
+    "Mulk erkinligi",
+    "So’z erkinligi",
+    "Diniy erkinlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekistonda kimning sanksiyasi qamoqqa olish va hibisda saqlash uchun asos bo‘ladi?",
+   "options": [
+    "Bosh Vazirning",
+    "Prokurorning",
+    "Senatorning",
+    "Sudyaning"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat va diniy tashkilotlar o‘rtasidagi munosabatlar qaysi qonun asosida boshqariladi?",
+   "options": [
+    "“Sud organlarining mustaqilligiga oid tamoyillar to’g’risida”gi Qonun",
+    "“Yoshlarga oid davlat siyosati to’g’risida”gi Qonun",
+    "“Inson huquqlari umumjahon dekloratsiyasi",
+    "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - \"Har kim fikrlash so‘z va e’tiqod erkinligi huquqiga ega\" ekanligi ko‘rsatib o‘tilgan?",
+   "options": [
+    "29-moddasi",
+    "25-moddasi",
+    "26-moddasi",
+    "28-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida - \"O‘zbekiston Respublikasi fuqarosi respublika hududida bir joydan ikkinchi joyga ko‘chish, O‘zbekiston Respublikasiga kelish va undan chiqib ketish huquqlariga ega\" ekanligi aytib otilgan?",
+   "options": [
+    "15-moddasi",
+    "17-moddasi",
+    "27-moddasi",
+    "28-moddasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi huquqiy asos - dindorlarga ham dunyoviy turmush tarzini kechiruvchi kishilarga ham davlat ta’lim tizimining dunyoviy xarakterga ega bo‘lishini asoslaydi?",
+   "options": [
+    "Konstitutsiya",
+    "Hukumat qarori",
+    "Prezident farmoni",
+    "Tuman va shahar ijroiya organlari qarori"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson va fuqarolarning shaxsiy huquq va erkinliklariga misol bo‘lmaydigani qaysi?",
+   "options": [
+    "Bir joydan ikkinchi joyga ko‘chish",
+    "Sudda himoyalanish",
+    "Fikr, so‘z va e’tiqod erkinligi",
+    "Pensiya olish, taminlanish"
+   ],
+   "answer": 3
+  }
+ ]
+}

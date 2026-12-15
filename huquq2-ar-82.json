@@ -1,0 +1,300 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 82-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Rek emas bu sizga maslahat",
+   "options": [
+    "Kirdim",
+    "Yaxshi",
+    "Ho‘p"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Maslahat tez kirgin bolam bekor o‘tirmay",
+   "options": [
+    "Ho‘p onajon",
+    "Vooy onajonimee",
+    "Yo‘q"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tez kiring bo‘lin bo‘lim",
+   "options": [
+    "Ho‘pdaa",
+    "Ho‘p",
+    "Hoz mana"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kirdingizmi",
+   "options": [
+    "Ha",
+    "Yo‘q",
+    "Endi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kirmagan bo‘lsez kirin",
+   "options": [
+    "Ho‘p",
+    "Hoz",
+    "Kirdim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Men ham ketdim qadrimni bilin tez kirin oxirgi marta aytdim pushaymon bo‘lmisiz",
+   "options": [
+    "Qo‘shildim",
+    "Ho‘pda",
+    "Qalban birgamiz endi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "] Faqat huquqqa taalluqli belgi qaysi",
+   "options": [
+    "Hamma uchun majburiy bo‘ladi",
+    "SHARTNOMA asosida fuqarolar tomonidan yuritiladi",
+    "Marosim ni tartibga soladi",
+    "Axloq odob qoidalarini, milliy qadriyatlarni mujassamlashtiradi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gipoteza so`zining ma’nosi nima?",
+   "options": [
+    "Majburiy chora",
+    "Fikr yuritish",
+    "Qoida tartib",
+    "Bayon qilish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston Respubiikasi Mustaqillikka erishganidan buyon qo‘shilgan xalqaro huquqiy hujjatiar xato ko‘rsatilgan javobni aniqlang.",
+   "options": [
+    "Rivojlanish huquqi tog‘risidagi",
+    "Britaniya Millatlar Hamdo‘stligi",
+    "Xalqaro madaniy hamkorlik tamoyillari",
+    "Xalqaro madaniy hamkorlik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mamlakatning ichki huquq tizimi tarmoqlari qanday turlarga bo‘linadi?",
+   "options": [
+    "Moddiy va Protsessual",
+    "Madaniy va Protsessual",
+    "Ommaviy huquq va protsessual",
+    "Manaviy va protsessual"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi so‘zlardan qaysi biri lotinchadan olinmagan?",
+   "options": [
+    "SANKSIYA",
+    "DISPOZITSIYA",
+    "NORMA",
+    "GIPOTEZA"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Bola huquqlari bo‘yicha konvensiya» qaysi tashkilot tomonidan imzolangan?",
+   "options": [
+    "UNISEF",
+    "YUNESCO",
+    "MDX",
+    "BMT"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Korxonalar, tashkilutlar va ularning xodimlari o‘rtasidagi mehnat munosabatlari qaysi huquq sohasi orqali tartibga solinadi?",
+   "options": [
+    "EKOLOGIYA HUQUQI SOHASI ORQALI",
+    "MEHNAT HUQUQI SOHASI ORQALI",
+    "JINOYAT HUQUQI SOHASI ORQALI",
+    "FUQAROLIK HUQUQI SOHASI ORQALI"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tushirib qoldirilgan so‘zlarni o‘rniga qo‘ying. …... norma harakatga kelishi uchun zarur bo`lgan shart-sharoitlar bayon etiladi.",
+   "options": [
+    "OBYEKTIV",
+    "SANKSIYA",
+    "DISPOZITSIYA",
+    "GIPOTEZA"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "«Ozbekiston Respublikasining poytaxti -Tashkent shahri» deb konstitutsiyaning nechanchi moddasida yozib qoyilgan?",
+   "options": [
+    "6- modda",
+    "4- modda",
+    "5- modda",
+    "8- modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mulk bilan aloqador hamda nomulkiy munosabatlar qaysi huquq sohasi orqali tartibga solinadi?",
+   "options": [
+    "Oila huquqi sohasi orqali",
+    "Fuqarolik huquqi sohasi orqali",
+    "Mehnat huquqi sohasi orqali",
+    "Jinoyat huquqi sohasi orqali"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tabiatni muhofaza qilish jarayonida yuzaga kcladigan munosabatiar qaysi huquq sohasi orqali tartibga soinadi?",
+   "options": [
+    "Jinoyat huquqi orqali",
+    "Mehnat huquqi orqali",
+    "Fuqarolik huquqi orqali",
+    "Ekologiya huquqi sohasi orqali"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qanday huquqlar sudlarning faoliyatini tartibga soladi?",
+   "options": [
+    "Xalqaro huquqlar",
+    "Mamuriy huquqlar",
+    "Konstitutsiyaviy huquqlar",
+    "Protsessual huquqlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Bu jamiyatdagi mavjud huquq normalarining bir butun voqelik sifatida harakatlanishi, huquq norinalari va sohalarini muayyan izchillikda, o'zaro uzviy aioqadorlikda joylanishi nima deb ataladi?",
+   "options": [
+    "Huquq normasi",
+    "Huquq tizimi",
+    "Axloq tizimi",
+    "Axloq normasi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tushirib qoldirilgan so‘zlarni o‘rniga qo‘ying. …….. usuli huquqning ijtimoiy munosabatlarga ta’sir ko‘rsatishga yordamlashadigan yo‘llari, usullari, vositalarining yig‘indisi.",
+   "options": [
+    "Diplomatik tartibga solish",
+    "Huquqiy tartibga solish",
+    "Axloqiy tartibga solish",
+    "Qonuniy tartibga solish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ozaro boglangan, bir turdagi ijtimoiy munosabatlarni tartibga solishda huquqiy normalar guruhi nima deb ataladi?",
+   "options": [
+    "Huquq instituti",
+    "Huquq normasi",
+    "Huquq tizimi",
+    "Axloq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tushirib qoldiriigan so‘zlarni o`rniga qo‘ying. …... huquq normalari bajarilmagani uchun davlat tomonidan qo‘llaniladigan majburiov chorasi bayon etiladi.",
+   "options": [
+    "DISPOZITSIYA",
+    "OBYEKTIV",
+    "GIPOTEZA",
+    "SANKSIYA"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri Xalqaro huquq tizimi tarmoqlariga kirmaydi?",
+   "options": [
+    "Mamuriy Jinoiy",
+    "Xalqaro dengiz huquqi",
+    "Diplomatik va konsullik huquqi",
+    "Xalqaro xususiy huquq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Huquq normasining asosiy vazifasi nimadan iborat?",
+   "options": [
+    "Iqtisodiy munosabatlarni tartibga solish",
+    "Ijtimoiy munosabatlarni kengroq doirasini tartibga solish",
+    "Jamiyatda odob ahloqni saqlash",
+    "Ijtimoiy munosabatlarni tartibga solish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jamiyatning qanday bo‘lishi nimaga bog‘liqligini toping.",
+   "options": [
+    "o‘sha jamiyatning boshqaruvchilariga",
+    "o‘sha jamiyatda yashovchi insonlarga",
+    "unga qo‘shni bo‘lgan boshqa jamiyatlarga",
+    "davlat olib borgan siyosatga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Harflar o‘rniga mos so‘zni qo‘ying. Inson huquqlari umumjahon deklaratsiyasi qabul qilinganining (a) bag‘ishlangan Inson huquqlari bo‘yicha (b) forumi bo‘lib o‘tgan.",
+   "options": [
+    "a-70 yilligiga; b-Osiyo",
+    "a-70 yilligiga; b-Amerika",
+    "a-60 yilligiga; b-Yevropa",
+    "a-60 yilligiga; b-Afrika"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Biz yashab turgan zamonaviy davrda qaror topgan inson huquqlari asosan qaysi voqeadan keyin shakllandi?",
+   "options": [
+    "MDHning tashkil topishi bilan",
+    "Birinchi jahon urushidan keyin",
+    "Ikkinchi jahon urushidan keyin",
+    "SSSRning parchalanishi bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Harflar o‘rniga mos so‘zni qo‘ying. (a) yilda Birlashgan Millatlar Tashkiloti tomonidan (b) ning qabul qilingan ?",
+   "options": [
+    "a-1948; b-Inson huquqlari umumjahon deklaratsiyasi",
+    "a-1945; b-Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro pakt",
+    "a-1946; b-Inson huquqlari umumjahondeklaratsiyasi",
+    "a-1966; b-Bola huquqlari to‘g‘risidagi konvensiya"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Havo kemalari bo‘yicha xavfsizlik to‘g‘risida”gi qonun qachon va qaysi davlat tomonidan qabul qilingan?",
+   "options": [
+    "2021-yil 14-yanvar, Xitoy",
+    "2014-yil, 23-fevral, Rossiya",
+    "2004-yil 24-sentyabr, Germaniya",
+    "2004-yil 24-sentyabr, AQSh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Har birimiz adolatli jamiyatni barpo etish borasida hozirgi va kelajak avlodlar oldidagi yuksak mas’uliyatni anglashimiz muhimligi qaysi hujjatda qayt etilgan?",
+   "options": [
+    "Konstitutsiyamizning muqaddimasida",
+    "BMT nizomida",
+    "Inson huquqlari umumjahondeklaratsiyasida",
+    "Fuqarolik va siyosiy huquqlar to‘g‘risidagixalqaro pakt"
+   ],
+   "answer": 0
+  }
+ ]
+}

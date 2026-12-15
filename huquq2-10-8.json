@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · 10-sinf (mavzulashgan) · Umumiy · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Konstitutsiya va Konstitutsiyaviy huquq o‘rtasida farq bormi?",
+   "options": [
+    "Yo’q",
+    "Ha",
+    "Ular huquq tizimi",
+    "Birxil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mamlakat huquqlari majburiy tarzda hamma rioya etishi, shaxs huquq va erkinliklari ta’minlanishi natijasida erishiladi. U nima?",
+   "options": [
+    "Huquqiy mulohaza",
+    "Huquqiy tartibot",
+    "Konstitutsiyaviy huquq",
+    "Huquqiy negilizm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Har bir mamlakat milliy huquq tizimida yetakchi mavqega ega huquq sohasi qaysi?",
+   "options": [
+    "Mehnat huquqi",
+    "Konstitutsiyaviy huquq",
+    "Iqtisodiy huquq",
+    "Jinoyat huquqi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiya atamasi qaysi tildan olingan?",
+   "options": [
+    "lotin",
+    "ingliz",
+    "fransuz",
+    "yunon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiya dagi o‘zgarishlar qaysi organ a’zolarining umumiy ovozi asosida o‘tkaziladi?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis",
+    "Oliy Sud",
+    "Konstitutsiyaviy sud"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi huquqiy hujjatda davlat tomonidan eng barqaror, doimiy huquqlar va jamiyat hayotini meyorlari mustahkamlab qo‘yilgan?",
+   "options": [
+    "Xalqaro shartnomalar",
+    "Konstitutsiya",
+    "Qarorlarda",
+    "Kodekslarda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaviy huquq normalarining asosiy vazifasi nima?",
+   "options": [
+    "Huquqni muhofaza qilish va samaradorligini taminlash",
+    "Vakolatlarni taqsimlash va ko’paytirish shartlarini bajarish",
+    "Jamiyat va davlat tuzilishi asoslarini mustahkamlab qo‘yish",
+    "Qonunchilik ijodkorligini amalga oshirish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huquq nima?",
+   "options": [
+    "Konstitutsiya normalarinigina o’z ichiga olgan, huquq sohasi",
+    "Faqat bir tizimli, fuqarolar huquqlari va burchlarini jamiyat va shaxs o‘rtasidagi munosabatlar",
+    "Davlat tomonidan Farmonlarida va boshqa me’yoriy-huquqiy hujjatlarda belgilangan",
+    "Davlat tomonidan qonunlarda va boshqa me’yoriy-huquqiy hujjatlarda belgilangan va davlatning"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq tizimlarining rivojlanishi nimadan boshlanadi?",
+   "options": [
+    "Qarorlardan",
+    "Konstitutsiyadan",
+    "Proteslardan",
+    "Farmonlardan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyaning nechinchi bo‘limida unga o‘zgartirishlar kiritish tartibi va shartlari keltirilgan?",
+   "options": [
+    "IV bo’lim",
+    "I bo’lim",
+    "VII bo’lim",
+    "VI bo’lim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O’zbekiston Respublikasi konstitutsiyasining alomatlari qaysilar?",
+   "options": [
+    "Oliy yuridik kuchga ega",
+    "Davlatning asosiy qonuni",
+    "Joriy qonunchilikning asosiy manbai, negizi",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquq tizimida huquqning yetakchi tarmog‘i qaysi?",
+   "options": [
+    "Jinoyat huquqi",
+    "Prezident farmonlari",
+    "Konstitutsiyaviy huquq",
+    "Fuqarolik huquqi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qanday yo‘l bilan davlat hokimiyati organlarini shakllantirish - demokratik huquqiy davlatning muhim belgisi hisoblanadi?",
+   "options": [
+    "Umumxalq saylovi",
+    "Majaritar",
+    "Ovoz berish",
+    "Saylov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi prinsip saylovchilar uchun ham nomzodlar uchun ham ro‘yxatdan o‘tishning ochiqligi ta’minlanadi?",
+   "options": [
+    "Tenglik prinsipi",
+    "Yashirinlik tamoyili",
+    "Umumiylik prinsipi",
+    "Ochiqlik tamoyili"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nima maqsadda saylov uchastkalarida saylovchilarning ro‘yxati osib qo‘yiladi?",
+   "options": [
+    "Ovoz berish jarayonini boshqarish uchun",
+    "Ma’lumotlar chalkash emasligiga ishonch hosil qilish uchun",
+    "Nomzodlarni ro‘yxatdan o‘tish uchun",
+    "Natijalarni aniqlash uchun"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nechi yoshga to‘lgan fuqarolar saylash huquqiga ega hisoblanadi?",
+   "options": [
+    "20 yosh",
+    "16 yosh",
+    "18 yosh",
+    "21 yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi saylov tizimining qaysi turidan foydalanadi?",
+   "options": [
+    "Aralash",
+    "Propotsional",
+    "Majaritar",
+    "Yagona partiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Salomatlik holatiga ko‘ra yoki boshqa sabablarga ko‘ra saylov uchastkasiga kelmasa qanday yo‘l tutiladi?",
+   "options": [
+    "Ovoz berish o‘z yashaydigan uyida tashkil etiladi",
+    "Maxsus bir kishilik xonalar bilan jihozlangan kabinetlar bo‘ladi",
+    "Saylov dam olish kuniga tayinlanadi",
+    "Saylov uchastkalarini yashash joyiga bevosita yaqin joylashtiriladi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylov uchastkalarini tashkil etib, saylovchilarga qulay shart-sharoitlar yaratib berilishi uchun qanday ishlar amalga oshirilmaydi?",
+   "options": [
+    "Saylov dam olish kuniga tayinlanadi",
+    "Saylov uchastkalarini yashash joyiga bevosita uzoq joylashtiriladi",
+    "Ovoz berish joyi haqida har bir saylovchiga bildiriladi",
+    "Maxsus bir kishilik xonalar bilan jihozlangan kabinetlar bo‘ladi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida har bir fuqaroning vakillik organlariga saylanish va saylash huquqiga, har bir saylovchi bir ovozga ega ekanligi asoslab o‘tilgan?",
+   "options": [
+    "128-moddasi",
+    "129-moddasi",
+    "127-moddasi",
+    "130-moddasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylov bulletenining qaysi tomoniga belgi (ptichka) yoki qo‘shuv belgisini qo‘yadi?",
+   "options": [
+    "O‘ng tomoniga",
+    "Yuqori tomoniga",
+    "Pastki tomoniga",
+    "Chap tomoniga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylov tizimining qanday turi muqobil saylov deb nomlanadi?",
+   "options": [
+    "Eng munosibini saylash imkoniyati tug‘ilishi uchun bir necha nomzodlarning bo‘lishi",
+    "Propotsional",
+    "Majaritar",
+    "Ovoz berish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qanday shaxslar saylanishi mumkin emas va saylovlarda qatnasha olmaydilar?",
+   "options": [
+    "Chet-el fuqarolari",
+    "Fuqaroligi bo‘lmagan shaxslar",
+    "Muomalaga layoqatsiz",
+    "Barcha javoblar to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qaysi tamoyili saylov chog‘ida huquqbuzarliklar sodir etish ehtimolini cheklaydi va halollikni ta’minlaydi?",
+   "options": [
+    "Tenglik prinsipi",
+    "Ochiqlik tamoyili",
+    "Yashirinlik tamoyili",
+    "Umumiylik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi so‘z ovoz berish yo‘li bilan saylab qo‘yiladigan hokimiyat organlarini shakllantirilishni anglatadi?",
+   "options": [
+    "Huquqiy davlat",
+    "Umumxalq saylovi",
+    "Ovoz berish",
+    "Saylov"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Saylov tizimining qaysi turida saylovchilar partiya uchun ovoz berishadi?",
+   "options": [
+    "Propotsional",
+    "Majaritar",
+    "Ovoz berish",
+    "Umumxalq saylovi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Markaziy saylov komissiyasining raisi kimning taqdimiga binoan komissiya majlisida saylanadi?",
+   "options": [
+    "Prezident tomonidan",
+    "Oliy Majlis tomonidan",
+    "Fuqarolar tomonidan",
+    "Parlament tomonidan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro amaliyotda saylov tizimining nechta turi mavjud?",
+   "options": [
+    "1 ta",
+    "2 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vakolat muddati tugagan yilning qaysi paytida saylov o‘tkaziladi?",
+   "options": [
+    "Oktyabr oyi uchinchi o‘n kunligining birinchi yakshanbasida",
+    "Yanvar oyi uchinchi o‘n kunligining birinchi yakshanbasida",
+    "Sentyabr oyi uchinchi o‘n kunligining birinchi yakshanbasida",
+    "Fevral oyi ikkchi o‘n kunligining birinchi yakshanbasida"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Saylovchining saylovdagi ishtirokini yakunlovchi harakati qaysi?",
+   "options": [
+    "Ovoz berish",
+    "Saylov bulletenining o‘z qo‘li bilan saylov qutisiga tashlashi",
+    "Yashirinlik tamoyilini saqlash",
+    "Ro‘yxatdan o‘tish"
+   ],
+   "answer": 1
+  }
+ ]
+}

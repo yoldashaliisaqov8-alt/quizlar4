@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 91-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Necha yoshdan o'smirlar aybni o'g'irlashtiruvchi vaziyatlarda qasddan odam o'ldirganlik uchun javobgarlikka tortiladi?",
+   "options": [
+    "15yosh",
+    "14yosh",
+    "13yosh",
+    "16yosh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Fuqarolar o'z ... va ... ni amalga oshirishda \"Boshqa shaxslarning, davlat va jamiyatning qonuniy manfaatlari huqulari va erkinliklariga putur yetkazmasliklari shart!\". Bo'sh joyni to'ldiring",
+   "options": [
+    "\"huquq\" ... \"erkinliklari\"",
+    "\"erkinliklari\"... \"manfaatlari\"",
+    "\"huquq\" ... \"burchlari\"",
+    "\"erknliklari\"... \"huquqlari\""
+   ],
+   "answer": 0
+  },
+  {
+   "q": "91-moddasi Konstitutsiyasining quyidagi qaysi bobida joylashgan?",
+   "options": [
+    "Mahalliy davlat hokimiyati asoslari",
+    "Vazirlar Mahkamasi",
+    "O'z.Res Oliy Majlisi",
+    "O'z.Res Prezidenti"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O'zbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarini kim afv etadi?",
+   "options": [
+    "Bosh Vazir",
+    "Oliy Majlis Senati",
+    "Oliy Majlis",
+    "Prezident"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Necha yoshgacha bo'lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishlariga ruxsat berilmaydi?",
+   "options": [
+    "15yosh",
+    "18yosh",
+    "14yosh",
+    "16yosh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi biri siyosiy partiya a'zolari bo'la olmaydi?",
+   "options": [
+    "Sudyalar",
+    "Shifokorlar",
+    "Ma'rifat arboblari",
+    "Advokatlar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qaysi tarixiy kitobda ayol kishining shaxsiy mulkka ega bo'lishininghuquqiy asoslari mavjud?",
+   "options": [
+    "Avesto",
+    "Qur'oni Karim",
+    "Inson huqulari umumjahon deklaratsiyasida",
+    "Fozil odamlari shahri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ishlayotgan I va II guruh nogironlariga yillik uzaytirilgan asosiy ta'til qancha kun beriladi?",
+   "options": [
+    "36kun",
+    "30kun",
+    "40kun",
+    "24kun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mualliflik huquqi to'g'risida Butunjahon konvensiyasi bitimlari\" qachon qabul qilingan?",
+   "options": [
+    "1952-yil",
+    "1995-yil",
+    "1998-yil",
+    "1971-yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "''Pora faqat nohaqlig-u zolimlarga yordam bo'luvchidir.''-ushbu fikr muallifi kim?",
+   "options": [
+    "Luqmoni Hakim",
+    "Beruniy",
+    "Abu Ali ibn Sino",
+    "Mahmud Zamaxshariy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prezidentimiz qachon \"Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to'g'risida\"gifarmonga imzo chekgan?",
+   "options": [
+    "2019-yil 9-yanvar",
+    "2019-yil 21-iyun",
+    "2018-yil 12-fevral",
+    "2018-yil 8-noyabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ".....- davlat hokimiyati va boshqaruv organlari faolliyatining o'rnatilgan tartibi\" nuqtalar o'rnini to'ldiring!",
+   "options": [
+    "subyektiv tomon",
+    "jinoyat obyekti",
+    "jinoyat tomoni",
+    "obyektiv tomon"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi hollarda fuqarolikni yo'qotish ro'y beradi?",
+   "options": [
+    "fuqarolik soxta xujjatlarga qo'lga kiritilgan bo'lsa",
+    "boshqa davlatda harbiy xizmatga o'tgan bo'lsa",
+    "A, B, C",
+    "chet elda yashayotgan fuqaro 5yillik konsullikda turmasa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oltin kumushi bo'lmagan odam kambag'al emas balki es-xushi va kasb-hunari bo'lmagan bolmagan kishi kambag'aldir\". ushbu fikr muallifi kim?",
+   "options": [
+    "Xorazmiy",
+    "Farobiy",
+    "Majididdin Xavofiy",
+    "Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning nechinchi bo'limi inson huquqlari erkinliklariga bag‘ishlangan",
+   "options": [
+    "III bo‘lim",
+    "VI bo‘lim",
+    "II bo‘lim",
+    "IV bo‘lim"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2001 yil 11- sentabrda qayerda terrorchilik harakati bo‘lib o‘tdi",
+   "options": [
+    "Fransiya",
+    "AQSh",
+    "Frankfurt",
+    "Germaniya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inson huquqlarining kafolati nima",
+   "options": [
+    "Qonun",
+    "Konstitutsiya",
+    "Huquq",
+    "Kodeks"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxsning huquqiy maqomi bu",
+   "options": [
+    "Shaxsning huquqlari burchalari yig‘indisi",
+    "Shaxsning huquqlari erkinliklari yig‘indisi",
+    "Shaxsning huquqlari erkinliklari va qonuniy manfaatlarini yig‘indisi",
+    "Shaxsning huquqlari erkinliklari va burchlari yig‘indisi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yolg‘izlik halokatga sabab bo‘ladi kimga tegishli ushbu so‘zlar",
+   "options": [
+    "Amir Temur",
+    "Ibn Sino",
+    "Alisher Navoiy",
+    "Xorazmiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2003 yil 5- yanvarda havo kemasi qayerdagi binoga urilishi mumkin edi",
+   "options": [
+    "AQSh",
+    "Frankfurt",
+    "Fransiya",
+    "Germaniya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hududlarning huquq ustivorligi indeksi aniqlaydigan asosiy yo'nalishlari nechta",
+   "options": [
+    "5 ta",
+    "4 ta",
+    "6 ta",
+    "7 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Necha yillik o‘tmishgacha juda ko‘p mamlakatlarda turli xil notengliklar bo‘lib o‘tgan",
+   "options": [
+    "50 yillik",
+    "30 yillik",
+    "60 yillik",
+    "40 yillik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasini himoya qilish O‘zbekiston Respublikasi har bir fuqarosining burchidir nechanchi modda",
+   "options": [
+    "63 modda",
+    "61 modda",
+    "64 modda",
+    "62 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Insonning so'zlash, fikrlash va e'tiqod erkinligi nechanchi modda",
+   "options": [
+    "33 modda",
+    "31 modda",
+    "35 moda",
+    "36 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gender tengligi nechanchi moddada berilgan",
+   "options": [
+    "60 modda",
+    "57 modda",
+    "56 modda",
+    "58 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson huquqlari umumjahon deklaratsiya qachon qabul qilingan",
+   "options": [
+    "1948 yil 10 dekabr",
+    "1948 yil 24 oktabr",
+    "1945 yil 24 oktabr",
+    "1945 yil 10 dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "BMT Bosh Kotibi qachongi o‘z ma'ruzasida huquq ustivorligini ta'rif bergan",
+   "options": [
+    "2002 yil",
+    "2005 yil",
+    "2020 yol",
+    "2004 yil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Zo'ravonlik haqida qaysi tashkilot ta'rif bergan",
+   "options": [
+    "YUNISEF",
+    "Butunjahon sog'liqni saqlash tashkiloti",
+    "BMT",
+    "Inson huquqlari umumjahon deklaratsiya"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Insonning yashash huquqi nechanchi moddada keltirilgna",
+   "options": [
+    "25 modda",
+    "26 modda",
+    "20 modda",
+    "22 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Shaxsning huquqiy maqomiga kim ta'rif bergan",
+   "options": [
+    "J.Azimov",
+    "O.T.Husanov",
+    "I. To‘xtayev",
+    "V.A.Kostetskiy"
+   ],
+   "answer": 1
+  }
+ ]
+}

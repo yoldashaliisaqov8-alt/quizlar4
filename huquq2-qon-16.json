@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Qonunlar va kodekslar · 16-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Kengashning sudyalar orasidan tasdiqlangan a’zolari o‘z vakolatlari muddati tugaganidan keyin sudyalik faoliyatini qanday davom ettiradi",
+   "options": [
+    "Faqat advokatura tizimida",
+    "Avvalgi lavozimida yoki shunga teng bo‘lgan boshqa sudyalik lavozimida",
+    "Faqat yangi tanlovdan o‘tib",
+    "Faqat yuqori turuvchi sud lavozimida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sudyalik lavozimida bo‘lishning eng yuqori yoshi sudyaning roziligi bilan qancha muddatgacha uzaytirilishi mumkin",
+   "options": [
+    "5 yilgacha",
+    "15 yilgacha",
+    "3 yilgacha",
+    "10 yilgacha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ushbu kodeksda qo‘llanadigan asosiy tushunchalar. Nechanchi moddasida keltirilgan?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Budjet jarayoni isihtirokchilarining budjet munosabatlari sohasidagi vakolatlar nima deyiladi?",
+   "options": [
+    "Budjet mexanizmi",
+    "Budjet tizimi",
+    "Budjet jarayoni",
+    "Budjet sohasidagi vakolatlar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet tizimi nechta prinsiplsrga asoslanadi?",
+   "options": [
+    "8",
+    "11",
+    "9",
+    "10"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet tizimi O‘zbekiston Respublikasining ma’muriy hududiy tuzilishiga muvofiq bo‘lishi lozim. Nechanchi moddasida keltirilgan?",
+   "options": [
+    "10",
+    "8",
+    "9",
+    "6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlat maqsadli jamg‘armalarining mablag‘lari bo‘yicha xarajatlar smetasini tasdiqlash joriy yilning nechanchi sanasidan kechiktirmay amalga oshiriladi ?",
+   "options": [
+    "5-aprel",
+    "10-aprel",
+    "5-mart",
+    "10-mart"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet tashkilotlarining shtat jadvallarini tasdiqlash joriy moliya yilning nechanchi sanasidan kechiktirmay amalga oshiriladi?",
+   "options": [
+    "10-iyul",
+    "10-mart",
+    "10-avgust",
+    "10-aprel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Budjetnoma O‘zbekiston Respublikasi kim tomonidan O‘zbekiston Respublikasi Oliy Majlisning senatiga ham qoida tariqasida joriy yilning 15-oktabridan kechiktirmay kiritiladi ?",
+   "options": [
+    "Adliya",
+    "Prezident",
+    "Oliy majlis",
+    "Vazirlar mahkamasi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet tizimi budjetlarning ijrosi jarayonida Budjetdan ajratiladigan mablag‘lar nechta?",
+   "options": [
+    "7",
+    "3",
+    "6",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasining Favqulodda Davlat budjeti nechanchi moddasida keltirilgan?",
+   "options": [
+    "103",
+    "100",
+    "102",
+    "101"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vaqtinchalik xarajatlar smetasini tuzish, tasdiqlash va ro‘yxatdan o‘tkazish Ushbu kodeksining nechanchi moddalarida belgilangan xarajatlar smetasini tuzish tasdiqlash hamda ro‘yxatdan o‘tkazish talablariga muvofiq amalga oshiriladi ?",
+   "options": [
+    "103",
+    "A,B,C",
+    "102",
+    "107"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "VII bo‘limi nima haqida ?",
+   "options": [
+    "Budjet tizimi Budjetlarning ijrosi",
+    "Budjet tizimi Budjet daramodlari",
+    "Budjet tizimi budjetlarning xarajatlari",
+    "Budjet hisobi va hisoboti"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Davlat budjeti nechta qismdan iborat ?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Necha foizdan kam miqdorda O‘zbekiston Respublikasi Moliya vazirligining taklifi asosida O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan amalga oshiriladi?(145-modda)",
+   "options": [
+    "20",
+    "10",
+    "50",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Budjet hisob turlari nechanchi moddasida keltirilgan ?",
+   "options": [
+    "165",
+    "167",
+    "170",
+    "162"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tekshirilayotgan davr uchun barcha buxgalteriya,moliya ,statistika,bank hujjatlari va boshqa hujjatlarni ayrim qismlarini nazorat qilish nima deyiladi ?",
+   "options": [
+    "Yakuniy nazorat",
+    "Joriy nazorat",
+    "Tanlov asosidagi nazorat",
+    "Yoppasiga nazorat"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tekshirish va taftish natijalari bo‘yicha tuzilgan hujjat nima deyiladi?(183-modda)",
+   "options": [
+    "Xulosa",
+    "Jamlanma dalolatnoma",
+    "Budjet jarayoni",
+    "Dalolatnoma"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Budjet kodeksi qachon qabul qilingan?",
+   "options": [
+    "2013yil 26 dekabr",
+    "2014yil 20 dekabr",
+    "2013yil 26 yanvar",
+    "2013yil 20 dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Budjet kodeksi nechta moddadan iborat?",
+   "options": [
+    "155",
+    "190",
+    "189",
+    "192"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat gerbining rangli va oq-qora tasviri tasdiqlansin.\"O‘zbekiston Respublikasi Davlat Gerbi to‘g‘risida\"gi qonunining nechanchi moddasi?",
+   "options": [
+    "1",
+    "8",
+    "5",
+    "2"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vazirlar Mahkamasining nechanchi yildagi va qaysi qarori bilan tasdiqlangan O‘zbekiston Respublikasi Davlat Gerbi tasvirini tayyorlash va uni ko‘plab chiqarish tartibi keltirilgan ?",
+   "options": [
+    "1991-yil 28-avgust 400-son",
+    "1991-yil 2-iyul 401-son",
+    "1992-yil 20-avgust 400-son",
+    "1992-yil 28-avgust 401-son"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat Gerbi O‘zbekiston Respublikasi davlat mustaqilligining ramzidir. \"O‘zbekiston Respublikasi Davlat Gerbi to‘g‘risida\"gi qonunni nechanchi moddasida keltirilgan?",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshoqlar,paxta chanoqlari,va \"O‘zbekiston\"degan yozuvi qanday rangda?",
+   "options": [
+    "Oltin",
+    "Oq",
+    "Qora",
+    "Sariq"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi fuqarolari shuningdek ,O‘zbekistonda turgan boshqa shaxslar O‘zbekiston Respublikasi Davlat Gerbini hurmat qilishi shart nechanchi modda?",
+   "options": [
+    "5",
+    "8",
+    "4",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ushbu qonun ijrosini ta’minlash tegishli davlat organlari va boshqa tashkilotlar rahbarlari zimmasiga yuklatiladi. Nechanchi moddasida keltirilgan?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "(5¹-moddasida) Qaysi tashkilotilarning ramzlari O‘zbekiston Respublikasining Davlat Gerbiga o‘xshash bo‘lishi mumkin emas?",
+   "options": [
+    "Nodavlat notijorat tashkilotlar",
+    "Korxona tashkilotlar",
+    "Barcha tashkilotlar",
+    "Bolalar jamg‘armasi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gerbda nimalar yashil tangda tasvirlangan?",
+   "options": [
+    "A,B,C",
+    "Tog‘lar",
+    "G‘o‘za shoxlari va barglari",
+    "Vodiy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Gerbning markazida nimalarning ramzi -qanoatlarini yozgan Humo qushi tasvirlangan ?",
+   "options": [
+    "Erksevarlik va tinchlik",
+    "Tinchlik va adolat",
+    "Baxt va erksevarlik",
+    "Baxt va tinchlik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Davlat Gerbining takrorlanayotgan tasviri , uning katta kichikligidan qat’iy nazar, Ushbu qonunga ilova qilinayotgan rangli va oq-qora tasvirga aniq mos bo‘lishi kerak. Nechanchi moddasida keltirilgan?",
+   "options": [
+    "5",
+    "5¹",
+    "6",
+    "7"
+   ],
+   "answer": 0
+  }
+ ]
+}

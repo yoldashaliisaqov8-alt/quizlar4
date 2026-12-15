@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 37-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Konstitutsiyamizning 4-bo'limi nomi nima?",
+   "options": [
+    "Ma'muriy-hududiy tuzilishi",
+    "Ma'muriy-hududiy va davlat tuzilishi",
+    "O'zbekiston Respublikasining ma'muriy- hududiy tuzilishi",
+    "O'zbekiston Respublikasining ma'muriy hududiy va davlat tuzilishi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Avtomashina boshqaruvchisi Fuqaro M.A yo'lovchi J.H ga loy sachratib ketdi. Ushbu huquqbuzarlikka nisbatan jazo chorasi Ma'muriy javobgarlik to'g'risidagi kodeksning nechanchi moddasida mustahkamlangan?",
+   "options": [
+    "176",
+    "126",
+    "167",
+    "128"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan advokatura o'z faoliyatini amalga oshiradigan prinsiplar berilgan javoblarni aniqlang. 1)• Qonun ustovorligi 2)• Oshkoralik 3)• Mustaqillik 4)• Kollektivlik",
+   "options": [
+    "1,2",
+    "1,3",
+    "2,4",
+    "1,4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jinoyatni istisno qiluvchi holatlarga kirmaydiganini aniqlang.",
+   "options": [
+    "Oxirgi zarurat",
+    "Jismoniy majburlash natijasida sodir etilgan. qilmish",
+    "Kam ahamiyatli qilmishlar",
+    "Kasb yoki xo'jalik faoliyati bilan bog'liq bo'lgan har qanday tavakallchilik"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nechinchi yildagi hollatga ko'ra adliya vazirligining ro'yxatidan o'tgan fuqarolik jamiyati institutlari soni 9.478 tani tashkil etgan?",
+   "options": [
+    "2017-yil 1-iyul",
+    "2018-yil 1-iyul",
+    "2018-yil 1-iyun",
+    "2017-yil 11-iyul"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'z tarixi davomida insoniyat demokratiyaning nechta shaklini yaratgan?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Iqtisodiyot sohasidagi eng keng tarqalgan jinoyatni belgilang.",
+   "options": [
+    "Talonchilik",
+    "Og'rilik",
+    "Firibgarlik",
+    "Bosqinchikik"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vazirlar Mahkamasini shakllantirish tartibi\" O'zbekiston Respublikasi Vazirlar Mahkamasi to'g'risida\" gi Qonunning nechanchi moddasida berilgan?",
+   "options": [
+    "1",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Pokiston, Argentina davlatlarining tuzulish shaklini aniqlang?",
+   "options": [
+    "Monarxiya",
+    "Respublika",
+    "Unitar",
+    "Federatsiya"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O'zbekiston Respublikasida ijtimoiy hayot qanday rivojlanishi haqida Konstitutsiyamizning nechanchi bobida aytilgan?",
+   "options": [
+    "12",
+    "8",
+    "9",
+    "2"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Atmosferadagi CO2 miqdori 0,2% ni qachon tashkil etgan? B)XX asr o'rtalarida C)XX asrning 60 yillarida A) XX asr boshlarida",
+   "options": [
+    "XX asrning 60 yillarida",
+    "XX asr o'rtalarida",
+    "XX asr boshlarida"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlis Qonunchilik palatasi kimning taqdimiga binoan O'zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatini daxlsizlik huquqidan mahrum etish to'g'risidagi masalani hal etishi mumkin?",
+   "options": [
+    "Bosh prokuror",
+    "Oliy Majlis",
+    "Prezident",
+    "Bosh Vazir"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ogohlantirish muddati",
+   "options": [
+    "1 hafta",
+    "A B",
+    "14 kun",
+    "2 hafta"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Biroq qaysi sud boshqa sudlardan farqli õlaroq alohida shaxslar õrtasidagi konkret ishlarni muhokama qilmaydi",
+   "options": [
+    "Jinoyat sudlari",
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "Toshkent shahar sudi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Moliya qaysi tildan olingan",
+   "options": [
+    "Ingliz",
+    "Fransuz",
+    "Yunon",
+    "Lotin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat nizolarini qanday nizolarga ajratsa boladi",
+   "options": [
+    "Yakka birgalikda",
+    "Yakka umumiy",
+    "Yakka jamoa",
+    "Faqat jamoa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Prokuror vakolat muddati qancha",
+   "options": [
+    "10 yil",
+    "5 yil",
+    "7 yil",
+    "3 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Soliqlar joriy qilishga faqat kim haqli",
+   "options": [
+    "Prezident",
+    "Markaziy bank",
+    "Oliy Majlis",
+    "Vazirlar Mahkamasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vazirlar Mahkamasi huzurida Internet tarmog‘ida O‘zbekiston Respublikasi Ochiq ma’lumotlari portali to‘g‘ri ko‘rsatilgan javobni aniqiang.",
+   "options": [
+    "my.sud.uz",
+    "parlament.gov.uz",
+    "pm.gov.uz",
+    "data.gov.uz"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fransuzcha kõpchilik",
+   "options": [
+    "Majoritar",
+    "Proporsional",
+    "Referendum",
+    "Parlament"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "65 modda nechanchi bobga tegishli",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "14"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Naqd daromad bu....",
+   "options": [
+    "Moliya",
+    "Bank",
+    "Bozor",
+    "Moliya tizimi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xodim uchun ish vaqtining normal muddati haftasiga necha soatdan ortiq bõlishi mumkin emas",
+   "options": [
+    "24 soat",
+    "40 soat",
+    "36 soat",
+    "48 soat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Saylov tizimi konstitutsiyaning nechanchi bobi",
+   "options": [
+    "XXIII BOB",
+    "XX BOB",
+    "XXI BOB",
+    "XXII BOB"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qancha muddatda Sud qarori ustidan yuqori turuvchi sudga shikoyat qilish mumkin",
+   "options": [
+    "10 kun",
+    "1 hafta",
+    "5 kun",
+    "3 kun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Dam olish vaqti MK ning nechanchi moddasida keltirilgan",
+   "options": [
+    "182 modda",
+    "187 modda",
+    "201 modda",
+    "312 modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yillik ta'tillar eng kami necha kun",
+   "options": [
+    "12 kun",
+    "15 kun",
+    "21 kun",
+    "56 kun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Korxonaning mansabdor shaxslari ayrim hollarda qanday javobgarlikka tortiladi",
+   "options": [
+    "Intimoziy",
+    "Ma'muriy",
+    "Moddiy",
+    "Jinoiy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yakka mehnat nizolarnu kõrib chiqish tartibi qaysi kodeks bilan belgilanadi",
+   "options": [
+    "Ma'muriy javobgarlik kodeksi",
+    "Mehnat kodeksi",
+    "Fuqarolik kodeksi",
+    "Fuqarolik protsessual kodeksi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sud majlisida ishtirok etish asnosida prokuror davlat nomidan ........ amalga oshiradi",
+   "options": [
+    "Qaror",
+    "Protest",
+    "Prokuror nazorati",
+    "Davlat nazoratini"
+   ],
+   "answer": 2
+  }
+ ]
+}

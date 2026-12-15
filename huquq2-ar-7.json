@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 7-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qanday holatda xalqparvar boshqaruv tizimini shakllantirish mumkin? Shavkat Mirziyoyev so‘zidan",
+   "options": [
+    "Demokratik islohotlar asosida",
+    "Huquqiy davlat sharoitida",
+    "Komil insonlar jamiyatida",
+    "Adolatli jamiyatda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ifoda qilish shakliga ko‘ra konstitutsiya turlari?",
+   "options": [
+    "Yozilgan, yozilmagan",
+    "Qattiq, yumshoq",
+    "Hadya qilingan, yozilgan",
+    "Yaxlit, noyaxlit"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kishilarning huquqiy bilm darajasi?",
+   "options": [
+    "Huquqiy imunitet",
+    "Huquqiy ong",
+    "Huquqiy madaniyat",
+    "Huquqiy layoqat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiya loyihasini ishlab chiqish uchun necha nafar shaxsdan iborat komissiya tuziladi?",
+   "options": [
+    "64",
+    "60",
+    "54",
+    "56"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qachon yangi tahrirdagi konstitutsiyamiz qabul qilindi?",
+   "options": [
+    "30.05.2023",
+    "31.04.2023",
+    "30.04.2023",
+    "01.05.2023"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Boshqa qonunlarga nisbatan ancha murakkab tarzda qabul qilingan konstitutsiya?",
+   "options": [
+    "Yumshoq",
+    "Hadya qilingan",
+    "Qattiq",
+    "Xalq konstitutsiyasi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Byudjet tizimiga qonun hujjatlarida belgilangan majburiy to‘lov nima?",
+   "options": [
+    "Depozit",
+    "Qo‘shilgan qiymat solig‘i",
+    "Soliq",
+    "Yig‘im"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kemalar qabristoniga aylangan hudud",
+   "options": [
+    "Amudaryo kengliklari",
+    "Mo‘ynoq",
+    "Sirdaryo",
+    "Orol dengizi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Inkluziv talim nima?",
+   "options": [
+    "Intarnet maktab talimi",
+    "Alohida talim ehtiyoji bor bolalar uchun tashkillashtiriladigan talim",
+    "Exsklyuziv sharoitdagi talim",
+    "Ishlab o‘qiydiganlar uchun tashkillashtiriladigan talim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demokratik davlatning ajralmas qismi?",
+   "options": [
+    "Siyosiy huquq",
+    "Ijtimoiy huquq",
+    "Axoli farovonligi",
+    "Davlat va jamiyat bir butunligi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ombudsman birinchi bo‘lib qaysi davlatda tashkil etilgan?",
+   "options": [
+    "Shvetsariya",
+    "Belgiya",
+    "Shvetsiya",
+    "Amerika"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Muqobil xizmatning muddati oliy malumotli fuqarolar uchun?",
+   "options": [
+    "24oy",
+    "18oy",
+    "1oy",
+    "12oy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qanday ishlarni qilish bolalar uchun taqiqlanadi",
+   "options": [
+    "Xavfsizligi taminlangan",
+    "Bolalar rivojlanishiga hizmat qiluvchi",
+    "Axloqiy jihatdan buzulishga olib kelmaydigan",
+    "Talimiga to‘sqinlik qiluvchi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlat fuqarolarning kasbiy tayorgarligi va qayta tayorlanishini tashkil etishi konisitutsiyamizning nechanchi moddasi?",
+   "options": [
+    "43-modda",
+    "41-modda",
+    "45-modda",
+    "44-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inson huquq va erkinliklarini himoya qiluvchi xalqaro organlarga murojat qilish sharti?",
+   "options": [
+    "O‘z huquqlarini amalga oshirishdan qochish",
+    "Ichki vositalardan foydalanib bo‘lganlik",
+    "Ichki visitalardan foydalanolmaslik",
+    "Huquqiy tenglikka erishish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ijtimoiy davlatning asosiy belgisi?",
+   "options": [
+    "Axolining yordamga muxtoj qismning oz sonli ekanligi",
+    "Ijtimoiy soha vakimlarining davlat hayotida ishtirok etishi",
+    "Ijtimoiy xizmat sohalari bilan xalq taminlanganligi",
+    "Shaxs manfaatlari davlat manfaatlaridan ustun turishi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning qulay atrof-muhitga ega bo‘lish huquqini taminlash normasi qayerda aks etgan?",
+   "options": [
+    "Rio de Janeyro deklaratsiyasi",
+    "Konstitutsiya 49-modda",
+    "Tabiatni muhofaza qilish to‘g‘risidagi qonun",
+    "BMT ustavida"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan qaysi biti harbiy xizmat turiga tegishli emas?",
+   "options": [
+    "Safarbarlik chaqiruv rezervidagi harbiy xizmat",
+    "Muddatli harbiy xizmat",
+    "Muddatidan oldin tamomlanadigan harbiy xizmat",
+    "Kontrakt bo‘yicha harbiy xizmat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Atorf-muhitni muhofaza qilish bo‘yicha BMT dasturi",
+   "options": [
+    "YUNEP",
+    "NTT",
+    "UNESKO",
+    "UNISEF"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Konstitutsiyamizning nechanchi moddasida Orolbo‘yi mintaqasi rivojlantirish xususida norma belgilangan?",
+   "options": [
+    "50-modda",
+    "44-modda",
+    "49-modda",
+    "56-modda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatning oliy maqsadi?",
+   "options": [
+    "Inson huquq va erkinliklarini taminlash",
+    "Xalq uchun xizmat qilish",
+    "Jamiyatni barqaror suratda o‘sishini taminlash",
+    "Xalq farovonligini taminlash"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Pensiya kimlarga beriladi?",
+   "options": [
+    "Boquvchisini yo‘qotganlik uchun",
+    "Yetarli ish stajiga ega bo‘lgan fuqarolarga",
+    "Ijtimoiy kam taminlangan",
+    "Yetarli ish bo‘lmagan stajiga ega bo‘lgan fuqarolarga"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shaxs necha yoshdan boshlab umumiy tartibda ishga kirishi mumkin?",
+   "options": [
+    "15",
+    "16",
+    "18",
+    "14"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyamizning 55-moddasida sudlarga nisbatan qanday tarif ishlatilmagan",
+   "options": [
+    "Xolis",
+    "Qonuniy",
+    "Adolatli",
+    "Mustaqil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Butunjahon atrof-muhitni muhofaza qilish kuni?",
+   "options": [
+    "5-iyun",
+    "21-iyul",
+    "12-may",
+    "5-dekabr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ombudsman qaysi davlat hokimiyatiga tegishli?",
+   "options": [
+    "Mustaqil tashkilot",
+    "Vazirlar Mahkamasi",
+    "Oliy Majlis",
+    "Prokuratura"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagilardan Jinoyat kodeksining IX bobida ko'rsatilgan O'zbekiston Respublikasiga qarshi jinoyatlar noto'g'ri berilgan qatorni aniqlang.",
+   "options": [
+    "O'zbekiston Respublikasi Prezidentiga tajovuz qilish:",
+    "O'zbekiston Respublikasi Prezidentiga tajovuz qilish",
+    "Davlat yoki harbiy sir hisoblangan hujjatlarni yo'qotish",
+    "Terrorizmni moliyalashtirish"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan tinchlik va xavfsizlikka qarshi jinoyatlar noto'g'ri berilgan qatorni aniqlang.",
+   "options": [
+    "Chet davlat harbiy xizmatiga yoki shunga o'xshash organlariga xizmatga kirish, yollanish",
+    "Milliy, irqiy, etnik yoki diniy adovat qo'zg'atish:",
+    "Qo'poruvchilik, josuslik",
+    "Agressiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qaysi davlatda terrorchilikda ayblanayotgan shaxs sud qarorisiz ikki yilgacha hibsda saqlanishi mumkin?",
+   "options": [
+    "O'zbekiston",
+    "AQSH",
+    "Turkiya",
+    "Qozog'iston"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Genotsid jinoyatining oldini olish va jazolash\" to'g'risidagi konvensiya qachon qabul qilingan?",
+   "options": [
+    "1947",
+    "1945",
+    "1948",
+    "1946"
+   ],
+   "answer": 2
+  }
+ ]
+}

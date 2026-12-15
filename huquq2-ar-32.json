@@ -1,0 +1,305 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 32-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbekiston dastabki referendum qachon o‘tkazilgan ?",
+   "options": [
+    "2002- yil 27- dekabr",
+    "2001- yil 12- yanvar",
+    "2000- yil 1- avgust",
+    "2003- yil 28- iyun"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokratiya necha xil bo‘ladi ?",
+   "options": [
+    "3 xil",
+    "4 xil",
+    "5 xil",
+    "2 xil"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "6 bob nechta moddani o‘z ichiga oladi ?",
+   "options": [
+    "5 ta moddani",
+    "6 ta moddani",
+    "4 ta moddani",
+    "3 ta moddani"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "5 bob nima haqida ?",
+   "options": [
+    "Tashqi siyosat",
+    "Fuqorolik",
+    "Oila",
+    "Umumiy qoidalar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirda O‘zbekistoni nechta davlat mustaqil davlat sifatida tan oladi ?",
+   "options": [
+    "150 ta",
+    "154 ta",
+    "193 ta",
+    "146 ta"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Huquqiy davlat belgilari xato berilgan variantni toping ?",
+   "options": [
+    "Hokimyat vakolatlarining taqsimlanmasligi",
+    "To'g‘ri javob yo‘q",
+    "Huquqning ustuvorligi",
+    "Sudning mustaqilligi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ",,Xalq davlat hokimiyatini birdan bir manbaidir\" Nechinchi modda ?",
+   "options": [
+    "6 modda",
+    "8 modda",
+    "5 modda",
+    "7 modda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Asosiy qonun ?",
+   "options": [
+    "Qonun",
+    "Konstitutsiya",
+    "Farmon",
+    "Farmoish"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Demokratiya qaysi tildan olingan ?",
+   "options": [
+    "Lotincha",
+    "Yunoncha",
+    "Fransuzcha",
+    "Inglizcha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ",, Fuqorolarning burchlari \" nechinchi bob ?",
+   "options": [
+    "12 bob",
+    "10 bob",
+    "9 bob",
+    "11 bob"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "BMT nizomini nechta davlat imzolangan ?",
+   "options": [
+    "51 ta",
+    "52 ta",
+    "53 ta",
+    "50 ta"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "I Bob nima haqida ?",
+   "options": [
+    "Tashqi siyosat",
+    "Xalq hokimyatchiligi",
+    "Davlat suvereniteti",
+    "Fuqorolik"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "<< Xalq qonunlarga ehtiyoj sezish va ularni o‘rganishi zarur chunki keyinchalik xalqning o'ziga foyda keltiradi >> Ushbu so‘zlar kimga tegishli ?",
+   "options": [
+    "Zamaxshariy",
+    "Ibn Sino",
+    "Aflotun",
+    "Abu Ali Ibn Sino"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ilmiy va texnikaviy ijod erkinligi qanday huquq ?",
+   "options": [
+    "Shaxsiy huquq",
+    "Siyosiy huquq",
+    "Iqtisodiy ijtimoiy huquq",
+    "Madaniy huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hozirda BMT ga nechta davlat a'zo ?",
+   "options": [
+    "195 ta",
+    "194 ta",
+    "193 ta",
+    "192 ta"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiya qaysi so‘zdan olingan ?",
+   "options": [
+    "Yunoncha",
+    "Fransuzcha",
+    "Lotincha",
+    "Inglizcha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Etatik davlatga misol qilib keltirish mumkin bo‘lgan davlatlar berilgan qatorni aniqlang ?",
+   "options": [
+    "Kuba",
+    "Buyuk Britaniya",
+    "Sobiq Sovet Ittifoqi",
+    "A va D"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sharqning buyuk donishmandi kim?",
+   "options": [
+    "Farobiy",
+    "Ibn Sino",
+    "Aristotel"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O'zbekistonda Konstitutsiya loyihasi qachon?",
+   "options": [
+    "1992 yil",
+    "1990 yil",
+    "1993 yil",
+    "1991 yil"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Konstitutsiyani kirish qismi nima deyiladi?",
+   "options": [
+    "Preambula",
+    "Apelatsiya",
+    "Diskirminat",
+    "Genotsid"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1 bob nima haqida?",
+   "options": [
+    "Xalq hokimyatchiligi",
+    "Fuqarolik",
+    "Tashqi siyosat",
+    "Davlat suvereniteti"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Fuqarolarning burchlari\" nechanchi bob?",
+   "options": [
+    "12 bob",
+    "9 bob",
+    "11 bob",
+    "10 bob"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oila\" nechanchi bobni",
+   "options": [
+    "14 bob",
+    "17 bob",
+    "16 bob",
+    "15 bob"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "6 bob nechta moddani o'z ichiga oladi?",
+   "options": [
+    "4 moddani",
+    "5 moddani",
+    "6 moddani",
+    "3 moddani"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Suverenitet qaysi so'zdan olingan?",
+   "options": [
+    "ingilizcha",
+    "fransuzcha",
+    "yunoncha",
+    "lotincha"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalq davlat hokimyatini birdan bir manbayidir nechanchi modda?",
+   "options": [
+    "7 modda",
+    "6 modda",
+    "5 modda",
+    "8 modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Demokrariya necha xil bo‘ladi?",
+   "options": [
+    "4 xil",
+    "3 xil",
+    "2 xil",
+    "5 xil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekiston dastlabki referendum qachon o'tkazilgan?",
+   "options": [
+    "2002-yil 27-dekabr",
+    "2000-yil 1-avgust",
+    "2003 yil 28-iyun",
+    "2001-yil 12-yanvar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasida mustaqil davlat sifatida quyidagi huquqlarga ega....?",
+   "options": [
+    "13",
+    "11",
+    "12",
+    "14"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ijtimoiy adolat bu ....?",
+   "options": [
+    "Siyosiy qarashlari, jinsi, millati",
+    "Tili va diniy e'tiqotidan qat'i nazar",
+    "Qonun oldida barcha fuqarolarining tangligini ta'minlashdir",
+    "Barcha javoblar toĝri"
+   ],
+   "answer": 3
+  }
+ ]
+}

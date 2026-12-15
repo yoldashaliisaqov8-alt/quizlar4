@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 17-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Roman-german oilasining yana bir nomi?",
+   "options": [
+    "Umumiy huquq oilasi",
+    "Kontinental huquq oilasi",
+    "Diniy-an'anaviy huquq oilasi",
+    "To‘g‘ri javob yo'q"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mehnat kodeksiga muvofiq quyidagi qanday hollarda ishlash majburiy emas?",
+   "options": [
+    "Sud hukmi kuchga kirishi asosida",
+    "Harbiy yoki muqobil xizmatni o'tash davrida",
+    "Favqulodda holat sharoitida",
+    "Barcha javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ish beruvchi bo‘la olmaydi?",
+   "options": [
+    "Xodimlar yollaydigan yakka tartibdagi tadbirkorlar",
+    "Korxonalar, shu jumladan ularning alohida tarkibiy bo'linmalari, o‘z rahbarlari timsolida",
+    "16 yoshga to'lgan ayrim shaxslar qonun hujjatlarida nazarda tutilgan hollarda",
+    "Mulkdorning o‘zi ayni bir vaqtdan beri rahbar bo'lgan xususiy korxonalar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Inson huquqlari va asosiy erkinliklarini himoya qilish to'g'risidagi Yevropa konvensiyasi qachon qabul qilingan?",
+   "options": [
+    "1950",
+    "1979",
+    "1958",
+    "1946"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro majburiyatlar buzilganda xalqaro huquqbuzarliklar subyektlari xalqaro huquq tomonidan ruxsat etilgan javobgarlik choralari va sanktsiyalarni qo'llash bu qaysi xalqaro funksiya normalar?",
+   "options": [
+    "Muhofaza qiluvchi",
+    "Barqarorlashtiruvchi",
+    "Tartibga soluvchi",
+    "Axborot tarbiyalovchi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat shartnomasini bekor qilinishi korxona bo‘yicha nima bilan rasmiylashtiriladi?",
+   "options": [
+    "Farmon",
+    "Xususiy ajrim",
+    "Buyruq",
+    "Qaror"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yakka mehnat nizolarni ko'rib chiqish tartibi qaysi hujjat bilan tartibga solinadi?",
+   "options": [
+    "Fuqarolik kodeksi",
+    "Konstitutsiya",
+    "Jinoyat kodeksi",
+    "Mehnat kodeksi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Inson huquqlari bo‘yicha Vakillik instituti ish boshlagan yilda qabul qilingan ordeni aniqlang?",
+   "options": [
+    "Mehnat shuhrati",
+    "Shuhrat",
+    "Sog'lom avlod uchun",
+    "Huquqiy targ'ibot ishlari a‘lochisi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mehnat kodeksining nechanchi moddasida intizomiy jazolar ko'rsatilgan?",
+   "options": [
+    "312-modda",
+    "189-modda",
+    "204-modda",
+    "201-modda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xalqaro huquq manbai necha xil ?",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Kimlarga yillik uzaytirilgan asosiy ta'til beriladi?",
+   "options": [
+    "Ishlayotgan birinchi va ikkinchi nogironlariga",
+    "18 yoshga to'lmagan shaxslarga",
+    "Homilador ayollarga",
+    "A va b javoblar to'g'ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mol -mulkni sotish, almashtirish yoki sovğa qilish huquqiga, õzgartirish, ya'ni xossalarini yaxshilash yoki yomonlashtirish huquqiga, mol-mulkni yõq qilish huquqiga ega bõlish bu?",
+   "options": [
+    "Mulk huquqi",
+    "Mol-mulkka egalik qilish",
+    "Mulkdan foydalanish",
+    "Xususiy mulk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ish beruvchi quyidagi qaysi toifalarga mansub hodimlardan sog‘lig‘ini holati yuzasidan ma'lumotnoma talab qilishi majbur emas",
+   "options": [
+    "18 yoshga to‘lmaganlardan",
+    "Zararli mehnat sharoiti shuningdek transport bilan bog'liq ishlarda band bo‘lganlardan",
+    "3 yoshga to'lmagan bolasi bor ayollardan",
+    "60 yoshga to‘lgan erkaklar, 55 yoshga to'lgan ayollar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davlatlar, xalqlar va xalqaro tashkilotlar õrtasidagi turli xil munosabatlarni nima tartibga soladı?",
+   "options": [
+    "Xalqaro huquq",
+    "Xalqaro huquq manbai",
+    "Xalqaro huquq funksiyalar",
+    "Xalqaro shartnoma"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bolalar mehnatining og‘ir shaklarini taqiqlash va yo‘q qilishga doir shoshilinch choralar to‘g‘risidagi Konvensiya qachon va qayerda qabul qilingan",
+   "options": [
+    "Jeneva 1999 17- iyun",
+    "Jeneva 1973 26- iyun",
+    "London 1998 15 avgust",
+    "Parij 1996 17-mart"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Oila kodeksining nechinchi moddasida nikox yoshi belgilab qo‘yilgan",
+   "options": [
+    "15",
+    "73",
+    "17",
+    "51"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vatan atamasi Qaysi tildan olingan",
+   "options": [
+    "Grek",
+    "Lotin",
+    "Arab",
+    "Yunon"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "NIKOX........XUQUQIGA KO‘RA UNGA KIRUVCHILARNING IKKI TOMONLAMA XOXISHI NATIJASI BO‘LIB FAQAT SHUNDAN KEYINGINA OTA ONALAR VA VASIYLAR TOMONIDAN TASDIQLANGAN",
+   "options": [
+    "Zardushtiylik",
+    "Moniylik",
+    "Buddaviy",
+    "Xristianlik"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikox yoshi qaysi Davlatda 2 yilgacha qisqartirilishi mumkin",
+   "options": [
+    "O‘zbekistonda",
+    "Fransiyada",
+    "Russia da",
+    "AQSh"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning 81-82 moddalari nima xaqida",
+   "options": [
+    "Vazirlar mahkamasi",
+    "Advokatura",
+    "Oliy majlis",
+    "Ommaviy axborot vositalari"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ozodlikni cheklash voyaga yetmaganlarga nisbatan",
+   "options": [
+    "1 oydan 6 oygacha",
+    "1 oydan 1 yilgacha",
+    "6 oydan 2 yilgacha",
+    "6 oydan 10 yilgacha"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘z xuzurida akkreditatsiyadan o‘tgan diplomatik hamda boshqa vakillarning ishonch va chaqiruv yorliqlarini qabul qiladi",
+   "options": [
+    "Prezident",
+    "Qonunchilik palatasi",
+    "Bosh vazir",
+    "Senat"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Har bir jamiyatning asosiy mezoni bu-?",
+   "options": [
+    "Konstitutsiya",
+    "Davlat",
+    "Qonun",
+    "Inson"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "VILOYAT HOKIMI TOSHKENT SHAXAR HOKIMI LAVOZIMIGA TAYINLAYDI VA OZOD ETADI",
+   "options": [
+    "Bosh vazir",
+    "Bosh prokuror",
+    "Prezident",
+    "Deputatlar kengashi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Senat majlislarini chaqiradi ularda raislik qiladi",
+   "options": [
+    "Senat raisi",
+    "Advokat",
+    "Spiker",
+    "Prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nikox shartnomasini Qonuniyligini nima tastiqlaydi",
+   "options": [
+    "Tuzish",
+    "Kelishuv",
+    "Notarial tasdiqlash",
+    "Sud tomonidan tasdiqlash"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Amir Temurning fikricha Davlat nimalar bilan tikdir",
+   "options": [
+    "Mulk xazina bayroq",
+    "Mulk qonun lashkar",
+    "Mulk xazina gerb",
+    "Mulk xazina lashkar"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyi sudlar ustidan nazorat olib borish huquqiga ega",
+   "options": [
+    "Senat",
+    "Konstitutsiyaviy sud",
+    "Oliy sud",
+    "Prezident"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Oliy sud raisi Prezident taqdimiga binoan kim tomondan saylanadi",
+   "options": [
+    "Qonunchilik palatasi",
+    "Konstitutsiyaviy sud",
+    "Senat",
+    "Oliy sud"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "So‘roq qilinuvchining shaxsi aniqlanganidan keyin unga qaysi kodeksda nazarda tutilgan huquq va majburiyatlar tushuntiriladi",
+   "options": [
+    "Ma’muriy Javobgarlik Kodeksi",
+    "Fuqarolik kodeksi",
+    "Jinoyat kodeksi",
+    "Jinoyat protsessual kodeksi"
+   ],
+   "answer": 3
+  }
+ ]
+}

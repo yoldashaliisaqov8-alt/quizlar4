@@ -1,0 +1,306 @@
+{
+ "title": "Huquq 2 · Aralash testlar · 31-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sud tomonidan qonunga mos bo‘lmagan qaror qabul qilinsa, prokuror tomonidan yuqori instansiya sudiga qanday ko‘rinishdagi murojaat beriladi?",
+   "options": [
+    "Ariza",
+    "Protest",
+    "Ogohlantirish",
+    "Taqdimnoma"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tez tibbiy yordam xizmati ishonch telefon raqami nechi?",
+   "options": [
+    "102",
+    "1050",
+    "104",
+    "103"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuratura organlarining har qanday davlat organlaridan, jamoat birlashmalari va mansabdor shaxslardan to‘liq mustaqil bo‘lishi masalasi yuzasidan qanday chora-tadbirlar belgilangan?",
+   "options": [
+    "Prokurorlar o‘z vakolatlari amalga oshiriladigan davrda siyosiy partiyalarini to‘xtatib turadi",
+    "Prokuraturada siyosiy partiyalar tashkil etiladi",
+    "Prokurorlarning boshqa tashkilotlarda ishlashi taqiqlanadi",
+    "A va C to’g’ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Prokuror qanday hollarda “prokuror nazorati” amalga oshiriladi?",
+   "options": [
+    "Sud jarayonlarida biron-bir xato topilsa",
+    "Sudlarning harakatlarida qonun buzilishlari yo‘l qo‘yilsa",
+    "Faqat prokuratura xodimlarining arizalari bilan",
+    "Iqtisodiy jinoyatlar aniqlanganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bosh prokuratura huzurida tashkil etilgan organlar qaysi?",
+   "options": [
+    "Davlat nazorati",
+    "Ichki ishlar vazirligi",
+    "Oliy Kengashi",
+    "MIB"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat huquqining nechta prinsipi bor",
+   "options": [
+    "4",
+    "6",
+    "3",
+    "7"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat tushunchasi ilk marta qaysi davlat kodeksida uchraydi",
+   "options": [
+    "Xitoy",
+    "Fransiya",
+    "Rossiya",
+    "AQSh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Er xotindan birining huquqlari cheklab qo‘yishga qaratilgan shartnomalar.....",
+   "options": [
+    "Asosli",
+    "Haqiqiy",
+    "Asosli emas",
+    "Haqiqiy emas"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Er va xotinning umumiy mol-mulkini bo‘lish qanday amalga oshirilishi mumkin",
+   "options": [
+    "Ular nikohda bo‘lgan davrda ham nikohdan ajralishgandan keyin ham arz qilgan hollarda",
+    "Barcha javoblar to‘g‘ri",
+    "Er va xotindan birining talabiga ko‘ra",
+    "Er xotindan birining umumiy mol-mulkini bo‘lish talabi bilan arz qilganda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekiston respublikasining asosiy jinoyat kodeksi qachon kuchga kirgan",
+   "options": [
+    "1994 yil 22 sentyabr",
+    "1993 yil 7 may",
+    "1995 yil 1 aprwl",
+    "1995 yil 17 mart"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tarixda qaysi davlat bo‘lg‘usi er xotinning mol mulkiga oid bitimlar tuzilgan",
+   "options": [
+    "Vizantiya",
+    "Rim",
+    "Xitoy",
+    "Yunoniston"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Aybsizlik prezumpsiyasining nechta jihati mavjud",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "BMT tomonidan qachondan boshlab Xalqaro Oila kuni bayrami nishonlanib kelinmoqda",
+   "options": [
+    "1995 yil",
+    "1993 yil",
+    "1994 yil",
+    "1990 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nizo tugilgan hollarda er va xotinning mol mulkini bo‘lish qanday tartibda amalga oshiriladi",
+   "options": [
+    "O‘zaro kelishuv tartibida",
+    "Sud tartibida",
+    "Mahalla tartibida",
+    "Notarial tartibda"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xalqaro Oila kunini nishonlash to‘g‘risidagi BMT qarori qachon qabul qilingan",
+   "options": [
+    "1994 yil 12 noyabr",
+    "1993 yil 20 sentyabr",
+    "1992 yil 2 mart",
+    "1995 yil 24 avgust"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nikoh shartnomasi....... uning qonuniyligini kafolatlaydi",
+   "options": [
+    "Tuzish",
+    "FXDYO tomonidan",
+    "Sud tomonidan tasdiqlash",
+    "Notarial tasdiqlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat huquq tarixida jinoyatga birinchi marta qaysi davlat huquqshunoslari tarif bergan",
+   "options": [
+    "Xitoy",
+    "AQSh",
+    "Rossiya",
+    "Fransiya"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xalqaro Oila kuni sanasi to‘g‘ri ko‘rsatilgan javobni toping",
+   "options": [
+    "20 aprel",
+    "20 sentyabr",
+    "15 mart",
+    "15 may"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jinoyat tarkibi tuzilishi bo‘yicha nechta elementdan iborat",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston respublikasining asosiy jinoyat kodeksi qachon qabul qilingan",
+   "options": [
+    "1994 yil 22 sentyabr",
+    "1995 yil 17 mart",
+    "1993 yil 7 may",
+    "1995 yil 1 aprel"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xususiy mulkdor bo‘lish qanday huquq ?",
+   "options": [
+    "Siyosiy huquq",
+    "Madaniy huquq",
+    "Shaxsiy huquq",
+    "Iqtisodiy ijtimoiy huquq"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Butun insoniyat tarixida qanchadan ortiq urush bo‘lgan ?",
+   "options": [
+    "16 mingdan ortiq",
+    "10 mingdan ortiq",
+    "15 mingdan ortiq",
+    "20 mingdan ortiq"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Konstitutsiyaning kirish qismi nima deyiladi ?",
+   "options": [
+    "Genotsid",
+    "Preambula",
+    "Apelatsiya",
+    "Diskirminat"
+   ],
+   "answer": 1
+  },
+  {
+   "q": ",, Suverenitet \" qaysi tildan olingan ?",
+   "options": [
+    "Fransuzcha",
+    "Yunoncha",
+    "Lotincha",
+    "Inglizcha"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Konstitutsiyasi loyihasi qachon ?",
+   "options": [
+    "1992 yil",
+    "1991 yil",
+    "1990 yil",
+    "1993 yil"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Agar Oliy Majlis konstitutsiya o‘zgartirish kiritish to‘g‘risidagi taklifni rad etsa necha yildan keyin qayta kiritilishi mumkin ?",
+   "options": [
+    "1 yildan keyin",
+    "2 yildan keyin",
+    "3 yildan keyin",
+    "4 yildan keyin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "<< Jamiyatda ijtimoiy adolat ta’minlashini qaror toptirish borasidagi asosiy vazifamiz bu - adolatli qonunlar qabul qilishdan iborat >> Ushbu so‘zlar kimga tegishli ?",
+   "options": [
+    "Jaloliddin Manguberdi",
+    "Islom Karimov",
+    "Shavkat Mirziyoyev",
+    "Amir Temur"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "BMT qaysi shaharda tuzilgan ?",
+   "options": [
+    "San Fransisko",
+    "Moskva",
+    "Nyu York",
+    "Washington"
+   ],
+   "answer": 0
+  },
+  {
+   "q": ",, Oila \" haqida nechinchi bobda keltirilgan ?",
+   "options": [
+    "16 bob",
+    "17 bob",
+    "14 bob",
+    "15 bob"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jamiyat tushunchasi eng avvalo qayerda paydo bo‘lgan ?",
+   "options": [
+    "Sharqda, qadimgi Bobilda <<Hamurappi qonunlari>>",
+    "A va B javoblar",
+    "Qadimgi Turonda << Avesto >> zardushtiylik davrida",
+    "Qadimgi Yunonistonda"
+   ],
+   "answer": 1
+  }
+ ]
+}
