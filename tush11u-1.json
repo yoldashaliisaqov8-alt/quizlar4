@@ -1,0 +1,326 @@
+{
+ "title": "Tarix tushishi mumkin · 11-sinf O‘zbekiston tarixi · 1-variant",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sharof Rashidovich Rashidov qaysi yillarda yashagan?",
+   "options": [
+    "1917–1983",
+    "1938–2016",
+    "1915–1982",
+    "1920–1985"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2024-yildan (yangi tahrirdagi Konstitutsiya asosida) Oliy Majlis Senati a’zolari soni nechta etib belgilandi?",
+   "options": [
+    "100 senator",
+    "65 senator",
+    "80 senator",
+    "50 senator"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Shavkat Mirziyoyev qachon Oliy Majlis qo‘shma qarori bilan O‘zbekiston Respublikasi Prezidenti vazifasini vaqtincha bajaruvchi etib tayinlandi?",
+   "options": [
+    "2016-yil 2-sentyabrda",
+    "2016-yil 4-dekabrda",
+    "2017-yil 7-fevralda",
+    "2016-yil 8-sentyabrda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Erkin Hamdamovich Xalilov 1993–1995-yillarda qaysi lavozimda faoliyat yuritgan?",
+   "options": [
+    "Oliy Kengash Raisi vazifasini bajaruvchi",
+    "Senat Raisi",
+    "Bosh vazir",
+    "Vitse-prezident"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekistonda valyuta erkin konvertatsiyasi qaysi yilda joriy etildi?",
+   "options": [
+    "2017-yilda",
+    "2016-yilda",
+    "2015-yilda",
+    "2018-yilda"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1991-yil 29-dekabrdagi muqobil prezidentlik saylovida Islom Karimov necha foiz ovoz bilan saylangan?",
+   "options": [
+    "88,61%",
+    "82%",
+    "86%",
+    "91%"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ilgizar Matyoqubovich Sobirov qaysi yillarda Oliy Majlis Senati Raisi lavozimida faoliyat yuritgan?",
+   "options": [
+    "2015-yil yanvar – 2019-yil iyun",
+    "2005-yil yanvar – 2006-yil fevral",
+    "2006-yil fevral – 2015-yil yanvar",
+    "2008-yil yanvar – 2015-yil yanvar"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi davlat arboblaridan qaysi biri 2024-yilgi saylovlardan keyin ham Oliy Majlis Qonunchilik palatasi Spikeri sifatida faoliyatini davom ettirmoqda?",
+   "options": [
+    "Dilorom Toshmuhamedova",
+    "Tanzila Norboyeva",
+    "Nurdinjon Ismoilov",
+    "Erkin Xalilov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tanzila Norboyeva 2019-yildan so‘ng qaysi yillarda Oliy Majlis Senati Raisi lavozimiga qayta saylangan?",
+   "options": [
+    "2021 va 2024-yillarda",
+    "2022 va 2025-yillarda",
+    "2020 va 2024-yillarda",
+    "2021 va 2023-yillarda"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1995–2004-yillardagi bir palatali Oliy Majlis necha deputatdan iborat bo‘lgan?",
+   "options": [
+    "100 deputatdan",
+    "150 deputatdan",
+    "500 deputatdan",
+    "250 deputatdan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2016-yil dekabrdan boshlab hozirgacha O‘zbekiston Respublikasi Bosh vaziri lavozimida kim ishlab kelmoqda?",
+   "options": [
+    "O‘tkir Sultonov",
+    "Abdulla Aripov",
+    "Nurdinjon Ismoilov",
+    "Nig‘matilla Yo‘ldoshev"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sovet davridagi qaysi O‘zbekiston rahbari ham atoqli davlat arbobi, ham yozuvchi sifatida tanilgan?",
+   "options": [
+    "Sharof Rashidov",
+    "Shukrullo Mirsaidov",
+    "Murod Sharifxo‘jayev",
+    "Mirzaolim Ibrohimov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "2024-yildan boshlab Oliy Majlis Qonunchilik palatasi necha deputatdan iborat?",
+   "options": [
+    "250 deputat",
+    "120 deputat",
+    "150 deputat",
+    "65 deputat"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ikki palatali Oliy Majlisni tashkil etish qaysi yilgi referendum asosida amalga oshirilgan?",
+   "options": [
+    "2002-yilgi referendum",
+    "1995-yilgi referendum",
+    "1991-yilgi referendum",
+    "2023-yilgi referendum"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston Respublikasi Oliy Majlisi Senatining birinchi Raisi kim bo‘lgan?",
+   "options": [
+    "Murod Sharifxo‘jayev",
+    "Nig‘matilla Yo‘ldoshev",
+    "Tanzila Norboyeva",
+    "Ilgizar Sobirov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mustaqil O‘zbekiston tarixida parlament quyi palatasi — Qonunchilik palatasi Spikeri lavozimini egallagan ilk ayol rahbar kim?",
+   "options": [
+    "Robaxon Mahmudova",
+    "Svetlana Ortiqova",
+    "Dilorom Toshmuhamedova",
+    "Tanzila Norboyeva"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Shavkat Mirziyoyev 2016-yildan keyin yana qaysi yillarda Prezident etib saylangan?",
+   "options": [
+    "2019 va 2023-yillarda",
+    "2020 va 2024-yillarda",
+    "2021 va 2025-yillarda",
+    "2021-yilda va 2023-yil 9-iyuldagi muddatidan ilgari saylovda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2005–2023-yillarda Oliy Majlis Qonunchilik palatasi va Senati tarkibi necha kishidan iborat edi?",
+   "options": [
+    "Qonunchilik palatasi — 150 deputat; Senat — 100 senator",
+    "Qonunchilik palatasi — 250 deputat; Senat — 100 senator",
+    "Qonunchilik palatasi — 120 deputat; Senat — 80 senator",
+    "Qonunchilik palatasi — 150 deputat; Senat — 65 senator"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tanzila Kamalovna Norboyeva qachondan boshlab Oliy Majlis Senati Raisi lavozimida faoliyat yuritmoqda?",
+   "options": [
+    "2016-yil dekabrdan",
+    "2019-yil iyun oyidan",
+    "2020-yil yanvardan",
+    "2015-yil yanvardan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Oliy Majlis Qonunchilik palatasi Spikerlari lavozimida ishlagan shaxslarning to‘g‘ri xronologik ketma-ketligini toping.",
+   "options": [
+    "D. Toshmuhamedova, E. Xalilov, N. Ismoilov",
+    "Sh. Yo‘ldoshev, E. Xalilov, N. Ismoilov",
+    "E. Xalilov, D. Toshmuhamedova, N. Ismoilov",
+    "E. Xalilov, N. Ismoilov, D. Toshmuhamedova"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1990-yil 20-iyunda tuzilgan Konstitutsiyaviy komissiya tarkibi necha a’zodan iborat edi?",
+   "options": [
+    "100 a’zodan",
+    "64 a’zodan",
+    "72 a’zodan",
+    "50 a’zodan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nurdinjon Mo‘ydinxonovich Ismoilov qachondan boshlab Oliy Majlis Qonunchilik palatasi Spikeri lavozimida ishlab kelmoqda?",
+   "options": [
+    "2016-yil dekabrdan",
+    "2008-yil yanvardan",
+    "2015-yil yanvardan",
+    "2019-yil iyundan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2005-yilda ikki palatali parlament faoliyat boshlagan paytda O‘zbekiston Bosh vaziri kim edi?",
+   "options": [
+    "Abdulhoshim Mutalov",
+    "O‘tkir Sultonov",
+    "Shavkat Mirziyoyev",
+    "Abdulla Aripov"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Islom Karimov qachon Konstitutsiyaviy komissiya raisi etib saylangan?",
+   "options": [
+    "1990-yil 24-martda",
+    "1992-yil 8-dekabrda",
+    "1991-yil 31-avgustda",
+    "1990-yil 20-iyunda"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "2005-yilda ikki palatali parlament shakllangach, Oliy Majlis Qonunchilik palatasining birinchi Spikeri etib kim saylangan?",
+   "options": [
+    "Dilorom Toshmuhamedova",
+    "Erkin Xalilov",
+    "Nurdinjon Ismoilov",
+    "Murod Sharifxo‘jayev"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qaysi sanadagi referendum asosida Islom Karimovning prezidentlik vakolatlari 2000-yilgacha uzaytirilgan?",
+   "options": [
+    "1994-yil 25-dekabr",
+    "1991-yil 29-dekabr",
+    "2002-yil 27-yanvar",
+    "1995-yil 26-mart"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1990-yilda Ministrlar Soveti o‘rnida qaysi organ tashkil etilgan?",
+   "options": [
+    "Vazirlar Mahkamasi",
+    "Senat",
+    "Oliy Majlis",
+    "Davlat kengashi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘zbekiston tarixidagi birinchi ayol Senat Raisi kim?",
+   "options": [
+    "Svetlana Ortiqova",
+    "Galina Saidova",
+    "Tanzila Norboyeva",
+    "Dilorom Toshmuhamedova"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2015-yil yanvar oyidan boshlab Senat Raisi va Qonunchilik palatasi Spikeri lavozimlariga kimlar saylangan?",
+   "options": [
+    "Nig‘matilla Yo‘ldoshev va Nurdinjon Ismoilov",
+    "Murod Sharifxo‘jayev va Erkin Xalilov",
+    "Tanzila Norboyeva va Nurdinjon Ismoilov",
+    "Ilgizar Sobirov va Dilorom Toshmuhamedova"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Islom Karimovning otasining ismi nima?",
+   "options": [
+    "To‘xtamurod",
+    "Miromon",
+    "Abdug‘ani",
+    "Muhiddin"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "2016-yil 2–8-sentyabr kunlari Konstitutsiyaga muvofiq Prezident vazifasini vaqtincha bajarish huquqiga ega bo‘lgan Senat Raisi kim edi?",
+   "options": [
+    "Tanzila Norboyeva",
+    "Ilgizar Sobirov",
+    "Nig‘matilla Yo‘ldoshev",
+    "Murod Sharifxo‘jayev"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1990–1992-yillarda O‘zbekiston SSR / O‘zbekiston Respublikasi Vitse-prezidenti lavozimida kim ishlagan?",
+   "options": [
+    "Shukrullo Mirsaidov",
+    "Mirzaolim Ibrohimov",
+    "O‘tkir Sultonov",
+    "Abdulhoshim Mutalov"
+   ],
+   "answer": 0
+  }
+ ]
+}

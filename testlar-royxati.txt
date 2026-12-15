@@ -3490,3 +3490,6 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz tushsq-1  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 1-variant (34 ta)
 /quiz tushsq-2  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 2-variant (33 ta)
 /quiz tushsq-3  —  Tarix tushishi mumkin · O‘zbekiston SSRda siyosiy qatag‘onlar · 3-variant (33 ta)
+/quiz tush11u-1  —  Tarix tushishi mumkin · 11-sinf O‘zbekiston tarixi · 1-variant (32 ta)
+/quiz tush11u-2  —  Tarix tushishi mumkin · 11-sinf O‘zbekiston tarixi · 2-variant (32 ta)
+/quiz tush11u-3  —  Tarix tushishi mumkin · 11-sinf O‘zbekiston tarixi · 3-variant (32 ta)
