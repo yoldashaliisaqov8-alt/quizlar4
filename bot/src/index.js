@@ -265,7 +265,7 @@ async function startQuiz(env, chat_id, arg, starter = null) {
   try { data = await fetchQuiz(env, arg); } catch (e) { return `❌ «${esc(arg)}» testi topilmadi yoki fayl xato.`; }
   const qs = (data.questions || []).map((q, i) => ({ ...q, src: q.src || [arg, i] })).filter((q) => !q._del && q.q && Array.isArray(q.options) && q.options.length >= 2);
   if (!qs.length) return "❌ Testda savol yo'q.";
-  const time = Math.max(5, Math.min(600, parseInt(data.time) || 30));
+  const time = Math.max(5, Math.min(600, parseInt(data.btime || data.time) || 30)); // btime — botdagi vaqt (ilovada yozma savollar ham bo'lsa)
   const sid = await startWithQuestions(env, chat_id, arg, data.title || arg, qs, time);
   if (chat_id < 0) await recordRun(env, chat_id, sid, starter, data.title || arg, qs.length).catch((e) => console.log("run", e));
   return null;

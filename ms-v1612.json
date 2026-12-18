@@ -1,6 +1,6 @@
 {
  "title": "Milliy sertifikat · Repetitsiya varianti (16.12.2026)",
- "time": 155,
+ "time": 83,
  "questions": [
   {
    "q": "Mil. avv. 539-yil oktyabrda Bobilni egallagan fors podshosini aniqlang.",
@@ -392,6 +392,264 @@
    ],
    "answer": 5,
    "explanation": "To‘g‘ri javob: F • Ball: 2.2 • Manba: J10, 114-bet"
+  }
+ ],
+ "btime": 155,
+ "written": [
+  {
+   "n": 36,
+   "q": "General shtatlar – Fransiyadagi 1302–1789-yillarda faoliyat ko‘rsatgan tabaqaviy vakillik muassasasi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "General shtatlarni 1302-yilda birinchi bor chaqirgan qirol kim?",
+     "a": [
+      "Filipp IV",
+      "Filipp 4",
+      "Filipp IV Chiroyli",
+      "Filipp"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Bu qirol qaysi sulolaga mansub bo‘lgan?",
+     "a": [
+      "Kapetinglar",
+      "Kapetinglar sulolasi",
+      "Kapeting"
+     ]
+    }
+   ],
+   "explanation": "Manba: J8, 12, 15-betlar"
+  },
+  {
+   "n": 37,
+   "q": "1945-yil oktyabrda Manchester shahrida V Panafrika kongressi bo‘lib o‘tdi; shundan so‘ng Afrikada mustamlakachilikka qarshi kurash kuchaydi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Mustaqillikka erishgan Buyuk Britaniya mustamlakasi Oltin Qirg‘oq o‘zini qanday deb atadi?",
+     "a": [
+      "Gana"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "1994-yilgi saylovlardan so‘ng JAR prezidenti bo‘lgan birinchi qora tanli yo‘lboshchi kim?",
+     "a": [
+      "Nelson Mandela",
+      "Mandela"
+     ]
+    }
+   ],
+   "explanation": "Manba: J10, 170–171-betlar"
+  },
+  {
+   "n": 38,
+   "q": "Sovuq urush davrida AQSH va SSSR o‘rtasidagi qurollanish poygasi kosmos sohasiga ham ko‘chdi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "1957-yil 4-oktyabrda Yerning birinchi sun’iy yo‘ldoshi qaysi davlatda uchirildi?",
+     "a": [
+      "SSSR",
+      "Sovet Ittifoqi",
+      "Sovet Ittifoqi (SSSR)"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "1961-yil 12-aprelda dunyoda birinchi bo‘lib koinotga parvoz qilgan kosmonavt kim?",
+     "a": [
+      "Yuriy Gagarin",
+      "Gagarin",
+      "Yuriy Alekseyevich Gagarin"
+     ]
+    }
+   ],
+   "explanation": "Manba: J10, 126, 175-betlar"
+  },
+  {
+   "n": 39,
+   "q": "Birinchi jahon urushidan so‘ng jahonda tinchlik va xavfsizlikni ta’minlash uchun xalqaro tashkilot tuzildi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Bu tashkilot qanday nomlangan?",
+     "a": [
+      "Millatlar Ligasi",
+      "Millatlar ligasi"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "1919–1920-yillardagi Parij tinchlik konferensiyasi qaysi saroyda o‘tgan?",
+     "a": [
+      "Versal saroyi",
+      "Versal"
+     ]
+    }
+   ],
+   "explanation": "Manba: J10, 57-bet"
+  },
+  {
+   "n": 40,
+   "q": "IV–V asrlarda mamlakatimiz hududida xioniylar va kidariylar davlatlari mavjud bo‘lgan.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Kidariylar davlatining poytaxti qaysi shahar bo‘lgan?",
+     "a": [
+      "Balx"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "G‘arb tarixchilari xioniylarni qanday nom bilan ataydilar?",
+     "a": [
+      "oq xunnlar",
+      "oq hunlar",
+      "oq xunlar",
+      "oq gunnlar"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘7, 15–16-betlar"
+  },
+  {
+   "n": 41,
+   "q": "XVI asrda shayboniylar davlati poytaxti o‘zgartirildi va davlat yangi nom bilan atala boshladi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "1533-yilda poytaxtni Samarqanddan Buxoroga ko‘chirgan xon kim?",
+     "a": [
+      "Ubaydullaxon",
+      "Ubaydulla"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Samarqanddagi Sherdor va Tillakori madrasalarini qurdirgan sarkarda kim?",
+     "a": [
+      "Yalangto‘sh Bahodir",
+      "Yalangto‘sh",
+      "Yalangto‘shbiy",
+      "Yalangto‘sh bahodir"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘9, 17, 50, 61-betlar"
+  },
+  {
+   "n": 42,
+   "q": "XIX asrda Xiva xonligida markaziy boshqaruvda Oliy va Kichik Kengash faoliyat ko‘rsatgan.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Buxoro amirligidan farqli ravishda Xiva xonligida bosh vazir qanday atalgan?",
+     "a": [
+      "mehtar"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Muhammad Rahimxon I davrida davlat lavozimlari soni 360 tadan nechtaga qisqartirilgan?",
+     "a": [
+      "100",
+      "100 taga",
+      "100 ta",
+      "yuz",
+      "yuzta"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘9, 93–94-betlar"
+  },
+  {
+   "n": 43,
+   "q": "1867-yilda Turkiston general-gubernatorligi va Turkiston harbiy okrugi tuzildi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Turkistonning birinchi general-gubernatori kim edi?",
+     "a": [
+      "K. P. fon Kaufman",
+      "fon Kaufman",
+      "Kaufman",
+      "Konstantin Kaufman",
+      "K.P. Kaufman"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "General-gubernatorlikning markazi qaysi shahar bo‘lgan?",
+     "a": [
+      "Toshkent"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘10, 25-bet"
+  },
+  {
+   "n": 44,
+   "q": "O‘zbekiston SSR tashkil topgach, respublika poytaxti ikki marta o‘zgargan.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "1925-yil apreldan 1930-yil sentyabrgacha O‘zbekiston SSR poytaxti qaysi shahar bo‘lgan?",
+     "a": [
+      "Samarqand"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Poytaxtni Samarqanddan Toshkentga «bir kechada» ko‘chirib keltirgan hukumat raisi kim?",
+     "a": [
+      "Fayzulla Xo‘jayev",
+      "Xo‘jayev",
+      "Fayzulla Xo‘jaev",
+      "F. Xo‘jayev"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘10, 122-bet"
+  },
+  {
+   "n": 45,
+   "q": "XIX asrda Xiva xonligi va Buxoro amirligida aholidan turli soliqlar undirilgan, shaharlar obodonlashtirilgan.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Xiva xonligida asosiy soliq qanday atalgan?",
+     "a": [
+      "solg‘ut",
+      "salg‘ut",
+      "solgut"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Amir Shohmurod Samarqandni qayta qurishda shaharda nechta mavze qurdirgan?",
+     "a": [
+      "24",
+      "24 ta",
+      "yigirma to‘rt",
+      "yigirma to‘rtta"
+     ]
+    }
+   ],
+   "explanation": "Manba: O‘9, 84, 94-betlar"
   }
  ]
 }
