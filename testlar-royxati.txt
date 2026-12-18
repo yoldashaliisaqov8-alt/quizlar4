@@ -3955,3 +3955,4 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ped2-101  —  Pedagogika 2 · 101-test (30 ta)
 /quiz ped2-102  —  Pedagogika 2 · 102-test (30 ta)
 /quiz ped2-103  —  Pedagogika 2 · 103-test (16 ta)
+/quiz ms-v1612  —  Milliy sertifikat · Repetitsiya varianti (16.12.2026) (35 ta, 90 daqiqa)
