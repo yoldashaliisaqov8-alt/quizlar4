@@ -3958,3 +3958,4 @@ Avtomatik: /avto 20 6-1..6-44  ·  Holat: /avto  ·  To'xtatish: /avto stop
 /quiz ms-v1612  —  Milliy sertifikat · Repetitsiya varianti (16.12.2026) (35 ta, 90 daqiqa)
 /quiz ms-q2312  —  Milliy sertifikat · Qiyin variant (23.12.2026) (35 ta + 10 yozma, 90 daqiqa)
 /quiz ms-25-12-2  —  Milliy sertifikat — 2026-yil 25-dekabr, 2-smena (35 ta + 10 yozma, 90 daqiqa)
+/quiz tushaqsh  —  Tarix tushishi mumkin · AQSH prezidentlari (darsliklar asosida) (21 ta)
