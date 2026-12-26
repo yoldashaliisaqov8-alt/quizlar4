@@ -1,0 +1,661 @@
+{
+ "title": "Milliy sertifikat — 2026-yil 25-dekabr, 2-smena",
+ "time": 83,
+ "btime": 155,
+ "questions": [
+  {
+   "q": "Quyidagi hukmdorlardan o‘z sulolasiga asos SOLMAGANLARINI belgilang.\n1) Lyu Ban; 2) Salavk; 3) Aleksandr Makedonskiy; 4) Shopur I.",
+   "options": [
+    "3, 4",
+    "1, 2",
+    "2, 3",
+    "1, 4"
+   ],
+   "answer": 0,
+   "explanation": "Lyu Ban – Xan, Salavk – Salavkiylar asoschisi; Aleksandr Makedonskiy va Shopur I sulola asoschisi emas."
+  },
+  {
+   "q": "Mil. avv. IV–III asrlarda Rim davlati kimlar bilan urush olib borgan?\n1) samnitlar; 2) daklar; 3) Karfagen; 4) Parfiya; 5) Makedoniya; 6) Britaniya.",
+   "options": [
+    "2, 3, 4",
+    "1, 4, 6",
+    "1, 3, 5",
+    "2, 5, 6"
+   ],
+   "answer": 2,
+   "explanation": "Samnitlar, Karfagen (Puni urushlari), Makedoniya."
+  },
+  {
+   "q": "Mantiqiy ketma-ketlikni aniqlang. O‘rta asrlarda hukmronlik qilgan sulolalar qatorini davom ettiring: kapetinglar, paleologlar, …",
+   "options": [
+    "flaviylar, komninlar",
+    "komninlar, minamoto",
+    "klavdiylar, antoninlar",
+    "minamoto, qojarlar"
+   ],
+   "answer": 1,
+   "explanation": "Komninlar (Vizantiya), minamoto (Yaponiya) – o‘rta asr sulolalari; flaviylar, klavdiylar, antoninlar – qadimgi Rim; qojarlar – yangi davr."
+  },
+  {
+   "q": "Quyidagi voqealar orasidan ENG KEYIN sodir bo‘lganining natijasini aniqlang.\n1) Bostondagi «choy ziyofati»; 2) Trafalgar jangi; 3) X. Gyuygensning mayatnikli soati yaratilishi; 4) T. Jefferson boshchiligida besh kishilik komissiya tuzilishi.",
+   "options": [
+    "Filadelfiyada Birinchi Qit’a kongressi chaqirildi",
+    "fransuz floti Angliya qirg‘oqlariga qo‘shin tushirdi",
+    "vaqtni aniq o‘lchash imkoniyati paydo bo‘ldi",
+    "ingliz floti dengizda to‘liq ustunlikni qo‘lga kiritdi"
+   ],
+   "answer": 3,
+   "explanation": "Eng keyingisi – Trafalgar jangi (1805): ingliz floti dengizda ustunlikni qo‘lga kiritdi."
+  },
+  {
+   "q": "Atamalarni izohi bilan moslashtiring.\n1) Rasizm; 2) Proteksionizm; 3) Delimitatsiya; 4) Dekret; 5) Retsessiya.\na) xalqaro kelishuvni buzgan davlatga qo‘llaniladigan cheklov chorasi; b) oliy hokimiyat chiqargan, qonun kuchiga ega muhim qaror; c) odamlarning irqlarga bo‘linishi va bir irqning ustunligini tasdiqlovchi qarashlar; d) davlat chegarasini joyning o‘zida belgilash; e) ishlab chiqarishning mo‘tadil pasayishi, o‘sishning sekinlashuvi; f) ichki bozorni chet el raqobatidan himoya qilish siyosati; g) milliy valyuta rasmiy kursining pasaytirilishi; h) chegaralarni shartnomaga muvofiq tavsiflash va xaritalashtirish asosida belgilash; i) yengilgan davlat g‘olibga to‘laydigan tovon.",
+   "options": [
+    "1-c, 2-f, 3-h, 4-b, 5-e",
+    "1-c, 2-f, 3-h, 4-i, 5-g",
+    "1-d, 2-a, 3-g, 4-b, 5-i",
+    "1-i, 2-d, 3-a, 4-g, 5-e"
+   ],
+   "answer": 0,
+   "explanation": "Rasizm – c; Proteksionizm – f; Delimitatsiya – h; Dekret – b; Retsessiya – e."
+  },
+  {
+   "q": "Atamalarni izohi bilan moslashtiring.\n1) Degradatsiya; 2) Individualizm; 3) Izolyatsionizm; 4) Postindustrial sivilizatsiya; 5) Avtoritarizm.\na) parlamentarizm, demokratik erkinliklar va xususiy tadbirkorlik tarafdorlari oqimi; b) jamiyat davlat boshlig‘iga bo‘ysundiriladigan, hokimiyatdagi shaxs o‘zini shunga haqli deb e’lon qiladigan rejim; c) sanoat va fan-texnika taraqqiyotiga asoslangan sivilizatsiya; d) tanazzulga uchrash, asta-sekin yomonlashish; e) boshqa davlatlar ishlariga aralashmaslik g‘oyasiga asoslangan tashqi siyosat; f) davlat jamiyat hayotining barcha sohalarini to‘liq nazorat qiladigan rejim; g) innovatsion sektor, fan yutuqlari va axborot texnologiyalari ustuvor jamiyat; h) shaxs manfaatini jamiyat manfaatidan ustun qo‘yuvchi nazariya; i) urushga qo‘shilmaslikni ta’minlovchi huquqiy maqom.",
+   "options": [
+    "1-d, 2-h, 3-e, 4-i, 5-f",
+    "1-d, 2-h, 3-e, 4-g, 5-b",
+    "1-c, 2-a, 3-f, 4-g, 5-i",
+    "1-i, 2-c, 3-a, 4-f, 5-b"
+   ],
+   "answer": 1,
+   "explanation": "Degradatsiya – d; Individualizm – h; Izolyatsionizm – e; Postindustrial – g; Avtoritarizm – b."
+  },
+  {
+   "q": "Chig‘atoy ulusida taxtga o‘tirgach islom diniga e’tiqod qilib, musulmoncha Alouddin ismini qabul qilgan va unga Sulton al-A’zam unvoni berilgan xonni aniqlang.",
+   "options": [
+    "Ali Sulton",
+    "Esan Buqa",
+    "Kebekxon",
+    "Tarmashirin"
+   ],
+   "answer": 3,
+   "explanation": "Tarmashirin islomni qabul qilib, Alouddin ismini olgan."
+  },
+  {
+   "q": "Quyidagi ma’lumotlar asosida tarixiy shaxsni aniqlang.\nUning hukmronligi davrida soliqlarni aniqlash uchun aholi ro‘yxatga olindi, dehqon, hunarmand va savdogarlardan olinadigan soliqlar kamaytirildi, soliqlar yiliga ikki marta undirildi. Poraxo‘rlik va jinoyatchilikka qarshi kurashda eng kichik jinoyat ham qattiq jazolanardi, xalqqa zulm qilgan amaldorlar og‘ir jazoga tortilgan.",
+   "options": [
+    "Abaxay",
+    "Lyu Ban",
+    "Chju Yuanchjan",
+    "Xubilay"
+   ],
+   "answer": 2,
+   "explanation": "Min sulolasi asoschisi Chju Yuanchjan islohotlari."
+  },
+  {
+   "q": "Quyidagi hukmlarga baho bering.\nI. Buxoro amirligi va Xiva xonligida chor Rossiyasiga qarshi kurashda mahalliy aholi ham ishtirok etgan.\nII. Xiva xonligi 1873-yilgi Gandimiyon shartnomasiga ko‘ra Rossiyaga vassal davlatga aylandi.\nIII. Qo‘qon xonligi 1868-yilda tugatildi.",
+   "options": [
+    "I – noto‘g‘ri; II – to‘g‘ri; III – noto‘g‘ri",
+    "I – to‘g‘ri; II – to‘g‘ri; III – noto‘g‘ri",
+    "I – to‘g‘ri; II – noto‘g‘ri; III – to‘g‘ri",
+    "I – noto‘g‘ri; II – noto‘g‘ri; III – to‘g‘ri"
+   ],
+   "answer": 1,
+   "explanation": "Qo‘qon xonligi 1876-yilda tugatilgan."
+  },
+  {
+   "q": "Chig‘atoy ulusida 1238-yilda sodir bo‘lgan voqealarni aniqlang.\n1) Buxoroda Mahmud Torobiy qo‘zg‘oloni; 2) Kebekxonning pul islohoti; 3) Mahmud Yalavochning Pekin hokimi etib tayinlanishi; 4) Chig‘atoy ulusining sharqiy va g‘arbiy qismlarga bo‘linishi; 5) Mas’udbekning pul islohoti.",
+   "options": [
+    "1, 3",
+    "2, 4",
+    "1, 5",
+    "3, 4"
+   ],
+   "answer": 0,
+   "explanation": "1238-yil – Torobiy qo‘zg‘oloni; shundan so‘ng Mahmud Yalavoch Pekin (Xonbaliq) hokimi etib tayinlangan."
+  },
+  {
+   "q": "Birinchi «afyun urushi»dan keyin Xitoyning qaysi porti inglizlar savdosi uchun ochilgan?",
+   "options": [
+    "Seylon",
+    "Surat",
+    "Fukusima",
+    "Amoy"
+   ],
+   "answer": 3,
+   "explanation": "Nankin shartnomasi (1842) bo‘yicha ochilgan 5 portdan biri – Amoy."
+  },
+  {
+   "q": "Ikkinchi jahon urushi yillarida O‘zbekistonda qurilgan GESlarni aniqlang.\n1) Tovoqsoy; 2) Chorvoq; 3) Oqtepa; 4) Norak; 5) Taligulyan; 6) Tuyamo‘yin.",
+   "options": [
+    "2, 4, 6",
+    "1, 2, 6",
+    "1, 3, 5",
+    "3, 4, 5"
+   ],
+   "answer": 2,
+   "explanation": "Tovoqsoy, Oqtepa, Taligulyan GESlari."
+  },
+  {
+   "q": "O‘zbekiston SSRda 1925-yil 29-yanvarda ilk bor ma’muriy-hududiy bo‘linish o‘tkazilib, tashkil topgan viloyatlarni aniqlang.\n1) Zarafshon; 2) Navoiy; 3) Surxondaryo; 4) Jizzax; 5) Qashqadaryo; 6) Sirdaryo; 7) Xorazm; 8) Namangan.",
+   "options": [
+    "1, 3, 5, 7",
+    "2, 4, 6, 8",
+    "1, 2, 5, 7",
+    "3, 4, 6, 8"
+   ],
+   "answer": 0,
+   "explanation": "Zarafshon, Surxondaryo, Qashqadaryo, Xorazm."
+  },
+  {
+   "q": "2024-yilda O‘zbekiston Prezidenti Sh. Mirziyoyev va Qirg‘iz Respublikasi Prezidenti S. Japarov ishtirokida qaysi viloyatlarda quyosh stansiyalarini qurishga start berildi?",
+   "options": [
+    "Andijon va Namangan",
+    "Farg‘ona va Namangan",
+    "Farg‘ona va Toshkent",
+    "Andijon va Toshkent"
+   ],
+   "answer": 1,
+   "explanation": "Farg‘ona va Namangan viloyatlari."
+  },
+  {
+   "q": "Xiva xonligida soliqlarning xazinaga tushishini ta’minlagan hamda moliya ishlari va qo‘shinning holati uchun javobgar bo‘lgan mansabdorni aniqlang.",
+   "options": [
+    "mehtar",
+    "devonbegi",
+    "qo‘shbegi",
+    "otaliq"
+   ],
+   "answer": 2,
+   "explanation": "Qo‘shbegi – soliqlar, moliya va qo‘shin holati uchun mas’ul; mehtar – bosh vazir."
+  },
+  {
+   "q": "Jadvalning qaysi qatorlarida tarixiy voqealarning natijalari to‘g‘ri berilgan?\n1) Aleksandr Makedonskiy Doro III ni yengdi → Yangi Bobil podsholigi tugatildi\n2) Ismoil Safaviy Tabrizni egalladi → Safaviylar davlati tashkil topdi\n3) Gandamak bitimi imzolandi → Afg‘oniston Eronga qaram davlatga aylandi\n4) Hindistonda sipohiylar qo‘zg‘oloni bo‘ldi → Hindiston Britaniya toji mulki deb e’lon qilindi\n5) Ayn-Jalut jangi bo‘ldi → Mo‘g‘ullar Misrni egalladi\n6) Verden shartnomasi imzolandi → Karolinglar imperiyasi uch qismga bo‘lindi",
+   "options": [
+    "1, 3, 5",
+    "2, 3, 6",
+    "1, 4, 5",
+    "2, 4, 6"
+   ],
+   "answer": 3,
+   "explanation": "To‘g‘ri: 2, 4, 6. Doro III – Ahamoniylar tugatildi; Gandamak – Britaniyaga qaram; Ayn-Jalut – mamluklar mo‘g‘ullarni yengdi."
+  },
+  {
+   "q": "Jadvalning harflar bilan belgilangan kataklariga mos ma’lumotlarni toping (asr | O‘zbekiston tarixi | Jahon tarixi):\n• V asr | Xioniylar hukmronligi barham topdi | a\n• b | Suyurg‘atmishning xon etib ko‘tarilishi | c\n• XIII asr | d | Ayn-Jalut jangi\n• e | Abdullaxon II ning pul islohoti | f\nMa’lumotlar: 1) XVI asr; 2) Mansikert jangi; 3) Xlodvig Suasson yaqinida rimliklarni yengdi; 4) Kebekxonning pul islohoti; 5) Yuz yillik urushning boshlanishi; 6) XV asr; 7) Mahmud Torobiy qo‘zg‘oloni; 8) Ismoil Safaviyning Tabrizni egallashi; 9) XIV asr; 10) Bostondagi «choy ziyofati».",
+   "options": [
+    "a-3, b-6, c-10, d-7, e-9, f-5",
+    "a-3, b-9, c-5, d-7, e-1, f-8",
+    "a-2, b-9, c-10, d-4, e-1, f-5",
+    "a-2, b-6, c-5, d-4, e-9, f-8"
+   ],
+   "answer": 1,
+   "explanation": "a-3, b-9 (XIV asr), c-5, d-7, e-1 (XVI asr), f-8."
+  },
+  {
+   "q": "Xaritada belgilangan, Ikkinchi jahon urushidan so‘ng mustaqillikka erishgan Afrika davlatlarini mustaqillikka erishgan vaqti bo‘yicha xronologik tartibda joylashtiring.",
+   "options": [
+    "1, 5, 2, 4, 3",
+    "1, 5, 2, 3, 4",
+    "2, 1, 5, 4, 3",
+    "3, 2, 4, 1, 5"
+   ],
+   "answer": 0,
+   "explanation": "1 – Liviya (1951), 5 – Nigeriya (1960), 2 – Jazoir (1962), 4 – Keniya (1963), 3 – Angola (1975).",
+   "image": "img/ms2512-18.jpg"
+  },
+  {
+   "q": "Qadimgi Hindistonda jangchilar, davlat amaldorlari va yirik yer egalari qaysi varnaga mansub bo‘lgan?",
+   "options": [
+    "brahmanlar",
+    "vayshilar",
+    "kshatriylar",
+    "shudralar"
+   ],
+   "answer": 2,
+   "explanation": "Kshatriylar."
+  },
+  {
+   "q": "Eyler–Venn diagrammasi: I – faqat Ispaniya, II – faqat Portugaliya, III – ikkalasiga xos (1945–1991-yillar).\na) 1980-yillarda YIHga a’zo bo‘lgan; b) 1975-yildan Xuan Karlos I qirol bo‘lgan; c) A. Salazarning «Yangi davlat» rejimi hukm surgan; d) 1974-yil 25-aprelda «Chinnigullar inqilobi» bo‘lgan; e) 1978-yilda referendum orqali yangi konstitutsiya qabul qilingan; f) 1982-yilda NATOga a’zo bo‘lgan; g) 1986-yilda prezidentlikka Mariu Suaresh saylangan; h) 1970-yillar o‘rtasida diktaturadan demokratiyaga o‘tilgan; i) 1976-yilda yangi konstitutsiya qabul qilingan.",
+   "options": [
+    "I-b, e, g, i; II-c, d, f; III-a, h",
+    "I-b, f, g; II-c, i; III-a, d, e, h",
+    "I-b, i; II-c, f, g; III-a, d, e, h",
+    "I-b, e, f; II-c, d, g, i; III-a, h"
+   ],
+   "answer": 3,
+   "explanation": "Ispaniya – b, e, f; Portugaliya – c, d, g, i; umumiy – a (1986, YIH), h."
+  },
+  {
+   "q": "Davlatlar va ularning pul birliklarini moslashtiring.\n1) Indoneziya; 2) Malayziya; 3) Tailand; 4) Filippin.\na) ringgit; b) bat; c) rupiya; d) von; e) peso.",
+   "options": [
+    "1-c, 2-a, 3-b, 4-e",
+    "1-c, 2-b, 3-a, 4-e",
+    "1-b, 2-c, 3-e, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "answer": 0,
+   "explanation": "Indoneziya – rupiya; Malayziya – ringgit; Tailand – bat; Filippin – peso."
+  },
+  {
+   "q": "Qadimgi Hindiston tarixiga oid to‘g‘ri ma’lumotlarni aniqlang.\n1) Indra – momaqaldiroq va yomg‘ir ma’budi; 2) eng qadimgi diniy matnlar vedalar deb atalgan; 3) jamiyat to‘rt varnaga bo‘lingan; 4) Agni – suv ma’budi; 5) vedalar pali tilida yozilgan; 6) jamiyat besh varnaga bo‘lingan.",
+   "options": [
+    "1, 4, 6",
+    "2, 5, 6",
+    "3, 4, 5",
+    "1, 2, 3"
+   ],
+   "answer": 3,
+   "explanation": "Agni – olov xudosi; vedalar sanskrit tilida."
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ENG AVVAL yuzaga kelgan?",
+   "options": [
+    "«Nibelunglar qo‘shig‘i»",
+    "Tunisda «Zaytuna» ilm dargohining ochilishi",
+    "«Sid haqida qo‘shiq»",
+    "Robin Gud haqidagi balladalar"
+   ],
+   "answer": 1,
+   "explanation": "«Zaytuna» – VIII asr; «Sid» – XII asr; «Nibelunglar» – XIII asr boshi; Robin Gud – XIV–XV asrlar."
+  },
+  {
+   "q": "Davlat – hukmdor – voqea mosligi to‘g‘ri berilgan javobni aniqlang.\n1) Buxoro amirligi – amir Haydar – aminona solig‘ining joriy qilinishi; 2) Buxoro amirligi – amir Nasrullo – A. Byorns elchiligining kelishi; 3) Buxoro amirligi – amir Nasrullo – Qo‘qonni bosib olib, Niyozbek parvonachini hokim etib tayinladi; 4) Qo‘qon xonligi – Madalixon – Xitoy (Pekin) bilan shartnoma imzoladi; 5) Qo‘qon xonligi – Olimxon – Pishpak qal’asining qurilishi.",
+   "options": [
+    "1, 3",
+    "3, 5",
+    "2, 4",
+    "1, 4"
+   ],
+   "answer": 2,
+   "explanation": "A. Byorns 1832-yilda Nasrullo davrida kelgan; Madalixon Xitoy bilan shartnoma tuzgan."
+  },
+  {
+   "q": "Nasta’liq xatining asoschisi deb tan olingan shaxsni aniqlang.",
+   "options": [
+    "Sultonali Mashhadiy",
+    "Mir Ali Haraviy",
+    "Ja’far Tabriziy",
+    "Mir Ali Tabriziy"
+   ],
+   "answer": 3,
+   "explanation": "Nasta’liq asoschisi – Mir Ali Tabriziy."
+  },
+  {
+   "q": "1994-yil oktyabrda Moskvada bo‘lib o‘tgan MDH davlat boshliqlari kengashida qabul qilingan qarorlarni aniqlang.\n1) MDH Nizomi qabul qilindi; 2) Davlatlararo iqtisodiy qo‘mita (DIQ) tuzildi; 3) DIQ shtab-kvartirasi Moskva etib belgilandi; 4) Kollektiv xavfsizlik to‘g‘risidagi shartnoma imzolandi; 5) Yevroosiyo iqtisodiy hamjamiyati tuzildi; 6) qarorlar MDH mamlakatlarining iqtisodiy integratsiyasiga qaratildi.",
+   "options": [
+    "2, 3, 6",
+    "1, 4, 5",
+    "2, 4, 6",
+    "1, 3, 5"
+   ],
+   "answer": 0,
+   "explanation": "1994-yil 21-oktyabr: DIQ tuzildi, shtab-kvartirasi – Moskva; iqtisodiy integratsiya."
+  },
+  {
+   "q": "Tarixiy voqealar to‘g‘ri xronologik ketma-ketlikda ko‘rsatilgan javobni aniqlang.\n1) Talas jangi; 2) «Hidoya» asarining yozilishi; 3) Qutayba ibn Muslimning Movarounnahrni egallashi; 4) Ahmad al-Farg‘oniyning Nilometr inshootini qurishi; 5) So‘g‘dda G‘urak va Divashtich qo‘zg‘oloni; 6) Qoraxoniylarning Buxoro, Samarqand va Amudaryogacha hududlarni egallashi.",
+   "options": [
+    "4, 5, 1, 3, 6, 2",
+    "3, 1, 2, 5, 4, 6",
+    "3, 5, 1, 4, 6, 2",
+    "5, 3, 6, 4, 2, 1"
+   ],
+   "answer": 2,
+   "explanation": "Qutayba → G‘urak va Divashtich → Talas (751) → Nilometr (861) → Qoraxoniylar (999) → «Hidoya» (XII asr)."
+  },
+  {
+   "q": "Qo‘qon xonligidagi yerga egalik shakllarini tavsifi bilan moslashtiring.\n1) mulk; 2) ijara; 3) urg‘u; 4) tanho.\na) musodara yo‘li bilan xon mulkiga aylantirilgan yerlar; b) boylarga qarashli, dehqonlarga ijaraga beriladigan xususiy yerlar; c) diniy muassasalar ixtiyoridagi, soliqdan ozod yerlar; d) xizmati evaziga xon harbiylarga in’om etgan yer, ariq yoki anhor; e) muayyan shartlar asosida beriladigan ko‘chmas va ko‘char mulk; f) davlatga qarashli amlok yerlar.",
+   "options": [
+    "1-c, 2-f, 3-a, 4-d",
+    "1-b, 2-e, 3-a, 4-d",
+    "1-f, 2-b, 3-d, 4-a",
+    "1-b, 2-e, 3-c, 4-f"
+   ],
+   "answer": 1,
+   "explanation": "Mulk – b; ijara – e; urg‘u – a; tanho – d."
+  },
+  {
+   "q": "Quyidagi ma’lumotlar asosida tarixiy xalqni aniqlang.\nBu xalq Markaziy Amerikada, Yukatan yarimorolida yashagan, Chichen-Itsa, Uxmal kabi shaharlarni barpo etgan, ierogliflardan foydalangan, aniq taqvim yaratgan va hisobda «nol» belgisini qo‘llagan.",
+   "options": [
+    "mayyalar",
+    "asteklar",
+    "inklar",
+    "olmeklar"
+   ],
+   "answer": 0,
+   "explanation": "Mayyalar."
+  },
+  {
+   "q": "Mualliflarni asarlari bilan moslashtiring.\n1) Abu Ali ibn Sino; 2) Mahmud az-Zamaxshariy; 3) Mahmud Chag‘miniy; 4) Ismoil Jurjoniy.\na) «Mafotih al-ulum»; b) «Al-Kashshof»; c) «Al-Xuffayl al-a’loiy»; d) «Hindiston»; e) «Risolatun fit-taqsim al-mavjudot»; f) «Al-Mulaxxas fi-l-hay’a»; g) «As-siyosat al-madaniya».",
+   "options": [
+    "1-e, 2-b, 3-g, 4-f",
+    "1-a, 2-f, 3-c, 4-g",
+    "1-g, 2-d, 3-f, 4-c",
+    "1-e, 2-b, 3-f, 4-c"
+   ],
+   "answer": 3,
+   "explanation": "Ibn Sino – e; Zamaxshariy – b; Chag‘miniy – f; Jurjoniy – c."
+  },
+  {
+   "q": "Olimlarni kashfiyotlari bilan moslashtiring.\n1) G. Gelmgols; 2) R. Virxov; 3) P. N. Lebedev.\na) organizmlarning hujayraviy tuzilishini asosladi; b) energiyaning saqlanish qonunini kashf etdi; c) uran atomlari o‘z-o‘zidan nur chiqarishini isbotladi; d) yorug‘likning elektromagnit nazariyasini isbotladi; e) patologik anatomiya asoslarini yaratdi; f) simsiz telegrafni ixtiro qildi.",
+   "options": [
+    "1-a, 2-e, 3-c",
+    "1-b, 2-e, 3-d",
+    "1-b, 2-c, 3-f",
+    "1-c, 2-f, 3-d"
+   ],
+   "answer": 1,
+   "explanation": "Gelmgols – b; Virxov – e; Lebedev – d."
+  },
+  {
+   "q": "Daron Ajemo‘g‘li va Jeyms Robinson qaysi asarning mualliflari?",
+   "options": [
+    "«Yevropa quyoshining botishi»",
+    "«Sivilizatsiyalar to‘qnashuvi»",
+    "«Mamlakatlar tanazzuli sabablari: qudrat, farovonlik va kambag‘allik manbalari»",
+    "«Tarixning tugashi va so‘nggi odam»"
+   ],
+   "answer": 2,
+   "explanation": "Ajemo‘g‘li va Robinson – Nobel mukofoti (2024)."
+  },
+  {
+   "q": "(Moslashtirish A–F) Yetti yillik urushdan (1756–1763) so‘ng Yevropada Rossiyaning asosiy raqibiga aylangan davlatni aniqlang.",
+   "options": [
+    "Usmonli imperiyasi",
+    "Niderlandiya",
+    "Shvetsiya",
+    "Fransiya",
+    "Ispaniya",
+    "Eron"
+   ],
+   "answer": 0,
+   "explanation": "Usmonli imperiyasi. (Qayta tiklangan variantda bu javob tushib qolgan edi, A variant shunga almashtirildi.)"
+  },
+  {
+   "q": "(Moslashtirish A–F) XVIII asrda qaysi davlatda hukmron sulola uch marta almashgan?",
+   "options": [
+    "Usmonli imperiyasi",
+    "Niderlandiya",
+    "Shvetsiya",
+    "Fransiya",
+    "Ispaniya",
+    "Eron"
+   ],
+   "answer": 5,
+   "explanation": "Eron: safaviylar → afshorlar → zandlar → qojarlar."
+  },
+  {
+   "q": "(Moslashtirish A–F) XVI asrda shimoliy viloyatlari «Utrext uniyasi» deb nomlangan hujjatni imzolab, ittifoq tuzgan mamlakatni aniqlang.",
+   "options": [
+    "Usmonli imperiyasi",
+    "Niderlandiya",
+    "Shvetsiya",
+    "Fransiya",
+    "Ispaniya",
+    "Eron"
+   ],
+   "answer": 1,
+   "explanation": "Niderlandiya – 1579-yil «Utrext uniyasi»."
+  }
+ ],
+ "written": [
+  {
+   "n": 36,
+   "q": "Salib yurishlari (1096–1270)da Muqaddas Rim imperiyasi hukmdorlari ham faol ishtirok etgan: XII–XIII asrlarda imperiyani boshqargan sulola vakillari bir necha salib yurishiga boshchilik qilgan.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Salib yurishlarida eng ko‘p hukmdori qatnashgan sulola nomini yozing.",
+     "a": [
+      "Shtaufenlar",
+      "Shtaufen",
+      "Gogenshtaufenlar",
+      "Xoenshtaufenlar"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Shu suloladan salib yurishida birinchi bo‘lib qatnashgan hukmdor nomini yozing.",
+     "a": [
+      "Konrad III",
+      "Konrad 3",
+      "Konrad"
+     ]
+    }
+   ],
+   "explanation": "Shtaufenlar 1137-yildan hukmron; Konrad III – Ikkinchi salib yurishi."
+  },
+  {
+   "n": 37,
+   "q": "XVII asrda Fransiya Yevropaning eng qudratli davlatiga aylandi; XVII asrning ikkinchi yarmi – XVIII asr boshlarida absolyut monarxiya eng yuqori cho‘qqisiga chiqdi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Fransiyada absolyut monarxiyani mustahkamlagan qirol nomini yozing.",
+     "a": [
+      "Lyudovik XIV",
+      "Lyudovik 14",
+      "Lyudovik XIV Quyosh qirol"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Uning hukmronlik davri adabiyot va san’at rivoji tufayli qanday nom olgan?",
+     "a": [
+      "Buyuk asr",
+      "«Buyuk asr»",
+      "Buyuk asr (Lyudovik XIV asri)"
+     ]
+    }
+   ],
+   "explanation": "«Davlat – bu men»; «Buyuk asr»."
+  },
+  {
+   "n": 38,
+   "q": "IX asrda Seystonda misgar (saffor) oilasidan chiqqan sarkarda asos solgan Safforiylar davlati 873-yilda Tohiriylar hukmronligiga barham berib, Xurosonni egalladi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Safforiylar davlatiga asos solgan shaxs nomini yozing.",
+     "a": [
+      "Ya’qub ibn Lays",
+      "Yaqub ibn Lays",
+      "Ya’qub ibn Lays as-Saffor",
+      "Ya’qub"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Safforiy Amr ibn Laysga Xuroson va Movarounnahr hokimligi unvonini bergan Abbosiy xalifa nomini yozing.",
+     "a": [
+      "Mu’tazid",
+      "al-Mu’tazid",
+      "Mutazid"
+     ]
+    }
+   ],
+   "explanation": "Ya’qub ibn Lays – asoschi; 898-yilda xalifa al-Mu’tazid Amr ibn Laysga Movarounnahr hokimligi farmonini bergan."
+  },
+  {
+   "n": 39,
+   "q": "1898-yil may oyida Farg‘ona vodiysida chor ma’muriyatiga qarshi yirik qo‘zg‘olon ko‘tarildi; harbiy sud ko‘plab qatnashchilarni o‘lim jazosiga hukm qildi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "So‘z qaysi qo‘zg‘olon haqida borayotganini yozing.",
+     "a": [
+      "Andijon qo‘zg‘oloni",
+      "1898-yilgi Andijon qo‘zg‘oloni",
+      "Dukchi eshon qo‘zg‘oloni",
+      "Andijon"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Dukchi eshon va uning safdoshlari qatl etilgan joy nomini yozing.",
+     "a": [
+      "Andijon"
+     ]
+    }
+   ],
+   "explanation": "Dukchi eshon 1898-yil iyulda Andijonda dorga osilgan."
+  },
+  {
+   "n": 40,
+   "q": "1925-yil oktyabrda Lokarnoda Yevropa davlatlari konferensiyasi bo‘lib o‘tdi va unda Germaniya chegaralariga oid hujjatlar imzolandi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Germaniyaning g‘arbiy chegaralarini kafolatlagan shartnoma nomini yozing.",
+     "a": [
+      "Reyn kafolat pakti",
+      "Reyn pakti",
+      "Reyn kafolat shartnomasi"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Shu shartnoma bilan Fransiya «xiyonat qilgan» deb baholanadigan ikki ittifoqchisini yozing.",
+     "a": [
+      "Polsha va Chexoslovakiya",
+      "Chexoslovakiya va Polsha",
+      "Polsha, Chexoslovakiya"
+     ]
+    }
+   ],
+   "explanation": "Lokarno (1925): g‘arbiy chegaralar kafolatlandi, sharqiylari – yo‘q."
+  },
+  {
+   "n": 41,
+   "q": "Shohrux Mirzo qoraqo‘yunlilarga qarshi Ozarbayjonga bir necha marta yurish qildi; 1429-yilgi yurishda Qora Yusufning o‘g‘li Iskandar qo‘shini bilan hal qiluvchi jang bo‘ldi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Hal qiluvchi jang bo‘lgan joy nomini yozing.",
+     "a": [
+      "Salmos",
+      "Salmas"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Bu jangda jasorat ko‘rsatgan Shohruxning o‘g‘li nomini yozing.",
+     "a": [
+      "Ibrohim Sulton",
+      "Ibrohim Sulton Mirzo"
+     ]
+    }
+   ],
+   "explanation": "Kalit bo‘yicha: Salmos; Ibrohim Sulton."
+  },
+  {
+   "n": 42,
+   "q": "1736-yilda Nodirshohning o‘g‘li Rizoquli boshchiligidagi qo‘shin Buxoro xonligiga bostirib kirib, Qarshini qamal qildi; Abulfayzxon qo‘shni davlatdan yordam so‘radi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Shu paytda Qarshi hokimi bo‘lgan shaxs nomini yozing.",
+     "a": [
+      "Muhammad Hakimbiy",
+      "Muhammad Hakimbiy otaliq",
+      "Hakimbiy"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Abulfayzxon yordam so‘ragan Xiva xoni nomini yozing.",
+     "a": [
+      "Elbarsxon",
+      "Elbars",
+      "Ilbarsxon"
+     ]
+    }
+   ],
+   "explanation": "Xiva xoni Elbarsxon (1728–1740)."
+  },
+  {
+   "n": 43,
+   "q": "XX asr oxiri – XXI asr boshlarida Hindiston siyosiy hayotida Bharatiya Janata partiyasining mavqei kuchaydi.",
+   "w": 3.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "1998-yilda Hindiston bosh vaziri lavozimini egallagan siyosatchi nomini yozing.",
+     "a": [
+      "Atal Bixari Vajpai",
+      "Vajpai",
+      "A. B. Vajpai",
+      "Atal Vajpai"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "2014-yildan Hindiston bosh vaziri bo‘lgan siyosatchi nomini yozing.",
+     "a": [
+      "Narendra Modi",
+      "Modi"
+     ]
+    }
+   ],
+   "explanation": "Ikkalasi ham Bharatiya Janata partiyasi vakili."
+  },
+  {
+   "n": 44,
+   "q": "1917-yil Fevral inqilobidan keyin Turkiston o‘lkasida general-gubernator lavozimidan chetlatildi, o‘lkani boshqarish Muvaqqat hukumatning maxsus organiga topshirildi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Turkiston o‘lkasining oxirgi general-gubernatori nomini yozing.",
+     "a": [
+      "A. N. Kuropatkin",
+      "Kuropatkin",
+      "Aleksey Kuropatkin"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "1917-yilda tuzilgan Turkiston komitetiga raislik qilgan kadet nomini yozing.",
+     "a": [
+      "N. N. Shchepkin",
+      "Shchepkin",
+      "Shepkin"
+     ]
+    }
+   ],
+   "explanation": "Turkiston komiteti raisi – kadet N. N. Shchepkin."
+  },
+  {
+   "n": 45,
+   "q": "2017-yil sentyabrda Prezident Sh. Mirziyoyev BMT Bosh Assambleyasining 72-sessiyasida ilk bor nutq so‘zladi va qator xalqaro tashkilotlar rahbarlari bilan uchrashdi.",
+   "w": 2.2,
+   "parts": [
+    {
+     "l": "a",
+     "q": "Uchrashuvda ishtirok etgan Xalqaro valyuta jamg‘armasi rahbari nomini yozing.",
+     "a": [
+      "Kristin Lagard",
+      "Lagard",
+      "Kristina Lagard"
+     ]
+    },
+    {
+     "l": "b",
+     "q": "Uchrashuvda ishtirok etgan BMTning Inson huquqlari bo‘yicha Oliy komissarini yozing.",
+     "a": [
+      "Zayd Ra’ad al-Husayn",
+      "Zayd Raad al-Husayn",
+      "Zayd al-Husayn",
+      "Zeyd Ra’ad al-Husayn"
+     ]
+    }
+   ],
+   "explanation": "Lagard – XVJ rahbari (2011–2019); Zayd Ra’ad al-Husayn – Oliy komissar (2014–2018)."
+  }
+ ]
+}
