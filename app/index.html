@@ -685,7 +685,7 @@ function ring(p) {
 function Result(first) {
   const { correct, pct, secs, saved } = Q.res, n = Q.maxp, nq = Q.qs.length, bad = Q.P.filter((x) => x[0] < x[1]).length, hasW = Q.qs.some((q) => q.w);
   const msg = pct >= 86 ? "🏆 A'lo natija!" : pct >= 70 ? "✅ Yaxshi natija!" : pct >= 56 ? "🙂 Yomon emas" : "📖 Mavzuni yana takrorlang";
-  let h = Q.sim ? simCard().html + "<div style='height:12px'></div>" : "";
+  let h = Q.sim ? simCard().html + "<div style='height:12px'></div>" : isMsTest(Q.id) ? (() => { const m = msRaw(Q.qs, Q.picks); return msCard(m.raw, m.max) + "<div style='height:12px'></div>"; })() : "";
   h += `<div class="card" style="text-align:center"><div class="title" style="margin:0 0 4px">${Q.sim ? "Javoblar" : msg}</div><div class="res-n">${esc(Q.title)}</div>${ring(pct)}${hasW ? `<div class="res-n" style="font-size:13px">Ball: ${correct} / ${n} (yozma savolning har bir bandi — 1 ball)</div>` : ""}
   <div class="stats3"><div><b style="color:var(--ok)">${correct}</b><small>to'g'ri</small></div><div><b style="color:var(--bad)">${n - correct}</b><small>xato / javobsiz</small></div><div><b>${fmt(secs)}</b><small>sarflangan vaqt</small></div></div>`;
   if (saved) {
@@ -754,9 +754,9 @@ const HQ_SEC = [["Yopiq savollar", 1, 35], ["Ochiq (yozma) savollar", 36, 45]];
 const ATT_SEC = [["Mutaxassislik fani (tarix)", 1, 35], ["Kasb standarti", 36, 40], ["Pedagogika va pedagogik mahorat", 41, 47], ["Tarix o'qitish metodikasi", 48, 50]];
 const SIMS = {
   ms: { title: "🎯 Milliy sertifikat · Tarix", id: "sim-ms", vars: ["ms-25-12-2", "ms-q2312", "ms-v1612", "ms-25-11", "ms-20-11", "ms-19-11", "ms-31-10", "ms-31-10-2", "ms-31-10-1", "ms-14-11", "ms-15-11", "ms-qiyin"], closed: 35, open: 10, mins: 90, kind: "ms", sec: MS_SEC,
-    desc: "45 topshiriq: 35 ta yopiq + 10 ta yozma · 90 daqiqa · rasmiy ball jadvali (1,3 / 2,2 / 3,2) · natija 75 ballik shkalada, A+ … C daraja" },
+    desc: "45 topshiriq: 35 ta yopiq + 10 ta yozma · 90 daqiqa · rasmiy ball jadvali (1,3 / 2,2 / 3,2) · natija Rasch modeli asosida, A+ … C daraja" },
   hq: { title: "⚖️ Milliy sertifikat · Huquq", id: "sim-huquq", vars: ["huquq-1811", "huquq-1911", "huquq-h03", "huquq-demo-1", "huquq-demo-2", "huquq-demo-3", "huquq-demo-4", "huquq-demo-5", "huquq-demo-6", "huquq-demo-7", "huquq-demo-8", "huquq-aprob-7"], closed: 35, open: 10, mins: 90, kind: "ms", sec: HQ_SEC,
-    desc: "45 topshiriq: 35 ta yopiq + 10 ta yozma · 90 daqiqa · natija 75 ballik shkalada, A+ … C daraja" },
+    desc: "45 topshiriq: 35 ta yopiq + 10 ta yozma · 90 daqiqa · natija Rasch modeli asosida, A+ … C daraja" },
   att: { title: "🎓 Attestatsiya · Tarix", id: "sim-att", vars: [], closed: 50, open: 0, mins: 90, kind: "att", sec: ATT_SEC,
     desc: "50 ta test: 35 tarix + 5 kasb standarti + 7 pedagogika + 3 metodika · 90 daqiqa · har biri 2 ball · toifa natijasi" },
 };
@@ -787,7 +787,7 @@ function SimIntro(k) {
   const S = SIMS[k];
   const rules = S.kind === "ms"
     ? `<div class="brk">${S.sec.map(([t, a, b]) => `<div><span>${a}–${b}. ${t}</span><b>${f1(Array.from({ length: b - a + 1 }, (_, i) => MS_W(a + i)).reduce((x, y) => x + y, 0))} ball</b></div>`).join("")}</div>
-      <div class="note" style="font-size:13px">Xom ball 100 dan hisoblanadi va 75 ballik shkalaga o'tkaziladi: A+ 70+, A 65+, B+ 60+, B 55+, C+ 50+, C 46+. 46 dan past — sertifikat berilmaydi.${k === "hq" ? " Huquq uchun ham tarixdagi rasmiy ball jadvali asos qilib olindi." : ""}</div>`
+      <div class="note" style="font-size:13px">Natija BMBA bayonotiga muvofiq Rasch modeli asosida (taxminan) hisoblanadi: xom ball (rasmiy jadval: 1,3 / 2,2 / 3,2) qobiliyat darajasiga aylantiriladi, 75 balldan yuqorida ball qadami kichraytirilgan. Darajalar: A+ 70+, A 65–69,9, B+ 60–64,9, B 55–59,9, C+ 50–54,9, C 46–49,9. 46 dan past — sertifikat berilmaydi.${k === "hq" ? " Huquq uchun ham tarixdagi rasmiy ball jadvali asos qilib olindi." : ""}</div>`
     : `<div class="brk">${S.sec.map(([t, a, b]) => `<div><span>${a}–${b}. ${t}</span><b>${(b - a + 1) * 2} ball</b></div>`).join("")}</div>
       <div class="note" style="font-size:13px">Toifa chegaralari: 80+ — oliy, 70–79 — birinchi, 60–69 — ikkinchi, 55–59 — mutaxassis. Toifa bir attestatsiyada faqat bir pog'onaga o'zgaradi.</div>`;
   render(`<div class="card"><div class="title" style="margin:0 0 6px">${S.title}</div><div style="color:var(--hint);font-size:14px">${S.desc}</div>${rules}
@@ -816,13 +816,37 @@ function simScore() {
   return { raw, max, secs };
 }
 const MS_LV = [["A+", 70], ["A", 65], ["B+", 60], ["B", 55], ["C+", 50], ["C", 46]];
+// BMBA bayonoti (2026-dekabr) asosida: natija Rasch modeli bo'yicha logit (qobiliyat) orqali hisoblanadi;
+// 75 balldan yuqori qismda ball berish qadami kichraytirilgan. Daraja chegaralari: A+ 70, A 65, B+ 60, B 55, C+ 50, C 46.
+// Bu — taxminiy hisob: haqiqiy imtihonda topshiriqlar qiyinligi barcha talabgorlar javoblaridan baholanadi.
+function msBall(p) {
+  const q = Math.min(0.995, Math.max(0.005, p)), th = Math.log(q / (1 - q));
+  let b = 46 + 11.02 * (th - 0.4609);
+  if (b > 75) b = 75 + (b - 75) * 0.2;
+  return r1(Math.max(0, Math.min(80, b)));
+}
+function msRaw(qs, picks) {
+  let raw = 0, max = 0;
+  qs.forEach((q, k) => {
+    const W = MS_W(q.pos || k + 1), p = picks[k];
+    max += W;
+    if (!q.w) { if (p === q.ans) raw += W; return; }
+    const n = q.parts.length, ws = n === 2 ? (W === 3.2 ? [1.5, 1.7] : [W / 2, W / 2]) : Array(n).fill(W / n);
+    raw += q.parts.reduce((a, pt, j) => a + (p && okAns(p[j], pt.a) ? ws[j] : 0), 0);
+  });
+  return { raw, max };
+}
+const isMsTest = (id) => SIMS.ms.vars.includes(id) || (secOf(id) || {}).id === "msv";
+function msCard(raw, max) {
+  const sc = msBall(raw / max), lv = (MS_LV.find((x) => sc >= x[1]) || ["—"])[0];
+  return `<div class="score"><div style="font-size:13px;opacity:.85">Taxminiy ball (Rasch modeli)</div><div class="big">${f1(sc)}</div><div class="lv">${lv === "—" ? "Sertifikat berilmaydi" : lv + " daraja"}</div><small>Xom ball: ${f1(raw)} / ${f1(max)} · rasmiy ball jadvali (1,3 / 2,2 / 3,2)</small></div>
+    <div class="scale">${MS_LV.map(([l, b]) => `<span class="${l === lv ? "on" : ""}">${l}<br>${b}+</span>`).join("")}</div>`;
+}
 function simCard() {
   const S = SIMS[Q.sim], { raw, max, secs } = simScore();
   let h = "";
   if (S.kind === "ms") {
-    const sc = r1((raw / max) * 75), lv = (MS_LV.find((x) => sc >= x[1]) || ["—"])[0];
-    h += `<div class="score"><div style="font-size:13px;opacity:.85">Taxminiy ball</div><div class="big">${f1(sc)}</div><div class="lv">${lv === "—" ? "Sertifikat berilmaydi" : lv + " daraja"}</div><small>Xom ball: ${f1(raw)} / ${f1(max)} · 75 ballik shkala</small></div>
-    <div class="scale">${MS_LV.map(([l, b]) => `<span class="${l === lv ? "on" : ""}">${l}<br>${b}+</span>`).join("")}</div>`;
+    h += msCard(raw, max);
   } else {
     const b = Math.round(raw), t = b >= 80 ? "Oliy toifa darajasi" : b >= 70 ? "Birinchi toifa darajasi" : b >= 60 ? "Ikkinchi toifa darajasi" : b >= 55 ? "Mutaxassis darajasi" : "Lavozimga muvofiq emas";
     h += `<div class="score"><div style="font-size:13px;opacity:.85">Attestatsiya natijasi</div><div class="big">${b} <span style="font-size:20px;opacity:.7">/ 100</span></div><div class="lv">${t}</div><small>${b / 2} ta to'g'ri javob · har biri 2 ball</small></div>

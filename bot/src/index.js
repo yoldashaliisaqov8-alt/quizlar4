@@ -126,8 +126,16 @@ async function finish(env, s) {
       ...(!rmd.active ? [[`⏰ Kunlik eslatma qo'yish`, "rmm", "eslatma"]] : []),
       [`📚 Boshqa test tanlash`, "m", "menu"],
     ]) kb.push([await btn(env, s.chat_id, row[0], row[1], row[2])]);
+    let msLine = "";
+    try {
+      const cat = await catalog(env), sec = cat.sections.find((x) => x.tests.some((t) => t.n === s.quiz_id));
+      if (sec && sec.id === "msv" && s.total >= 20) {
+        const b = msBall(r.correct / s.total), lv = (MS_LV.find((x) => b >= x[1]) || ["—"])[0];
+        msLine = `\n🎯 Taxminiy Milliy sertifikat bali: <b>${String(b).replace(".", ",")}</b> — ${lv === "—" ? "sertifikat berilmaydi" : `<b>${lv}</b> daraja`}\n<i>Rasch modeli asosida, faqat yopiq savollar bo'yicha taxminiy hisob. Yozma topshiriqlar bilan to'liq hisob — ilovada.</i>`;
+      }
+    } catch (e) { console.log("ms ball", e); }
     await send(env, s.chat_id,
-      `🏁 <b>«${esc(s.title)}» yakunlandi!</b>\n\n✅ To'g'ri javoblar: <b>${r.correct} / ${s.total}</b>\n📊 Natija: <b>${pct}%</b> — ${baho}` +
+      `🏁 <b>«${esc(s.title)}» yakunlandi!</b>\n\n✅ To'g'ri javoblar: <b>${r.correct} / ${s.total}</b>\n📊 Natija: <b>${pct}%</b> — ${baho}` + msLine +
       (s.quiz_id === "xatolar" ? `\n\n🧩 Qolgan xato savollar: <b>${mc}</b>` : "") +
       (streak ? `\n\n${fire(streak)} Ketma-ket kunlar: <b>${streak}</b>${[7, 30, 100].includes(streak) ? " — 🎉 Tabriklaymiz, yangi belgi!" : ""}` : "") + tip,
       { reply_markup: { inline_keyboard: kb } });
@@ -329,6 +337,14 @@ async function autoTick(env) {
 
 // ---------- Mavzulashtirilgan menyu ----------
 let CAT = null, CAT_AT = 0, BOTU = null;
+// Milliy sertifikat bali — BMBA bayonoti (2026-dekabr) asosida Rasch modeli bo'yicha taxminiy hisob (ilovadagi msBall bilan bir xil)
+const MS_LV = [["A+", 70], ["A", 65], ["B+", 60], ["B", 55], ["C+", 50], ["C", 46]];
+function msBall(p) {
+  const q = Math.min(0.995, Math.max(0.005, p)), th = Math.log(q / (1 - q));
+  let b = 46 + 11.02 * (th - 0.4609);
+  if (b > 75) b = 75 + (b - 75) * 0.2;
+  return Math.round(Math.max(0, Math.min(80, b)) * 10) / 10;
+}
 async function catalog(env) {
   if (CAT && Date.now() - CAT_AT < 600000) return CAT;
   const r = await fetch(new URL("catalog.json", env.QUIZ_BASE_URL).href + "?v=" + Date.now());
