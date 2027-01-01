@@ -1,0 +1,281 @@
+{
+ "title": "10-sinf Jahon tarixi · 1–5-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "“Eng yangi tarix” davri qachondan boshlanadi?",
+   "options": [
+    "1945‑yildan",
+    "1991‑yildan",
+    "1918‑yildan",
+    "1871‑yildan"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Eng yangi tarixning birinchi bosqichi qaysi yillarni o‘z ichiga oladi?",
+   "options": [
+    "1991–2020‑yillarni",
+    "1945–1991‑yillarni",
+    "1871–1918‑yillarni",
+    "1918–1945‑yillarni"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "XIX asr oxirida boshlangan davr fanda qanday nom olgan?",
+   "options": [
+    "Imperializm",
+    "Feodalizm",
+    "Absolutizm",
+    "Merkantilizm"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Sanoat to‘ntarishi dastlab qaysi mamlakatda boshlangan?",
+   "options": [
+    "Germaniyada",
+    "Rossiyada",
+    "AQSHda",
+    "Angliyada"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Cho‘g‘lanma lampochkani takomillashtirgan amerikalik ixtirochi kim?",
+   "options": [
+    "Genri Ford",
+    "Tomas Edison",
+    "Samuel Morze",
+    "Aleksandr Bell"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Tarixda birinchi parovozni kim yasagan?",
+   "options": [
+    "Jeyms Uatt",
+    "Jorj Stefenson",
+    "Robert Fulton",
+    "Richard Trevitik"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Uzoqqa radio signal uzatuvchi qurilmaga 1897‑yilda patent olgan italyan kim?",
+   "options": [
+    "Guglielmo Markoni",
+    "Tomas Edison",
+    "Aleksandr Popov",
+    "Nikola Tesla"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "XIX asr oxirida sanoatda temir davrini qaysi davr almashtirgan?",
+   "options": [
+    "Atom davri",
+    "Po‘lat davri",
+    "Yog‘och davri",
+    "Bronza davri"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Dinning davlatdan alohida bo‘lishi g‘oyasi qanday ataladi?",
+   "options": [
+    "Klerikalizm",
+    "Pluralizm",
+    "Federalizm",
+    "Sekulyarlik"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "Ixtirochi va uning ixtirosini moslang.\n1) Guglielmo\nMarkoni a) Po‘lat eritish usuli\n2) Tomas Edison b) Radiotelegraf\n3) Richard Trevitik c) Parovoz\n4) Henri Bessemer d) Cho‘g‘lanma lampochka",
+   "options": [
+    "1–b, 2–d, 3–a, 4–c",
+    "1–a, 2–d, 3–c, 4–b",
+    "1–b, 2–d, 3–c, 4–a",
+    "1–b, 2–c, 3–a, 4–d"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 1-mavzu. Industrial sivilizatsiyaning qaror topishi"
+  },
+  {
+   "q": "XIX asr o‘rtalarida Angliya qanday nom olgan?",
+   "options": [
+    "“Jahon maktabi”",
+    "“Tinchlik posboni”",
+    "“Yevropa boquvchisi”",
+    "“Jahon ustaxonasi”"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "“Pax Britannica” qanday ma’noni bildiradi?",
+   "options": [
+    "“Oq tanlilar yuki”",
+    "“Britaniya dunyosi”",
+    "“Dengiz hukmdori”",
+    "“Katta kelishuv”"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "London banklari joylashgan markaziy daha qanday ataladi?",
+   "options": [
+    "Soxo",
+    "Uoll-strit",
+    "Vestminster",
+    "Siti"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Ingliz–bur urushi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1861–1865‑yillarda",
+    "1870–1871‑yillarda",
+    "1904–1905‑yillarda",
+    "1899–1902‑yillarda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Burlar kimlarning avlodi bo‘lgan?",
+   "options": [
+    "Gollandiyalik ko‘chmanchilarning",
+    "Nemis harbiylarining",
+    "Hind savdogarlarining",
+    "Portugaliyalik ko‘chmanchilarning"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "O‘zini o‘zi boshqaradigan ingliz mustamlakasi qanday atalgan?",
+   "options": [
+    "Koloniya",
+    "Metropoliya",
+    "Dominion",
+    "Protektorat"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Qirolicha Viktoriya necha yil hukmronlik qilgan?",
+   "options": [
+    "82 yil",
+    "24 yil",
+    "64 yil",
+    "40 yil"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Qirolicha Viktoriyadan so‘ng taxtga kim chiqqan?",
+   "options": [
+    "Eduard VII",
+    "Eduard VIII",
+    "Georg VI",
+    "Georg V"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "“Oq tanlilar yuki” she’rining muallifi kim?",
+   "options": [
+    "Redyard Kipling",
+    "Bernard Shou",
+    "Uolt Uitmen",
+    "Charlz Dikkens"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Britaniya imperiyasiga oid to‘g‘ri fikrlarni aniqlang.\n1) Eduard VII Fransiya bilan yaqinlashgan;\n2) Ingliz–bur urushi Osiyoda bo‘lgan;\n3) Burlar asosan chorvachilik bilan shug‘ullangan;\n4) Dominionlar boshlig‘i AQSH prezidenti hisoblangan.",
+   "options": [
+    "2, 4",
+    "3, 4",
+    "1, 3",
+    "2, 3"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 2-mavzu. “Yanada Buyuk Britaniya” uchun: yangi iqtisodiy va mafkuraviy tizim"
+  },
+  {
+   "q": "Fransiya–Prussiya urushi qachon boshlangan?",
+   "options": [
+    "1914‑yilda",
+    "1878‑yilda",
+    "1870‑yilda",
+    "1861‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 3-mavzu. Fransiya va Germaniya: Yevropada yetakchilik uchun kurash"
+  },
+  {
+   "q": "Fransiya–Prussiya urushida asir olingan imperator kim?",
+   "options": [
+    "Lui Filipp",
+    "Napoleon III",
+    "Napoleon I",
+    "Vilgelm I"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 3-mavzu. Fransiya va Germaniya: Yevropada yetakchilik uchun kurash"
+  },
+  {
+   "q": "Parij kommunasi necha kun faoliyat yuritgan?",
+   "options": [
+    "72 kun",
+    "365 kun",
+    "30 kun",
+    "100 kun"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 3-mavzu. Fransiya va Germaniya: Yevropada yetakchilik uchun kurash"
+  },
+  {
+   "q": "Oliy hokimiyatning qonun kuchidagi qarori qanday ataladi?",
+   "options": [
+    "Referendum",
+    "Dekret",
+    "Ultimatum",
+    "Memorandum"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 3-mavzu. Fransiya va Germaniya: Yevropada yetakchilik uchun kurash"
+  },
+  {
+   "q": "Uchinchi respublika konstitutsiyasi qachon qabul qilingan?",
+   "options": [
+    "1871‑yilda",
+    "1875‑yilda",
+    "1848‑yilda",
+    "1958‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 3-mavzu. Fransiya va Germaniya: Yevropada yetakchilik uchun kurash"
+  }
+ ]
+}

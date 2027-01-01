@@ -1,0 +1,281 @@
+{
+ "title": "10-sinf Jahon tarixi · 6–10-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Yaponiyada 1868‑yilda qaysi syogunlik ag‘darilgan?",
+   "options": [
+    "Tokugava syogunligi",
+    "Minamoto syogunligi",
+    "Asikaga syogunligi",
+    "Kamakura syogunligi"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "“Meydzi” so‘zi qanday ma’noni bildiradi?",
+   "options": [
+    "“Yangi asr”",
+    "“Ma’rifatli boshqaruv”",
+    "“Kunchiqar yurt”",
+    "“Buyuk qudrat”"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "1871‑yilda Yaponiyada feodal mulklar o‘rniga nima joriy etilgan?",
+   "options": [
+    "Shtatlar",
+    "Kantonlar",
+    "Gubernyalar",
+    "Prefekturalar"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Yaponiya konstitutsiyasi qachon qabul qilingan?",
+   "options": [
+    "1905‑yilda",
+    "1868‑yilda",
+    "1889‑yilda",
+    "1912‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Rus–yapon urushi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1894–1895‑yillarda",
+    "1904–1905‑yillarda",
+    "1911–1912‑yillarda",
+    "1899–1902‑yillarda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Koreya Yaponiya mustamlakasiga qachon aylangan?",
+   "options": [
+    "1910‑yilda",
+    "1945‑yilda",
+    "1905‑yilda",
+    "1895‑yilda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Xitoyda manchjurlar sulolasini ag‘dargan inqilob qanday atalgan?",
+   "options": [
+    "Madaniy inqilob",
+    "Sinxay inqilobi",
+    "Bokser qo‘zg‘oloni",
+    "Taypinlar qo‘zg‘oloni"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Sinxay inqilobi rahbari kim?",
+   "options": [
+    "Yuan Shikay",
+    "Den Syaopin",
+    "Sun Yatsen",
+    "Mao Szedun"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "1913‑yilda Nobel mukofotini olgan hind shoiri kim?",
+   "options": [
+    "Javoharlal Neru",
+    "Svami Vivekananda",
+    "Mahatma Gandi",
+    "Rabindranat Tagor"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "Voqealarni to‘g‘ri ketma-ketlikda joylashtiring.\n1) Hindiston milliy kongressining tuzilishi;\n2) Rus–yapon urushi;\n3) Sinxay inqilobi;\n4) Yaponiyada Meydzi davrining boshlanishi.",
+   "options": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 3, 1",
+    "4, 1, 2, 3"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-mavzu. Yaponiya, Xitoy va Hindiston: islohotlarning osiyocha yo‘li"
+  },
+  {
+   "q": "“Yangi usmoniylar” Yevropada qanday nom olgan?",
+   "options": [
+    "“Yosh turklar”",
+    "“Yanicharlar”",
+    "“Mujohidlar”",
+    "“Qora qo‘ylar”"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "1876‑yilda Usmoniylar taxtiga kim chiqqan?",
+   "options": [
+    "Abdulhamid I",
+    "Mahmud II",
+    "Abdulhamid II",
+    "Mehmed VI"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "1876‑yilda Turkiya konstitutsiyasini tayyorlagan buyuk vazir kim?",
+   "options": [
+    "Jamol posho",
+    "Anvar posho",
+    "Midhat posho",
+    "Rashid posho"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "“Midhat konstitutsiyasi” qachon qabul qilingan?",
+   "options": [
+    "1923‑yilda",
+    "1876‑yil dekabrda",
+    "1908‑yilda",
+    "1839‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "“Midhat konstitutsiyasi” Turkiyani qanday davlat deb e’lon qilgan?",
+   "options": [
+    "Konstitutsion monarxiya",
+    "Cheklanmagan monarxiya",
+    "Dunyoviy respublika",
+    "Federatsiya"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "1877‑yilda Turkiya qaysi davlat bilan urush olib borgan?",
+   "options": [
+    "Fransiya",
+    "Yaponiya",
+    "Rossiya",
+    "Angliya"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "“Yosh turklar” inqilobi qachon bo‘lgan?",
+   "options": [
+    "1908‑yilda",
+    "1914‑yilda",
+    "1923‑yilda",
+    "1876‑yilda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "XIX asr oxirida Eronda qaysi sulola hukmronlik qilgan?",
+   "options": [
+    "Safaviylar",
+    "Pahlaviylar",
+    "Usmoniylar",
+    "Qojarlar"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "Eron inqilobi natijasida tuzilgan parlament qanday atalgan?",
+   "options": [
+    "Duma",
+    "Kongress",
+    "Reyxstag",
+    "Majlis"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "Davlat boyligini muddat bilan chet elga foydalanishga berish qanday ataladi?",
+   "options": [
+    "Dominion",
+    "Konsessiya",
+    "Dekret",
+    "Mandat"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-mavzu. Islom sivilizatsiyasi mamlakatlarida an’anaviylik va islohotchilik o‘rtasidagi kurash"
+  },
+  {
+   "q": "Bryussel konferensiyasi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1919–1920‑yillarda",
+    "1814–1815‑yillarda",
+    "1889–1890‑yillarda",
+    "1899–1900‑yillarda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 8-mavzu. Afrika mamlakatlarida mustamlakachilik va taraqqiyot muammolari"
+  },
+  {
+   "q": "Qul savdosini xalqaro miqyosda taqiqlagan konferensiya qaysi shaharda o‘tgan?",
+   "options": [
+    "Londonda",
+    "Bryusselda",
+    "Berlinda",
+    "Parijda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 8-mavzu. Afrika mamlakatlarida mustamlakachilik va taraqqiyot muammolari"
+  },
+  {
+   "q": "Irqlarning tengsizligi haqidagi mafkura qanday ataladi?",
+   "options": [
+    "Rasizm (irqchilik)",
+    "Gumanizm",
+    "Pasifizm",
+    "Liberalizm"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 8-mavzu. Afrika mamlakatlarida mustamlakachilik va taraqqiyot muammolari"
+  },
+  {
+   "q": "Afrikani bo‘lib olish muhokama qilingan konferensiya qaysi shaharda o‘tgan?",
+   "options": [
+    "Londonda",
+    "Berlinda",
+    "Rimda",
+    "Madridda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 8-mavzu. Afrika mamlakatlarida mustamlakachilik va taraqqiyot muammolari"
+  },
+  {
+   "q": "Berlin konferensiyasi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1884–1885‑yillarda",
+    "1889–1890‑yillarda",
+    "1870–1871‑yillarda",
+    "1904–1907‑yillarda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 8-mavzu. Afrika mamlakatlarida mustamlakachilik va taraqqiyot muammolari"
+  }
+ ]
+}

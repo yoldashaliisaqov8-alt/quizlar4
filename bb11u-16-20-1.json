@@ -1,0 +1,281 @@
+{
+ "title": "11-sinf O‘zbekiston tarixi · 16–20-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "“Fuqarolar sog‘lig‘ini saqlash to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "options": [
+    "2016‑yilda",
+    "1996‑yilda",
+    "1991‑yilda",
+    "2001‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "1990‑yilda o‘rtacha umr ko‘rish necha yosh bo‘lgan?",
+   "options": [
+    "58 yosh",
+    "67 yosh",
+    "50 yosh",
+    "75 yosh"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Qishloqlarda aholiga tibbiy xizmat ko‘rsatgan maskan qanday atalgan?",
+   "options": [
+    "Qishloq vrachlik punkti",
+    "Poliklinika",
+    "Transplantatsiya markazi",
+    "Skrining markazi"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Tug‘ma kasalliklarni aniqlaydigan markazlar qanday ataladi?",
+   "options": [
+    "Onkologiya markazlari",
+    "Reabilitatsiya markazlari",
+    "Skrining markazlari",
+    "Gematologiya markazlari"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Donordan suyak ko‘migi olib ko‘chirish qanday ataladi?",
+   "options": [
+    "Transplantatsiya",
+    "Vaksinatsiya",
+    "Reanimatsiya",
+    "Implantatsiya"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Bandlikka ko‘maklashish markazlari qachondan ochilgan?",
+   "options": [
+    "2007‑yildan",
+    "1996‑yildan",
+    "1991‑yildan",
+    "2021‑yildan"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Yangi turarjoy massivlari qanday nomlangan?",
+   "options": [
+    "“Navbahor” massivlari",
+    "“Do‘stlik” massivlari",
+    "“Yangi O‘zbekiston” massivlari",
+    "“Istiqbol” massivlari"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Uyda yollanib bajariladigan mehnat qanday ataladi?",
+   "options": [
+    "Kasanachilik",
+    "Hunarmandchilik",
+    "Vaxta usuli",
+    "Fermerlik"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Rak kasalligini davolaydigan soha qanday ataladi?",
+   "options": [
+    "Gematologiya",
+    "Kardiologiya",
+    "Pediatriya",
+    "Onkologiya"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "Mustaqillikda tibbiy yordamning qaysi turi yagona tizimga birlashtirilgan?",
+   "options": [
+    "Sanatoriy davolashi",
+    "Shoshilinch tibbiy yordam",
+    "Rejali jarrohlik",
+    "Stomatologik yordam"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16-mavzu. Sog‘liqni saqlash, bandlik va uy-joy siyosati"
+  },
+  {
+   "q": "O‘zbekistonda nechta millat va elat yashaydi?",
+   "options": [
+    "130 dan ortiq",
+    "300 dan ortiq",
+    "50 dan ortiq",
+    "15 dan ortiq"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Respublika Baynalmilal madaniyat markazi qachon tuzilgan?",
+   "options": [
+    "1997‑yilda",
+    "1992‑yilda",
+    "2006‑yilda",
+    "1989‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Hozir O‘zbekistonda nechta milliy- madaniy markaz bor?",
+   "options": [
+    "10 ta",
+    "60 ga yaqin",
+    "30 ga yaqin",
+    "150 dan ortiq"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Millatlar totuvligi haqidagi jurnal qaysi?",
+   "options": [
+    "“Guliston”",
+    "“Yulduz”",
+    "“Yagona oilada”",
+    "“Moziydan sado”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Ruslarning bahorgi milliy bayrami qaysi?",
+   "options": [
+    "“Chunjie”",
+    "“Sollar”",
+    "“Sabanto‘y”",
+    "“Maslennitsa”"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Tatar va boshqirdlarning milliy bayrami qaysi?",
+   "options": [
+    "“Sollar”",
+    "“Sayil”",
+    "“Sabanto‘y”",
+    "“Maslennitsa”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Koreyslarning milliy bayrami qaysi?",
+   "options": [
+    "“Chunjie”",
+    "“Sabanto‘y”",
+    "“Sollar”",
+    "“Sayil”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Milliy-madaniy markazlar joylashgan binolar qanday ataladi?",
+   "options": [
+    "“Do‘stlik uylari”",
+    "“Ziyo maskani”",
+    "“Yoshlar markazi”",
+    "“Millatlar bog‘i”"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Millatlararo totuvlik ilmiy markazi qachon ochilgan?",
+   "options": [
+    "2006‑yilda",
+    "2017‑yilda",
+    "1997‑yilda",
+    "1992‑yilda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Millat va uning milliy bayramini moslang.\n1) Tatarlar a) “Maslennitsa”\n2) Koreyslar b) “Sayil”\n3) Ruslar c) “Sabanto‘y”\n4) Uyg‘urlar d) “Sollar”",
+   "options": [
+    "1–b, 2–d, 3–c, 4–a",
+    "1–d, 2–c, 3–a, 4–b",
+    "1–c, 2–d, 3–a, 4–b",
+    "1–c, 2–b, 3–a, 4–d"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 17-mavzu. Millatlararo totuvlik"
+  },
+  {
+   "q": "Din ishlari bo‘yicha qo‘mita qachon tuzilgan?",
+   "options": [
+    "1985‑yilda",
+    "2018‑yilda",
+    "1999‑yilda",
+    "1992‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 18-mavzu. Ma’rifat va diniy bag‘rikenglik"
+  },
+  {
+   "q": "Mustaqillikda o‘zbek tiliga tarjima qilingan muqaddas kitob qaysi?",
+   "options": [
+    "“Avesto”",
+    "“Mahabharata”",
+    "Qur’oni karim",
+    "“Tabsiratul adilla”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 18-mavzu. Ma’rifat va diniy bag‘rikenglik"
+  },
+  {
+   "q": "Buxorodagi mashhur diniy ta’lim muassasasi qaysi?",
+   "options": [
+    "Ko‘kaldosh madrasasi",
+    "Sherdor madrasasi",
+    "Tosh madrasa",
+    "Mir Arab madrasasi"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 18-mavzu. Ma’rifat va diniy bag‘rikenglik"
+  },
+  {
+   "q": "Shavkat Mirziyoyev BMTda bag‘rikenglik rezolyutsiyasini qachon taklif qilgan?",
+   "options": [
+    "2016‑yilda",
+    "2017‑yilda",
+    "2007‑yilda",
+    "2021‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 18-mavzu. Ma’rifat va diniy bag‘rikenglik"
+  },
+  {
+   "q": "O‘zbekiston xalqaro islom akademiyasi qachon tuzilgan?",
+   "options": [
+    "1992‑yilda",
+    "2018‑yilda",
+    "2007‑yilda",
+    "1999‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 18-mavzu. Ma’rifat va diniy bag‘rikenglik"
+  }
+ ]
+}

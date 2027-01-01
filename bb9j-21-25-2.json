@@ -1,0 +1,281 @@
+{
+ "title": "9-sinf Jahon tarixi · 21–25-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "1807‑yilda Italiyada paydo bo‘lgan maxfiy tashkilot qaysi?",
+   "options": [
+    "Dekabristlar",
+    "Karbonariylar",
+    "Yakobinchilar",
+    "Chartistlar"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 23-mavzu. Germaniya va Italiyada mamlakatni birlashtirish uchun kurash"
+  },
+  {
+   "q": "“Risorjimento” so‘zi qanday ma’noni bildiradi?",
+   "options": [
+    "“Yangilik”",
+    "“Birlashish”",
+    "“Ozodlik”",
+    "“Uyg‘onish”"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 23-mavzu. Germaniya va Italiyada mamlakatni birlashtirish uchun kurash"
+  },
+  {
+   "q": "Italiyaning milliy qahramoni kim?",
+   "options": [
+    "Napoleon III",
+    "Viktor Emmanuil II",
+    "Juzeppe Garibaldi",
+    "Kamillo Kavur"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 23-mavzu. Germaniya va Italiyada mamlakatni birlashtirish uchun kurash"
+  },
+  {
+   "q": "Birlashgan Italiyaning birinchi qiroli kim?",
+   "options": [
+    "Karl Albert",
+    "Juzeppe Madzini",
+    "Viktor Emmanuil II",
+    "Kamillo Kavur"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 23-mavzu. Germaniya va Italiyada mamlakatni birlashtirish uchun kurash"
+  },
+  {
+   "q": "Voqealarni to‘g‘ri ketma-ketlikda joylashtiring.\n1) Rimning Italiya tarkibiga o‘tishi;\n2) Germaniya imperiyasining e’lon qilinishi;\n3) Venetsiyaning Italiyaga qo‘shilishi;\n4) Italiya qirolligining e’lon qilinishi.",
+   "options": [
+    "4, 2, 3, 1",
+    "1, 4, 3, 2",
+    "3, 2, 1, 4",
+    "4, 3, 1, 2"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 23-mavzu. Germaniya va Italiyada mamlakatni birlashtirish uchun kurash"
+  },
+  {
+   "q": "1825‑yilgi dvoryanlar qo‘zg‘oloni qatnashchilari qanday atalgan?",
+   "options": [
+    "Dekabristlar",
+    "Yakobinchilar",
+    "Chartistlar",
+    "Narodniklar"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Dekabristlar qo‘zg‘oloni qachon bo‘lgan?",
+   "options": [
+    "1825‑yilda",
+    "1812‑yilda",
+    "1861‑yilda",
+    "1801‑yilda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Dekabristlar qo‘zg‘oloni kim taxtga chiqayotgan kuni bo‘lgan?",
+   "options": [
+    "Pyotr I",
+    "Aleksandr II",
+    "Nikolay I",
+    "Aleksandr I"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Qrim urushi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1817–1864‑yillarda",
+    "1877–1878‑yillarda",
+    "1804–1813‑yillarda",
+    "1853–1856‑yillarda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Rossiyada krepostnoylik qachon bekor qilingan?",
+   "options": [
+    "1825‑yilda",
+    "1905‑yilda",
+    "1837‑yilda",
+    "1861‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Krepostnoylikni bekor qilgan imperator kim?",
+   "options": [
+    "Nikolay I",
+    "Aleksandr II",
+    "Aleksandr I",
+    "Aleksandr III"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Gruziya Rossiyaga qachon qo‘shib olingan?",
+   "options": [
+    "1825‑yilda",
+    "1861‑yilda",
+    "1854‑yilda",
+    "1801‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Verniy qal’asi hozirgi qaysi shahar?",
+   "options": [
+    "Toshkent",
+    "Olmaota",
+    "Ostona",
+    "Bishkek"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "Rossiyada birinchi temiryo‘l qaysi joylarni bog‘lagan?",
+   "options": [
+    "Sankt-Peterburg va Sarskoye Selo",
+    "Moskva va Nijniy Novgorod",
+    "Varshava va Vilno",
+    "Qozon va Samara"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "XIX asrdagi Rossiyaga oid to‘g‘ri fikrlarni aniqlang.\n1) Birinchi temiryo‘l 1837‑yilda qurilgan;\n2) Dekabristlar g‘alaba qozonib, respublika tuzgan;\n3) 1861‑yilda dehqonlar shaxsiy erkinlik olgan;\n4) Qrim urushida Rossiya g‘olib chiqqan.",
+   "options": [
+    "1, 3",
+    "1, 2",
+    "2, 4",
+    "3, 4"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 24-mavzu. Rossiya: taraqqiyotning o‘zgacha yo‘li"
+  },
+  {
+   "q": "AQSH Luizianani qaysi davlatdan sotib olgan?",
+   "options": [
+    "Angliyadan",
+    "Fransiyadan",
+    "Ispaniyadan",
+    "Meksikadan"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSH Alyaskani qaysi davlatdan sotib olgan?",
+   "options": [
+    "Ispaniyadan",
+    "Rossiyadan",
+    "Fransiyadan",
+    "Kanadadan"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSH Alyaskani qachon sotib olgan?",
+   "options": [
+    "1803‑yilda",
+    "1861‑yilda",
+    "1848‑yilda",
+    "1867‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "Dunyodagi birinchi paroxodni kim yasagan?",
+   "options": [
+    "Samuel Morze",
+    "Benjamin Franklin",
+    "Jorj Stefenson",
+    "Robert Fulton"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "Qullikni bekor qilish tarafdorlari qanday atalgan?",
+   "options": [
+    "Federalistlar",
+    "Chartistlar",
+    "Abolitsionistlar",
+    "Konfederatlar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSHning 16-prezidenti kim?",
+   "options": [
+    "Tomas Jefferson",
+    "Avraam Linkoln",
+    "Jon Braun",
+    "Jorj Vashington"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSHda fuqarolar urushi qaysi yillarda bo‘lgan?",
+   "options": [
+    "1870–1871‑yillarda",
+    "1846–1848‑yillarda",
+    "1861–1865‑yillarda",
+    "1775–1783‑yillarda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSHdan ajralgan janubiy shtatlar qanday ittifoq tuzgan?",
+   "options": [
+    "Konfederatsiya",
+    "Federatsiya",
+    "Koalitsiya",
+    "Dominion"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "“Tom tog‘aning kulbasi” asarining muallifi kim?",
+   "options": [
+    "Uilyam Garrison",
+    "Garriyet Bicher-Stou",
+    "Mark Tven",
+    "Fenimor Kuper"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  },
+  {
+   "q": "AQSHdagi fuqarolar urushi haqidagi to‘g‘ri fikrlarni aniqlang.\n1) Urushda Shimol g‘alaba qozongan;\n2) Urushni shimoliy shtatlar boshlagan;\n3) Janub shtatlari qullikka qarshi kurashgan;\n4) Urush oxirida qullik bekor qilingan.",
+   "options": [
+    "2, 4",
+    "1, 4",
+    "1, 2",
+    "2, 3"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. 1800–1870‑yillarda AQSH: fuqarolar urushi va keyingi taraqqiyot"
+  }
+ ]
+}

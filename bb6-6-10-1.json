@@ -1,0 +1,281 @@
+{
+ "title": "6-sinf Tarix · 6–10-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Qadimgi Misr Afrikaning qaysi qismida joylashgan?",
+   "options": [
+    "Janubi-sharqida",
+    "Shimoli-sharqida",
+    "Janubi-g‘arbida",
+    "Shimoli-g‘arbida"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Misrliklar o‘z yurtini qanday atagan?",
+   "options": [
+    "“Ikki daryo oralig‘i”",
+    "“Buzoqchalar mamlakati”",
+    "“Osmon ostidagi podsholik”",
+    "“Qora tuproq”"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Misrliklar gazlamani qaysi ekin tolasidan to‘qigan?",
+   "options": [
+    "Paxta",
+    "Kanop",
+    "Papirus",
+    "Ipak"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Nil vodiysida paydo bo‘lgan kichik davlatlar qanday atalgan?",
+   "options": [
+    "Nom",
+    "Satrapiya",
+    "Polis",
+    "Provinsiya"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Nomlarni kimlar boshqargan?",
+   "options": [
+    "Strateglar",
+    "Konsullar",
+    "Nomarxlar",
+    "Satraplar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Yuqori va Quyi Misrni yagona davlatga birlashtirgan hukmdor kim?",
+   "options": [
+    "Menes",
+    "Yaxmos",
+    "Tutanxamon",
+    "Xufu"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Yuqori va Quyi Misr qachon birlashtirilgan?",
+   "options": [
+    "Mil. avv. 1500‑yilda",
+    "Mil. avv. 3000‑yilda",
+    "Mil. avv. 5000‑yilda",
+    "Mil. avv. 525‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Birlashgan Misrning birinchi poytaxti qaysi shahar bo‘lgan?",
+   "options": [
+    "Nineviya",
+    "Bobil",
+    "Memfis",
+    "Fiva"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Qadimgi Misrda oddiy aholining uylari nimadan qurilgan?",
+   "options": [
+    "Loy suvalgan papirus poyalaridan",
+    "Pishiq g‘ishtdan",
+    "Marmar ustunlardan",
+    "Yo‘nilgan toshlardan"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Qadimgi Misr haqidagi to‘g‘ri fikrlarni aniqlang.\n1) Yuqori Misr mamlakat janubida joylashgan;\n2) Quyi Misr mamlakat janubida joylashgan;\n3) Misr hukmdori fir’avn deb atalgan;\n4) Misrda donni qamish savatlarda saqlashgan.",
+   "options": [
+    "1, 4",
+    "2, 4",
+    "3, 4",
+    "1, 3"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-§. Nil vodiysi va uning aholisi"
+  },
+  {
+   "q": "Misr janubda qaysi mamlakat bilan chegaradosh bo‘lgan?",
+   "options": [
+    "Liviya",
+    "Falastin",
+    "Nubiya",
+    "Suriya"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Misrning g‘arbida qaysi mamlakat joylashgan?",
+   "options": [
+    "Finikiya",
+    "Liviya",
+    "Mesopotamiya",
+    "Nubiya"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Misrliklar Sinay yarimorolidan qanday ma’dan qazib olgan?",
+   "options": [
+    "Qalay",
+    "Kumush",
+    "Temir",
+    "Mis"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Mil. avv. XVIII asr oxirida Misrga bostirib kirgan ko‘chmanchilar kimlar?",
+   "options": [
+    "Doriylar",
+    "Hunlar",
+    "Giksoslar",
+    "Skiflar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Giksoslarga itoat qilmagan Misr shahri qaysi?",
+   "options": [
+    "Ashshur",
+    "Memfis",
+    "Fiva",
+    "Tir"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Giksoslarni Misrdan haydab chiqargan fir’avn kim?",
+   "options": [
+    "Tutmos III",
+    "Yaxmos",
+    "Xafra",
+    "Menes"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Yaxmos hukmronligidan Misr tarixining qaysi davri boshlangan?",
+   "options": [
+    "Qadimgi podsholik",
+    "Yangi podsholik",
+    "O‘rta podsholik",
+    "Ilk podsholik"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Forslar Misrni qachon bosib olgan?",
+   "options": [
+    "Mil. avv. 490‑yilda",
+    "Mil. avv. 539‑yilda",
+    "Mil. avv. 525‑yilda",
+    "Mil. avv. 330‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Misrni bosib olgan fors shohi kim?",
+   "options": [
+    "Kambiz II",
+    "Kir II",
+    "Doro III",
+    "Kserks"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Misr tarixiga oid voqealarni to‘g‘ri ketma-ketlikda joylashtiring.\n1) Yaxmosning giksoslarni haydab chiqarishi;\n2) Yuqori va Quyi Misrning birlashtirilishi;\n3) Forslarning Misrni bosib olishi;\n4) Giksoslarning Misrga bostirib kirishi.",
+   "options": [
+    "2, 4, 1, 3",
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "1, 4, 3, 2"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-§. Qadimgi Misr va qo‘shni davlatlar"
+  },
+  {
+   "q": "Qadimgi Misrda ibodatxona ruhoniylari qanday atalgan?",
+   "options": [
+    "Apostollar",
+    "Avgurlar",
+    "Kohinlar",
+    "Brahmanlar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 8-§. Qadimgi Misrda din"
+  },
+  {
+   "q": "Misrliklar ma’budlarni ko‘pincha qanday qiyofada tasvirlagan?",
+   "options": [
+    "Yulduzlar qiyofasida",
+    "Tog‘lar qiyofasida",
+    "Hayvonlar qiyofasida",
+    "Daraxtlar qiyofasida"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 8-§. Qadimgi Misrda din"
+  },
+  {
+   "q": "Misr ma’budi va uning vazifasini moslang.\n1) Amon-Ra a) Quyosh ma’budi\n2) Xapi b) Memfis shahri ma’budi\n3) Osiris c) Yerosti saltanati ma’budi\n4) Ptax d) Nil daryosi ma’budi",
+   "options": [
+    "1–a, 2–d, 3–b, 4–c",
+    "1–a, 2–b, 3–d, 4–c",
+    "1–a, 2–b, 3–c, 4–d",
+    "1–a, 2–d, 3–c, 4–b"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 8-§. Qadimgi Misrda din"
+  },
+  {
+   "q": "Ptaxning Yerdagi timsoli bo‘lgan muqaddas ho‘kiz qanday nomlangan?",
+   "options": [
+    "Ganesha",
+    "Enkidu",
+    "Sfinks",
+    "Apis"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 8-§. Qadimgi Misrda din"
+  },
+  {
+   "q": "Amon dastlab qaysi shaharning homiysi hisoblangan?",
+   "options": [
+    "Fivaning",
+    "Suzaning",
+    "Urukning",
+    "Memfisning"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 8-§. Qadimgi Misrda din"
+  }
+ ]
+}

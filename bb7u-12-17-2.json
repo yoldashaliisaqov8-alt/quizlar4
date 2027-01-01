@@ -1,0 +1,281 @@
+{
+ "title": "7-sinf O‘zbekiston tarixi · 12–17-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Turk qo‘shini tug‘iga ko‘pincha qaysi hayvon boshi o‘rnatilgan?",
+   "options": [
+    "Tuya",
+    "Ajdaho",
+    "Bo‘ri",
+    "Fil"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Turk jangchilari jangda qanday taktik usulni ko‘p qo‘llagan?",
+   "options": [
+    "Tunda daryoni to‘sish",
+    "Yolg‘ondan chekinish",
+    "Kemalarda hujum qilish",
+    "Xandaqda yotib kutish"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Jangchilar nima uchun bir nechta ot olib yurgan?",
+   "options": [
+    "Charchagan otni almashtirish uchun",
+    "Otlarni qurbonlik qilish uchun",
+    "Aravaga qo‘shib haydash uchun",
+    "Dushmanga sotish uchun"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Dehqonlarning qo‘rg‘onlaridagi o‘q otish teshiklari qanday atalgan?",
+   "options": [
+    "Shinaklar",
+    "Xandaqlar",
+    "Mehroblar",
+    "Ravoqlar"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Shahar xandag‘i ustidan qanday o‘tilgan?",
+   "options": [
+    "Yer osti yo‘li orqali",
+    "Ko‘tarma ko‘prik orqali",
+    "Arqon narvon orqali",
+    "Qayiqda suzib"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Turk xoqonligida harbiy ta’lim dargohlari qayerda tashkil etilgan?",
+   "options": [
+    "Chegara qal’alarida",
+    "Karvonsaroylarda",
+    "Ibodatxonalar qoshida",
+    "Bozorlar yonida"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Xalq va Johizga ko‘ra u ustun bo‘lgan sohani moslang.\n1) Yunonlar a) Davlat boshqaruvi\n2) Xitoyliklar b) Hunarmandchilik\n3) Sosoniylar c) Harbiy ish\n4) Turklar d) Ilm-fan",
+   "options": [
+    "1–c, 2–d, 3–a, 4–b",
+    "1–d, 2–a, 3–c, 4–b",
+    "1–d, 2–b, 3–a, 4–c",
+    "1–b, 2–d, 3–a, 4–c"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Turk xoqonligi qo‘shini haqidagi to‘g‘ri fikrlarni aniqlang.\n1) Asosan piyodalardan iborat bo‘lgan;\n2) O‘nlik, yuzlik va minglik bo‘linmalardan tuzilgan;\n3) Otlar jangda himoyasiz bo‘lgan;\n4) Himoyada aylana usuli qo‘llangan.",
+   "options": [
+    "2, 4",
+    "1, 2",
+    "1, 3",
+    "3, 4"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "“Turkiy xalqlar mafkurasi” kitobining muallifi kim?",
+   "options": [
+    "Azamat Ziyo",
+    "K. Trever",
+    "Johiz",
+    "Usmon Turon"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 14–15-mavzu. Turon xalqlarining harbiy san’ati"
+  },
+  {
+   "q": "Qoraqalpog‘istondagi zardushtiylikka oid mashhur yodgorlik qaysi?",
+   "options": [
+    "Quva",
+    "Zartepa",
+    "Bolaliktepa",
+    "Chilpiq"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Buddaviylik o‘quv maskanlari qanday atalgan?",
+   "options": [
+    "Madrasalar",
+    "Xonaqohlar",
+    "Viharalar",
+    "Majlislar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Viharalarda o‘qitilgan asosiy fan qaysi?",
+   "options": [
+    "Kalom",
+    "Fiqh",
+    "Daxarma",
+    "Tib"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Samarqand va Buxoroda xristianlik qaysi asrda tarqalgan?",
+   "options": [
+    "I asrda",
+    "XI asrda",
+    "IX asrda",
+    "V asrda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Turklarning o‘yma yozuvi qanday nomlanadi?",
+   "options": [
+    "Turkiy run yozuvi",
+    "Iyeroglif yozuvi",
+    "Braxmiy yozuvi",
+    "Mixxat yozuvi"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Turkiy run yozuvi nechta harfdan iborat bo‘lgan?",
+   "options": [
+    "10–12 ta",
+    "38–40 ta",
+    "22–25 ta",
+    "80–90 ta"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "To‘nyuquq kimning xoqon bo‘lishiga yordam bergan?",
+   "options": [
+    "Istamining",
+    "Qoracho‘rinning",
+    "Eltarishning",
+    "Suluxonning"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "“Eltarish” so‘zi qanday ma’noni anglatadi?",
+   "options": [
+    "“Jangda yengilmas”",
+    "“Millatni to‘plagan”",
+    "“Yerlarni bo‘lgan”",
+    "“Osmon o‘g‘li”"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Surxon vohasidagi devoriy suratlari bilan mashhur yodgorlik qaysi?",
+   "options": [
+    "Varaxsha",
+    "Afrosiyob",
+    "Chilpiq",
+    "Bolaliktepa"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Turonda haykaltaroshlik rivojiga qaysi din kuchli ta’sir ko‘rsatgan?",
+   "options": [
+    "Islom",
+    "Buddaviylik",
+    "Moniylik",
+    "Yahudiylik"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Turonda to‘qilgan mashhur mato qaysi?",
+   "options": [
+    "Duxoba",
+    "Kimxob",
+    "Atlas",
+    "Zandanachi"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Erkaklar kiyimi nima uchun kalta tikilgan?",
+   "options": [
+    "Issiqdan saqlanish uchun",
+    "Otga minish qulay bo‘lishi uchun",
+    "Mato yetishmagani uchun",
+    "Diniy qoida talab qilgani uchun"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Tog‘li hududlarda kiyim uchun asosan qanday mato ishlatilgan?",
+   "options": [
+    "Paxta",
+    "Ipak",
+    "Kanop",
+    "Jun"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "VII asrda Toxaristonda belbog‘ni kimlar taqqan?",
+   "options": [
+    "Xizmatchilar",
+    "Savdogarlar",
+    "Hukmdorlar",
+    "Ruhoniylar"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Savdo yo‘llarida eng qimmatbaho tovar nima hisoblangan?",
+   "options": [
+    "Quruq meva va asal",
+    "Yozuv materiallari va kitoblar",
+    "Chorva mollari",
+    "Temir va qo‘rg‘oshin"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  },
+  {
+   "q": "Madaniy hayotga oid to‘g‘ri fikrlarni aniqlang.\n1) Sug‘d yozuvlari Mug‘ tog‘idan topilgan;\n2) Varaxsha Farg‘ona vodiysidagi yodgorlik hisoblanadi;\n3) Taqinchoqlar shaxsning ijtimoiy holatini ko‘rsatgan;\n4) Turkiy run yozuvi faqat qog‘ozga yozilgan.",
+   "options": [
+    "2, 3",
+    "1, 3",
+    "2, 4",
+    "3, 4"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 16–17-mavzu. VI–VII asrlarda Turon xalqlari madaniy hayoti"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "11-sinf Jahon tarixi · 21–25-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "BAAning sayyohlik poytaxti qaysi shahar?",
+   "options": [
+    "Dubay",
+    "Abu-Dabi",
+    "Manama",
+    "Sharja"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 23-mavzu. Ko‘rfaz arab mamlakatlari"
+  },
+  {
+   "q": "Iroq Kuvaytga qachon bostirib kirgan?",
+   "options": [
+    "1990‑yil 2-avgustda",
+    "1980‑yil 22-sentyabrda",
+    "2003‑yil 20-martda",
+    "1991‑yil 28-fevralda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 23-mavzu. Ko‘rfaz arab mamlakatlari"
+  },
+  {
+   "q": "Qatarning poytaxti qaysi shahar?",
+   "options": [
+    "Manama",
+    "Ar-Riyod",
+    "Maskat",
+    "Doha"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 23-mavzu. Ko‘rfaz arab mamlakatlari"
+  },
+  {
+   "q": "Iqtisodning tarmoqlari va mahsulot turini kengaytirish qanday ataladi?",
+   "options": [
+    "Integratsiya",
+    "Diversifikatsiya",
+    "Devalvatsiya",
+    "Natsionalizatsiya"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 23-mavzu. Ko‘rfaz arab mamlakatlari"
+  },
+  {
+   "q": "Davlat va u bilan bog‘liq tushunchani moslang.\n1) Saudiya\nArabistoni a) Sulton Qobus\n2) Qatar b) Doha\n3) O‘mon c) Abu-Dabi\n4) BAA d) “Aramco”",
+   "options": [
+    "1–a, 2–d, 3–b, 4–c",
+    "1–a, 2–b, 3–d, 4–c",
+    "1–c, 2–b, 3–a, 4–d",
+    "1–d, 2–b, 3–a, 4–c"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 23-mavzu. Ko‘rfaz arab mamlakatlari"
+  },
+  {
+   "q": "BMT Falastinda ikki davlat tuzishni qachon tavsiya etgan?",
+   "options": [
+    "1917‑yilda",
+    "1967‑yilda",
+    "1993‑yilda",
+    "1947‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Isroil davlati qachon tashkil topgan?",
+   "options": [
+    "1956‑yilda",
+    "1967‑yilda",
+    "1948‑yilda",
+    "1945‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Falastinni ozod qilish tashkilotiga uzoq yillar kim boshchilik qilgan?",
+   "options": [
+    "Is’hoq Rabin",
+    "Yosir Arofat",
+    "Hofiz Asad",
+    "Mahmud Abbos"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Isroil va FOQT 1993‑yilgi kelishuvni qaysi shaharda imzolagan?",
+   "options": [
+    "Qohirada",
+    "Madridda",
+    "Vashingtonda",
+    "Osloda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Is’hoq Rabin qachon o‘ldirilgan?",
+   "options": [
+    "1991‑yilda",
+    "1995‑yilda",
+    "2000‑yilda",
+    "2005‑yilda"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Falastinliklarning isroilliklarga qarshi qo‘zg‘oloni qanday atalgan?",
+   "options": [
+    "Kibuts",
+    "Intifada",
+    "Fatvo",
+    "Jihod"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Uch din uchun muqaddas bo‘lgan shahar qaysi?",
+   "options": [
+    "Quddus",
+    "Makka",
+    "Tel-Aviv",
+    "Baytlahm"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Yosir Arofatdan so‘ng Falastin rahbari kim bo‘lgan?",
+   "options": [
+    "Ismoil Haniya",
+    "Ariel Sharon",
+    "Mahmud Abbos",
+    "Husni Muborak"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Isroilni uzoq vaqt boshqargan “Likud” yetakchisi kim?",
+   "options": [
+    "Ariel Sharon",
+    "Is’hoq Rabin",
+    "Binyamin Netanyaxu",
+    "Ehud Barak"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Voqealarni to‘g‘ri ketma-ketlikda joylashtiring.\n1) Is’hoq Rabinning o‘ldirilishi;\n2) Isroil va FOQTning bir-birini tan olishi;\n3) Birinchi intifadaning boshlanishi;\n4) Falastin milliy ma’muriyatining tuzilishi.",
+   "options": [
+    "4, 2, 3, 1",
+    "3, 2, 4, 1",
+    "4, 3, 1, 2",
+    "4, 1, 3, 2"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 24-mavzu. Falastin va Isroil: ikki xalq uchun ikki davlat"
+  },
+  {
+   "q": "Lotin Amerikasida nechta mustaqil davlat bor?",
+   "options": [
+    "33 ta",
+    "27 ta",
+    "54 ta",
+    "12 ta"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Neoliberal islohotlar qaysi davlatda muvaffaqiyatli bo‘lgan?",
+   "options": [
+    "Boliviyada",
+    "Chilida",
+    "Kubada",
+    "Venesuelada"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Chilida neoliberal islohotlarni kim o‘tkazgan?",
+   "options": [
+    "Augusto Pinochet",
+    "Nestor Kirshner",
+    "Fidel Kastro",
+    "Salvador Alyende"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Meksikaning milliy valyutasi qanday ataladi?",
+   "options": [
+    "Boliviano",
+    "Real",
+    "Peso",
+    "Sol"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Tarixdagi eng yirik defoltni 2001‑yilda qaysi davlat e’lon qilgan?",
+   "options": [
+    "Chili",
+    "Argentina",
+    "Meksika",
+    "Braziliya"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Davlatning qarzini to‘lay olmasligi qanday ataladi?",
+   "options": [
+    "Retsessiya",
+    "Defolt",
+    "Inflyatsiya",
+    "Devalvatsiya"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "Kubada inqilob qachon bo‘lgan?",
+   "options": [
+    "1945‑yilda",
+    "1973‑yilda",
+    "1959‑yilda",
+    "1991‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "BRIKSga a’zo Lotin Amerikasi davlati qaysi?",
+   "options": [
+    "Meksika",
+    "Braziliya",
+    "Argentina",
+    "Chili"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "2002‑yilda Braziliya prezidenti etib kim saylangan?",
+   "options": [
+    "Nestor Kirshner",
+    "Jair Bolsonaro",
+    "Xaver Miley",
+    "Lula da Silva"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  },
+  {
+   "q": "2023‑yilda Argentina prezidenti etib kim saylangan?",
+   "options": [
+    "Xaver Miley",
+    "Lula da Silva",
+    "Nestor Kirshner",
+    "Kristina de Kirshner"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 25-mavzu. Lotin Amerikasi mamlakatlari"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "7-sinf Jahon tarixi · 6–10-mavzular · 1-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "Sharqiy Rim imperiyasining poytaxti qaysi shahar bo‘lgan?",
+   "options": [
+    "Antioxiya",
+    "Ravenna",
+    "Konstantinopol",
+    "Aleksandriya"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiyaliklar o‘zlarini qanday atagan?",
+   "options": [
+    "Normannlar",
+    "Romeylar",
+    "Ellinlar",
+    "Lotinlar"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiya imperatori qanday atalgan?",
+   "options": [
+    "Vasilevs",
+    "Konung",
+    "Knyaz",
+    "Syogun"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiyaning oltin tangasi qanday nomlangan?",
+   "options": [
+    "Marka",
+    "Dirham",
+    "Numisma",
+    "Darik"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiya qaysi imperator davrida qudrat cho‘qqisiga erishgan?",
+   "options": [
+    "Yustinian I",
+    "Irakliy I",
+    "Aleksey I",
+    "Arkadiy"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Yustinian davrida Konstantinopolda qaysi mashhur ibodatxona qurilgan?",
+   "options": [
+    "Avliyo Pyotr",
+    "Panteon",
+    "San-Vitale",
+    "Ayo Sofiya"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Yustinianning asosiy orzusi nima bo‘lgan?",
+   "options": [
+    "Poytaxtni Rim shahriga ko‘chirish",
+    "Rim imperiyasining avvalgi chegaralarini tiklash",
+    "Hindistonga boradigan dengiz yo‘lini ochish",
+    "Slavyanlar bilan yagona davlat tuzish"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Eron shohi Xusrav II ni yenggan\nVizantiya imperatori kim?",
+   "options": [
+    "Yustinian I",
+    "Yustin",
+    "Irakliy I",
+    "Isaak II"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiyada lotin tili o‘rnini qaysi til egallagan?",
+   "options": [
+    "Fransuz tili",
+    "Yunon tili",
+    "Slavyan tili",
+    "Arab tili"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Vizantiya haqidagi to‘g‘ri fikrlarni aniqlang.\n1) To‘q qizil libosni faqat imperator kiyishi mumkin bo‘lgan;\n2) Imperiyaga 476‑yilda barham berilgan;\n3) Arablar undan Misr, Suriya va\nFalastinni tortib olgan;\n4) Aholisining ko‘pchiligini franklar tashkil etgan.",
+   "options": [
+    "1, 3",
+    "3, 4",
+    "2, 4",
+    "1, 4"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 6-mavzu. Vizantiya: G‘arb va Sharq orasida"
+  },
+  {
+   "q": "Slavyanlar hukmdori qanday atalgan?",
+   "options": [
+    "Konung",
+    "Knyaz",
+    "Roja",
+    "Lord"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Slavyan alifbosini kimlar yaratgan?",
+   "options": [
+    "Meshko va Boleslav",
+    "Romul va Rem",
+    "Ryurik va Oleg",
+    "Kirill va Mefodiy"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Slavyan yozuvi qaysi yozuv asosida yaratilgan?",
+   "options": [
+    "Yunon",
+    "Lotin",
+    "Aramey",
+    "Arab"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Ilk slavyan davlati qaysi?",
+   "options": [
+    "Chexiya",
+    "Kiyev Rusi",
+    "Polsha",
+    "Bulg‘or podsholigi"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Kiyev Rusi davlatiga kim asos solgan?",
+   "options": [
+    "Yaroslav",
+    "Oleg",
+    "Vladimir",
+    "Vladimir Monomax"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Rusda xristianlik qachon qabul qilingan?",
+   "options": [
+    "1054‑yilda",
+    "882‑yilda",
+    "988‑yilda",
+    "966‑yilda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Yaroslav davrida tuzilgan qonunlar to‘plami qanday nomlanadi?",
+   "options": [
+    "“Alfred haqiqati”",
+    "“Anglosakson solnomasi”",
+    "“Rus haqiqati”",
+    "“Sali haqiqati”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Ruslar qipchoqlarni qanday atagan?",
+   "options": [
+    "Bulg‘orlar",
+    "Pecheneglar",
+    "Varyaglar",
+    "Poloveslar"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Slavyan guruhi va unga mansub xalqlarni moslang.\n1) G‘arbiy slavyanlar a) Ruslar, ukrainlar\n2) Sharqiy slavyanlar b) Polyaklar, chexlar\n3) Janubiy slavyanlar c) Bolgarlar, serblar",
+   "options": [
+    "1–c, 2–b, 3–a",
+    "1–b, 2–c, 3–a",
+    "1–c, 2–a, 3–b",
+    "1–b, 2–a, 3–c"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Voqealarni to‘g‘ri ketma-ketlikda joylashtiring.\n1) Rusda xristianlikning qabul qilinishi;\n2) Bulg‘or podsholigining tashkil topishi;\n3) Olegning Kiyevni egallashi;\n4) Polshada xristianlikning qabul qilinishi.",
+   "options": [
+    "2, 3, 4, 1",
+    "3, 1, 4, 2",
+    "3, 2, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 7-mavzu. Slavyan davlatlarining tashkil topishi"
+  },
+  {
+   "q": "Ko‘chmanchi arablar qanday atalgan?",
+   "options": [
+    "Ansorlar",
+    "Muhojirlar",
+    "Voliylar",
+    "Badaviylar"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 8-mavzu. Yangi din beshigi"
+  },
+  {
+   "q": "Makkadagi umumiy ziyoratgoh qanday nomlanadi?",
+   "options": [
+    "Qutb Minor",
+    "Zaytuna",
+    "Ka’ba",
+    "Al-Azhar"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 8-mavzu. Yangi din beshigi"
+  },
+  {
+   "q": "Muhammad (s.a.v.) qachon tavallud topgan?",
+   "options": [
+    "570‑yilda",
+    "622‑yilda",
+    "610‑yilda",
+    "632‑yilda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 8-mavzu. Yangi din beshigi"
+  },
+  {
+   "q": "Muhammad (s.a.v.) qaysi qabiladan bo‘lgan?",
+   "options": [
+    "O‘g‘uz",
+    "Banu Sa’d",
+    "Quraysh",
+    "Vestgot"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 8-mavzu. Yangi din beshigi"
+  },
+  {
+   "q": "Hijrat qachon bo‘lgan?",
+   "options": [
+    "661‑yilda",
+    "630‑yilda",
+    "570‑yilda",
+    "622‑yilda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 8-mavzu. Yangi din beshigi"
+  }
+ ]
+}

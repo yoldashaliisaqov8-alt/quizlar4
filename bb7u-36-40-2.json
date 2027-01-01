@@ -1,0 +1,281 @@
+{
+ "title": "7-sinf O‘zbekiston tarixi · 36–40-mavzular · 2-qism",
+ "time": 30,
+ "questions": [
+  {
+   "q": "O‘zbek xalqining ajdodlari asosan qaysi tillarda so‘zlashgan?",
+   "options": [
+    "Arab va yahudiy",
+    "Turkiy va sharqiy eroniy",
+    "Yunon va lotin",
+    "Xitoy va mo‘g‘ul"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 38-mavzu. Etnik jarayonlar va o‘zbek xalqining shakllanishi"
+  },
+  {
+   "q": "Movarounnahrda yaxlit turkiy til muhiti qachon vujudga kela boshlagan?",
+   "options": [
+    "IX asrda",
+    "IV asrda",
+    "XIII asrda",
+    "XV asrda"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 38-mavzu. Etnik jarayonlar va o‘zbek xalqining shakllanishi"
+  },
+  {
+   "q": "O‘zbeklar qadimdan nima bilan shug‘ullangan?",
+   "options": [
+    "Dengiz savdosi va kemasozlik",
+    "Faqat ko‘chmanchi chorvachilik",
+    "Dehqonchilik va hunarmandchilik",
+    "Ovchilik va termachilik"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 38-mavzu. Etnik jarayonlar va o‘zbek xalqining shakllanishi"
+  },
+  {
+   "q": "Quyidagilardan qaysilari o‘zbek xalqi etnogenezida qatnashgan?",
+   "options": [
+    "Gotlar va vandallar",
+    "Etrusklar va lotinlar",
+    "Shumerlar va akkadlar",
+    "Sug‘diylar va baqtriylar"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 38-mavzu. Etnik jarayonlar va o‘zbek xalqining shakllanishi"
+  },
+  {
+   "q": "Etnik jarayonlar haqidagi to‘g‘ri fikrlarni aniqlang.\n1) O‘zbek xalqining asosini tub yerli aholi tashkil etgan;\n2) O‘zbek xalqi XX asrda shakllangan;\n3) Shakllanishda sak va massagetlar ham qatnashgan;\n4) Arablar kelishi aholining tilini butunlay almashtirgan.",
+   "options": [
+    "2, 4",
+    "1, 4",
+    "1, 3",
+    "1, 2"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 38-mavzu. Etnik jarayonlar va o‘zbek xalqining shakllanishi"
+  },
+  {
+   "q": "Hanafiylik mazhabining asoschisi kim?",
+   "options": [
+    "Ahmad ibn Hanbal",
+    "Molik ibn Anas",
+    "Abu Mansur Moturidiy",
+    "Abu Hanifa"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Abu Hanifaning asl ismi nima?",
+   "options": [
+    "Hoshim ibn Hakim",
+    "Molik ibn Anas",
+    "Muhammad ibn Ahmad",
+    "Nu’mon ibn Sobit"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Abu Hanifa musulmonlar orasida qanday ulug‘langan?",
+   "options": [
+    "“Imomi A’zam”",
+    "“Hujjatul islom”",
+    "“Shayx ar-rais”",
+    "“Jorulloh”"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Imomi A’zam maqbarasi qaysi shaharda joylashgan?",
+   "options": [
+    "Samarqandda",
+    "Bag‘dodda",
+    "Madinada",
+    "Kufada"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "“Qubbatul islom” (“Islom dinining gumbazi”) deb qaysi shahar atalgan?",
+   "options": [
+    "Marv",
+    "Samarqand",
+    "Termiz",
+    "Buxoro"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "“Qobusnoma” asarining muallifi kim?",
+   "options": [
+    "Firdavsiy",
+    "Nizomulmulk",
+    "Narshaxiy",
+    "Kaykovus"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Molikiylik mazhabining asoschisi kim?",
+   "options": [
+    "Imom Shofe’iy",
+    "Molik ibn Anas",
+    "Abul Hasan Ash’ariy",
+    "Abu Hanifa"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Hanbaliylik asosan qaysi mamlakatda tarqalgan?",
+   "options": [
+    "Indoneziyada",
+    "Turkiyada",
+    "Saudiya Arabistonida",
+    "O‘zbekistonda"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Shofe’iylik asosan qaysi mamlakatlarda tarqalgan?",
+   "options": [
+    "Indoneziya va Malayziyada",
+    "O‘zbekiston va Qozog‘istonda",
+    "Marokash va Tunisda",
+    "Tojikiston va Turkiyada"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Moturidiya ta’limotiga kim asos solgan?",
+   "options": [
+    "Abul Hasan Ash’ariy",
+    "Abul Mu’in Nasafiy",
+    "Abu Homid G‘azzoliy",
+    "Abu Mansur Moturidiy"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Moturidiy maqbarasi qaysi shaharda joylashgan?",
+   "options": [
+    "Termizda",
+    "Buxoroda",
+    "Bag‘dodda",
+    "Samarqandda"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Moturidiy bilimda nimani ulug‘lagan?",
+   "options": [
+    "Aql-idrok va mantiqni",
+    "Boylik va mansabni",
+    "Kuch va jasoratni",
+    "Tush va bashoratni"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Ash’ariya ta’limotiga kim asos solgan?",
+   "options": [
+    "Abul Hasan Ash’ariy",
+    "Ahmad ibn Hanbal",
+    "Abu Mansur Moturidiy",
+    "Imom Buxoriy"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "“Tariqat” so‘zi qanday ma’noni anglatadi?",
+   "options": [
+    "“Bilim”",
+    "“Gumbaz”",
+    "“Jun”",
+    "“Yo‘l”"
+   ],
+   "answer": 3,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "“Tasavvuf” atamasi qaysi so‘zdan olingan?",
+   "options": [
+    "“Suf” – jun",
+    "“Saf” – qator",
+    "“Sabr” – chidam",
+    "“Sirr” – maxfiy"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Ulamolarning bir ovozdan qabul qilgan qarori qanday ataladi?",
+   "options": [
+    "Tafsir",
+    "Ijmo",
+    "Xutba",
+    "Vaqf"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Ismlardagi “ibn” so‘zi qanday ma’noni bildiradi?",
+   "options": [
+    "“Ustozi”",
+    "“Otasi”",
+    "“O‘g‘li”",
+    "“Qizi”"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Mazhab yoki ta’limot va uning asoschisini moslang.\n1) Hanafiylik a) Molik ibn Anas\n2) Molikiylik b) Abu Hanifa\n3) Hanbaliylik c) Ahmad ibn Hanbal\n4) Moturidiya d) Abu Mansur",
+   "options": [
+    "1–b, 2–a, 3–c, 4–d",
+    "1–a, 2–b, 3–c, 4–d",
+    "1–b, 2–c, 3–a, 4–d",
+    "1–d, 2–a, 3–c, 4–b"
+   ],
+   "answer": 0,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Islom dinining yoyilishiga oid to‘g‘ri fikrlarni aniqlang.\n1) Sunniylikdagi to‘rt mazhab o‘zaro teng hisoblanadi;\n2) Yassaviya va Naqshbandiya yurtimizda paydo bo‘lgan;\n3) Abu Hanifa odamlarga qiyinchilik tug‘dirishga intilgan;\n4) Hanafiylik Markaziy Osiyoda tarqalmagan.",
+   "options": [
+    "3, 4",
+    "1, 2",
+    "2, 3",
+    "1, 3"
+   ],
+   "answer": 1,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  },
+  {
+   "q": "Moturidiyga ko‘ra, inson o‘z harakatlarini tanlashda qanday?",
+   "options": [
+    "Befarq",
+    "Ixtiyorsiz",
+    "Ixtiyorli",
+    "Majbur"
+   ],
+   "answer": 2,
+   "explanation": "Mavzu: 39–40-mavzu. Mintaqada islom dinining yoyilishi"
+  }
+ ]
+}
