@@ -349,6 +349,10 @@ async function catalog(env) {
   if (CAT && Date.now() - CAT_AT < 600000) return CAT;
   const r = await fetch(new URL("catalog.json", env.QUIZ_BASE_URL).href + "?v=" + Date.now());
   const base = await r.json();
+  // faqat ilova uchun (yopiq savolsiz, yozma) testlar botda ko'rsatilmaydi
+  base.sections = base.sections.map((s) => ({ ...s, tests: s.tests.filter((t) => t.c > 0 || !t.w) })).filter((s) => s.tests.length || !s.tests.length && !s.nopdf);
+  const ids = new Set(base.sections.map((s) => s.id));
+  base.groups = (base.groups || []).map((g) => ({ ...g, secs: g.secs.filter((x) => ids.has(x)) }));
   try { CAT = mergeCustom(base, await customList(env)); } catch (e) { console.log("custom", e); CAT = base; }
   CAT_AT = Date.now();
   return CAT;
