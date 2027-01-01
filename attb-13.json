@@ -1,0 +1,346 @@
+{
+ "title": "Attestatsiya repetitsiya · 13-variant (6–11-sinf)",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Ritsarlikka oid to‘g‘ri ma’lumotlarni aniqlang.\n1. Qalqon taqish taqiqlangan.\n2. Ritsarlik kodeksiga amal qilingan.\n3. Ritsar bo‘lish uchun gildiya imtihoni topshirilgan.\n4. Qabulda yelkaga qilich bilan urilgan.\n5. Faqat ruhoniylar ritsar bo‘lgan.",
+   "options": [
+    "1, 4",
+    "2, 4",
+    "3, 4",
+    "1, 5"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. 456-yilda kidariylar bilan sosoniylar to‘qnashdi Sosoniylar yengilib, Eron kidariylarga qaram bo‘lib qoldi\n2. 1966-yilgi zilziladan Toshkent katta talafot ko‘rdi Respublika poytaxti Samarqandga ko‘chirildi\n3. Amir Qazag‘on 1346-yilda Qozonxonga qarshi isyon ko‘tardi Movarounnahrda amaldagi hokimiyat amirlar qo‘liga o‘tdi\n4. Turkmanlar yashagan Kaspiy bo‘yidagi yaylovlar siyraklashdi Ularning bir qismi Xorazm tomonga ko‘chdi",
+   "options": [
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nElchi yoki tarixchi\nVoqea\n1404-yil\nA\nSamarqandda\nAmir Temur huzurida bo‘ldi\n1425-yil Sharafuddin\nAli Yazdiy\nB\nC\nOlimlar guruhi\nAmir Temur qabri ochilib, o‘rganildi\n1. 1941-yil\n2. Klavixo\n3. “Zafarnoma” asarini yozib tugatdi\n4. 1996-yil\n5. “Boburnoma”ni forschaga tarjima qildi\n6. Arminiy Vamberi",
+   "options": [
+    "A-2, B-3, C-1",
+    "A-2, B-5, C-4",
+    "A-2, B-3, C-4",
+    "A-2, B-5, C-1"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyida berilgan voqealarni ularning natijalariga moslashtiring.\n№ | Voqea | Natija\n1. Onasi ushlagan tovonga sehrli suv tegmagani a) Axillesning halok bo‘lishi\n2. Sotsialistik mafkuraning qulashi b) Avtomobil va samolyotlarga yo‘l ochilishi\n3. Ichki yonuv dvigatelining yaratilishi c) Eronda afg‘onlar hukmronligining o‘rnatilishi\n4. Sulton Husaynning taslim bo‘lishi d) Mafkuraviy bo‘shliqning yuzaga kelishi",
+   "options": [
+    "1-c; 2-d; 3-a; 4-b",
+    "1-b; 2-d; 3-a; 4-c",
+    "1-a; 2-d; 3-c; 4-b",
+    "1-a; 2-d; 3-b; 4-c"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Muhammad Xorazmshoh mo‘g‘ullarga qarshi qo‘shinni bir joyga to‘plamay, shaharlarga bo‘lib yuborgan. U nimadan xavfsiragan?",
+   "options": [
+    "Xalifa qo‘shini orqadan hujum qilishidan",
+    "Oziq-ovqat zaxirasi tugab qolishidan",
+    "Sarkardalar o‘zini taxtdan ag‘darishidan",
+    "Yagona lagerda vabo tarqalishidan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1962-yilgi Karib inqirozi nima sababdan kelib chiqqan?",
+   "options": [
+    "Varshava shartnomasining tuzilgani sababli",
+    "Berlin devorining qurilgani sababli",
+    "AQSH qo‘shinlarining Vyetnamga kiritilgani sababli",
+    "SSSRning Kubaga yadroviy raketalar joylashtirgani sababli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyidagi matnda qaysi tarixiy shaxs haqida so‘z yuritilgan?\nVenetsiyalik sayyoh. 25 yil davom etgan sayohati davomida 17 yil Xubilay saroyida xizmat qilgan. Uning kitobi keyinchalik\nXristofor Kolumbni ilhomlantirgan.",
+   "options": [
+    "Lev Diakon",
+    "Ibn Batuta",
+    "Marko Polo",
+    "Syuan Szyan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Mo‘g‘ul bosqini arafasida Alovuddin\nMuhammad vazirlikni bekor qilib, o‘rniga qanday boshqaruvni joriy etgan?",
+   "options": [
+    "Yakka mutlaq qozi hokimiyatini",
+    "O‘n ikki noibdan iborat majlisni",
+    "Xotin-qizlardan iborat devonni",
+    "Olti kishidan iborat kengashni"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "XIX asr boshida ingliz ishchilari – luddchilar nima sababdan mashinalarni buzganlar?",
+   "options": [
+    "Ishsizlik va kam ish haqiga mashinalarni aybdor deb bilganlar",
+    "Mashinalar sifatsiz mahsulot bergan edi",
+    "Mashinalar Fransiyada ishlab chiqarilganini bilib qolganlar",
+    "Mashinalar cherkov tomonidan qoralangan edi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyida berilgan tarixiy voqealarni xronologik ketma-ketlikda joylashtiring.\n1. Trafalgar jangi bo‘ldi.\n2. Napoleon vafot etdi.\n3. “Xalqlar jangi” bo‘ldi.\n4. Karl X taxtdan ketkazildi.",
+   "options": [
+    "1, 2, 3, 4",
+    "3, 1, 2, 4",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ibn Sino qirq marta o‘qib ham to‘liq tushunmagan Aristotelning “Metafizika” asarini anglashga nima yordam bergan?",
+   "options": [
+    "Forobiyning ushbu asarga yozgan sharhi",
+    "Asarning turkiy tilga qilingan tarjimasi",
+    "Beruniy bilan olib borgan yozishmasi",
+    "Bag‘doddagi yunon ustozlarining darsi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mil. avv. II mingyillikda Krit orolidagi shahar-davlatlarning vayron bo‘lishiga asosan nima sabab bo‘lgan?",
+   "options": [
+    "Makedoniya podshosining istilosi",
+    "Afina bilan Sparta o‘rtasidagi urush",
+    "Forslarning dengizdan qilgan hujumi",
+    "Vulqon otilishi, zilzila va dengiz to‘lqini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "To‘g‘ri moslashtirilgan javobni aniqlang (C\n– ikkalasi uchun umumiy ma’lumot).\nA.\nO‘zLiDeP\n→\nC.\n←\nB.\n“Milliy tiklanish”\n1. 2003-yilda tuzilgan.\n2. Tadbirkorlar manfaatini himoya qiladi.\n3. Parlament saylovlarida qatnashadi.\n4. Milliy an’analarni asrashni maqsad qilgan.\n5. “Fidokorlar” bilan birlashgan.\n6. 1995-yilda tuzilgan.",
+   "options": [
+    "A-1, 2; B-4, 5, 6; C-3",
+    "A-1, 2; B-3, 5, 6; C-4",
+    "A-1, 4; B-2, 5, 6; C-3",
+    "A-2, 6; B-1, 4, 5; C-3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Turkiya Bosh vaziri Najmiddin\nErbakanning lavozimidan ketishiga nima majbur qilgan?",
+   "options": [
+    "Saylovdagi mag‘lubiyati",
+    "Armiyaning bosimi",
+    "Kipr masalasidagi urush",
+    "Yevropa sudining hukmi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yaqin Sharq muzokaralari va ular bo‘lgan joy to‘g‘ri moslashtirilgan javobni aniqlang.\n1. 2000-yilgi muzokara\n2. 1991-yilgi konferensiya\n3. 1993-yilgi kelishuvning imzolanishi a) Quddus; b) Vashington; c) Kemp-Devid; d) Madrid.",
+   "options": [
+    "1-b, 2-c, 3-a",
+    "1-c, 2-d, 3-b",
+    "1-b, 2-d, 3-c",
+    "1-a, 2-d, 3-b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "2021-yildan boshlab paxta maydonlarining bir qismi meva va uzumga ajratilishi nima bilan izohlanadi?",
+   "options": [
+    "Daromadi paxtaga nisbatan yuqoriligi bilan",
+    "Paxta tolasiga jahonda talab yo‘qolgani bilan",
+    "Yerlarning butunlay sho‘rlanib ketgani bilan",
+    "Paxta navlarining tugab qolgani bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kastiliya dehqonlari shaxsiy qaramlikdan\nYevropaning ko‘p joylariga qaraganda nega ertaroq qutulganlar?",
+   "options": [
+    "Kortesda ko‘pchilik ovozni olganlari uchun",
+    "Qirolga katta miqdorda tovon to‘laganlari uchun",
+    "Arablarga qarshi kurashda faol qatnashganlari uchun",
+    "Hammasi shaharlarga ko‘chib ketgani uchun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi matnda qaysi tarixiy shaxs haqida so‘z yuritilgan?\n1824-yilda tug‘ilgan, Xivaning\nSherg‘ozixon madrasasida o‘qigan,\n“Zevar” taxallusi bilan ijod qilgan.\n“Bo‘zatov” dostoni muallifi.",
+   "options": [
+    "Ajiniyoz",
+    "Berdaq",
+    "Kunxo‘ja",
+    "Ibroyim Yusupov"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. Yunonistonda yer yetishmasligi va qarzdorlik kuchaydi Ko‘plab yunonlar yangi yurtlarga ko‘chib, koloniyalarga asos soldi\n2. 1990-yilda ikki Germaniya birlashdi Sobiq GDR yerlarini rivojlantirish uchun katta mablag‘ sarflandi\n3. 1260-yilda Ayn- Jalut yaqinida jang bo‘ldi Misr mo‘g‘ullar qo‘l ostiga o‘tdi\n4. 1949-yilda Gomindan fuqarolar urushida yengildi Chan Kayshi hukumati Tayvan oroliga ko‘chdi",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1867-yilda Turkistonda alohida general- gubernatorlik tuzilishiga nima sabab bo‘lgan?",
+   "options": [
+    "Buxoro amiri shuni so‘rab murojaat etgani",
+    "Orenburg gubernatorining iste’fo bergani",
+    "Orenburgdan turib boshqarish qiyin bo‘lgani",
+    "Angliya hukumati buni talab qilgani"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "So‘nggi paleolit davri odamlari g‘or devorlariga yovvoyi buqa va bug‘u suratini chizib, uning qarshisida raqsga tushganlar.\nBundan qanday maqsad ko‘zlangan?",
+   "options": [
+    "Yil fasllarining almashishini hisoblash",
+    "Qabila yerlarining chegarasini belgilash",
+    "Yosh avlodga yozuv va hisobni o‘rgatish",
+    "Bo‘lajak ovda omad kelishini ta’minlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nMamlakat\nVoqea\n1911-yil\nA\nSinxay inqilobi boshlandi\n1922-yil Italiya\nB\nC\nGermaniya Gitler reyxskansler etib tayinlandi\n1. Yaponiya\n2. 1933-yil\n3. Respublika e’lon qilindi\n4. 1938-yil\n5. Mussolini hukumat boshlig‘i etib tayinlandi\n6. Xitoy",
+   "options": [
+    "A-6, B-3, C-1",
+    "A-6, B-5, C-2",
+    "A-4, B-5, C-1",
+    "A-4, B-3, C-2"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zlarni qo‘yib, tarixiy matnni to‘ldiring.\nO‘zbekistonda 1984-yildan “...A...” deb atalgan qatag‘on kampaniyasi avj oldi.\n1989-yil iyunda respublika rahbarligiga\n...B... keldi. Shu yil 21-oktyabrda o‘zbek tiliga ...C... maqomi berildi.\n1. Xalqaro til;\n2. Paxta ishi;\n3. Islom Karimov;\n4. Sharof Rashidov;\n5. Hujum;\n6. Davlat tili.",
+   "options": [
+    "A-2, B-3, C-1",
+    "A-2, B-3, C-6",
+    "A-5, B-3, C-6",
+    "A-5, B-3, C-1"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ahamoniylar va qo‘shni davlatlar hukmdorlari faoliyati to‘g‘ri moslashtirilgan javobni toping.\n1. Kir II\n2. Kambiz II\n3. Kiaksar a) Midiya, Armaniston va\nBobilni zabt etgan; b) Iyerusalimni vayron qilgan; c) Misrni Fors davlatiga qo‘shib olgan; d) Midiyani qudratli davlatga aylantirgan.",
+   "options": [
+    "1-c, 2-a, 3-d",
+    "1-d, 2-c, 3-a",
+    "1-a, 2-c, 3-b",
+    "1-a, 2-c, 3-d"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Butunturkiston musulmonlarining I qurultoyiga oid ma’lumotlarni aniqlang.\n1. 150 ga yaqin delegat qatnashgan.\n2. Turkiston Muxtoriyati e’lon qilingan.\n3. Toshkentda bo‘lgan.\n4. Qo‘qonda o‘tgan.",
+   "options": [
+    "1, 3",
+    "1, 2",
+    "2, 4",
+    "2, 3"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyida berilgan tarixiy voqealarni xronologik ketma-ketlikda joylashtiring.\n1. Portugallar Hormuz orolini egalladi.\n2. Salim III taxtga chiqdi.\n3. Nodir o‘zini shoh deb e’lon qildi.\n4. Nodirshoh o‘ldirildi.",
+   "options": [
+    "1, 3, 2, 4",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qadimgi nomlar va ularning hozirgi atalishi to‘g‘ri moslashtirilgan javobni aniqlang.\n1. Oks\n2. Yaksart\n3. Politimet a) Amudaryo; b) Xo‘jand; c) Sirdaryo; d) Zarafshon.",
+   "options": [
+    "1-a, 2-c, 3-d",
+    "1-a, 2-c, 3-b",
+    "1-d, 2-a, 3-b",
+    "1-a, 2-d, 3-c"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Bobur 1511-yilda Samarqandni qaytarib olgan bo‘lsa-da, aholi undan norozi bo‘lgan. Bunga nima sabab bo‘lgan?",
+   "options": [
+    "Soliqlarni uch barobar oshirgani",
+    "Shayboniyxonga taslim bo‘lgani",
+    "Safaviylar bilan ittifoq tuzgani",
+    "Poytaxtni Kobulga ko‘chirgani"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "“Erkinlikning buyuk xartiyasi” ingliz qirolining qaysi huquqini cheklagan?",
+   "options": [
+    "Cherkov ibodatlarida qatnashish huquqini",
+    "Chet el davlatlariga elchi yuborish huquqini",
+    "Buyuk kengash roziligisiz soliq yig‘ish huquqini",
+    "Taxtni o‘g‘liga meros qoldirish huquqini"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xronologik ketma-ketlik nomuvofiq berilgan javobni aniqlang.",
+   "options": [
+    "Turkiston, Avliyoota va Chimkent egallandi → Nasriddinbek Kaufman bilan shartnoma imzoladi → Qo‘qon xonligi tugatildi",
+    "Qo‘ng‘irotlar hokimiyatni qo‘lga oldi → Shayboniyxon Urganchni egalladi → Abdullaxon II butun Xorazmni bo‘ysundirdi",
+    "Oliy attestatsiya komissiyasi tuzildi → Ma’mun akademiyasi qayta tiklandi → Prezident maktablarini ochish qarori qabul qilindi",
+    "Mahmud Torobiy qo‘zg‘oloni bo‘ldi → Guyuk ulug‘ xon etib saylandi → Esan Buqa taxtga chiqdi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Turk xoqonligi qo‘shiniga xos ma’lumotlarni aniqlang.\n1. Ko‘pincha yolg‘ondan chekinish usulini qo‘llagan.\n2. O‘nlik, yuzlik, minglik va tumandan tuzilgan.\n3. Asosini piyodalar tashkil etgan.\n4. Harbiy ta’lim berilmagan.\n5. Jangda faqat fillardan foydalangan.",
+   "options": [
+    "1, 3",
+    "1, 2",
+    "1, 5",
+    "2, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ingliz qiroli Genrix II joriy etgan “qalqon puli” qirol hokimiyatiga qanday imkoniyat bergan?",
+   "options": [
+    "Parlamentni butunlay tarqatish imkonini",
+    "Cherkov yerlarini tortib olish imkonini",
+    "Baronlarni soliqdan ozod etish imkonini",
+    "Muntazam yollanma qo‘shin tuzish imkonini"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "O‘rta Osiyo tarixiga oid shaxslar va ularga tegishli ma’lumotlar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. Oksiart\n2. Bess\n3. Frada a) makedon gvardiyasiga olingan sug‘d yigiti; b) Ravshanakning otasi; c) Aleksandr yurishi davridagi Baqtriya satrapi; d) Marg‘iyonadagi qo‘zg‘olon rahbari.",
+   "options": [
+    "1-b, 2-d, 3-c",
+    "1-c, 2-b, 3-d",
+    "1-b, 2-c, 3-d",
+    "1-b, 2-c, 3-a"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvaldagi voqealarni tahlil qilib, ularning natijasi “to‘g‘ri” yoki “noto‘g‘ri” berilganini aniqlang.\n№ | Voqea | Natija\n1. 1579-yilda Utrext uniyasi tuzildi Shimoliy Niderland viloyatlari Ispaniyaga qayta qo‘shildi\n2. 843-yilda Verden shartnomasi imzolandi Buyuk Karl imperiyasi uch qismga bo‘lindi\n3. Drakont Afinada qattiq qonunlar joriy etdi Afinada demokratik boshqaruv qaror topdi\n4. 1969-yilda ARPANET tarmog‘i yaratildi Kompyuterlarni bir-biriga ulash taqiqlandi",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "answer": 1
+  }
+ ]
+}

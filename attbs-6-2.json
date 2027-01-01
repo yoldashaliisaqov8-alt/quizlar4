@@ -1,0 +1,356 @@
+{
+ "title": "Attestatsiya repetitsiya · 6-sinf Tarix · 2-variant",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Yozma manbalar va ular bilan bog‘liq ma’lumotlarni o‘zaro moslashtiring.\n1. Gerodot\n2. Strabon\n3. Arrian\n4. Doro I a) mil. avv. V asrda turli mamlakatlarga sayohat qilib, “Tarix” kitobini yozgan yunon tarixchisi; b) mil. avv. I asr oxirlarida “Geografiya” asarini yaratgan yunon tarixchisi va geografi; c) milodiy II asrda Aleksandrning harbiy yurishlari haqida asar yozgan yunon tarixchisi; d) buyrug‘i bilan Behistun qoyasiga bitiklar o‘yib yozilgan fors shohi; e) O‘rta Osiyo tarixi bo‘yicha eng qadimgi yozma manba.",
+   "options": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-e"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qadimgi tosh davriga oid ma’lumotlar to‘g‘ri berilgan qatorni aniqlang.\n1) Eng qadimgi odam suyaklari Sharqiy Afrikadan topilgan, uning yoshi 2 million yildan oshadi.\n2) Teshiktosh g‘ori o‘rta paleolit davri (mil. avv. 100–40-mingyillik) madaniyatining mashhur yodgorligi hisoblanadi.\n3) Eng qadimiy g‘or rasmlaridan biri topilgan Altamira g‘ori Fransiyada joylashgan.\n4) Lasko g‘ori Boshqirdistonda joylashgan.\n5) Mezolit – yangi tosh davri bo‘lib, mil. avv. 6–4-mingyilliklarni o‘z ichiga oladi.\n6) Zamonaviy qiyofaga ega kromanyon odami so‘nggi paleolit davrida yashagan.",
+   "options": [
+    "1, 2, 6",
+    "1, 3, 4",
+    "2, 4, 5",
+    "3, 5, 6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rnida tushirib qoldirilgan ma’lumotlarni aniqlang.\nO‘rta Osiyoda neolit davri mil. avv. 1. ............ -mingyilliklarni o‘z ichiga oladi. Arxeologlar neolit davri boshlanishini 2. ............ kashf etilishi bilan belgilaydilar. Bu davrda toshga ishlov berishning 3. ............ va teshikchalar parmalash kabi yangi usullari qo‘llana boshlagan.",
+   "options": [
+    "1 — 12–7, 2 — sopol idishlar yasash, 3 — silliqlash",
+    "1 — 6–4, 2 — misdan foydalanish, 3 — silliqlash",
+    "1 — 6–4, 2 — sopol idishlar yasash, 3 — urib o‘tkirlash",
+    "1 — 6–4, 2 — sopol idishlar yasash, 3 — silliqlash"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sopollitepa manzilgohi haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Buxoro viloyatining Qorako‘l tumanida, Zamonbobo ko‘li yaqinida joylashgan.",
+    "Surxondaryo vohasidagi Muzrabot tumanida joylashgan, mudofaa devori bilan o‘ralgan, unga yagona darvozadan kirilgan.",
+    "Sherobod yaqinidagi, ichida olov va suvga sig‘inish ibodatxonasi bo‘lgan qal’adir.",
+    "Mil. avv. 12–7-mingyilliklarga oid mezolit davri manzilgohidir."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mesopotamiya tarixiga oid barcha ma’lumotlarni tahlil qilib, to‘g‘ri va noto‘g‘ri hukmlar uyg‘unligi berilgan javobni aniqlang. t/r\nMa’lumot\n1\nDajla va Frot daryolari oralig‘ida janubda Shumer, shimolda Akkad joylashgan.\n2\nMesopotamiyada yog‘och va metall bo‘lmagani uchun aholi qo‘shni o‘lkalar bilan savdo qilgan.\n3\nShumerliklar jahondagi eng qadimgi yozuvlardan biri – iyerogliflarni ixtiro qilgan.\n4\nSargon I jahon tarixida birinchi bo‘lib muntazam qo‘shin tuzgan.\n5\nXammurapi qonunlari faqat badavlat kishilar uchun amal qilgan.\n6\nNavuxodonosor II Iyerusalimni vayron qilib, Bobilni mustahkam qal’aga aylantirgan.",
+   "options": [
+    "1-to‘g‘ri, 2-noto‘g‘ri; 3-noto‘g‘ri, 4-to‘g‘ri; 5-to‘g‘ri, 6-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri; 3-to‘g‘ri, 4-to‘g‘ri; 5-noto‘g‘ri, 6-noto‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri; 3-to‘g‘ri, 4-noto‘g‘ri; 5-noto‘g‘ri, 6-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri; 3-noto‘g‘ri, 4-to‘g‘ri; 5-noto‘g‘ri, 6-to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mesopotamiyada sig‘inilgan ma’budlar va ularning vazifalarini o‘zaro moslashtiring.\n1. Shamash\n2. Sin\n3. Ea\n4. Ishtar a) Quyosh ma’budi, yovuz ishlari uchun odamlarni sud qiluvchi oliy hakam; b) Oy ma’budi; c) suv ma’budi; d) hosildorlik va sevgi, urush va g‘alaba ma’budasi; e) yerosti saltanati ma’budi.",
+   "options": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-b, 3-e, 4-d",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xammurapi qonunlari haqidagi quyidagi ma’lumotlardan qaysi biri noto‘g‘ri?",
+   "options": [
+    "Qonunlar matnlari faqat Bobil shahridagi hukmdor saroyining devoriga bitilgan.",
+    "Qonunlar badavlat va qashshoq kishilar uchun birdek bo‘lgan.",
+    "Qonunlar ma’budlar xohish-irodasi sifatida talqin etilgan.",
+    "Shifokorning jarrohlik muolajasidan so‘ng bemor bevaqt vafot etsa, shifokorning qo‘llari kesib tashlanishi lozim bo‘lgan."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi ma’lumotlarni tahlil qilib, Eyler-Venn diagrammasiga mos keladigan javobni aniqlang.\nHindiston\nXitoy\nI\nIII\nII a) Ilk sivilizatsiyalar yirik daryolar vodiylarida vujudga kelgan. b) Hukmdorlar o‘zlarini “Osmon o‘g‘illari” deb atagan. c) Aholi kastalar (varnalar)ga bo‘lingan. d) Aholining asosiy mashg‘uloti dehqonchilik bo‘lgan. e) Mil. avv. VI asrda yangi diniy ta’limot – buddaviylik yaratilgan. f) Ko‘chmanchi hunlar hujumidan himoyalanish uchun mudofaa devori qurilgan.",
+   "options": [
+    "I – b, f; II – c, e; III – a, d",
+    "I – c, d; II – b, f; III – a, e",
+    "I – c, e; II – b, f; III – a, d",
+    "I – c, e; II – a, b; III – d, f"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qadimgi Sharq mamlakatlari bilan bog‘liq quyidagi jadvalda sabab va natija to‘g‘ri berilgan qatorlarni toping.\n№ | SABAB | NATIJA | 1 | Misrliklar ekin ekish va hosil yig‘ish muddatlarini aniq bilishi zarur edi | Yulduzlarni kuzatish orqali astronomiya fani dunyoga keldi | 2 | Mumiyolash jarayonida misrlik tabiblar odamning ichki tuzilishini o‘rgandi | Tibbiyot bilimlari rivojlanmadi, tabiblarga ta’lim berilmadi | 3 | Anhorlar qazish va inshootlar qurishda maydon hajmini o‘lchash zarur bo‘ldi | Geometriya – yer yuzasini o‘lchash ilmi dunyoga keldi | 4 | Xitoyga ko‘chmanchi hunlar hujum qilib turdi | Shimoliy Xitoydagi mudofaa devori qurilishi to‘xtatildi | 5 | Sin davlati hukmdori barcha raqiblarini yo‘q qildi | Xitoy mil. avv. III asrda yagona davlatga birlashdi | 6 | Mil. avv. XVIII asrdan keyin Hind vodiysida toshqinlar tez-tez bo‘ldi | Mohenjodaro va Xarappa shaharlari yanada gullab-yashnadi",
+   "options": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 4, 6",
+    "3, 5, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi Sharq tarixiga oid quyidagi voqealar to‘g‘ri xronologik ketma-ketlikda joylashtirilgan javobni aniqlang.\n1) Bobilning forslar tomonidan bosib olinishi.\n2) Ossuriya qo‘shinlarining Midiya va Bobil tomonidan tor-mor etilishi.\n3) Kir II ning Fors hukmdori bo‘lishi.\n4) Misrning Kambiz II tomonidan zabt etilishi.\n5) Doro I ning Ahamoniylar davlati hukmdori bo‘lishi.",
+   "options": [
+    "2, 1, 3, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 3, 1, 5, 4",
+    "2, 3, 1, 4, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Misr hayoti bilan bog‘liq to‘g‘ri ma’lumotlar berilgan qatorni aniqlang.\n1) Misrliklar ma’budlar hayvonlar qiyofasiga kirib, odamlar orasida yashaydi deb hisoblagan.\n2) Oddiy misrliklarning uylari xom g‘ishtdan, zodagonlarning uylari loy suvalgan papirus poyalaridan qurilgan.\n3) Qadimgi Misr hunarmandlarining 30 dan ziyod kasb-kori bo‘lgan.\n4) Misrliklar alifbosi 22 ta iyeroglifdan iborat bo‘lgan.\n5) Rozett bitiktoshi hozirgi kunda Parijdagi Luvr muzeyida saqlanadi.\n6) Misrda vaqt suv soatlari yordamida o‘lchangan.",
+   "options": [
+    "1, 2, 5",
+    "3, 4, 5",
+    "1, 3, 6",
+    "2, 4, 6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qadimgi hindlarning e’tiqodlariga oid atamalarni izohi bilan to‘g‘ri moslashtiring.\n1. Indra\n2. Ganesha\n3. Brahma\n4. chandallar a) momaqaldiroq ma’budi, osmondagi suvni tutqunlikdan xalos etgan; b) boshi filnikiga o‘xshash donishmandlik ma’budi; c) tabaqalarni o‘z jismining qismlaridan yaratgan oliy ma’bud; d) hech bir tabaqaga mansub bo‘lmagan, “hazar qilinadiganlar”; e) Quyosh ma’budi, oltin aravada osmon bo‘ylab yo‘lga tushuvchi iloh.",
+   "options": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-e, 2-b, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rnida tushirib qoldirilgan ma’lumotlarni aniqlang.\nBuyuk Xitoy devorining balandligi 1. ............ metr, qalinligi 2. ............ metr, uzunligi esa qariyb 3.\n............ kilometrni tashkil etgan. Sin Shixuandi o‘ziga atab qurilgan maqbarani 4. ............ ming odam\n5. ............ yil mobaynida bunyod etgan.",
+   "options": [
+    "1 — 60–100, 2 — 5–8, 3 — 4000, 4 — 720, 5 — 37",
+    "1 — 6–10, 2 — 5–8, 3 — 4000, 4 — 720, 5 — 7",
+    "1 — 6–10, 2 — 5–8, 3 — 4000, 4 — 720, 5 — 37",
+    "1 — 6–10, 2 — 15–18, 3 — 4000, 4 — 72, 5 — 37"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Zardushtiylik xudolari va ularning vazifalarini o‘zaro moslashtiring.\n1. Ahuramazda\n2. Mitra\n3. Ahriman\n4. Anaxita a) zardushtiylarning ulug‘ va donishmand oliy xudosi; b) Quyosh va yorug‘lik ma’budi, kamalak uning o‘q uzayotgan yoyi hisoblangan; c) yovuzlik va o‘lim ma’budi; d) hosildorlik va suv ma’budasi; e) “Avesto”ni jamlagan kohin.",
+   "options": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-e"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "O‘rta Osiyoning qadimgi aholisi va davlatlari haqidagi to‘g‘ri ma’lumotlar berilgan qatorni aniqlang.\n1) Sug‘diylar Zarafshon va Qashqadaryo vohalarida yashagan.\n2) Baqtriyaliklar Surxon vohasi, shimoliy Afg‘oniston va janubiy Tojikiston hududlarida joylashgan.\n3) Xorazmliklar Zarafshon vohasida yashab, ularning yurti yunon manbalarida Xorasmiya deyilgan.\n4) Saklar Amudaryoning quyi oqimida o‘troq dehqonchilik bilan shug‘ullangan.\n5) Baqtriya davlati mil. avv. VII asrda tashkil topgan.\n6) Baqtriyaning poytaxti Samarqand shahri bo‘lgan.",
+   "options": [
+    "1, 3, 4",
+    "1, 2, 5",
+    "2, 4, 6",
+    "3, 5, 6"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buddaviylik haqidagi quyidagi ma’lumotlardan qaysi biri noto‘g‘ri?",
+   "options": [
+    "Siddhartha Gautama 20 yoshga to‘lguniga qadar hukmdor otasi saroyida betashvish kun kechirgan.",
+    "Buddaviylar inson yolg‘on so‘zlamasligi, mol-davlat to‘plamasligi, tirik mavjudotlar qonini to‘kmasligi kerak deb hisoblagan.",
+    "Buddaviylik mil. avv. VI asrda Hindistonda vujudga kelgan.",
+    "Buddaviylar e’tiqodida dastlabdan oliy ma’budga sig‘inish asosiy o‘rin tutgan."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Yunonistonga oid hududlar va davlatlarni ularga xos ma’lumotlar bilan moslashtiring.\n1. Krit\n2. Miken\n3. Sparta\n4. Afina a) afsonaviy Minoy sivilizatsiyasi vujudga kelgan orol; b) “Arslonlar darvozasi” saqlanib qolgan shahar; c) Lakonika hududiga bostirib kirgan doriylar asos solgan davlat; d) Akropol qal’asi tevaragida vujudga kelgan, Pirey bandargohiga ega shahar; e) Olimp tog‘i joylashgan shahar-davlat.",
+   "options": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-e, 4-d",
+    "1-a, 2-b, 3-c, 4-e"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Yunoniston tarixi bilan bog‘liq quyidagi jadvalda sabab va natija to‘g‘ri berilgan qatorlarni toping.\n№ | SABAB | NATIJA | 1 | Doriy qabilalari Janubiy Yunonistondagi | Lakonika hududiga bostirib kirdi | Sparta davlati vujudga keldi | 2 | Qarzdor, yersiz yunonlar vatanini tark etishga majbur bo‘ldi | Sitsiliya, Apennin yarimorolining janubi va Qora dengiz bo‘ylarida yunon koloniyalari vujudga keldi | 3 | Filipp II qo‘shinlari Xeroniya yaqinida yunonlarni tor-mor etdi | Yunoniston Makedoniya hukmronligi ostiga o‘tdi | 4 | Salamin bo‘g‘ozidagi dengiz jangida forslar floti g‘alaba qozondi | Yunonlar Yunonistonni tark etishga majbur bo‘ldi | 5 | Spartaliklar ilotlarning qattiq nafratiga duch kelgan | Spartada san’at asarlari va hashamatli ibodatxonalar gullab-yashnadi | 6 | Korinfda Spartadan tashqari barcha yunon shaharlari vakillari yig‘ildi | Filipp II o‘zini yunonlar podshosi deb e’lon qildi",
+   "options": [
+    "1, 4, 5",
+    "2, 4, 6",
+    "3, 5, 6",
+    "1, 2, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Troya urushi va Gomer dostonlari haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Troya Peloponnes yarimorolida joylashgan bo‘lib, Sparta podshosiga qarashli bo‘lgan.",
+    "“Iliada” dostoni urushning birinchi yili haqida hikoya qiladi.",
+    "Yunonlar to‘qqiz yil Troyani behuda qamal qilgach, yog‘och ot hiylasi yordamida shaharni bosib olgan.",
+    "Axillesning onasi uni Stiks daryosiga botirganda ushlab turgan joyi – yelkasiga suv tegmagan."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Yunon-fors va yunon-makedon urushlariga oid quyidagi voqealar to‘g‘ri xronologik ketma-ketlikda joylashtirilgan javobni aniqlang.\n1) Xeroniya yaqinidagi jang.\n2) Plateya shahri yaqinidagi jang.\n3) Marafon tekisligidagi jang.\n4) Yunon-fors urushlarini yakunlagan sulh.\n5) Salamin bo‘g‘ozidagi dengiz jangi.",
+   "options": [
+    "3, 2, 5, 4, 1",
+    "3, 5, 2, 4, 1",
+    "5, 3, 2, 4, 1",
+    "3, 5, 2, 1, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Qadimgi Yunonistondagi Olimpiya o‘yinlariga oid to‘g‘ri ma’lumotlar berilgan qatorni aniqlang.\n1) Uch karra g‘alaba qozongan sportchi Olimpiya shahrida o‘z haykalini o‘rnattirishga haqli bo‘lgan.\n2) Yunonlar yil hisobini ham Olimpiya o‘yinlariga qarab yuritgan.\n3) Olimpiya o‘yinlari dengiz xudosi Poseydon sharafiga bag‘ishlangan.\n4) Olimpiada olovi oy nurlarida yondirilgan.\n5) O‘yinlarda faqat jinoyat sodir etmagan, sha’niga dog‘ tushirmagan ozod yunon ishtirok etishi mumkin bo‘lgan.\n6) Olimpiya o‘yinlari har ikki yilda bir marta o‘tkazilgan.",
+   "options": [
+    "1, 3, 4",
+    "2, 4, 6",
+    "3, 5, 6",
+    "1, 2, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Yunoniston olimlari va mutafakkirlariga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Arximed richag qonunini ishlab chiqib, “Menga tayanch nuqtasini topib bering, Yerni o‘z o‘qidan chiqarib yuboraman!” degan.",
+    "Demokrit “hamma narsa oqadi, hamma narsa o‘zgaruvchandir” degan fikrni bildirgan.",
+    "Diogen olamni ko‘zga ko‘rinmas mayda zarralar – atomlardan iborat deb hisoblagan.",
+    "Gerodot “Iliada” va “Odisseya” dostonlarini yozgan."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rnida tushirib qoldirilgan ma’lumotlarni aniqlang.\nMil. avv. 1. ............ -yilda Filipp II o‘limidan so‘ng uning 20 yoshli o‘g‘li Aleksandr Makedoniya podshosi bo‘ldi. U mil. avv. 2. ............ -yilda Sharqqa yurish boshladi, bu yurish 3. ............ yil davom etdi. Mil. avv. 330-yilda Aleksandr ahamoniylarning oxirgi shohi 4. ............ qo‘shinlarini tor-mor keltirdi.",
+   "options": [
+    "1 — 338, 2 — 334, 3 — 10, 4 — Doro III",
+    "1 — 336, 2 — 334, 3 — 10, 4 — Doro III",
+    "1 — 336, 2 — 334, 3 — 5, 4 — Doro III",
+    "1 — 336, 2 — 334, 3 — 10, 4 — Kserks"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Spitaman qo‘zg‘oloni bilan bog‘liq to‘g‘ri ma’lumotlarni aniqlang.\n1) Spitaman Zarafshon daryosi bo‘yida makedoniyaliklarga pistirma qo‘yib, dushman guruhini qirib tashlagan.\n2) Aleksandr Maroqandani mil. avv. 328-yilda egallagan.\n3) Aleksandr Sirdaryo bo‘yida Xo‘jand yaqinida qal’a barpo etgan.\n4) Spitaman mil. avv. 328-yil kuzidagi hal qiluvchi jangda g‘alaba qozongan.\n5) Qo‘zg‘olon bostirilsa-da, Sug‘diyonada yunon-makedonlar birinchi marta mag‘lubiyatga uchragan.\n6) Aleksandr Spitamanning qiziga uylangan.",
+   "options": [
+    "1, 2, 4",
+    "2, 4, 6",
+    "1, 3, 5",
+    "3, 4, 6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Salavkiylar va Yunon-Baqtriya davri shaxslarini ularning faoliyati bilan moslashtiring.\n1. Salavk\n2. Antiox\n3. Yevtidem\n4. Mitridat I a) Aleksandrning lashkarboshisi, Bobil hukmdori, Salavkiylar davlati asoschisi; b) Salavk va Apamaning o‘g‘li, Sharqiy viloyatlar noibi; c) Yunon-Baqtriya hukmdori, uning o‘g‘li Demetriy davrida davlat eng katta sarhadlarga ega bo‘lgan; d) Parfiya hukmdori, Baqtriyaga harbiy tazyiqni kuchaytirgan; e) Spitamanning qizi, Salavkning rafiqasi.",
+   "options": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-e, 3-c, 4-d"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Xorazm haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Xorazm hukmdorlarining shohona qarorgohi Tuproqqal’a mil. avv. VI asrda bunyod etilgan.",
+    "Xorazm aholisining asosiy mashg‘uloti ko‘chmanchi chorvachilik bo‘lib, sun’iy sug‘orma dehqonchilikni bilmaganlar.",
+    "Xorazmda hunarmandchilik va savdo-sotiq rivojlanmagan, shaharlar bo‘lmagan.",
+    "Aramey alifbosiga asoslangan qadimgi Xorazm yozuvi 20 ta harfdan iborat bo‘lgan."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyida berilgan tarixiy voqealar to‘g‘ri xronologik ketma-ketlikda joylashtirilgan javobni aniqlang.\n1) Kushon davlatining parchalanib ketishi.\n2) Salavkning Bobil hukmdori bo‘lishi.\n3) Yuechji qabilalarining Yunon-Baqtriya davlatini bosib olishi.\n4) Yunon-Baqtriya davlatining tashkil topishi.\n5) Kushon davlatiga asos solinishi.",
+   "options": [
+    "4, 2, 3, 5, 1",
+    "2, 4, 5, 3, 1",
+    "2, 4, 3, 5, 1",
+    "2, 3, 4, 5, 1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Davan, Qang‘ va Kushon davlatlariga oid barcha ma’lumotlarni tahlil qilib, to‘g‘ri va noto‘g‘ri hukmlar uyg‘unligi berilgan javobni aniqlang. t/r\nMa’lumot\n1\nDavan davlati taxminan mil. avv. III asrda Farg‘ona vodiysida paydo bo‘lgan.\n2\nXitoy elchisi Chjan Szyan Davanda 700 ta katta-kichik shahar borligini yozgan.\n3\nXitoy qo‘shinlari “samoviy otlar” uchun Davanning Ershi shahrini qamal qilgan.\n4\nQang‘ davlati hukmdorlari o‘z tangalarini zarb qildirgan.\n5\nHukmdor nomi bitilgan tanga zarb qilish Kanishka davrida boshlangan.\n6\nKanishka hukmronligi davrida Kushon podsholigi o‘z taraqqiyotining cho‘qqisiga erishgan.",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri; 3-noto‘g‘ri, 4-to‘g‘ri; 5-noto‘g‘ri, 6-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri; 3-to‘g‘ri, 4-to‘g‘ri; 5-noto‘g‘ri, 6-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri; 3-to‘g‘ri, 4-to‘g‘ri; 5-to‘g‘ri, 6-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri; 3-to‘g‘ri, 4-noto‘g‘ri; 5-noto‘g‘ri, 6-noto‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Buyuk ipak yo‘li orqali olib borilgan tovarlar va ularning qaysi hududdan keltirilishini o‘zaro moslashtiring.\n1. Sug‘diyonadan Xitoyga\n2. Baqtriyadan\n3. Farg‘onadan\n4. Badaxshondan a) zotli otlar; b) tuyalar; c) lojuvard; d) junli matolar, gilamlar, zeb-ziynat buyumlari va qimmatbaho toshlar; e) paxtadan tayyorlangan matolar va chigit.",
+   "options": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-e, 2-b, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Buyuk ipak yo‘li haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "“Ipak yo‘li” nomini bu yo‘lga 1877-yilda Xitoy elchisi Chjan Szyan bergan.",
+    "Qang‘ hududidan Buyuk ipak yo‘lining janubiy tarmog‘i o‘tgan.",
+    "Xitoydan O‘rta Osiyoga paxtadan tayyorlangan matolar va chigit keltirilgan.",
+    "Yo‘lning uzunligi 12 ming kilometr bo‘lib, u Sariq dengiz qirg‘og‘idan boshlanib, O‘rta Yer dengizi sohillarigacha borgan."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Qadimgi Rim boshqaruvi bilan bog‘liq atamalarni izohi bilan to‘g‘ri moslashtiring.\n1. Senat\n2. Xalq tribuni\n3. Diktator\n4. Pontifiklar a) “oqsoqollar kengashi” ma’nosini anglatadi; b) “veto” aytish huquqiga ega bo‘lgan, qashshoq rimliklar manfaatini ifoda etgan mansabdor; c) urush yoki qo‘zg‘olon paytida tayinlangan, cheklanmagan hokimiyatga ega, olti oydan ko‘p hukmronlik qila olmagan shaxs; d) marosimlar tartibini tuzuvchi Rim ruhoniylari hay’ati; e) konsulni qo‘riqlab yuruvchi faxriy qorovul.",
+   "options": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-e, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-e"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Qadimgi Italiya va Rim haqidagi to‘g‘ri ma’lumotlar berilgan qatorni aniqlang.\n1) “Italiya” so‘zi “buzoqchalar mamlakati” ma’nosini bildiradi.\n2) Italiyaning shimoli-g‘arbida yashagan etrusklar mil. avv. VIII asrda 12 ta shahar-davlat tuzgan.\n3) Rim shahri Po daryosi bo‘yidagi manzilgohlardan boshlangan.\n4) Kapitoliy tepaligi Rimdagi eng baland tepalik hisoblanadi.\n5) Saylov kuni konsullikka nomzod badavlat quldorlar “kandida” deb ataluvchi qora libos kiyib olishgan.\n6) O‘g‘il bolalar 14 yoshga to‘lgunga qadar oppoq toga kiyishgan.",
+   "options": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 5, 6",
+    "3, 4, 6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Rim imperiyasining so‘nggi davriga oid quyidagi voqealar to‘g‘ri xronologik ketma-ketlikda joylashtirilgan javobni aniqlang.\n1) Gotlarning Rimni talashi.\n2) Rim imperiyasining G‘arbiy va Sharqiy qismlarga bo‘linishi.\n3) Imperator Konstantinning xristianlikni boshqa dinlar bilan teng din deb e’lon qilishi.\n4) Odoakrning so‘nggi imperator Romulni taxtdan ag‘darishi.\n5) Attila boshchiligidagi hunlarning paydo bo‘lishi.",
+   "options": [
+    "2, 3, 1, 5, 4",
+    "3, 2, 1, 5, 4",
+    "3, 2, 1, 4, 5",
+    "3, 1, 2, 5, 4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi ma’lumotlarni tahlil qilib, Eyler-Venn diagrammasiga mos keladigan javobni aniqlang.\nYunoniston\nRim\nI\nIII\nII a) Gladiatorlar janglari sevimli tomosha hisoblangan. b) Olimpiya o‘yinlari o‘tkazilgan. c) Teatr binolari qurilib, tomoshalar uyushtirilgan. d) Qullar mehnatidan foydalanilgan. e) Davlatni har yili saylanadigan ikki nafar konsul boshqargan. f) Shaharlar “polis” deb atalib, shahar-davlatlar tarzida shakllangan.",
+   "options": [
+    "I – a, e; II – b, f; III – c, d",
+    "I – b, f; II – a, c; III – d, e",
+    "I – b, c; II – a, e; III – d, f",
+    "I – b, f; II – a, e; III – c, d"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Spartak boshchiligidagi qullar qo‘zg‘oloni haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Qo‘zg‘olon mil. avv. 49-yilda Yuliy Sezar Rubikondan o‘tgan paytda boshlangan.",
+    "Spartak mil. avv. 74-yilda Kapuyadagi gladiatorlik maktabidan 200 ga yaqin tarafdori bilan qochib, Vezuviy tog‘ida mustahkamlangan.",
+    "Spartak Rim armiyasida xizmat qilishga ixtiyoriy rozi bo‘lgan galliyalik qul bo‘lgan.",
+    "Qo‘zg‘olonga qarshi Mark Krass emas, Brut boshchiligidagi qo‘shin yuborilgan. 1–35-topshiriqlar: tarix"
+   ],
+   "answer": 1
+  }
+ ]
+}

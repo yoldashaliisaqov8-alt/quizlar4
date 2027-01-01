@@ -1,0 +1,346 @@
+{
+ "title": "Attestatsiya repetitsiya · 8-variant (6–11-sinf)",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Massagetlar malikasi To‘maris va fors shohi Kir II o‘rtasidagi jang haqidagi hikoyani qaysi tarixchi yozib qoldirgan?",
+   "options": [
+    "Gerodot",
+    "Arrian",
+    "Plutarx",
+    "Strabon"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Qadimgi Xorazmga xos bo‘lgan ma’lumotlarni aniqlang.\n1. Kanallari Amudaryodan chiqarilgan.\n2. Aholisi buddaviylikka e’tiqod qilgan.\n3. Unga yuechjilar asos solgan.\n4. Taqvimidan VIII asrgacha foydalanilgan.",
+   "options": [
+    "1, 3",
+    "2, 3",
+    "1, 4",
+    "3, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Magellan ekspeditsiyasi fan uchun qanday ahamiyatga ega bo‘lgan?",
+   "options": [
+    "Shimoliy qutbga birinchi bo‘lib yetib borilgan",
+    "Yerning sharsimonligi amalda isbotlangan",
+    "Hindistonga eng qisqa yo‘l topilgan",
+    "Avstraliyaning alohida qit’a ekani aniqlangan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Voqealar xronologik to‘g‘ri ketma-ketlikda joylashgan javobni aniqlang.\n1. Tug‘luq Temur ulus sharqida hukmdor bo‘ldi.\n2. “Qisasi Rabg‘uziy” yozildi.\n3. Loy jangi bo‘ldi.\n4. Amir Temur tug‘ildi.",
+   "options": [
+    "4, 1, 2, 3",
+    "4, 2, 1, 3",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sovet Rossiyasida 1921-yildan joriy etilgan yangi iqtisodiy siyosatning (YIS) mohiyati nimadan iborat edi?",
+   "options": [
+    "Barcha dehqonlarni kolxozga kiritishdan",
+    "Chor hokimiyatini tiklab, yer berishdan",
+    "Bozor munosabatlarini qisman tiklashdan",
+    "Savdoni butunlay davlatga o‘tkazishdan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvaldagi voqealarni tahlil qilib, ularning natijasi “to‘g‘ri” yoki “noto‘g‘ri” berilganini aniqlang.\n№ | Voqea | Natija\n1. 1991-yil 29- dekabrda referendum o‘tkazildi Xalq O‘zbekistonning SSSR tarkibida qolishini yoqlab ovoz berdi\n2. Tarnob jangida Ulug‘bek Alouddavlani yengdi Ulug‘bek Hirotni o‘n yil davomida boshqardi\n3. 1920-yilda Madaminbek qizil armiya bilan bitim tuzdi Qizil armiya qismlari Farg‘ona vodiysidan chiqib ketdi\n4. 1930-yilda quloqlarni sinf sifatida tugatish haqida qaror qabul qilindi O‘ziga to‘q dehqonlar oilasi bilan surgun qilindi",
+   "options": [
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zlarni qo‘yib, tarixiy matnni to‘ldiring.\nIslom dini Arabistonda VII asr boshida paydo bo‘ldi. Muhammad (s.a.v.) ...A...- yilda Makkadan Madinaga hijrat qildi.\nPayg‘ambar vafotidan keyin birinchi xalifa\n...B... bo‘ldi. 661-yilda hokimiyat ...C... sulolasiga o‘tdi.\n1. Umaviylar;\n2. 622;\n3. Abu Bakr;\n4. Abbosiylar;\n5. 570;\n6. Usmon.",
+   "options": [
+    "A-2, B-3, C-4",
+    "A-2, B-3, C-1",
+    "A-2, B-6, C-1",
+    "A-5, B-3, C-4"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "“Tashabbusli byudjet”ga oid to‘g‘ri ma’lumotlarni aniqlang.\n1. Aholi loyihalarga ovoz beradi.\n2. Harbiy xarajatlarni belgilaydi.\n3. Faqat tadbirkorlar qatnashadi.\n4. Chet el banklari boshqaradi.\n5. Eng ko‘p ovoz olganlari moliyalashtiriladi.",
+   "options": [
+    "4, 5",
+    "2, 5",
+    "1, 4",
+    "1, 5"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Xitoy talabalarining 1919-yil 4-maydagi namoyishiga nima turtki bo‘lgan?",
+   "options": [
+    "Yaponiya imperatorining Pekinga tashrifi",
+    "Parij konferensiyasi Xitoy talabini rad etgani",
+    "Universitetlarda o‘qishning pullik qilingani",
+    "Gomindan partiyasining tarqatib yuborilgani"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyida berilgan tarixiy voqealarni xronologik ketma-ketlikda joylashtiring.\n1. O‘rta Osiyoda neolit davri boshlandi.\n2. O‘q-yoy ixtiro qilinib, Muzlik davri tugadi.\n3. O‘rta Osiyoda temirdan ilk qurollar yasaldi.\n4. O‘rta paleolit davri yakunlandi.",
+   "options": [
+    "4, 2, 3, 1",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "4, 1, 2, 3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "To‘g‘ri moslashtirilgan javobni aniqlang (C\n– ikkalasi uchun umumiy ma’lumot).\nA.\nGFR\n→\nC.\n←\nB.\nGDR\n1. Poytaxti Sharqiy Berlin bo‘lgan.\n2. 1949-yilda tuzilgan.\n3. 1955-yilda NATOga a’zo bo‘lgan.\n4. 1949-yil 7-oktyabrda e’lon qilingan.\n5. Poytaxti Bonn bo‘lgan.",
+   "options": [
+    "A-3, 5; B-1, 2; C-4",
+    "A-1, 3; B-4, 5; C-2",
+    "A-3, 5; B-1, 4; C-2",
+    "A-2, 5; B-1, 4; C-3"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Saljuqiylar va ularning faoliyati to‘g‘ri moslashtirilgan javobni aniqlang.\n1. To‘g‘rulbek\n2. Malikshoh\n3. Saljuqbek a) Buxoro va\nSamarqandni egallagan; b) Xulokuylarni Erondan quvib chiqargan; c) “Sharq va G‘arb podshohi” unvonini olgan; d) o‘g‘uzlarni Jand shahri atrofiga boshlab kelgan.",
+   "options": [
+    "1-c, 2-a, 3-d",
+    "1-d, 2-c, 3-b",
+    "1-a, 2-d, 3-c",
+    "1-c, 2-a, 3-b"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Naqshbandiya tariqatining “Dil ba yor-u dast ba kor” shiori insonni nimaga undagan?",
+   "options": [
+    "Qalban Allohni yod etib, halol mehnat qilishga",
+    "Dunyo ishlaridan voz kechib, uzlatga chekinishga",
+    "Mo‘g‘ullarga qarshi qurolli kurashga",
+    "Doimo safarda yurib, ilm o‘rganishga"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi matnda tavsiflangan sulolani aniqlang.\n1368-yilda sobiq rohib boshchiligida hokimiyatga kelgan bu sulola 1644- yilgacha hukm surgan. Nomi “yorug‘lik” degan ma’noni bildiradi.",
+   "options": [
+    "Yuan",
+    "Tan",
+    "Min",
+    "Sun"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nShahar yoki davlat\nVoqea\n1865-yil\nA\nChernyayev qo‘shini tomonidan egallandi\n1868-yil Buxoro amirligi\nB\nC\nXiva xonligi\nGandimiyon shartnomasi imzolandi\n1. 1873-yil\n2. 1876-yil\n3. Rossiya bilan sulh shartnomasi imzolandi\n4. Birinchi temiryo‘l ishga tushirildi\n5. Toshkent\n6. Chimkent",
+   "options": [
+    "A-5, B-3, C-1",
+    "A-6, B-3, C-2",
+    "A-6, B-4, C-1",
+    "A-5, B-4, C-1"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Misrliklar tasavvuricha, Osiris sudida marhum yuragining tarozida og‘ir kelishi nimani anglatgan?",
+   "options": [
+    "Hayotida yomon ishlari ko‘p bo‘lganini",
+    "Jangda qahramonlik ko‘rsatganini",
+    "Kohin martabasiga ega bo‘lganini",
+    "Juda boy va badavlat o‘tganini"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Inqiloblar va ular bo‘lgan davlatlar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. “Lolalar inqilobi”\n2. “Baxmal inqilob”\n3. “Atirgullar inqilobi” a) Ozarbayjon; b) Armaniston; c) Gruziya; d) Qirg‘iziston.",
+   "options": [
+    "1-b, 2-c, 3-d",
+    "1-c, 2-b, 3-d",
+    "1-d, 2-b, 3-c",
+    "1-d, 2-c, 3-b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Al-Xorazmiy asarlarining Yevropada tarqalishi matematikada qanday o‘zgarishga olib kelgan?",
+   "options": [
+    "Oltmishlik hisob tizimi joriy etilgan",
+    "O‘nlik hisob tizimi keng yoyilgan",
+    "Rim raqamlari ilk bor paydo bo‘lgan",
+    "Geometriya fani asos topgan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vestfal sulhiga oid to‘g‘ri ma’lumotlarni aniqlang.\n1. Yetti yillik urushga yakun yasagan.\n2. Germaniya tarqoqligini mustahkamlagan.\n3. O‘ttiz yillik urushga yakun yasagan.\n4. Prussiyani tugatgan.",
+   "options": [
+    "2, 3",
+    "2, 4",
+    "1, 2",
+    "1, 4"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Xorazmshohlar va ularga oid ma’lumotlar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. El Arslon\n2. Otsiz\n3. Alovuddin\nMuhammad a) “Ikkinchi Iskandar” laqabi bilan mashhur bo‘lgan; b) Movarounnahrda qoraxitoylarni yenggan; c) Dandanaqon jangida qatnashgan; d) o‘z ismi yozilgan oltin tangalar zarb qildirgan.",
+   "options": [
+    "1-c, 2-d, 3-a",
+    "1-d, 2-a, 3-b",
+    "1-b, 2-d, 3-a",
+    "1-d, 2-b, 3-a"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvaldagi voqealarni tahlil qilib, ularning natijasi “to‘g‘ri” yoki “noto‘g‘ri” berilganini aniqlang.\n№ | Voqea | Natija\n1. Mil. avv. 480-yilda yunonlar Salamin bo‘g‘ozida fors flotini yengdi Kserks Yunonistonni tark etdi\n2. 1389-yilda Kosovo maydonida jang bo‘ldi Turklar yengilib, Bolqondan butunlay chiqib ketdi\n3. Aleksandr mil. avv. 334-yilda Sharqqa yurish boshladi Doro III uni yengib, Makedoniyani egalladi\n4. 2013-yilda Misr harbiylari hokimiyatga aralashdi Prezident Muhammad Mursiy lavozimidan ag‘darildi",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Yangi tahrirdagi Konstitutsiyada\nO‘zbekiston qanday davlat deb belgilangan?",
+   "options": [
+    "Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy",
+    "Konfederativ, huquqiy va dunyoviy",
+    "Suveren, federativ, diniy va ijtimoiy",
+    "Unitar, sotsialistik, demokratik va diniy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Kuba iqtisodiyotining 1990-yillar boshida og‘ir ahvolga tushishiga nima sabab bo‘lgan?",
+   "options": [
+    "AQSHning Kubaga qo‘shin kiritgani",
+    "Fidel Kastroning iste’foga chiqqani",
+    "Shakarqamish ekishning taqiqlangani",
+    "SSSRning moliyaviy yordami to‘xtagani"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyida berilgan voqealarni ularning natijalariga moslashtiring.\n№ | Voqea | Natija\n1. Ilol qal’asida ichimlik suvi tugadi a) Turkon xotun mo‘g‘ullarga taslim bo‘ldi\n2. Marv yaqinidagi jangda Shayboniyxon halok bo‘ldi b) Nefrit toshi Samarqandga olib kelindi\n3. 2002-yil yanvarda umumxalq referendumi o‘tkazildi c) Ikki palatali parlament tuzishga qaror qilindi\n4. 1425-yilda Ulug‘bek Mo‘g‘ulistonga yurish qildi d) Bobur Samarqand taxtini qaytarib olish imkoniga ega bo‘ldi",
+   "options": [
+    "1-a; 2-c; 3-d; 4-b",
+    "1-d; 2-a; 3-c; 4-b",
+    "1-c; 2-a; 3-d; 4-b",
+    "1-a; 2-d; 3-c; 4-b"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Turkiston xonliklarida hunarmandchilikning fabrika ishlab chiqarishiga aylanmaganini nima bilan izohlash mumkin?",
+   "options": [
+    "Tayyor buyumlarga bozorda talab bo‘lmagani bilan",
+    "Paxta va ipak xomashyosi yetishmagani bilan",
+    "Mashina qo‘llanmay, oilaviy bo‘lib qolgani bilan",
+    "Hunarmandlarning chet elga ko‘chirilgani bilan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Buxorodagi Abdulazizxon madrasasining\n“Zargarlar madrasasi” deb ham atalishi nima bilan bog‘liq?",
+   "options": [
+    "Unda zargarlik hunari o‘qitilgani bilan",
+    "Zargarlar bozoriga yaqin joylashgani bilan",
+    "Devorlari sof oltin bilan qoplangani bilan",
+    "Uni zargarlar mablag‘iga qurilgani bilan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Xronologik ketma-ketlik nomuvofiq berilgan javobni aniqlang.",
+   "options": [
+    "Portugallar Yaponiyaga keldi → Yaponiya Koreyaga bostirib kirdi → Koreya manchjurlarga vassalligini tan oldi",
+    "Lankasterlar taxtga keldi → Parlament ikki palataga bo‘lindi → Bosvort jangi bo‘ldi",
+    "Qatar mustaqillikka erishdi → Pokiston SHHTga a’zo bo‘ldi → Tolibon hokimiyatga qaytdi",
+    "Martin Lyuter King o‘ldirildi → Tetcher bosh vazir bo‘ldi → Folklend urushi bo‘ldi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tarixiy asarlar va ularning mualliflari to‘g‘ri moslashtirilgan javobni aniqlang.\n1.\n“Abdullanoma”\n2. “Tazkirat ush- shuaro”\n3. “Haft iqlim” a) Amin Ahmad Roziy; b) Muhammad Solih; c) Hofiz Tanish Buxoriy; d) Mutribiy.",
+   "options": [
+    "1-d, 2-c, 3-a",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-d, 3-a",
+    "1-c, 2-d, 3-b"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Rossiyaning Qrim urushida (1853–1856) mag‘lub bo‘lishining asosiy sababi nima edi?",
+   "options": [
+    "Aholisi va askarlarining juda kamligi",
+    "Dengiz flotining umuman bo‘lmagani",
+    "Usmoniylar bilan ittifoqda bo‘lgani",
+    "Iqtisodiy va texnik jihatdan qoloqligi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nDavlat\nVoqea\n1511-yil\nA\nElbarsxon boshchiligida mustaqil davlat tashkil topdi\nB\nQo‘qon xonligi\nShohruxbiy boshchiligida mustaqil davlat tashkil topdi\n1770-yil Xiva xonligi\nC\n1. Qozon xonligi\n2. 1601-yil\n3. Xiva xonligi\n4. 1709-yil\n5. Hokimiyat qo‘ng‘irotlar qo‘liga o‘tdi\n6. Poytaxt Urganchdan Hazoraspga ko‘chirildi",
+   "options": [
+    "A-3, B-4, C-6",
+    "A-2, B-4, C-5",
+    "A-3, B-4, C-5",
+    "A-3, B-1, C-5"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "O‘zbekistonda paxta yakkahokimligining kuchayishi qishloq xo‘jaligiga qanday ta’sir ko‘rsatgan?",
+   "options": [
+    "Respublika g‘alla eksport qiluvchi davlatga aylangan",
+    "Chorva mollari soni bir necha barobar oshgan",
+    "Yerlarning hosildorligi yildan yilga ortgan",
+    "Yem-xashak va oziq-ovqat ekinlari maydoni qisqargan"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Germaniyada imperator hokimiyatining zaif bo‘lishi qaysi omil bilan bog‘liq?",
+   "options": [
+    "Umumiy qo‘shin, soliq va markaziy sudning yo‘qligi bilan",
+    "Mo‘g‘ullarning har yili hujum qilgani bilan",
+    "Aholining asosan shaharlarda yashagani bilan",
+    "Imperatorning doimo Quddusda yashagani bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Quyidagi matnda tavsiflangan me’moriy yodgorlikni aniqlang.\n1380-yilda Shahrisabzda qurilishi boshlangan. Balandligi 73 metr bo‘lgan, tomida hovuz qurilgan, peshtoqida sher va quyosh tasvirlangan. Hozir peshtoqi va ikki minorasi saqlangan.",
+   "options": [
+    "Oqsaroy",
+    "Bibixonim masjidi",
+    "Ko‘ksaroy",
+    "Go‘ri Amir"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. Xitoyda maxsus iqtisodiy zonalar tashkil etildi Mamlakatga katta miqdorda chet el sarmoyasi kirib keldi\n2. Amerigo Vespuchchi ochilgan yerlar yangi materik degan xulosaga keldi Yangi materik “Amerika” deb atala boshladi\n3. Finikiyaliklar dengiz savdosini rivojlantirdi Ular mustamlakalar tashkil etishdan butunlay voz kechdi\n4. Karl Martell benefitsiy islohotini o‘tkazdi Otliq jangchilar – ritsarlar toifasi shakllana boshladi",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "answer": 1
+  }
+ ]
+}

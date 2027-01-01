@@ -1,0 +1,346 @@
+{
+ "title": "Attestatsiya repetitsiya · 2-variant (6–11-sinf)",
+ "time": 45,
+ "questions": [
+  {
+   "q": "Shaharlar va ularga berilgan maqom to‘g‘ri moslashtirilgan javobni aniqlang.\n1. Buxoro\n2. Toshkent\n3. Samarqand a) 2025-yilda Islom madaniyati poytaxti; b) 2007-yilda Islom madaniyati poytaxti; c) 2020-yilda Islom madaniyati poytaxti; d) 2010-yilda Islom madaniyati poytaxti.",
+   "options": [
+    "1-a, 2-c, 3-d",
+    "1-b, 2-c, 3-a",
+    "1-b, 2-a, 3-c",
+    "1-c, 2-b, 3-a"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. 1453-yilda turklar Konstantinopolni egalladi Vizantiya imperiyasi barham topdi\n2. Eronda Bob izdoshlari qo‘zg‘olon ko‘tardi Qojarlar sulolasi taxtdan ag‘darildi\n3. 1904–1905-yillarda rus-yapon urushi bo‘ldi Koreya va Janubiy Manchjuriya Yaponiya nazoratiga o‘tdi\n4. Amerikada tub aholi – hindular soni keskin kamaydi Plantatsiyalarga Afrikadan qullar olib kelindi",
+   "options": [
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Tarmashirinxonga qarshi isyon ko‘tarilishining asosiy sababi nima edi?",
+   "options": [
+    "Poytaxtni Hindistonga ko‘chirmoqchi bo‘lgani",
+    "Soliqni bekor qilib, xazinani bo‘shatib qo‘ygani",
+    "Xitoy imperatoriga qaramlikni tan olgani",
+    "Islomni qabul qilib, ko‘chmanchi an’analardan chekingani"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. 1526-yilda Dehli sultoni Ibrohim Lo‘diy yengildi Dehli sultonligi barham topdi\n2. 1966-yilda Hindiston va Pokiston “Toshkent deklaratsiyasi”ni imzoladi Ikki davlat o‘rtasida yangi urush boshlandi\n3. 1815-yilda Vaterloo yaqinida jang bo‘ldi Napoleonning “yuz kunlik” hukmronligi boshlandi\n4. Millatchi kuchlar mavqeyi kuchaydi Yugoslaviya qonli urushlar bilan parchalandi",
+   "options": [
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nHudud\nVoqea\n800-yil\nFranklar davlati\nA\nB\nRus\nXristianlik davlat dini sifatida qabul qilindi\n1066-yil\nC\nGastings jangida normannlar g‘olib keldi\n1. 988-yil\n2. Verden shartnomasi tuzildi\n3. Buyuk Karl imperator deb e’lon qilindi\n4. Ispaniya\n5. 882-yil\n6. Angliya",
+   "options": [
+    "A-2, B-1, C-6",
+    "A-3, B-5, C-4",
+    "A-3, B-1, C-4",
+    "A-3, B-1, C-6"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "1927-yilda boshlangan “Hujum” kampaniyasidan sovet hukumati qanday iqtisodiy manfaat ko‘zlagan?",
+   "options": [
+    "Hunarmandlarni soliqdan ozod etish",
+    "Qishloqdan shaharga ko‘chishni to‘xtatish",
+    "Ayollarni arzon ishchi kuchiga aylantirish",
+    "Chet eldan imtiyozli kredit olish"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyidagi matnda qaysi tarixiy shaxs haqida so‘z yuritilgan?\nXitoyda islohotlarni boshlagan rahbar.\n“To‘rt modernizatsiya”ni ilgari surgan, chet el kapitali uchun erkin iqtisodiy zonalar tuzgan.",
+   "options": [
+    "Den Syaopin",
+    "Sun Yatsen",
+    "Mao Szedun",
+    "Chan Kayshi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1857-yilda Hindistondagi sipohiylarning yangi patronlardan bosh tortishiga nima sabab bo‘lgan?",
+   "options": [
+    "Ularga sigir va cho‘chqa yog‘i surtilgani",
+    "Ularning tez-tez otilmay qolgani",
+    "Ular uchun maoshdan pul ushlab qolingani",
+    "Ularning Fransiyada ishlab chiqarilgani"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "1886-yilgi Nizomga oid to‘g‘ri ma’lumotlarni aniqlang.\n1. Xonliklar tiklangan.\n2. Mahalliy aholi yuqori lavozimlarga qo‘yilgan.\n3. Aleksandr III tasdiqlagan.\n4. Zarafshon okrugi Samarqand viloyatiga aylangan.",
+   "options": [
+    "2, 3",
+    "3, 4",
+    "2, 4",
+    "1, 3"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Postindustrial jamiyatga o‘tish davrida\nYevropada qaysi sohalar inqirozga uchragan?",
+   "options": [
+    "Bank ishi va xizmat ko‘rsatish",
+    "Axborot texnologiyalari va aloqa",
+    "Metallurgiya va ko‘mir qazish",
+    "Turizm va tibbiyot xizmati"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1723-yilda Turkiston shahri va Sirdaryo bo‘yidagi qoraqalpoqlarga qaysi xalq hujum qilgan?",
+   "options": [
+    "No‘g‘aylar",
+    "Jung‘orlar",
+    "Ruslar",
+    "Turkmanlar"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Amir Temur davlat boshqaruviga oid to‘g‘ri ma’lumotlarni aniqlang.\n1. Sud ishlarini tavochilar olib borgan.\n2. Dargohni oliy hukmdor boshqargan.\n3. Devonbegiga yetti vazir bo‘ysungan.\n4. Qonunlarni qurultoy chiqargan.",
+   "options": [
+    "2, 4",
+    "1, 4",
+    "1, 3",
+    "2, 3"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Rimliklarga ustunsiz, ulkan gumbazli binolar qurish imkonini qaysi qurilish ashyosi bergan?",
+   "options": [
+    "Pishgan g‘isht",
+    "Beton",
+    "Marmar",
+    "Temir to‘sin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Quyidagi matnda qaysi tarixiy shaxs haqida so‘z yuritilgan?\nAsl ismi Mohlaroyim. “Komila” va\n“Maknuna” taxalluslari bilan ham ijod qilgan. O‘g‘li yoshligida davlatni boshqargan, 1842-yilda qatl etilgan.",
+   "options": [
+    "Dilshodi Barno",
+    "Nodira",
+    "Xonzodabegim",
+    "Uvaysiy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Asteklar ko‘l yuzasida nima sababdan\n“suzuvchi dalalar” yaratganlar?",
+   "options": [
+    "Baliq ovini kengaytirmoqchi bo‘lgani sababli",
+    "Dushmandan yashirinish zarur bo‘lgani sababli",
+    "Qurg‘oqchilik tez-tez takrorlangani sababli",
+    "Ekin ekish uchun yer yetishmagani sababli"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Berilgan tarixiy voqealarni tahlil qilib, natijasi “to‘g‘ri” yoki “noto‘g‘ri” ekanligini aniqlang.\n№ | Voqea | Natija\n1. Kir II mil. avv. 530-yilda massagetlar yurtiga bostirib kirdi Fors qo‘shini yengilib, shohning o‘zi halok bo‘ldi\n2. Kaufman 1873- yilda Xivani egalladi Xon kutubxonasidagi 300 ga yaqin qo‘lyozma olib ketildi\n3. Yermak Sibir xonligiga yurishlar qildi Kuchumxon davlati kuchayib, Qozonni qaytarib oldi\n4. 1866-yilda Yerjarda Buxoro va rus qo‘shinlari to‘qnashdi Buxoro g‘alaba qozonib, Toshkentni qaytarib oldi",
+   "options": [
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mustaqillikka erishgan Afrika davlatlarida harbiy to‘ntarishlarning ko‘p bo‘lganini nima bilan izohlash mumkin?",
+   "options": [
+    "Armiya eng uyushgan kuch bo‘lgani bilan",
+    "BMT to‘ntarishlarni rag‘batlantirgani bilan",
+    "Armiyaning juda kichik bo‘lgani bilan",
+    "Parlamentlarning kuchli bo‘lgani bilan"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "To‘g‘ri moslashtirilgan javobni aniqlang (C\n– ikkalasi uchun umumiy ma’lumot).\nA.\nGermaniya\n→\nC.\n←\nB.\nItaliya\n1. “Yosh Italiya” tashkiloti qatnashgan.\n2. Risorjimento deb nom olgan.\n3. Kansleri Bismark bo‘lgan.\n4. Birinchi qiroli Viktor Emmanuil II.\n5. Avstriya hukmronligiga qarshi kurash olib borilgan.\n6. Imperiya Versal saroyida e’lon qilingan.",
+   "options": [
+    "A-1, 6; B-2, 3, 4; C-5",
+    "A-3, 4; B-1, 2, 6; C-5",
+    "A-3, 6; B-1, 2, 4; C-5",
+    "A-3, 5; B-1, 2, 4; C-6"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "1221-yil boshida Jaloliddinning Niso yaqinidagi g‘alabasi qanday ahamiyatga ega bo‘lgan?",
+   "options": [
+    "Chingizxon Mo‘g‘ulistonga qaytishga majbur bo‘lgan",
+    "Mo‘g‘ullar yengilmas degan tasavvur yo‘qqa chiqqan",
+    "Xalifa Jaloliddinga yordamchi qo‘shin yuborgan",
+    "Urganch qamaldan to‘liq ozod qilingan"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Davlatlar va ularga oid ma’lumotlar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. Qatar\n2. O‘mon\n3. Bahrayn a) Konstitutsiyasini\nSulton Qobus imzolagan; b) poytaxti Damashq; c) 30 ta oroldan iborat; d) poytaxti Doha.",
+   "options": [
+    "1-a, 2-d, 3-c",
+    "1-d, 2-a, 3-c",
+    "1-a, 2-c, 3-d",
+    "1-c, 2-d, 3-b"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "O‘zbekistonning dengizga chiqish imkoni qanday geografik holat bilan murakkablashgan?",
+   "options": [
+    "Dengizga chiqish uchun kamida ikki davlatdan o‘tish kerak",
+    "Hududining hammasini tog‘lar egallagan",
+    "Barcha daryolari shimolga oqadi",
+    "Faqat bitta davlat bilan chegaradosh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "“Prusscha yo‘l”ga xos belgilarni aniqlang.\n1. Yirik yer egalari – yunkerlar mavqeyini saqlagan.\n2. Feodal qoldiqlar uzoq saqlangan.\n3. Yer fermerlarga bepul berilgan.\n4. Feodal qoldiqlar bo‘lmagan.\n5. Germaniyada amal qilgan.",
+   "options": [
+    "1, 2, 4",
+    "2, 4, 5",
+    "1, 2, 5",
+    "1, 3, 4"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Kushon davlatida oltin tanga zarb etib, pul islohotini o‘tkazgan hukmdorni aniqlang.",
+   "options": [
+    "Vima Kadfiz",
+    "Yevtidem",
+    "Kanishka",
+    "Kudzula Kadfiz"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Voqealar xronologik to‘g‘ri ketma-ketlikda joylashgan javobni aniqlang.\n1. Zardushtiylik O‘rta Osiyoda keng tarqaldi.\n2. Kritda ilk shahar-davlatlar paydo bo‘ldi.\n3. Doriylar Lakonikaga bostirib kirdi.\n4. Ko‘zaliqirda katta saroy qurildi.",
+   "options": [
+    "2, 1, 4, 3",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyida berilgan voqealarni ularning natijalariga moslashtiring.\n№ | Voqea | Natija\n1. Al-Xorazmiyning “Al-jabr val- muqobala” asari lotin tiliga tarjima qilindi a) Fanda “algebra” atamasi paydo bo‘ldi\n2. Bobur G‘ijduvon jangida (1512) muvaffaqiyatsizlikka uchradi b) U butun e’tiborini Hindistonga qaratdi\n3. 1993-yilda Toshkentda mintaqa rahbarlari uchrashdi c) Bolsheviklar Rossiyadan qurol- yarog‘ oldi\n4. 1918-yil boshida Orenburg orqali temiryo‘l qatnovi ochildi d) “O‘rta Osiyo” o‘rniga “Markaziy Osiyo” atamasi qabul qilindi",
+   "options": [
+    "1-a; 2-b; 3-d; 4-c",
+    "1-a; 2-b; 3-c; 4-d",
+    "1-d; 2-b; 3-a; 4-c",
+    "1-c; 2-b; 3-d; 4-a"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nuqtalar o‘rniga mos so‘zlarni qo‘yib, tarixiy matnni to‘ldiring.\nMil. avv. 329-yilda yunon-makedon qo‘shini ...A... shahrini egalladi. Unga qarshi kurashga sug‘d sarkardasi ...B... boshchilik qildi. Aleksandr mahalliy zodagonlarni o‘ziga og‘dirish maqsadida\nOksiartning qizi ...C...ga uylandi.\n1. Spitaman;\n2. Maroqanda;\n3. Ershi;\n4. Farasman;\n5. Ravshanak;\n6. To‘maris.",
+   "options": [
+    "A-2, B-1, C-5",
+    "A-2, B-1, C-6",
+    "A-2, B-4, C-5",
+    "A-2, B-4, C-6"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chexiyadagi guschilar harakatining zaiflashib, mag‘lub bo‘lishiga nima sabab bo‘lgan?",
+   "options": [
+    "Mamlakatda vabo tarqalgani",
+    "Turklarning Pragani qamal qilgani",
+    "Harakatning ikki oqimga bo‘linib ketgani",
+    "Yan Gusning o‘z ta’limotidan voz kechgani"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Jadvalda harflar ostiga yashiringan to‘g‘ri javobni toping.\nYil\nHukmdor\nVoqea\n821-yil\nA\nXuroson noibi etib tayinlandi\n873-yil\nYa’qub ibn\nLays\nB\nC\nIsmoil\nSomoniy\nButun\nMovarounnahrni o‘z qo‘l ostida birlashtirdi\n1. 892-yil\n2. 962-yil\n3. Nasr ibn Ahmad\n4. Buxoroda somoniylar hukmronligi tugadi\n5. Tohir ibn Husayn\n6. Nishopur egallanib, tohiriylar hukmronligi tugatildi",
+   "options": [
+    "A-5, B-4, C-1",
+    "A-5, B-4, C-2",
+    "A-5, B-6, C-1",
+    "A-3, B-6, C-1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Rim respublikasida mansabga nomzodlar saylov kuni nima uchun oq libos kiyganlar?",
+   "options": [
+    "Harbiy unvonini ta’kidlash uchun",
+    "Boyligi ko‘pligini bildirish uchun",
+    "Motam tutayotganini anglatish uchun",
+    "Vijdoni pokligini ko‘rsatish uchun"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Davlatlar va ularga oid ma’lumotlar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. Vengriya\n2. Florensiya\n3. Polsha a) hukmdori doj bo‘lgan; b) vakillik yig‘ini seym deb atalgan; c) huquqiy hujjati Oltin bulla bo‘lgan; d) oliy organi Sinyoriya bo‘lgan.",
+   "options": [
+    "1-c, 2-d, 3-b",
+    "1-b, 2-d, 3-c",
+    "1-c, 2-a, 3-b",
+    "1-c, 2-d, 3-a"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Eftaliylar davlatida taxt vorisi qanday tartibda aniqlangan?",
+   "options": [
+    "Sosoniylar shohi o‘z nomzodini tayinlagan",
+    "Xalq yig‘ini har yili yangi podsho saylagan",
+    "A’yonlar kengashi suloladan eng loyig‘ini tanlagan",
+    "Taxt faqat otadan katta o‘g‘ilga o‘tgan"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Quyida berilgan tarixiy voqealarni xronologik ketma-ketlikda joylashtiring.\n1. Bag‘rikenglik haqidagi rezolyutsiya\nBMTda taklif qilindi.\n2. Millatlararo totuvlik ilmiy markazi ochildi.\n3. Bolalar onkologiya markazi alohida ochildi.\n4. Din ishlari bo‘yicha qo‘mita tuzildi.",
+   "options": [
+    "4, 1, 2, 3",
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Xronologik ketma-ketlik nomuvofiq berilgan javobni aniqlang.",
+   "options": [
+    "Qrim urushi boshlandi → Verniy qal’asi qurildi → Kavkaz urushi tugadi",
+    "Isroil podsholigi vujudga keldi → Shumerlarning ilk manzilgohlari vujudga keldi → Doro I taxtga chiqdi",
+    "Venetsiyada dukat chiqarildi → Kosovo jangi bo‘ldi → Yan Gus qatl etildi",
+    "Jon Meyjor bosh vazir bo‘ldi → Yevrotunnel ochildi → Londonda terroristik aktlar bo‘ldi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Uydirma siyosiy ishlar va ularda ayblangan shaxslar to‘g‘ri moslashtirilgan javobni aniqlang.\n1. “Botir gapchilar”\n2. “Milliy\nIstiqlol”\n3. “Narkompros ishi” a) Munavvarqori\nAbdurashidxonov; b) Nabi G‘aniyev; c) Ashurali Zohiriy; d) Mannon Ramziy.",
+   "options": [
+    "1-c, 2-b, 3-d",
+    "1-c, 2-a, 3-d",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-c, 3-d"
+   ],
+   "answer": 1
+  }
+ ]
+}
